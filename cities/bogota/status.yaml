@@ -1,0 +1,6 @@
+stage: scouted
+blocked_on: null
+last_run:
+  behavior: scout
+  date: '2026-11-30'
+  workflow_run: '46536258997'
