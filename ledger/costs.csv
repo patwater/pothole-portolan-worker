@@ -27,3 +27,4 @@ timestamp_utc,behavior,model_tier,input_tokens,output_tokens,usd,note
 2026-11-26T19:42:17Z,scout,small,0,0,0.000000,city=london; turns=1; session=b6ba581b-f017-4f0a-a81c-ee3d81c0c385; cache_read=0; cache_creation=0; run=45885560800; outcome=failed
 2026-11-30T23:24:26Z,scout,small,10,4656,0.006502,city=bogota; turns=5; session=c6251953-5250-40e7-b215-017b79ff322a; cache_read=127418; cache_creation=23189; run=46536258997; outcome=ok
 2026-11-30T23:24:58Z,discover,medium,14,5679,0.206535,city=bogota; turns=12; session=45192262-c362-4db9-ae08-dff7a98207c7; cache_read=216006; cache_creation=32887; run=46536258997; outcome=ok
+2026-11-30T23:26:11Z,fetch,small,4,891,0.003543,city=bogota; turns=2; session=8228f873-1e6e-406c-b768-8f614e0a208c; cache_read=22047; cache_creation=23017; run=46536258997; outcome=failed

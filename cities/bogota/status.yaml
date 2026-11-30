@@ -1,6 +1,10 @@
 stage: discovered
-blocked_on: null
+blocked_on:
+  type: run_failure
+  ref: 2026-11-30-fetch-46536258997
+  note: 'fetch failed: the stage did not change from discovered and nothing is recorded
+    as blocking'
 last_run:
-  behavior: discover
+  behavior: fetch
   date: '2026-11-30'
   workflow_run: '46536258997'
