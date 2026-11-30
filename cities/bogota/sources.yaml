@@ -1,1 +1,79 @@
-[]
+# Written by Discover 2026-11-30. All entries are candidates (status listed); none fetched.
+# Descriptions come from search snippets and, where noted, one read of the page in Discover.
+- id: idu-malla-vial-infografia-2025-i
+  name: Infografía de la malla vial 2025-I (IDU, cut-off 30 June 2025)
+  publisher: Instituto de Desarrollo Urbano (IDU)
+  source_type: pavement_report
+  url: https://www.idu.gov.co/Archivos_Portal/Transparencia/Informacion%20de%20interes/SIIPVIALES/Innovaci%C3%B3n/Portafolio/2026/05-mayo/Infograf%C3%ADa-de-la-malla-vial-2025-I.pdf
+  status: listed
+  notes: 'Read once in Discover (summary only). It states the index is the Índice de Condición del Pavimento (PCI), with URCI for unpaved roads, cut-off 30 June 2025, and condition data for about 98% of a network of about 15,139 km-lane. Those figures are unverified until Extract reads the archive. Extract must record the scale, the categories, why the remainder lacks data, and the survey method. Kind: measured_condition.'
+- id: idu-boletin-malla-vial
+  name: Boletín técnico de extensión y estado de la malla vial (IDU, cut-off 30 June 2023 and other editions)
+  publisher: Instituto de Desarrollo Urbano (IDU)
+  source_type: pavement_report
+  url: https://www.idu.gov.co/Archivos_Portal/2022/Transparencia/info-de-interes/siipviales/inovacion/01-enero/Boletin-Malla-Vial.pdf
+  status: listed
+  notes: 'Found by search. Edition and cut-off date not confirmed; a search summary said a bulletin with a 30 June 2023 cut-off exists, broken down by mesh type, locality and condition class. Another edition is at https://www.idu.gov.co/Archivos_Portal/Transparencia/Informacion%20de%20interes/SIIPVIALES/Innovaci%C3%B3n/Portafolio/2022/BOLETIN_MV_VF.pdf. Fetch should record which cut-off each file covers. Kind: measured_condition.'
+- id: idu-ficha-metodologica-malla-vial
+  name: Ficha metodológica, operación estadística Malla Vial (IDU)
+  publisher: Instituto de Desarrollo Urbano (IDU)
+  source_type: agency_page
+  url: https://www.idu.gov.co/Archivos_Portal/Transparencia/Pasiva/Operaciones-Estad%C3%ADsticas-Estrat%C3%A9gicas-PED-IDU/Ficha-metodologica-plantilla-MallaVial-IDU.pdf
+  status: listed
+  notes: 'Methodology sheet for the statistical operation. Expected to give the survey method, coverage and cycle. Companion document: https://www.idu.gov.co/Archivos_Portal/Transparencia/Pasiva/Operaciones-Estad%C3%ADsticas-Estrat%C3%A9gicas-PED-IDU/Doc-PED-Malla-Vial.pdf. The URL was reconstructed from a search result with accents normalised; if Fetch gets a 404, retry with the accent form Estad%C3%ADsticas-Estrat%C3%A9gicas as given.'
+- id: idu-geoportal
+  name: Geoportal IDU (ArcGIS Hub), malla vial datasets
+  publisher: Instituto de Desarrollo Urbano (IDU)
+  source_type: open_data_portal
+  url: https://geoportal-idu.hub.arcgis.com
+  status: listed
+  notes: 'A search summary says the condition bulletin and mesh data are served here. Not opened in Discover. Segment-level geometry is not personal data, but Fetch should take only metadata and aggregates.'
+- id: contraloria-informe-estado-malla-vial-2025
+  name: Informe estado de la malla vial (Contraloría de Bogotá, March 2025)
+  publisher: Contraloría de Bogotá
+  source_type: audit
+  url: https://www.contraloriabogota.gov.co/sites/default/files/2025-03/INFORME%20ESTADO%20DE%20LA%20MALLA%20VIAL.pdf
+  status: listed
+  notes: 'Independent oversight report. A search summary says it includes the PCI and URCI classification scale. Contents unverified. Kind depends on content; any figure must be re-derived from the document itself.'
+- id: contraloria-auditoria-92-idu-2018
+  name: Informe final auditoría 92 IDU 2018 (programme "Por una Bogotá sin huecos")
+  publisher: Contraloría de Bogotá, copy hosted by IDU
+  source_type: audit
+  url: https://www.idu.gov.co/Archivos_Portal/Transparencia/Control/Control%20Interno/02%20Auditor%C3%ADas%20Organismos%20de%20Control/2018/Informe_Final_Auditoria_92_IDU_D_2018.pdf
+  status: listed
+  notes: 'Historical audit (period 2016-2018) of pothole contracts. A search summary mentioned 14 contracts and a target of 90 thousand repairs by end 2017; unverified. Historical context only, not current. Spending (COP) and program_output must stay separate.'
+- id: umv-huecos-tapados-2024-2026
+  name: Bogotá supera los 200.000 huecos tapados durante la Alcaldía de Carlos Fernando Galán (Portal Bogotá)
+  publisher: Alcaldía de Bogotá, from the Unidad de Mantenimiento Vial (UMV)
+  source_type: agency_page
+  url: https://bogota.gov.co/mi-ciudad/movilidad/bogota-supera-200000-huecos-tapados-barrios-durante-alcaldia-galan
+  status: listed
+  notes: 'Press release of March 2026. A search summary says 211,471 potholes filled between 2024 and 11 March 2026; unverified. Self-reported by the agency, so it is a program_output claim with a caveat that it is not an audit. Counting rules for a hueco are likely undefined.'
+- id: umv-cuadras-sin-huecos-2025
+  name: UMV dejó 3.083 cuadras sin huecos y mejoró la infraestructura vial en 2025 (Portal Bogotá)
+  publisher: Alcaldía de Bogotá, from the Secretaría Distrital de Movilidad / UMV
+  source_type: agency_page
+  url: https://bogota.gov.co/mi-ciudad/movilidad/bogota-dejo-3083-cuadras-sin-huecos-y-mejoro-vias-de-bogota-en-2025
+  status: listed
+  notes: 'Read once in Discover. Published 2025-12-15. Reports 3,083 blocks free of potholes and 383,367 m2 of mesh as of 30 November 2025. The page does not define cuadra or hueco and links to no underlying data. Kind: program_output.'
+- id: umv-balance-huecos-tapados-113-mil
+  name: La UMV ha tapado más de 113 mil huecos y ha llegado a 645 barrios en el último año (Portal Bogotá)
+  publisher: Alcaldía de Bogotá, from the UMV
+  source_type: agency_page
+  url: https://bogota.gov.co/mi-ciudad/movilidad/la-umv-ha-tapado-mas-de-113-mil-huecos-y-ha-llegado-645-barrios
+  status: listed
+  notes: 'Annual balance press release found by search; period and counting rule unconfirmed. Overlaps with the other UMV pages, so Extract must not add them together. Kind: program_output.'
+- id: bogota-sdqs-huecos
+  name: Reporta SDQS, huecos (Portal Bogotá reporting page and Bogotá Te Escucha / SDQS)
+  publisher: Alcaldía de Bogotá
+  source_type: agency_page
+  url: https://bogota.gov.co/yo-participo/reporta-sdqs/huecos
+  status: listed
+  notes: 'Describes the citizen channel for pothole reports (Sistema Distrital de Quejas y Soluciones). Records are the demand side, kind reported_demand. Whether a record-level or aggregate dataset is published is not established. Request records may carry addresses and names (rule 7); aggregate only.'
+- id: bogota-datos-abiertos
+  name: Datos Abiertos Bogotá (district open data portal)
+  publisher: Unidad Administrativa Especial de Catastro Distrital (UAECD)
+  source_type: open_data_portal
+  url: https://datosabiertos.bogota.gov.co
+  status: listed
+  notes: 'A search summary says UAECD runs the portal, with over 2,000 datasets from over 70 entities. A fetch in Discover returned HTTP 500, so the portal was not read and no dataset was identified. Search for an SDQS/PQRS or road-damage dataset is still open. Fetch should try again and record unavailable if it keeps failing.'

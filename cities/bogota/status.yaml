@@ -1,6 +1,6 @@
-stage: scouted
+stage: discovered
 blocked_on: null
 last_run:
-  behavior: scout
+  behavior: discover
   date: '2026-11-30'
   workflow_run: '46536258997'
