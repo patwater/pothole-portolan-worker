@@ -138,3 +138,9 @@ Known limits:
 - The guards only cover Socrata-style endpoints. Other APIs need their own policy.
 
 The tests for the combination are in `tests/test_fetch_merged_guards.py`. Each protection was disabled in turn to confirm that a test catches it.
+
+## Duet runs
+
+The funnel can also run from a Claude Duet session, without the API key: the session does the
+behavior and `scripts/duet_run.py` judges and commits it under the same rules. A Duet session in
+the cloud cannot reach the source hosts, so fetch stays on this workflow. See `docs/duet.md`.
