@@ -96,7 +96,11 @@ def cmd_next(run_id):
 
 
 def cmd_finish(run_id, city, behavior, stage_before, message):
-    funnel = make_funnel(run_id)
+    return finish(make_funnel(run_id), city, behavior, stage_before, message)
+
+
+def finish(funnel, city, behavior, stage_before, message):
+    """Judge the tree; commit it if it passes. Returns 0 when committed, 1 when not."""
     result = {"subtype": "success", "is_error": False, "total_cost_usd": None, "num_turns": None,
               "session_id": "duet", "result": message}
     reason, _block, _soft = funnel.judge(result, "", None, city, stage_before, behavior)
