@@ -4,7 +4,7 @@ Written 2026-11-17 for the supervisor's instruction recorded in `queue/approvals
 
 ## What runs
 
-`.github/workflows/funnel.yml` runs on Monday and Thursday at 10:17 UTC and on demand (Actions tab, "Run workflow"). One run at a time: the concurrency group `funnel` queues a second run and never cancels a running one. Each run does this:
+`.github/workflows/funnel.yml` runs on Monday and Thursday at 10:17 UTC and on demand (Actions tab, "Run workflow"). Scheduled runs, and runs started by hand with the default mode, are fetch-only (see "Duet runs" below); what follows describes a run started by hand in mode `full`. One run at a time: the concurrency group `funnel` queues a second run and never cancels a running one. Each run does this:
 
 1. Check out the branch with Git LFS objects and no stored credentials. If `PAUSE` exists, say so and stop. Nothing else runs, including the issue update.
 2. Copy `checks/`, `scripts/` and `schemas/` to a trusted directory outside the checkout. The guard, the loop and the report run from that copy, so no behavior can edit the code that judges it.
@@ -141,6 +141,9 @@ The tests for the combination are in `tests/test_fetch_merged_guards.py`. Each p
 
 ## Duet runs
 
-The funnel can also run from a Claude Duet session, without the API key: the session does the
-behavior and `scripts/duet_run.py` judges and commits it under the same rules. A Duet session in
-the cloud cannot reach the source hosts, so fetch stays on this workflow. See `docs/duet.md`.
+Since 2026-12-02 the scheduled run is fetch-only. It runs `funnel_loop.py --fetch-only`, which runs
+`fetch_source.py` for every city waiting on Fetch with no model and no API key, judges and commits
+each city as usual, records a cost of 0, and does not block a city when the script could reach
+nothing. Every other behavior runs in a Claude Duet session, which does the work itself and commits
+it through `scripts/duet_run.py` under the same rules. A run started by hand can still choose mode
+`full`, the API-paid loop described above. See `docs/duet.md`.

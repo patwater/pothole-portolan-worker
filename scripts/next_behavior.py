@@ -90,11 +90,17 @@ def load_status(root, slug):
     return validate.load_yaml(path)
 
 
-def pick(root):
-    """Return (choice, skipped). choice is {"city","behavior","stage"} or None."""
+def pick(root, behaviors=None, exclude=()):
+    """Return (choice, skipped). choice is {"city","behavior","stage"} or None.
+
+    behaviors, when given, limits the pick to those behaviors: the fetch-only workflow passes
+    {"fetch"}, and a Duet session passes everything else. exclude skips the named cities.
+    """
     resolved = resolved_proposals(root)
     skipped = []
     for slug in agenda_cities(root):
+        if slug in exclude:
+            continue
         status = load_status(root, slug)
         stage = status["stage"] if status else "proposed"
         block = status["blocked_on"] if status else None
@@ -104,6 +110,9 @@ def pick(root):
         behavior = BEHAVIOR_FOR_STAGE.get(stage)
         if behavior is None:
             skipped.append(f"{slug}: stage {stage}, no funnel work")
+            continue
+        if behaviors is not None and behavior not in behaviors:
+            skipped.append(f"{slug}: {behavior} is not run here")
             continue
         return {"city": slug, "behavior": behavior, "stage": stage}, skipped
     return None, skipped

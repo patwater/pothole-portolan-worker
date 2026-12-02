@@ -32,6 +32,7 @@ OUTCOME_TEXT = {
     "fetch_incomplete": "Stopped: Fetch kept what it fetched and left some sources to retry on the next run.",
     "max_behaviors": "Stopped: the per-run limit of behaviors was reached.",
     "failed": "Stopped: a behavior failed and was discarded.",
+    "fetch_only_done": "Fetch-only run (no model, no API credit): every city waiting on Fetch got one try.",
 }
 
 

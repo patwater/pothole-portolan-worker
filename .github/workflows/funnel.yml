@@ -10,9 +10,16 @@ name: funnel
 on:
   schedule:
     # Monday and Thursday, 10:17 UTC. Must match funnel.cron in registry.yaml (tests/test_registry.py).
+    # A scheduled run is fetch-only: no model, no API credit. The model behaviors run in Claude Duet.
     - cron: "17 10 * * 1"
     - cron: "17 10 * * 4"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "fetch-only runs fetch_source.py with no model and no API credit; full runs every behavior with the API key"
+        type: choice
+        options: [fetch-only, full]
+        default: fetch-only
 
 # One run at a time. A run that starts while another is going waits; it does not cancel it.
 concurrency:
@@ -24,6 +31,8 @@ permissions:
   issues: write     # the one summary issue
 
 env:
+  # Scheduled runs have no inputs, so they take the default: fetch-only.
+  MODE: ${{ inputs.mode || 'fetch-only' }}
   CLAUDE_CODE_VERSION: "2.1.326"   # the version these flags were checked against; bump deliberately
   TRUSTED: ${{ github.workspace }}/../trusted   # a copy of checks/, scripts/ and schemas/ taken before any agent runs
 
@@ -50,7 +59,7 @@ jobs:
           if [ -f PAUSE ]; then
             echo "paused=true" >> "$GITHUB_OUTPUT"
             echo "::warning title=Funnel paused::PAUSE exists at the repo root. No model calls, no pushes, no issue update (CLAUDE.md rule 6)."
-          elif [ "$ANTHROPIC_KEY_SET" != "true" ]; then
+          elif [ "$MODE" = "full" ] && [ "$ANTHROPIC_KEY_SET" != "true" ]; then
             # Without this check every model call fails on its first turn, and the loop blames and
             # blocks the city it was working on (first seen 2026-11-23, run 45275676927, chicago).
             echo "paused=true" >> "$GITHUB_OUTPUT"
@@ -85,8 +94,10 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils
           pdftotext -v 2>&1 | head -1
-          npm install -g "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}"
-          claude --version
+          if [ "$MODE" = "full" ]; then
+            npm install -g "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}"
+            claude --version
+          fi
           python3 -m pip install -r scripts/requirements.txt
 
       - name: Run the funnel loop
@@ -94,7 +105,8 @@ jobs:
         if: steps.pause.outputs.paused == 'false'
         continue-on-error: true   # the push and the issue update below still run after a failed behavior
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Only a full run gets the key; a fetch-only run never sees it.
+          ANTHROPIC_API_KEY: ${{ (inputs.mode || 'fetch-only') == 'full' && secrets.ANTHROPIC_API_KEY || '' }}
         run: |
           # The loop exits 0 with a clear message when daily_cap_usd is null, when the phase is not 2,
           # and for every other orderly stop. It exits 1 only when a behavior failed.
@@ -102,7 +114,8 @@ jobs:
             --root "$GITHUB_WORKSPACE" \
             --guard "$TRUSTED/checks/check_ownership.py" \
             --summary "$RUNNER_TEMP/summary.json" \
-            --patch-dir "$RUNNER_TEMP/patches"
+            --patch-dir "$RUNNER_TEMP/patches" \
+            $( [ "$MODE" = "fetch-only" ] && echo --fetch-only )
 
       - name: Guard file ownership, then push
         id: push

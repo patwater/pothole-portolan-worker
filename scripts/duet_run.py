@@ -7,7 +7,7 @@ start: the session does the behavior's work in the checkout, and this script doe
 bookkeeping around it, with the same rules. See docs/duet.md for the whole run.
 
   next     Print the next (city, behavior, stage) and the behavior's prompt from registry.yaml, as
-           JSON. Exit 0 with "behavior": null when nothing is left, 3 when the run must not go on
+           JSON. Fetch is skipped: it runs on GitHub with no model. Exit 0 with "behavior": null when nothing is left, 3 when the run must not go on
            (PAUSE, wrong phase, dirty tree).
   finish   Judge the working tree exactly as the loop judges an invocation (ownership guard, one stage
            at most, tests, validator, content checks, the fetch_incomplete allowance). If it passes,
@@ -16,7 +16,7 @@ bookkeeping around it, with the same rules. See docs/duet.md for the whole run.
 
 Usage:
   python3 -I scripts/duet_run.py next
-  python3 -I scripts/duet_run.py finish --city chicago --behavior fetch --stage-before discovered \
+  python3 -I scripts/duet_run.py finish --city chicago --behavior extract --stage-before fetched \
       --message-file /path/to/final-message.md
 
 Spend is not metered here: a Duet session cannot read its own cost, so the ledger row leaves usd
@@ -33,6 +33,9 @@ import funnel_loop  # noqa: E402
 import next_behavior  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
+# Fetch runs on GitHub Actions with no model (funnel_loop.py --fetch-only): a Duet session in the
+# cloud cannot reach the source hosts. Every other behavior runs here, on Duet's own usage.
+DUET_BEHAVIORS = set(next_behavior.BEHAVIOR_FOR_STAGE.values()) - {"fetch"}
 GUARD = ROOT / "checks" / "check_ownership.py"
 
 
@@ -85,7 +88,7 @@ def cmd_next(run_id):
     if stop and stop[0] != "cap_unset":   # the cap governs API spend, which a Duet run does not make
         print(json.dumps({"stop": stop[0], "message": stop[1]}))
         return 3
-    choice, skipped = next_behavior.pick(ROOT)
+    choice, skipped = next_behavior.pick(ROOT, behaviors=DUET_BEHAVIORS)
     if choice is None:
         print(json.dumps({"behavior": None, "skipped": skipped}, default=str))
         return 0
