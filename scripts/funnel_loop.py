@@ -425,6 +425,76 @@ class Funnel:
             "commit", "-q", "-m", subject, "-m", body)
 
 
+class FetchOnlyFunnel(Funnel):
+    """The scheduled run without a model: Fetch only, by running scripts/fetch_source.py directly.
+
+    Fetch never needed judgment: its prompt tells the model to run one command and stop. So this
+    runs that command itself, spends no API credit, and needs no ANTHROPIC_API_KEY. Everything after
+    the command is the loop's usual judging and bookkeeping: the ownership guard, the stage rule,
+    the tests and checks, the ledger row (cost 0), the notebook entry and one commit per city.
+    Every city waiting on Fetch gets one try per run; a fetch cut short does not stop the others.
+    The behaviors that need a model run in a Claude Duet session instead (docs/duet.md).
+    """
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, runner=self.run_fetch, **kwargs)
+        self.city = None
+        self.exit_code = None
+
+    def run_fetch(self, argv, env, cwd, timeout_s):
+        command = [sys.executable, "-I", "scripts/fetch_source.py", self.city]
+        try:
+            done = subprocess.run(command, cwd=cwd, env=env, capture_output=True, text=True, timeout=timeout_s)
+        except subprocess.TimeoutExpired:
+            return None, f"fetch_source.py timed out after {timeout_s} seconds"
+        output = (done.stdout + done.stderr).strip()
+        # Exit 2 means some sources were left listed (rate limit, request limit, network policy):
+        # an orderly result, judged like any other. Any other non-zero exit is a crash.
+        clean = done.returncode in (0, 2)
+        self.exit_code = done.returncode
+        return {"type": "result", "subtype": "success" if clean else "error_during_execution",
+                "is_error": not clean, "num_turns": 0, "total_cost_usd": 0.0, "session_id": "no-model",
+                "result": (f"Fetch-only run, no model: python3 -I scripts/fetch_source.py {self.city} "
+                           f"exited {done.returncode}.\n\n{output}")}, ""
+
+    def judge(self, result, error, cost, city, stage_before, behavior):
+        # Every source left listed with nothing written (a rate limit, the request limit or the
+        # network refusing): no progress, but nothing wrong with the city either. With no model in
+        # the loop there is nothing to blame, so the city is not blocked; the next run tries again.
+        if self.exit_code == 2 and not git(self.root, "status", "--porcelain").strip():
+            return ("fetch_source.py left every source listed and changed nothing; the next run retries",
+                    False, "untouched")
+        return super().judge(result, error, cost, city, stage_before, behavior)
+
+    def run(self):
+        stop = self.preflight()
+        if stop and stop[0] != "cap_unset":   # the cap governs API spend, and this run makes none
+            return self.summary(*stop)
+        tried, n = set(), 0
+        while True:
+            if (self.root / "PAUSE").exists():
+                return self.summary("paused", "PAUSE appeared during the run; stopped before the next city.")
+            try:
+                choice, _ = next_behavior.pick(self.root, behaviors={"fetch"}, exclude=tried)
+            except next_behavior.StatusError as exc:
+                return self.summary("failed", f"cannot pick the next behavior: {exc}")
+            if choice is None:
+                break
+            tried.add(choice["city"])
+            n += 1
+            self.city = choice["city"]
+            outcome, message = self.step(n, choice, 0.0)
+            if outcome == "failed":
+                return self.summary(outcome, message)
+        if not self.steps:
+            return self.summary("nothing_to_do", "no city is waiting on Fetch.")
+        left = [s["city"] for s in self.steps if s["stage_after"] != "fetched"]
+        message = f"fetched for {len(self.steps)} city(ies) with no model call."
+        if left:
+            message += f" Sources are still listed for {', '.join(left)}; the next run retries them."
+        return self.summary("fetch_only_done", message)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--root", default=".")
@@ -433,6 +503,8 @@ def main(argv=None):
     ap.add_argument("--patch-dir", default=None, help="where to save the diff of a discarded behavior")
     ap.add_argument("--claude-bin", default="claude")
     ap.add_argument("--max-behaviors", type=int, default=None)
+    ap.add_argument("--fetch-only", action="store_true",
+                    help="run Fetch for every waiting city by running fetch_source.py directly: no model, no API key")
     args = ap.parse_args(argv)
     root = Path(args.root).resolve()
     registry = read_yaml(root / "registry.yaml")
@@ -445,9 +517,13 @@ def main(argv=None):
         cmd = [args.claude_bin if cmd[0] == "claude" else cmd[0], *cmd[1:]]
         return run_claude(cmd, env, cwd, timeout_s)
 
-    funnel = Funnel(root, registry, permissions, runner, default_verifier, default_guard(args.guard),
-                    run_id=os.environ.get("GITHUB_RUN_ID", "local"), run_url=url,
-                    max_behaviors=args.max_behaviors, patch_dir=args.patch_dir)
+    common = dict(verifier=default_verifier, guard=default_guard(args.guard),
+                  run_id=os.environ.get("GITHUB_RUN_ID", "local"), run_url=url,
+                  max_behaviors=args.max_behaviors, patch_dir=args.patch_dir)
+    if args.fetch_only:
+        funnel = FetchOnlyFunnel(root, registry, permissions, **common)
+    else:
+        funnel = Funnel(root, registry, permissions, runner, **common)
     result = funnel.run()
     Path(args.summary).write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print(f"funnel: {result['outcome']}: {result['message']}")

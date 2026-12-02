@@ -79,6 +79,20 @@ class NextBehaviorTest(unittest.TestCase):
         self.status("beta", "assessed")
         self.assertEqual(self.pick()["city"], "alpha")
 
+    def test_behaviors_limits_the_pick_and_says_why_a_city_was_passed_over(self):
+        self.status("alpha", "discovered")
+        self.status("beta", "fetched")
+        choice, skipped = next_behavior.pick(self.root, behaviors={"extract", "scout"})
+        self.assertEqual(choice, {"city": "beta", "behavior": "extract", "stage": "fetched"})
+        self.assertIn("alpha: fetch is not run here", skipped)
+        choice, _ = next_behavior.pick(self.root, behaviors={"fetch"})
+        self.assertEqual(choice["city"], "alpha")
+
+    def test_exclude_skips_the_named_cities(self):
+        self.status("alpha", "discovered")
+        choice, _ = next_behavior.pick(self.root, behaviors={"fetch"}, exclude={"alpha"})
+        self.assertIsNone(choice)
+
     def test_queued_and_published_have_no_work(self):
         self.status("alpha", "queued")
         self.status("beta", "published")

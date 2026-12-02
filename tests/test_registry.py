@@ -104,6 +104,15 @@ class WorkflowTest(unittest.TestCase):
         self.assertEqual(list(loop["env"]), ["ANTHROPIC_API_KEY"])
         self.assertIn("secrets.ANTHROPIC_API_KEY", loop["env"]["ANTHROPIC_API_KEY"])
 
+    def test_scheduled_runs_are_fetch_only_and_only_a_full_run_gets_the_api_key(self):
+        mode = WORKFLOW[True]["workflow_dispatch"]["inputs"]["mode"]
+        self.assertEqual(mode["default"], "fetch-only")
+        self.assertEqual(mode["options"], ["fetch-only", "full"])
+        self.assertEqual(WORKFLOW["env"]["MODE"], "${{ inputs.mode || 'fetch-only' }}")
+        loop = next(s for s in WORKFLOW["jobs"]["funnel"]["steps"] if s.get("id") == "loop")
+        self.assertIn("'full' && secrets.ANTHROPIC_API_KEY || ''", loop["env"]["ANTHROPIC_API_KEY"])
+        self.assertIn('[ "$MODE" = "fetch-only" ] && echo --fetch-only', loop["run"])
+
     def test_the_ownership_guard_runs_before_the_push_from_the_trusted_snapshot(self):
         push = next(s for s in WORKFLOW["jobs"]["funnel"]["steps"] if s.get("id") == "push")["run"]
         self.assertLess(push.index("check_ownership.py"), push.index("git push"))
