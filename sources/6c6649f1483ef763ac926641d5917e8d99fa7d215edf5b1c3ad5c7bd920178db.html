@@ -1,0 +1,4420 @@
+<!DOCTYPE html>
+<!--[if IE 9]> <html lang="es" class="ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html lang="es"  > <!--<![endif]-->
+  <head>
+    <meta charset="utf-8" />
+      <meta name="csrf_field_name" content="_csrf_token" />
+      <meta name="_csrf_token" content="ImM3MDBhYzkyMGMwODkyYmIzMGU5OGU3ZDc0MmIyNTM0ZjZmYTExMjEi.axJoxw.3YIg7-k6FpiRYec5mTSXMfrPHi8" />
+
+      <meta name="generator" content="ckan 2.10.4" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenida - Datos Abiertos Bogotá</title>
+
+    
+    
+    <link rel="shortcut icon" href="/base/images/favicon.png" />
+    
+    
+        <link rel="alternate" type="text/n3" href="https://datosabiertos.bogota.gov.co/catalog.n3"/>
+        <link rel="alternate" type="text/turtle" href="https://datosabiertos.bogota.gov.co/catalog.ttl"/>
+        <link rel="alternate" type="application/rdf+xml" href="https://datosabiertos.bogota.gov.co/catalog.xml"/>
+        <link rel="alternate" type="application/ld+json" href="https://datosabiertos.bogota.gov.co/catalog.jsonld"/>
+    
+
+  
+    
+  
+    
+      
+      
+      
+    
+    
+
+  
+
+    
+    
+
+  
+
+
+    
+      
+      
+    
+
+    
+    <link href="/webassets/base/bcc19e8c_main.css" rel="stylesheet"/>
+<link href="/webassets/ckanext-harvest/c95a0af2_harvest_css.css" rel="stylesheet"/>
+<link href="/webassets/ckanext-scheming/728ec589_scheming_css.css" rel="stylesheet"/>
+<link href="/webassets/ckanext-geoview/f197a782_geo-resource-styles.css" rel="stylesheet"/>
+<link href="/webassets/ckanext-activity/6ac15be0_activity.css" rel="stylesheet"/>
+    
+  </head>
+
+  
+  <body data-site-root="https://datosabiertos.bogota.gov.co/" data-locale-root="https://datosabiertos.bogota.gov.co/" >
+
+    
+    <div class="visually-hidden-focusable"><a href="#content">Skip to main content</a></div>
+  
+
+  
+    
+
+<style>
+	/*
+	  Definición de la familia tipográfica "Nunito Sans" en varios pesos y estilos (normal e italic).
+	  Cada @font-face carga una variante específica del archivo de fuente correspondiente.
+	*/
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-ExtraLight.ttf") format("truetype");
+	  font-weight: 200;
+	  font-style: normal;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-ExtraLightItalic.ttf") format("truetype");
+	  font-weight: 200;
+	  font-style: italic;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-Light.ttf") format("truetype");
+	  font-weight: 300;
+	  font-style: normal;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-LightItalic.ttf") format("truetype");
+	  font-weight: 300;
+	  font-style: italic;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-Regular.ttf") format("truetype");
+	  font-weight: 400;
+	  font-style: normal;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-Italic.ttf") format("truetype");
+	  font-weight: 400;
+	  font-style: italic;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-Medium.ttf") format("truetype");
+	  font-weight: 500;
+	  font-style: normal;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-MediumItalic.ttf") format("truetype");
+	  font-weight: 500;
+	  font-style: italic;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-SemiBold.ttf") format("truetype");
+	  font-weight: 600;
+	  font-style: normal;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-SemiBoldItalic.ttf") format("truetype");
+	  font-weight: 600;
+	  font-style: italic;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-Bold.ttf") format("truetype");
+	  font-weight: 700;
+	  font-style: normal;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-BoldItalic.ttf") format("truetype");
+	  font-weight: 700;
+	  font-style: italic;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-ExtraBold.ttf") format("truetype");
+	  font-weight: 800;
+	  font-style: normal;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-ExtraBoldItalic.ttf") format("truetype");
+	  font-weight: 800;
+	  font-style: italic;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-Black.ttf") format("truetype");
+	  font-weight: 900;
+	  font-style: normal;
+	}
+	@font-face {
+	  font-family: "Nunito Sans";
+	  src: url("/base/fonts/NunitoSans-BlackItalic.ttf") format("truetype");
+	  font-weight: 900;
+	  font-style: italic;
+	}
+
+	html {
+	  scroll-behavior: smooth;
+	}
+
+	body {
+	  font-family: "Nunito Sans", sans-serif;
+	  top: 0px !important;
+	  color: var(--color-black);
+	}
+
+	/*
+	  Definición de variables
+	*/
+	:root {
+	  --color-azul-institucional: #0A43B6 !important;
+	  --color-white: #fff !important;
+	  --color-black: #444444 !important;
+	  --color-gray: #F2F2F2 !important;
+	  --color-soft-gray: #EAEAEA !important;
+	  --color-dark-gray: #BBBBBB !important;
+	  --color-primary: #FEB400 !important;
+	  --color-secondary: #003A5B !important;
+	  --color-success: #208637 !important;
+	  --color-danger: #E3192F !important;
+	  --breadcrumb-gradient: linear-gradient(90deg, #29002A, #003A5B) !important;
+	}
+
+	/* --- Texto --- */
+	.text-primary {
+	  color: var(--color-primary) !important;
+	}
+
+	.text-secondary {
+	  color: var(--color-secondary) !important;
+	}
+
+	.text-success {
+	  color: var(--color-success) !important;
+	}
+
+	.text-danger {
+	  color: var(--color-danger) !important;
+	}
+
+	.text-dark {
+	  color: var(--color-black) !important;
+	}
+
+	.text-light {
+	  color: var(--color-soft-gray) !important;
+	}
+
+	.text-white {
+	  color: var(--color-white) !important;
+	}
+
+	.text-gray {
+	  color: var(--color-gray) !important;
+	}
+
+	/*
+	  Barra accesibilidad
+	*/
+	.barra-accesibilidad-govco {
+	  z-index: 10;
+	  display: flex;
+	  gap: 5px;
+	  background: var(--color-secondary);
+	  padding: 10px;
+	  border-radius: 5px 0 0 5px;
+	  box-shadow: -2px 1px 15px #00000054;
+	}
+
+	body .uwy,
+	body .userway_buttons_wrapper {
+	    top: auto !important;
+	    bottom: 15px !important;
+	    right: 15px !important;
+	    left: auto !important;
+	    transform: none !important;
+	}
+
+	.userway_check_on{
+	    display: none !important;
+	}
+
+	/* ===================================
+	GOV-BAR (barra superior GOV.CO)
+	=================================== */
+	.gov-bar {
+		z-index: 1;
+		position: relative;
+		background: #0A43B6;
+	}
+
+	.gov-bar img {
+		width: auto;
+		height: 25px;
+	}
+
+	.gov-bar a,
+	.gov-bar .btn {
+		color: #fff;
+	}
+
+	.gov-bar .btn {
+		border: 1px solid #fff;
+		text-decoration: none;
+		font-size: 0.9rem;
+		padding: 0 5px;
+	}
+
+	.gov-bar .btn:hover {
+		border: 1px solid #fff;
+		background: #fff;
+		color: #003A5B;
+	}
+
+	.gov-bar .btn.active {
+		background: #fff !important;
+		color: #003A5B !important;
+		font-weight: 400;
+	}
+
+	/* ===================================
+	NAVBAR (logo + sesión)
+	=================================== */
+	#navbarplataforma.navbar {
+	z-index: 10000;
+	background: var(--color-secondary);
+	box-shadow: 5px 0 10px #0000001f;
+	}
+
+	.navbar-toggler {
+	width: 20px !important;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	}
+
+	#navbarplataforma.navbar .nav-link {
+	color: var(--color-white) !important;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	}
+
+	#navbarplataforma.navbar .nav-link:hover {
+	color: var(--color-secondary) !important;
+	background: var(--color-white);
+	}
+
+	#navbarplataforma.navbar .nav-link.active {
+	color: #000 !important;
+	background: var(--color-primary);
+	font-weight: 600;
+	}
+
+	/* Navegación principal: acordeón sólo cuando se muestra el menú hamburguesa. */
+	.nav-dropdown-toggle {
+	display: none;
+	}
+
+	@media (max-width: 991.98px) {
+	#navbarMenuOverlay {
+		position: relative;
+		width: 100%;
+	}
+
+	#navbarNav {
+		position: absolute;
+		z-index: 10001;
+		top: 0;
+		right: 0;
+		left: 0;
+		max-height: calc(100dvh - var(--main-navbar-menu-offset, 72px));
+		overflow-y: auto;
+		overscroll-behavior: contain;
+		background: var(--color-secondary);
+	}
+
+	#navbarNav .nav-item.dropdown {
+		position: relative;
+	}
+
+	#navbarNav .nav-link {
+		min-height: 44px;
+		padding-right: 3.5rem;
+		padding-left: 3.5rem;
+	}
+
+	#navbarNav .nav-dropdown-toggle {
+		position: absolute;
+		z-index: 1;
+		top: 0;
+		right: 0.75rem;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 2.75rem;
+		height: 44px;
+		padding: 0;
+		color: var(--color-white);
+		background: transparent;
+		border: 0;
+	}
+
+	#navbarNav .dropdown-menu {
+		display: block;
+		position: static;
+		float: none;
+		width: 100%;
+		max-width: none;
+		max-height: 0;
+		margin: 0;
+		padding: 0;
+		overflow: hidden;
+		visibility: hidden;
+		opacity: 0;
+		border: 0;
+		border-radius: 0;
+		column-count: 1;
+		transition:
+		max-height 0.35s ease,
+		opacity 0.2s ease,
+		visibility 0s linear 0.35s;
+	}
+
+	#navbarNav .nav-item.dropdown.is-open > .dropdown-menu {
+		max-height: 1000px;
+		visibility: visible;
+		opacity: 1;
+		transition:
+		max-height 0.35s ease,
+		opacity 0.2s ease,
+		visibility 0s;
+	}
+
+	#navbarNav .dropdown-menu .dropdown-item {
+		max-width: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 45px;
+		padding: 0.5rem 1rem;
+		color: var(--color-secondary);
+		text-align: center;
+		white-space: normal;
+		border-bottom: 1px solid #e5e5e5;
+	}
+
+	#navbarNav .dropdown-menu .dropdown-item:hover,
+	#navbarNav .dropdown-menu .dropdown-item:focus {
+		color: var(--color-white);
+		background-color: var(--color-secondary);
+	}
+	}
+
+	#navbarplataforma.navbar .dropdown:hover > .dropdown-menu {
+	display: block;
+	margin-top: 0;
+	border-top: 3px solid var(--color-primary);
+	border-radius: 0 0 0.5rem 0.5rem;
+	}
+
+	#navbarplataforma.navbar .dropdown-menu-columns {
+	column-count: 2;
+	column-gap: 1rem;
+	width: max-content;
+	max-width: 450px;
+	padding: 0.75rem 1rem;
+	}
+
+	#navbarplataforma.navbar .dropdown-menu-columns li {
+	break-inside: avoid;
+	-webkit-column-break-inside: avoid;
+	page-break-inside: avoid;
+	}
+
+	#navbarplataforma.navbar .dropdown-menu-columns .dropdown-item {
+	white-space: normal;
+	max-width: 300px;
+	line-height: normal;
+	}
+
+	#navbarplataforma.navbar .dropdown-menu .dropdown-item {
+	padding: 5px 20px;
+	transition:
+		background-color 0.1s ease,
+		color 0.1s ease;
+	}
+
+	#navbarplataforma.navbar .dropdown-menu .dropdown-item:hover,
+	#navbarplataforma.navbar .dropdown-menu .dropdown-item:focus {
+	background-color: #053a5b;
+	color: #fff;
+	}
+
+	@media (max-width: 1900px) {
+	#navbarplataforma.navbar .dropdown-menu.dropdown-left {
+		left: auto !important;
+		right: 0 !important;
+		transform: none !important;
+	}
+	}
+
+	#navbarplataforma.navbar img {
+	width: auto;
+	height: 30px;
+	}
+
+	#navbarplataforma.navbar .logo-alcaldia {
+	height: 30px;
+  border-left: 1px solid #dee2e6 !important;
+  padding-left: 16px !important;
+	}
+
+	#navbarplataforma.navbar .form-control {
+	box-shadow: 0 0 5px #0000001c;
+	border: 2px solid var(--color-primary);
+	}
+
+	#navbarplataforma.navbar .buscadorHeader {
+	width: 100%;
+	max-width: 400px;
+	}
+
+	#navbarplataforma.navbar .user-field {
+	font-size: 0.7rem;
+	}
+
+	#navbarplataforma.navbar .user-field {
+	max-width: 200px;
+	}
+
+	#navbarplataforma.navbar .user-field .user-name,
+	#navbarplataforma.navbar .user-field .user-company {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	}
+
+  #navbarplataforma.navbar .user-field .user-name a {
+    font-weight: 400;
+    color: #053a5b !important;
+    font-size: 12.25px;
+  }
+
+	@media (max-width: 992px) {
+	#navbarplataforma.navbar .buscadorHeader {
+		position: static !important;
+		transform: none !important;
+		left: auto !important;
+		top: auto !important;
+
+		flex: 1 1 auto;
+		min-width: 0;
+		max-width: none;
+		width: auto;
+
+		padding-left: 40px;
+	}
+
+	#navbarplataforma.navbar .user-field {
+		display: none !important;
+	}
+
+	#navbarplataforma.navbar .buscadorHeader form,
+	#navbarplataforma.navbar .buscadorHeader .search-bottom {
+		width: 100%;
+	}
+	}
+
+	@media (max-width: 768px) {
+	#navbarplataforma.navbar .buscadorHeader {
+		padding-left: 0;
+	}
+	}
+
+	/* buscador inteligente */
+	body.search-open {
+	overflow: hidden;
+	touch-action: none;
+	}
+
+	.search-backdrop {
+	position: fixed;
+	inset: 80px 0 0;
+	background: rgba(0, 0, 0, 0.45);
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+	transition: opacity 0.3s ease;
+	z-index: 10450;
+	}
+
+	.search-backdrop.show {
+	opacity: 1;
+	visibility: visible;
+	pointer-events: auto;
+	backdrop-filter: blur(3px);
+	}
+
+	.buscador_inteligente {
+	position: fixed;
+	top: 100px;
+	left: 0;
+	right: 0;
+	width: 100%;
+	max-width: 920px;
+	z-index: 10500;
+	opacity: 0;
+	visibility: hidden;
+	transform: translateY(-25px) scaleY(0.98);
+	transform-origin: top center;
+	transition:
+		opacity 0.3s ease,
+		transform 0.35s ease,
+		visibility 0s linear 0.35s;
+	}
+
+	.buscador_inteligente.show {
+	opacity: 1;
+	visibility: visible;
+	transform: translateY(0) scaleY(1);
+	transition:
+		opacity 0.3s ease,
+		transform 0.35s ease,
+		visibility 0s;
+	}
+
+	.buscador_inteligente .container-lg {
+	max-width: 1070px;
+	}
+
+	.buscador_inteligente .search-results {
+	background: #d2d2d2eb;
+	border-radius: 20px;
+	overflow: hidden;
+	box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+	max-height: 70vh;
+	backdrop-filter: blur(10px);
+	}
+
+  .buscador_inteligente .content-results-list {
+  padding: 20px 35px 0 20px;
+  min-width: 0;
+  }
+
+  .buscador_inteligente #closeSearchPanelButton {
+    top: 17px;
+    right: 0;
+    padding-right: 10px;
+    font-size: 20px !important;
+  }
+
+	.buscador_inteligente .search-list {
+  max-height: 430px;
+  margin-top: 15px;
+  overflow-y: auto;
+	}
+
+	.buscador_inteligente .search-item {
+	padding: 20px;
+	margin-bottom: 16px;
+	border: 1px solid #ddd;
+	border-radius: 18px;
+	background: #fff;
+	transition:
+		background 0.2s ease,
+		box-shadow 0.2s ease;
+	}
+
+	.buscador_inteligente .search-item:hover {
+	background: #f8f9fa;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+	}
+
+	.buscador_inteligente .search-item h3 {
+	margin-bottom: 0.75rem;
+	font-size: 1rem;
+	font-weight: 700;
+	}
+
+	.buscador_inteligente .search-item p {
+	margin-bottom: 0.75rem;
+	font-size: 0.875rem;
+	color: #555;
+	}
+
+	.buscador_inteligente .search-item small {
+	display: block;
+	color: #6c757d;
+	line-height: 1.4;
+	}
+
+	.buscador_inteligente .btn-close {
+	font-size: 0.85rem;
+	border-radius: 0 22px 22px 0;
+	border: 0;
+	height: fit-content;
+	}
+
+	.buscador_inteligente .btn-close i {
+	border-radius: 0 5px 5px 0;
+	}
+
+	.buscador_inteligente .search-info::-webkit-scrollbar,
+	.buscador_inteligente .search-list::-webkit-scrollbar {
+	width: 6px;
+	}
+
+	.buscador_inteligente .search-info::-webkit-scrollbar-thumb,
+	.buscador_inteligente .search-list::-webkit-scrollbar-thumb {
+	background: #c5c5c5;
+	border-radius: 20px;
+	}
+
+	.search-info {
+	max-width: 0;
+	overflow: hidden;
+	visibility: hidden;
+	transition:
+		max-width 0.35s ease,
+		visibility 0s linear 0.35s;
+	}
+
+	.search-info.show {
+	max-width: 350px;
+	visibility: visible;
+	transition: max-width 0.35s ease;
+	}
+
+	.search-info-content {
+	font-size: 0.9rem;
+	}
+
+	.search-info .contenido {
+	width: 350px;
+	height: 0;
+	padding: 0;
+	opacity: 0;
+	overflow: hidden;
+	transition:
+		max-height 0.35s ease,
+		padding 0.35s ease,
+		opacity 0.2s ease;
+	}
+
+	.search-info.show .contenido {
+	height: 100%;
+	max-height: 500px;
+  padding: 20px;
+	overflow-y: auto;
+	opacity: 1;
+	}
+
+  .search-info.show .contenido > .sup-label{
+  background: #EAEAEA;
+  padding: 3px 10px;
+  margin: 0;
+  border-radius: 5px;
+}
+
+ .search-info.show .contenido ul {
+  padding-left: 20px;
+  }
+
+  .search-info.show .contenido li,
+  .search-info.show .contenido p {
+  overflow-wrap: anywhere;
+  margin-bottom: 15px;
+  }
+
+	.search-info.show .contenido .fa-robot {
+	font-size: 1.3rem;
+	color: var(--color-secondary);
+	margin-top: 5px;
+	}
+
+	.search-card {
+	margin-bottom: 18px;
+	overflow: hidden;
+  overflow-wrap: anywhere;
+	cursor: pointer;
+	background: #fff;
+	border: 1px solid #ececec;
+	border-radius: 22px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+	transition: 0.25s;
+	}
+
+  .search-card .p-3 {
+    background: var(--color-soft-gray);
+  }
+
+	.search-card:hover,
+	.search-card:focus {
+	transform: translateY(-2px);
+	box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+	}
+
+	.search-card:focus {
+	outline: 2px solid #003a5b;
+	outline-offset: 2px;
+	}
+
+	.search-card h3 {
+	margin-top: 5px;
+  padding: 8px 12px 8px;
+  font-weight: 700;
+  font-size: 16px;
+  color: #003a5b;
+	}
+
+	.search-card p {
+  margin-bottom: 15px !important;
+  font-size: 0.93rem;
+  line-height: normal;
+  color: #4b4b4b;
+  text-align: left;
+  }
+
+	.search-meta {
+	margin-bottom: 4px;
+	font-size: 0.9rem;
+	color: #444;
+	}
+
+	.search-meta strong {
+	color: #003a5b;
+	}
+
+	@media (max-width: 768px) {
+	.search-backdrop {
+		inset: 140px 0 0;
+	}
+
+	.buscador_inteligente {
+		top: 160px;
+	}
+
+	.search-info {
+		max-width: 100%;
+		max-height: 0;
+		overflow: hidden;
+		visibility: hidden;
+		transition:
+		max-height 0.35s ease,
+		visibility 0s linear 0.35s;
+	}
+
+	.search-info.show {
+		max-width: 100%;
+		max-height: 500px;
+		visibility: visible;
+		border-bottom: 1px solid var(--color-black);
+		transition: max-height 0.35s ease;
+	}
+
+	.search-info .contenido {
+		width: 100%;
+		height: auto;
+		max-height: 0;
+		padding: 0 1rem;
+		opacity: 0;
+		overflow-y: auto;
+		transition:
+		max-height 0.35s ease,
+		padding 0.35s ease,
+		opacity 0.2s ease;
+	}
+
+	.search-info.show .contenido {
+		max-height: 450px;
+		padding: 0.5rem 1rem;
+		opacity: 1;
+	}
+
+	.buscador_inteligente .btn-close {
+		width: 100%;
+		height: 100%;
+		padding: 0 !important;
+		background: var(--color-white);
+		border-radius: 22px 22px 0 0;
+	}
+
+	.buscador_inteligente .btn-close i {
+		display: inline-block;
+		transform: rotate(90deg);
+	}
+
+	.buscador_inteligente .search-list {
+		max-height: inherit;
+		overflow: inherit;
+	}
+
+	.buscador_inteligente .search-results {
+		max-height: calc(100vh - 180px);
+		overflow: auto;
+	}
+	}
+
+	/* Breadcrumb */
+	.breadcrumb-container {
+	  position: relative;
+	  border-radius: 10px;
+	  overflow: hidden;
+		padding: 24px 8px !important;
+	  color: #fff;
+	  background-size: cover;
+	  background-position: center;
+	  max-height: 130px;
+	  background-position: 0;
+	  margin-bottom: 10px;
+	}
+
+	@media (max-width: 768px) {
+		.breadcrumb-container {
+			max-height: none;
+			height: auto;
+		}
+	}
+
+	.breadcrumb-container::before {
+	  content: "";
+	  position: absolute;
+	  inset: 0;
+	  background: var(--breadcrumb-gradient);
+	  opacity: 0.8;
+	  z-index: 0;
+	}
+
+	.breadcrumb-container .breadcrumb-content {
+	  position: relative;
+	  z-index: 1;
+	  display: flex;
+	  align-items: center;
+	  justify-content: space-between;
+	}
+
+	.breadcrumb-container .breadcrumb {
+	  margin-bottom: 0;
+	  background: transparent;
+	}
+
+	.breadcrumb-container .breadcrumb-item a {
+	  color: #fff;
+	  text-decoration: none;
+	}
+
+	.breadcrumb-container .breadcrumb-item + .breadcrumb-item::before {
+	  color: #fff;
+	  content: "|";
+	  padding: 0 0.5rem;
+	}
+
+	.breadcrumb-container .content-text {
+	  max-width: 600px;
+	  font-size: 0.9rem;
+	}
+
+	.breadcrumb-container .breadcrumb-title {
+	  font-weight: 700;
+	  color: white;
+	  font-size: 24px;
+	}
+
+	/*footer*/
+	footer.footer {
+		margin-top: -230px;
+	  color: var(--color-azul-institucional);
+	  background: linear-gradient(0deg, var(--color-dark-gray) 90%, rgba(255, 255, 255, 0) 90%);
+	}
+	.footer .title .h5 {
+		font-size: 1.25rem !important;
+	}
+	footer .container {
+	  border-radius: 20px;
+	}
+	footer a {
+	  text-decoration: none;
+	  font-weight: 300;
+	  color: var(--color-secondary);
+	}
+	footer .footer-logos img {
+	  width: auto;
+	  height: 40px;
+	}
+	footer .footer-social img {
+	  width: auto;
+	  aspect-ratio: 1/1;
+	  height: 15px;
+	}
+	footer .footer-links a {
+	  text-decoration: underline;
+	}
+	footer .container-fluid {
+	  background: var(--color-azul-institucional);
+	}
+	footer .container-fluid .text-white {
+	  line-height: normal;
+	  font-size: 0.8rem;
+	}
+	footer address {
+	  font-weight: 300;
+	}
+	footer address,
+	footer .text {
+	  color: var(--color-black);
+	}
+
+	#loader {
+	  width: 100px;
+	}
+
+	@media (max-width: 992px) {
+	  .responsive-h2 {
+	    font-size: 1.3rem;
+	  }
+	  .swiper-button-prev, .swiper-button-next {
+	    display: none;
+	  }
+	  .navbar-header {
+	    width: 100% !important;
+	  }
+	  .border-end.border-white {
+	    border-right: inherit !important;
+	    border-color: inherit !important;
+	  }
+	  .seccion-herramientas .row.g-4 {
+	    --bs-gutter-y: 0;
+	  }
+	}
+
+	@media (max-width: 576px) {
+	  .swiper-pagination-cardsIcon {
+	    width: 75% !important;
+	    margin-left: auto;
+	  }
+	}
+
+	/* Estilos landing */
+	.home-banner-text h1 {
+		color: #fdb401 !important;
+	}
+
+	.home-search-input {
+		box-shadow: 0 0 0 3px rgb(5 58 91) !important;
+	}
+
+	.home-search-button {
+		background: #fdb401 !important;
+		box-shadow: 0 0 0 3px rgb(253 180 1) !important;
+	}
+
+	/* Estilos de tablas */
+	.pagination .page-item .page-link {
+		border-radius: 100px;
+	}
+
+	.pagination .page-item.active .page-link {
+		background: #fdb401;
+		color: #000;
+		border: 0;
+		border-radius: 100px;
+	}
+
+	.pagination .page-item .page-link {
+		border: 0;
+    	color: #444444;
+	}
+</style>
+
+<!-- Barra superior fija -->
+            <div class="gov-bar border-bottom py-1">
+                <div class="container d-flex justify-content-between align-items-center">
+                    <div class="govco-top-logo">
+                        <a href="https://www.gov.co/" target="_blank" rel="noopener noreferrer">
+                        <img
+                            src="https://cdn.www.gov.co/assets/images/logo.png"
+                            alt="Logo Gov.co"
+                            height="30"
+                            class="logo-gov-co"
+                            />
+                        </a>
+                    </div>
+					<a href="https://www.gov.co/" target="_blank" rel="noopener noreferrer" class="govco-top-link-a">
+					Ir a Govco
+					</a>
+                </div>
+            </div>
+            <!-- Navbar principal -->
+            <nav id="navbarplataforma" class="navbar navbar-expand-lg flex-wrap p-0 sticky-top" aria-label="Navegación principal">
+                <div class="bg-light w-100">
+                    <div class="container position-relative d-flex flex-wrap justify-content-between align-items-center my-2 no-search">
+                        <div class="navbar-logos d-flex align-items-center justify-content-between justify-content-md-start mb-2 mb-md-0">
+                            <a href="https://www.ideca.gov.co/" class="navbar-brand p-0 m-0 me-3">
+                            <img
+                                src="/base/images/logo-ideca.svg"
+                                alt="IDE Bogotá - Ir a la página de inicio">
+                            </a>
+                            <img class="logo-alcaldia" src="/base/images/logo-alcaldia2026.svg" alt="Logo Alcaldía Mayor de Bogotá" class="footer-logo" alt=""
+                                aria-hidden="true">
+                        </div>
+                        <section class="buscadorHeader position-absolute"
+                            style="top: 50%; left: 50%; transform: translate(-50%, -50%);"
+                            role="search"
+                            aria-label="Buscador del sitio">
+                            <form class="search-bottom" method="get">
+                                <div class="position-relative">
+                                    <input
+                                        type="search"
+                                        class="form-control rounded-pill pe-5"
+                                        placeholder="Buscador inteligente"
+                                        aria-label="Buscador inteligente"
+                                        aria-controls="searchPanel"
+                                        aria-expanded="false">
+                                    <i class="fas fa-search position-absolute text-muted" style="top: 50%; right: 1rem; transform: translateY(-50%);" aria-hidden="true"></i>
+                                </div>
+                            </form>
+                        </section>
+                        <div class="d-flex ms-auto">
+                            <div class="d-flex align-items-center ms-3">
+                                         
+							             	
+										         <!--<li class='login-link'><a href="/user/login">Iniciar sesión para entidades</a></li>-->
+										         <div class="user-field me-2 text-start" style="line-height: 1.25;">
+												 	<div class="user-name text-secondary" style="font-weight: 600;">
+												 		<a href='/user/login'>Iniciar sesión</a>
+												 	</div>
+												</div>
+												 <a href='/user/login'>
+										            <img src="/base/images/user.svg" alt="">
+										         </a>
+										    
+			 							
+                            </div>
+                            <button
+                                class="navbar-toggler border-0"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#navbarNav"
+                                aria-controls="navbarNav"
+                                aria-expanded="false"
+                                aria-label="Menú de navegación"
+                                >
+                            <i class="fas fa-bars"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                  id="navbarMenuOverlay"
+                  class="container px-0 mx-0 px-lg-3 mx-md-auto"
+                  style="display: none;"
+                >
+                  <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                      <ul class="navbar-nav w-100 text-center p-0" id="centralMenu"></ul>
+                  </div>
+                </div>
+                <script>                  
+                  (function () {
+                      const MENU_URL = "https://mapas.bogota.gov.co/ideca/menu.json";
+
+                      const menuContainer = document.getElementById("centralMenu");
+                      const menuWrapper = document.getElementById("navbarMenuOverlay");
+
+                      const navbarToggler = document.querySelector(
+                          '.navbar-toggler[aria-controls="navbarNav"]'
+                      );
+
+                      const navbarCollapse = document.getElementById("navbarNav");
+
+                      // Navegación móvil
+                      if (navbarToggler && navbarCollapse) {
+                          navbarToggler.addEventListener("click", function () {
+                              const expanded =
+                                  navbarToggler.getAttribute("aria-expanded") === "true";
+
+                              navbarCollapse.classList.toggle("show", !expanded);
+
+                              navbarToggler.setAttribute("aria-expanded", String(!expanded));
+                          });
+
+                          navbarCollapse.addEventListener("keydown", function (event) {
+                              if (
+                                  event.key === "Escape" &&
+                                  navbarCollapse.classList.contains("show")
+                              ) {
+                                  navbarCollapse.classList.remove("show");
+
+                                  navbarToggler.setAttribute("aria-expanded", "false");
+
+                                  navbarToggler.focus();
+                              }
+                          });
+
+                          navbarCollapse.addEventListener("click", function (event) {
+                              if (event.target.closest("a[href]")) {
+                                  navbarCollapse.classList.remove("show");
+
+                                  navbarToggler.setAttribute("aria-expanded", "false");
+                              }
+                          });
+                      }
+
+                      if (!menuContainer || !menuWrapper) {
+                          console.error(
+                              "No se encontró #centralMenu o #navbarMenuOverlay"
+                          );
+
+                          return;
+                      }
+
+                      // Cargar menú centralizado
+                      async function loadMenu() {
+                          try {
+                              const response = await fetch(MENU_URL, {
+                                  method: "GET",
+                                  cache: "no-cache"
+                              });
+
+                              if (!response.ok) {
+                                  throw new Error(
+                                      `Error HTTP al cargar el menú: ${response.status}`
+                                  );
+                              }
+
+                              const data = await response.json();
+
+                              if (!data || !Array.isArray(data.menu)) {
+                                  throw new Error(
+                                      "La estructura del JSON no es válida"
+                                  );
+                              }
+
+                              renderMenu(data.menu);
+
+                              // Mostrar solamente si el menú se construyó correctamente
+                              menuWrapper.style.display = "";
+
+                          } catch (error) {
+                              console.error(
+                                  "No fue posible cargar el menú centralizado:",
+                                  error
+                              );
+
+                              menuContainer.innerHTML = "";
+
+                              menuWrapper.style.display = "none";
+                          }
+                      }
+
+                      // Construir menú
+                      function renderMenu(items) {
+                          menuContainer.innerHTML = "";
+
+                          items.forEach((item) => {
+                              const li = document.createElement("li");
+
+                              li.className = "nav-item flex-fill";
+
+                              const hasChildren =
+                                  Array.isArray(item.children) &&
+                                  item.children.length > 0;
+
+                              if (hasChildren) {
+                                  li.classList.add("dropdown");
+                              }
+
+                              // Enlace principal
+                              const link = document.createElement("a");
+
+                              link.className = "nav-link";
+
+                              link.href = item.url;
+
+                              link.textContent = ` ${item.label} `;
+
+                              // Estado activo según el JSON
+                              if (isActive(item)) {
+                                  link.classList.add("active");
+
+                                  link.setAttribute("aria-current", "page");
+                              }
+
+                              if (hasChildren) {
+                                  link.setAttribute("role", "button");
+
+                                  link.setAttribute("aria-expanded", "false");
+                              }
+
+                              li.appendChild(link);
+
+                              // Construir submenú
+                              if (hasChildren) {
+                                  const submenuId = `submenu-${item.id}`;
+
+                                  // Botón desplegable
+                                  const button = document.createElement("button");
+
+                                  button.className = "nav-dropdown-toggle";
+
+                                  button.type = "button";
+
+                                  button.setAttribute("aria-expanded", "false");
+
+                                  button.setAttribute("aria-controls", submenuId);
+
+                                  button.setAttribute(
+                                      "aria-label",
+                                      `Expandir ${item.label}`
+                                  );
+
+                                  const icon = document.createElement("i");
+
+                                  icon.className = "fas fa-chevron-down";
+
+                                  icon.setAttribute("aria-hidden", "true");
+
+                                  button.appendChild(icon);
+
+                                  li.appendChild(button);
+
+                                  // Submenú UL
+                                  const submenu = document.createElement("ul");
+
+                                  submenu.id = submenuId;
+
+                                  submenu.className =
+                                      "dropdown-menu dropdown-menu-columns";
+
+                                  if(item.id==="catastro"){submenu.style.columnCount="1";}
+
+                                  if (item.dropdownClass) {
+                                      submenu.classList.add(item.dropdownClass);
+                                  }
+
+                                  item.children.forEach((child) => {
+                                      const childLi = document.createElement("li");
+
+                                      const childLink = document.createElement("a");
+
+                                      childLink.className = "dropdown-item";
+
+                                      childLink.href = child.url;
+
+                                      childLink.textContent = child.label;
+
+                                      childLi.appendChild(childLink);
+
+                                      submenu.appendChild(childLi);
+                                  });
+
+                                  li.appendChild(submenu);
+                              }
+
+                              menuContainer.appendChild(li);
+                          });
+
+                          initializeDropdowns();
+                      }
+
+                      // Inicializar desplegables
+                      function initializeDropdowns() {
+                          const buttons = document.querySelectorAll(
+                              "#centralMenu .nav-dropdown-toggle"
+                          );
+
+                          buttons.forEach((button) => {
+                              button.addEventListener("click", function () {
+                                  const expanded =
+                                      this.getAttribute("aria-expanded") === "true";
+
+                                  // Cerrar otros submenús
+                                  buttons.forEach((otherButton) => {
+                                      if (otherButton !== this) {
+                                          otherButton.setAttribute(
+                                              "aria-expanded",
+                                              "false"
+                                          );
+
+                                          const otherMenuId =
+                                              otherButton.getAttribute("aria-controls");
+
+                                          const otherMenu =
+                                              document.getElementById(otherMenuId);
+
+                                          const otherItem =
+                                              otherButton.closest(".nav-item");
+
+                                          const otherLink =
+                                              otherItem?.querySelector(".nav-link");
+
+                                          const otherLabel =
+                                              otherLink?.textContent.trim() || "opciones";
+
+                                          otherItem?.classList.remove("is-open");
+
+                                          otherLink?.setAttribute(
+                                              "aria-expanded",
+                                              "false"
+                                          );
+
+                                          otherButton.setAttribute(
+                                              "aria-label",
+                                              `Expandir ${otherLabel}`
+                                          );
+
+                                          otherMenu?.classList.remove("show");
+                                      }
+                                  });
+
+                                  // Alternar submenú actual
+                                  this.setAttribute(
+                                      "aria-expanded",
+                                      String(!expanded)
+                                  );
+
+                                  const menuId = this.getAttribute("aria-controls");
+
+                                  const menu = document.getElementById(menuId);
+
+                                  const menuItem = this.closest(".nav-item");
+
+                                  const link = menuItem?.querySelector(".nav-link");
+
+                                  const label =
+                                      link?.textContent.trim() || "opciones";
+
+                                  menuItem?.classList.toggle("is-open", !expanded);
+
+                                  link?.setAttribute(
+                                      "aria-expanded",
+                                      String(!expanded)
+                                  );
+
+                                  this.setAttribute(
+                                      "aria-label",
+                                      `${expanded ? "Expandir" : "Contraer"} ${label}`
+                                  );
+
+                                  menu?.classList.toggle("show", !expanded);
+                              });
+                          });
+                      }
+
+                      // Determinar elemento activo
+                      function isActive(item) {
+                          const current = new URL(window.location.href);
+
+                          // URL principal del elemento
+                          if (matchesUrl(current, item.url)) {
+                              return true;
+                          }
+
+                          // URLs adicionales definidas en activeWhen
+                          return (
+                              Array.isArray(item.activeWhen) &&
+                              item.activeWhen.some((value) =>
+                                  matchesUrl(current, value)
+                              )
+                          );
+                      }
+
+                      // Comparar URL actual con las reglas del JSON
+                      function matchesUrl(current, target) {
+                          try {
+                              if (
+                                  typeof target !== "string" ||
+                                  !target.trim()
+                              ) {
+                                  return false;
+                              }
+
+                              target = target.trim();
+
+                              // Comparar rutas relativas
+                              if (target.startsWith("/")) {
+                                  return (
+                                      current.pathname === target ||
+                                      current.pathname.startsWith(
+                                          target.endsWith("/")
+                                              ? target
+                                              : target + "/"
+                                      )
+                                  );
+                              }
+
+                              // Identificar dominios sin ruta ni protocolo
+                              const isDomainOnly =
+                                  !target.includes("/") &&
+                                  !target.includes("://");
+
+                              // Normalizar dominios sin protocolo
+                              const normalizedTarget = target.includes("://")
+                                  ? target
+                                  : `https://${target}`;
+
+                              const targetUrl = new URL(normalizedTarget);
+
+                              // Comparar dominios
+                              const sameDomain =
+                                  current.hostname === targetUrl.hostname ||
+                                  current.hostname.endsWith(
+                                      "." + targetUrl.hostname
+                                  );
+
+                              if (!sameDomain) {
+                                  return false;
+                              }
+
+                              // Dominio sin ruta: cualquier página del dominio
+                              if (isDomainOnly) {
+                                  return true;
+                              }
+
+                              // Comparar rutas
+                              return (
+                                  current.pathname === targetUrl.pathname ||
+                                  current.pathname.startsWith(
+                                      targetUrl.pathname.endsWith("/")
+                                          ? targetUrl.pathname
+                                          : targetUrl.pathname + "/"
+                                  )
+                              );
+
+                          } catch (error) {
+                              console.error(
+                                  "Error comparando URL:",
+                                  target,
+                                  error
+                              );
+
+                              return false;
+                          }
+                      }
+
+                      // Iniciar
+                      loadMenu();
+
+                  })();
+                </script>
+            </nav>
+            <!-- Modal buscador inteligente -->
+            <div id="searchBackdrop" class="search-backdrop" tabindex="-1" aria-hidden="true"></div>
+            <section
+                id="searchPanel"
+                class="buscador_inteligente mx-auto px-3"
+                role="dialog"
+                aria-modal="false"
+                aria-labelledby="searchTitle"
+                aria-hidden="true"
+                inert
+                tabindex="-1">
+                <div class="search-results">
+                    <div class="d-block d-md-flex align-items-stretch">
+                        <!-- Panel izquierdo -->
+                        <div class="d-flex flex-column flex-md-row">
+                            <aside id="search-info" class="search-info bg-white flex-shrink-0 show order-2 order-md-1">
+                                <div class="contenido">
+                                    <div class="sup-label text-secondary fw-bold mb-2" style="line-height: normal;">Respuesta ampliada a tu pregunta o búsqueda</div>
+                                    <div class="search-info-header d-flex justify-content-between align-items-center mb-2">
+                                        <div class="search-ai d-flex align-items-center">
+                                            <span class="search-ai-icon">
+                                            <i class="fas fa-robot"></i>
+                                            </span>
+                                            <h3 id="searchTitle" class="h6 fw-bold mb-0 text-secondary mt-2 ms-2">Buscador inteligente</h3>
+                                        </div>
+                                    </div>
+                                    <div class="search-info-content"></div>
+                                </div>
+                            </aside>
+                            <button
+                                type="button"
+                                id="closeSearchPanel"
+                                class="btn-close py-4 order-1 order-md-2 w-100"
+                                aria-label="Ocultar panel de inteligencia artificial"
+                                aria-controls="search-info"
+                                aria-expanded="true">
+                            <i class="p-2 bg-white fas fa-chevron-left" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                        <!-- Resultados -->
+                        <div class="content-results-list flex-grow-1">
+                          <div class="sup-label text-secondary fw-bold bi-message">Listado de resultados</div>
+                          <button type="button" id="closeSearchPanelButton" class="btn btn-sm position-absolute ms-2" aria-label="Cerrar buscador inteligente" aria-controls="searchPanel">
+                            <i class="fas fa-times" aria-hidden="true"></i>
+                          </button>
+                          <div class="search-list" role="region" aria-label="Resultados de búsqueda"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- buscador-inteligente:inicio -->
+<script>
+(function (window, document) {
+  'use strict';
+
+  if (window.IdecaBuscadorInteligente) {
+    return;
+  }
+
+  var CONFIG = {
+    endpoint: 'https://www.ideca.gov.co/ideca/api/buscador-inteligente',
+    minLength: 2,
+    maxLength: 300,
+    // Separación entre el borde inferior del encabezado y el panel de resultados.
+    panelGap: 20,
+    selectors: {
+      form: '[data-buscador-inteligente], .buscadorHeader form',
+      input: '[data-buscador-inteligente-input], input[type="search"], input[type="text"]',
+      header: '#navbarplataforma',
+      backdrop: '#searchBackdrop',
+      panel: '#searchPanel',
+      info: '#search-info',
+      toggle: '#closeSearchPanel',
+      close: '#closeSearchPanelButton',
+      title: '#searchTitle',
+      answer: '.search-info-content',
+      results: '.search-list'
+    }
+  };
+
+  var custom = window.IDECA_BUSCADOR_CONFIG || {};
+  var customSelectors = Object.assign({}, CONFIG.selectors, custom.selectors);
+  Object.assign(CONFIG, custom);
+  CONFIG.selectors = customSelectors;
+
+  var PROGRESS_STAGES = [
+    { delay: 0, label: 'Analizando tu consulta' },
+    { delay: 2000, label: 'Consultando fuentes disponibles' },
+    { delay: 6000, label: 'Seleccionando información relevante' },
+    { delay: 12000, label: 'Preparando la respuesta' }
+  ];
+  var MAX_POLL_RETRIES = 3;
+  var FAST_STREAM_POLLS = 30;
+  var STEADY_POLL_INTERVAL = 2500;
+  var TRANSIENT_POLL_STATUSES = [408, 425, 429, 500, 502, 503, 504];
+  var DEFAULT_ERROR = 'El buscador inteligente no está disponible. Inténtalo nuevamente.';
+  var ALLOWED_ANSWER_TAGS = ['P', 'STRONG', 'EM', 'UL', 'OL', 'LI', 'BR', 'A', 'BLOCKQUOTE', 'CODE', 'H2', 'H3'];
+  var BLOCKED_ANSWER_TAGS = ['SCRIPT', 'STYLE', 'IFRAME', 'OBJECT', 'EMBED', 'SVG', 'MATH', 'TEMPLATE'];
+  var JSON_HEADERS = { Accept: 'application/json', 'Content-Type': 'application/json' };
+
+  var STYLES = [
+    '.bi-sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}',
+    '.bi-lead{margin-bottom:.5rem}',
+    '.bi-thinking{display:flex;gap:6px;margin:.25rem 0 1rem}',
+    '.bi-thinking span{width:8px;height:8px;border-radius:50%;background:var(--color-secondary,#003a5b);opacity:.3;animation:bi-pulse 1.2s infinite ease-in-out}',
+    '.bi-thinking span:nth-child(2){animation-delay:.2s}',
+    '.bi-thinking span:nth-child(3){animation-delay:.4s}',
+    '.bi-progress{margin-top:.75rem;padding-top:.75rem;border-top:1px solid #e5e5e5;font-size:.85rem}',
+    '.bi-progress-heading{margin:0 0 .5rem;font-weight:700;color:var(--color-secondary,#003a5b)}',
+    '.bi-progress-list{list-style:none;margin:0 0 .5rem;padding:0}',
+    '.bi-step{display:flex;align-items:center;gap:.5rem;padding:.2rem 0;color:#6c757d}',
+    '.bi-step-marker{flex:0 0 auto;box-sizing:border-box;width:12px;height:12px;border:2px solid #bbb;border-radius:50%}',
+    '.bi-step.is-active{color:var(--color-black,#444);font-weight:600}',
+    '.bi-step.is-active .bi-step-marker{border-color:var(--color-primary,#feb400);background:var(--color-primary,#feb400);animation:bi-pulse 1.2s infinite ease-in-out}',
+    '.bi-step.is-complete{color:var(--color-success,#208637)}',
+    '.bi-step.is-complete .bi-step-marker{border-color:currentColor;background:currentColor}',
+    '.bi-elapsed{margin:0;color:#6c757d}',
+    '.bi-skeleton{margin-bottom:18px;padding:15px;border-radius:22px;background:#fff}',
+    '.bi-skeleton span{display:block;height:12px;margin-bottom:10px;border-radius:6px;background:linear-gradient(90deg,#eee 25%,#f6f6f6 50%,#eee 75%);background-size:200% 100%;animation:bi-shimmer 1.4s infinite linear}',
+    '.bi-skeleton span:nth-child(1){width:60%;height:16px}',
+    '.bi-skeleton span:nth-child(2){width:95%}',
+    '.bi-skeleton span:nth-child(3){width:40%;margin-bottom:0}',
+    '.bi-message{display:flex;align-items:flex-start;gap:.75rem;padding:5px 10px;border-radius:22px;background:#ffffff75;color:var(--color-black,#444)}',
+    '.bi-message i{margin-top:3px;color:var(--color-secondary,#003a5b)}',
+    '.bi-message p{margin:0}',
+    '.bi-message--error i{color:var(--color-danger,#e3192f)}',
+    '.search-info-content .bi-message{margin-top:.75rem;padding:10px 0}',
+    '@keyframes bi-pulse{0%,100%{opacity:.3}50%{opacity:1}}',
+    '@keyframes bi-shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}',
+    '@media (prefers-reduced-motion:reduce){.bi-thinking span,.bi-step-marker,.bi-skeleton span{animation:none!important}}'
+  ].join('\n');
+
+  var state = {
+    open: false,
+    controller: null,
+    input: null,
+    timers: [],
+    elapsedTimer: null
+  };
+
+  function el(name, className, text) {
+    var element = document.createElement(name);
+    if (className) {
+      element.className = className;
+    }
+    if (text) {
+      element.textContent = text;
+    }
+    return element;
+  }
+
+  function clear(node) {
+    while (node.firstChild) {
+      node.removeChild(node.firstChild);
+    }
+  }
+
+  function asArray(value) {
+    return Array.isArray(value) ? value : [];
+  }
+
+  function clamp(value, min, max) {
+    return Math.max(min, Math.min(max, value));
+  }
+
+  function plural(count, one, many) {
+    return count === 1 ? one : many.replace('@count', String(count));
+  }
+
+  function userError(message) {
+    var error = new Error(message);
+    error.userFacing = true;
+    return error;
+  }
+
+  function abortError() {
+    var message = 'La consulta fue cancelada.';
+    try {
+      return new DOMException(message, 'AbortError');
+    } catch (e) {
+      var error = new Error(message);
+      error.name = 'AbortError';
+      return error;
+    }
+  }
+
+  function getEndpoint(form) {
+    var value = (form && form.getAttribute('data-search-url')) || CONFIG.endpoint;
+    try {
+      return new URL(value, window.location.href);
+    } catch (e) {
+      return null;
+    }
+  }
+
+  // Las URL relativas se resuelven contra la API (no contra el sitio que aloja
+  // la plantilla) y solo se aceptan http/https.
+  function safeUrl(value) {
+    if (!value) {
+      return '';
+    }
+    try {
+      var base = getEndpoint(state.input && state.input.form) || window.location.href;
+      var url = new URL(value, base);
+      return url.protocol === 'http:' || url.protocol === 'https:' ? url.href : '';
+    } catch (e) {
+      return '';
+    }
+  }
+
+  function formatDate(value) {
+    var text = String(value || '').trim();
+    var match = /^(\d{4})-(\d{2})-(\d{2})/.exec(text);
+    return match ? match[3] + '/' + match[2] + '/' + match[1] : text;
+  }
+
+  // La API recorta los resúmenes; se agrega puntos suspensivos si quedó a medias.
+  function formatSummary(value) {
+    var text = String(value || '').trim();
+    return text && !/[.!?…:;)]$/.test(text) ? text + '…' : text;
+  }
+
+  // Convierte el HTML de la respuesta en nodos seguros: solo etiquetas permitidas,
+  // sin atributos (salvo href saneado en enlaces).
+  function createSafeAnswerFragment(html) {
+    var parsed = new DOMParser().parseFromString(String(html), 'text/html');
+    var fragment = document.createDocumentFragment();
+
+    function appendSafeNode(source, target) {
+      if (source.nodeType === 3) {
+        target.appendChild(document.createTextNode(source.textContent || ''));
+        return;
+      }
+      if (source.nodeType !== 1 || BLOCKED_ANSWER_TAGS.indexOf(source.tagName) !== -1) {
+        return;
+      }
+      if (ALLOWED_ANSWER_TAGS.indexOf(source.tagName) === -1) {
+        Array.prototype.forEach.call(source.childNodes, function (child) {
+          appendSafeNode(child, target);
+        });
+        return;
+      }
+      var element = document.createElement(source.tagName.toLowerCase());
+      if (source.tagName === 'A') {
+        var url = safeUrl(source.getAttribute('href'));
+        if (url) {
+          element.href = url;
+          element.rel = 'noopener noreferrer';
+        }
+      }
+      Array.prototype.forEach.call(source.childNodes, function (child) {
+        appendSafeNode(child, element);
+      });
+      target.appendChild(element);
+    }
+
+    Array.prototype.forEach.call(parsed.body.childNodes, function (node) {
+      appendSafeNode(node, fragment);
+    });
+    return fragment;
+  }
+
+  function injectStyles() {
+    if (document.getElementById('bi-estilos')) {
+      return;
+    }
+    var style = el('style');
+    style.id = 'bi-estilos';
+    style.textContent = STYLES;
+    (document.head || document.documentElement).appendChild(style);
+  }
+
+  function getUi() {
+    var s = CONFIG.selectors;
+    var panel = document.querySelector(s.panel);
+    if (!panel) {
+      return null;
+    }
+    var ui = {
+      panel: panel,
+      backdrop: document.querySelector(s.backdrop),
+      info: panel.querySelector(s.info),
+      toggle: panel.querySelector(s.toggle),
+      title: panel.querySelector(s.title),
+      answer: panel.querySelector(s.answer),
+      results: panel.querySelector(s.results)
+    };
+    if (!ui.answer || !ui.results) {
+      return null;
+    }
+    ui.status = panel.querySelector('[data-bi-status]');
+    if (!ui.status) {
+      ui.status = el('div', 'bi-sr-only');
+      ui.status.setAttribute('data-bi-status', '');
+      ui.status.setAttribute('role', 'status');
+      ui.status.setAttribute('aria-live', 'polite');
+      ui.status.setAttribute('aria-atomic', 'true');
+      panel.appendChild(ui.status);
+    }
+    return ui;
+  }
+
+  function setStatus(ui, message) {
+    ui.status.textContent = message;
+  }
+
+  function setBusy(ui, busy) {
+    if (busy) {
+      ui.panel.setAttribute('aria-busy', 'true');
+    } else {
+      ui.panel.removeAttribute('aria-busy');
+    }
+  }
+
+  function setInfoCollapsed(ui, collapsed) {
+    if (!ui.info) {
+      return;
+    }
+    ui.info.classList.toggle('show', !collapsed);
+    if (!ui.toggle) {
+      return;
+    }
+    ui.toggle.setAttribute('aria-expanded', String(!collapsed));
+    ui.toggle.setAttribute('aria-label', collapsed
+      ? 'Mostrar panel de inteligencia artificial'
+      : 'Ocultar panel de inteligencia artificial');
+    var icon = ui.toggle.querySelector('i');
+    if (icon) {
+      icon.classList.toggle('fa-chevron-left', !collapsed);
+      icon.classList.toggle('fa-chevron-right', collapsed);
+    }
+  }
+
+  // Ubica el fondo y el panel justo debajo del encabezado, cuya altura cambia
+  // entre plataformas, con el scroll y en móvil.
+  function positionPanel(ui) {
+    var header = document.querySelector(CONFIG.selectors.header) ||
+      (state.input && state.input.closest('nav, header'));
+    if (!header) {
+      return;
+    }
+    var bottom = Math.max(0, Math.round(header.getBoundingClientRect().bottom));
+    if (ui.backdrop) {
+      ui.backdrop.style.top = bottom + 'px';
+    }
+    ui.panel.style.top = (bottom + CONFIG.panelGap) + 'px';
+  }
+
+  function setInputsExpanded(expanded) {
+    var forms = document.querySelectorAll(CONFIG.selectors.form);
+    Array.prototype.forEach.call(forms, function (form) {
+      var input = form.querySelector(CONFIG.selectors.input);
+      if (input) {
+        input.setAttribute('aria-expanded', String(expanded));
+      }
+    });
+  }
+
+  function openPanel(ui, input) {
+    positionPanel(ui);
+    if (!state.open) {
+      setInfoCollapsed(ui, false);
+    }
+    ui.panel.classList.add('show');
+    ui.panel.removeAttribute('inert');
+    ui.panel.setAttribute('aria-hidden', 'false');
+    if (ui.backdrop) {
+      ui.backdrop.classList.add('show');
+    }
+    document.body.classList.add('search-open');
+    setInputsExpanded(true);
+    state.open = true;
+    input.focus({ preventScroll: true });
+  }
+
+  function closePanel(restoreFocus) {
+    abortCurrent();
+    stopProgress();
+    var ui = getUi();
+    if (ui) {
+      ui.panel.classList.remove('show');
+      ui.panel.setAttribute('inert', '');
+      ui.panel.setAttribute('aria-hidden', 'true');
+      setBusy(ui, false);
+      if (ui.backdrop) {
+        ui.backdrop.classList.remove('show');
+      }
+    }
+    document.body.classList.remove('search-open');
+    setInputsExpanded(false);
+    state.open = false;
+    if (restoreFocus && state.input && document.body.contains(state.input)) {
+      state.input.focus({ preventScroll: true });
+    }
+  }
+
+  function abortCurrent() {
+    if (state.controller) {
+      state.controller.abort();
+      state.controller = null;
+    }
+  }
+
+  function stopProgress() {
+    state.timers.forEach(function (timer) {
+      window.clearTimeout(timer);
+    });
+    state.timers = [];
+    if (state.elapsedTimer !== null) {
+      window.clearInterval(state.elapsedTimer);
+      state.elapsedTimer = null;
+    }
+  }
+
+  function startProgress(ui) {
+    stopProgress();
+    var startedAt = Date.now();
+    var progress = el('div', 'bi-progress');
+    var list = el('ol', 'bi-progress-list');
+    var elapsed = el('p', 'bi-elapsed', 'Tiempo transcurrido: 0 s');
+    elapsed.setAttribute('aria-hidden', 'true');
+
+    var steps = PROGRESS_STAGES.map(function (stage) {
+      var item = el('li', 'bi-step');
+      var marker = el('span', 'bi-step-marker');
+      marker.setAttribute('aria-hidden', 'true');
+      item.appendChild(marker);
+      item.appendChild(el('span', '', stage.label));
+      list.appendChild(item);
+      return item;
+    });
+
+    function activate(activeIndex) {
+      steps.forEach(function (item, index) {
+        item.classList.toggle('is-complete', index < activeIndex);
+        item.classList.toggle('is-active', index === activeIndex);
+        if (index === activeIndex) {
+          item.setAttribute('aria-current', 'step');
+        } else {
+          item.removeAttribute('aria-current');
+        }
+      });
+      setStatus(ui, PROGRESS_STAGES[activeIndex].label + '…');
+    }
+
+    progress.appendChild(el('p', 'bi-progress-heading', 'Progreso de la búsqueda'));
+    progress.appendChild(list);
+    progress.appendChild(elapsed);
+    ui.answer.appendChild(progress);
+    activate(0);
+
+    PROGRESS_STAGES.slice(1).forEach(function (stage, index) {
+      state.timers.push(window.setTimeout(function () {
+        activate(index + 1);
+      }, stage.delay));
+    });
+    state.elapsedTimer = window.setInterval(function () {
+      var seconds = Math.floor((Date.now() - startedAt) / 1000);
+      elapsed.textContent = 'Tiempo transcurrido: ' + seconds + ' s';
+    }, 1000);
+  }
+
+  function renderLoading(ui, query) {
+    if (ui.title) {
+      ui.title.textContent = query;
+    }
+    clear(ui.answer);
+    var response = el('div', 'bi-response');
+    response.appendChild(el('p', 'bi-lead', 'Estoy buscando información relevante para responder tu consulta…'));
+    var thinking = el('div', 'bi-thinking');
+    thinking.setAttribute('aria-hidden', 'true');
+    thinking.appendChild(el('span'));
+    thinking.appendChild(el('span'));
+    thinking.appendChild(el('span'));
+    response.appendChild(thinking);
+    ui.answer.appendChild(response);
+    startProgress(ui);
+
+    clear(ui.results);
+    for (var i = 0; i < 3; i += 1) {
+      var skeleton = el('div', 'bi-skeleton');
+      skeleton.setAttribute('aria-hidden', 'true');
+      skeleton.appendChild(el('span'));
+      skeleton.appendChild(el('span'));
+      skeleton.appendChild(el('span'));
+      ui.results.appendChild(skeleton);
+    }
+    setBusy(ui, true);
+  }
+
+  function renderAnswer(ui, html, text, query) {
+    var container = ui.answer.querySelector('.bi-response') || ui.answer;
+    clear(container);
+    var safeHtml = String(html || '').trim();
+    if (safeHtml) {
+      var fragment = createSafeAnswerFragment(safeHtml);
+      if (fragment.hasChildNodes()) {
+        container.appendChild(fragment);
+        return;
+      }
+    }
+    var value = String(text || '').trim();
+    if (!value) {
+      container.appendChild(el('p', '', countResults(ui)
+        ? 'Encontré resultados relacionados con “' + query + '”.'
+        : 'No encontré información relacionada con “' + query + '”.'));
+      return;
+    }
+    value.split(/\n{2,}/).filter(Boolean).forEach(function (paragraph) {
+      container.appendChild(el('p', '', paragraph.replace(/\n/g, ' ')));
+    });
+  }
+
+  function renderIncrementalAnswer(ui, payload, query) {
+    var box = ui.answer.closest('.contenido') || ui.answer;
+    var wasNearBottom = box.scrollHeight - box.scrollTop - box.clientHeight < 48;
+    renderAnswer(ui, payload.answer_html, payload.answer, query);
+    if (wasNearBottom) {
+      box.scrollTop = box.scrollHeight;
+    }
+  }
+
+  function addMeta(container, label, value) {
+    var meta = el('div', 'search-meta');
+    meta.appendChild(el('strong', '', label + ':'));
+    meta.appendChild(document.createTextNode(' ' + value));
+    container.appendChild(meta);
+  }
+
+  // Misma estructura que la tarjeta de la maqueta (.search-card).
+  function renderItem(item) {
+    var title = String(item.title || '').trim() || 'Resultado sin título';
+    var url = safeUrl(item.url);
+    var card = el(url ? 'a' : 'div', 'search-card bg-softgray d-block text-decoration-none text-reset');
+    if (url) {
+      card.href = url;
+      card.setAttribute('aria-label', 'Ver ' + title);
+    }
+    var article = el('article');
+    article.appendChild(el('h3', 'bg-white h6 mb-0', title));
+    var body = el('div', 'p-3');
+    var summary = formatSummary(item.summary);
+    if (summary) {
+      body.appendChild(el('p', 'mb-0', summary));
+    }
+    // if (item.organization) {
+    //   addMeta(body, 'Entidad/Organización', String(item.organization));
+    // }
+    // if (item.created) {
+    //   addMeta(body, 'Fecha de creación', formatDate(item.created));
+    // }
+    article.appendChild(body);
+    card.appendChild(article);
+    return card;
+  }
+
+  function renderMessage(target, iconClass, message, isError) {
+    var box = el('div', 'bi-message' + (isError ? ' bi-message--error' : ''));
+    var icon = el('i', iconClass);
+    icon.setAttribute('aria-hidden', 'true');
+    box.appendChild(icon);
+    box.appendChild(el('p', '', message));
+    target.appendChild(box);
+  }
+
+  function renderItems(ui, items, pending) {
+    clear(ui.results);
+    if (items.length) {
+      items.forEach(function (item) {
+        ui.results.appendChild(renderItem(item));
+      });
+      return;
+    }
+    renderMessage(ui.results, 'fas fa-search', pending
+      ? 'No encontramos enlaces relacionados, pero sigo preparando la respuesta.'
+      : 'No encontramos enlaces relacionados con tu consulta.', false);
+  }
+
+  function countResults(ui) {
+    return ui.results.querySelectorAll('.search-card').length;
+  }
+
+  function renderPending(ui, payload, query) {
+    var items = asArray(payload.items);
+    renderItems(ui, items, true);
+    if (String(payload.answer_html || payload.answer || '').trim()) {
+      renderAnswer(ui, payload.answer_html, payload.answer, query);
+    }
+    setStatus(ui, items.length
+      ? plural(items.length,
+        'Encontré un resultado relacionado y sigo preparando la respuesta.',
+        'Encontré @count resultados relacionados y sigo preparando la respuesta.')
+      : 'Sigo preparando la respuesta.');
+  }
+
+  function renderCompleted(ui, payload, query) {
+    stopProgress();
+    var items = asArray(payload.items);
+    if (items.length || !countResults(ui)) {
+      renderItems(ui, items, false);
+    }
+    var progress = ui.answer.querySelector('.bi-progress');
+    if (progress) {
+      progress.parentNode.removeChild(progress);
+    }
+    renderAnswer(ui, payload.answer_html, payload.answer, query);
+    setBusy(ui, false);
+    var count = countResults(ui);
+    setStatus(ui, count
+      ? plural(count,
+        'Respuesta completada con un resultado relacionado.',
+        'Respuesta completada con @count resultados relacionados.')
+      : 'Respuesta completada.');
+  }
+
+  function renderError(ui, message) {
+    stopProgress();
+    clear(ui.answer);
+    ui.answer.appendChild(el('p', '', 'No pude completar la respuesta en este momento.'));
+    if (countResults(ui)) {
+      renderMessage(ui.answer, 'fas fa-exclamation-circle', message, true);
+    } else {
+      clear(ui.results);
+      renderMessage(ui.results, 'fas fa-exclamation-circle', message, true);
+    }
+    setBusy(ui, false);
+    setStatus(ui, 'No fue posible completar la búsqueda.');
+  }
+
+  function wait(milliseconds, signal) {
+    return new Promise(function (resolve, reject) {
+      if (signal.aborted) {
+        reject(abortError());
+        return;
+      }
+      var timer = window.setTimeout(function () {
+        signal.removeEventListener('abort', onAbort);
+        resolve();
+      }, milliseconds);
+      function onAbort() {
+        window.clearTimeout(timer);
+        reject(abortError());
+      }
+      signal.addEventListener('abort', onAbort);
+    });
+  }
+
+  async function fetchJson(url, body, signal) {
+    var response = await fetch(url, {
+      method: 'POST',
+      headers: JSON_HEADERS,
+      body: JSON.stringify(body),
+      cache: 'no-store',
+      signal: signal
+    });
+    var payload = await response.json().catch(function () {
+      return {};
+    });
+    if (!response.ok) {
+      var error = payload && payload.message
+        ? userError(payload.message)
+        : new Error('HTTP ' + response.status);
+      error.status = response.status;
+      var retryAfter = Number(response.headers.get('Retry-After'));
+      if (isFinite(retryAfter) && retryAfter > 0) {
+        error.retryAfterMs = Math.min(120000, retryAfter * 1000);
+      }
+      throw error;
+    }
+    return payload || {};
+  }
+
+  function isTransientPollError(error) {
+    return error instanceof TypeError || TRANSIENT_POLL_STATUSES.indexOf(Number(error.status)) !== -1;
+  }
+
+  async function poll(ui, endpoint, initial, query, signal) {
+    var pollUrl = null;
+    try {
+      pollUrl = new URL(initial.poll_url, endpoint.href);
+    } catch (e) {
+      pollUrl = null;
+    }
+    // Igual que en Drupal: el seguimiento solo puede ir al mismo origen de la API.
+    if (!pollUrl || pollUrl.origin !== endpoint.origin) {
+      throw userError('La ruta de seguimiento de la consulta no es válida.');
+    }
+
+    var pollAfter = clamp(Number(initial.poll_after_ms) || 2500, 1000, 10000);
+    var expiresIn = clamp(Number(initial.expires_in_ms) || 600000, 30000, 900000);
+    var deadline = Date.now() + expiresIn;
+    var body = {
+      task_id: initial.task_id,
+      poll_token: initial.poll_token,
+      poll_expires_at: initial.poll_expires_at
+    };
+    var failures = 0;
+    var nextDelay = pollAfter;
+    var successfulPolls = 0;
+    var updates = 0;
+    var lastAnswer = String(initial.answer_html || initial.answer || '').trim();
+
+    while (Date.now() < deadline) {
+      await wait(Math.min(nextDelay, deadline - Date.now()), signal);
+      if (Date.now() >= deadline) {
+        break;
+      }
+
+      var payload;
+      try {
+        payload = await fetchJson(pollUrl.href, body, signal);
+      } catch (error) {
+        if (signal.aborted || !isTransientPollError(error) || failures >= MAX_POLL_RETRIES) {
+          throw error;
+        }
+        failures += 1;
+        nextDelay = error.retryAfterMs || Math.min(10000, pollAfter * Math.pow(2, failures));
+        setStatus(ui, 'La respuesta sigue en proceso. Reintentando conexión (' + failures + '/' + MAX_POLL_RETRIES + ')…');
+        continue;
+      }
+      if (signal.aborted) {
+        return;
+      }
+
+      failures = 0;
+      successfulPolls += 1;
+      nextDelay = successfulPolls >= FAST_STREAM_POLLS ? Math.max(pollAfter, STEADY_POLL_INTERVAL) : pollAfter;
+
+      if (payload.status === 'completed') {
+        renderCompleted(ui, payload, query);
+        return;
+      }
+      if (payload.status !== 'pending') {
+        throw userError(payload.message || 'La API devolvió un estado de búsqueda no reconocido.');
+      }
+
+      var incremental = String(payload.answer_html || payload.answer || '').trim();
+      if (incremental && incremental !== lastAnswer) {
+        renderIncrementalAnswer(ui, payload, query);
+        lastAnswer = incremental;
+        updates += 1;
+        setStatus(ui, plural(updates,
+          'Recibí la primera actualización de la respuesta.',
+          'Respuesta en proceso: @count actualizaciones recibidas.'));
+      }
+    }
+    throw userError('La respuesta está tardando más de lo esperado. Inténtalo nuevamente más tarde.');
+  }
+
+  async function search(form, input, query) {
+    var ui = getUi();
+    if (!ui) {
+      return;
+    }
+    abortCurrent();
+    var controller = new AbortController();
+    var signal = controller.signal;
+    state.controller = controller;
+    state.input = input;
+
+    openPanel(ui, input);
+    renderLoading(ui, query);
+    var endpoint = getEndpoint(form);
+
+    try {
+      if (!endpoint) {
+        throw userError('La URL del buscador inteligente no es válida.');
+      }
+      var payload = await fetchJson(endpoint.href, { query: query }, signal);
+      if (signal.aborted) {
+        return;
+      }
+      if (payload.status === 'completed') {
+        renderCompleted(ui, payload, query);
+        return;
+      }
+      if (payload.status !== 'pending' || !payload.task_id || !payload.poll_token ||
+        !payload.poll_expires_at || !payload.poll_url) {
+        throw userError('La API no devolvió una tarea de búsqueda válida.');
+      }
+      renderPending(ui, payload, query);
+      await poll(ui, endpoint, payload, query, signal);
+    } catch (error) {
+      if (signal.aborted || (error && error.name === 'AbortError')) {
+        return;
+      }
+      if (error instanceof TypeError) {
+        // Normalmente CORS, contenido mixto (https -> http) o la API caída.
+        window.console && console.error('[Buscador inteligente] No fue posible conectar con ' +
+          (endpoint ? endpoint.href : CONFIG.endpoint) +
+          '. Si la API está en otro dominio, revise CORS o el proxy inverso.', error);
+      }
+      renderError(ui, error && error.userFacing ? error.message : DEFAULT_ERROR);
+    } finally {
+      if (state.controller === controller) {
+        state.controller = null;
+      }
+    }
+  }
+
+  function findInput(form) {
+    return form.querySelector(CONFIG.selectors.input);
+  }
+
+  function isSearchInput(target) {
+    return target instanceof Element &&
+      !!target.closest(CONFIG.selectors.form) &&
+      target.matches(CONFIG.selectors.input);
+  }
+
+  document.addEventListener('submit', function (event) {
+    var form = event.target;
+    if (!(form instanceof Element) || !form.matches(CONFIG.selectors.form)) {
+      return;
+    }
+    var input = findInput(form);
+    if (!input) {
+      return;
+    }
+    event.preventDefault();
+    var query = input.value.trim();
+    if (query.length < CONFIG.minLength) {
+      input.setCustomValidity('Escribe al menos ' + CONFIG.minLength + ' caracteres.');
+      input.reportValidity();
+      return;
+    }
+    input.setCustomValidity('');
+    search(form, input, query.slice(0, CONFIG.maxLength));
+  }, true);
+
+  document.addEventListener('input', function (event) {
+    if (isSearchInput(event.target)) {
+      event.target.setCustomValidity('');
+    }
+  });
+
+  // Prepara el campo y la región de anuncios antes de la primera búsqueda.
+  document.addEventListener('focusin', function (event) {
+    if (!isSearchInput(event.target)) {
+      return;
+    }
+    if (!event.target.hasAttribute('maxlength')) {
+      event.target.maxLength = CONFIG.maxLength;
+    }
+    getUi();
+  });
+
+  document.addEventListener('click', function (event) {
+    var target = event.target;
+    if (!(target instanceof Element)) {
+      return;
+    }
+    if (target.closest(CONFIG.selectors.close)) {
+      closePanel(true);
+      return;
+    }
+    if (target.closest(CONFIG.selectors.toggle)) {
+      var ui = getUi();
+      if (ui && ui.info) {
+        setInfoCollapsed(ui, ui.info.classList.contains('show'));
+      }
+      return;
+    }
+    if (state.open && target.closest(CONFIG.selectors.backdrop)) {
+      closePanel(true);
+    }
+  });
+
+  document.addEventListener('keydown', function (event) {
+    if (state.open && (event.key === 'Escape' || event.key === 'Esc')) {
+      event.preventDefault();
+      closePanel(true);
+    }
+  });
+
+  window.addEventListener('resize', function () {
+    var ui = state.open && getUi();
+    if (ui) {
+      positionPanel(ui);
+    }
+  });
+
+  // Como en Drupal: al pasar a móvil el panel de respuesta se vuelve a mostrar.
+  if (window.matchMedia) {
+    var mobile = window.matchMedia('(max-width: 767px)');
+    var onMobileChange = function (event) {
+      var ui = event.matches && getUi();
+      if (ui) {
+        setInfoCollapsed(ui, false);
+      }
+    };
+    if (mobile.addEventListener) {
+      mobile.addEventListener('change', onMobileChange);
+    } else if (mobile.addListener) {
+      mobile.addListener(onMobileChange);
+    }
+  }
+
+  injectStyles();
+
+  // API mínima para apps a la medida (por ejemplo, lanzar una búsqueda desde código).
+  window.IdecaBuscadorInteligente = {
+    version: '1.0.0',
+    config: CONFIG,
+    buscar: function (query) {
+      var form = document.querySelector(CONFIG.selectors.form);
+      var input = form && findInput(form);
+      var text = String(query || '').trim();
+      if (!input || text.length < CONFIG.minLength) {
+        return;
+      }
+      input.value = text;
+      search(form, input, text.slice(0, CONFIG.maxLength));
+    },
+    cerrar: function () {
+      closePanel(true);
+    }
+  };
+})(window, document);
+</script>
+<!-- buscador-inteligente:fin -->
+            <div class="breadcrumb-container d-flex align-items-center mt-2 mx-2 p-0"
+                style="background: url('/base/images/actualidad.png') no-repeat center bottom / cover;">
+                <div class="container breadcrumb-content d-flex justify-content-between">
+                    <div class="content-text">
+                        <h1 class="breadcrumb-title h4 mb-1 p-0">
+                            Datos Abiertos Bogotá
+                        </h1>
+                        <p class="mb-0">Accede, consulta y descarga fácilmente datos oficiales públicos, geográficos y no geográficos, para informarte, analizar, tomar decisiones y desarrollar tus proyectos.​</p>
+                    </div>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item">
+                                <a href="https://ideca.gov.co/">
+                                	<i class="fas fa-home"></i>
+                                </a>
+                            </li>
+                            <li class="breadcrumb-item">
+                              <a href="https://www.ideca.gov.co/recursos/">Recursos</a>
+                            </li>
+                            <li class="breadcrumb-item">
+                              <a href="https://www.ideca.gov.co/recursos/datos-mas-consultados">Datos y bases de datos</a>
+                            </li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+
+
+ 
+
+
+<header class="masthead">
+  <div class="container">
+      
+    <nav class="navbar navbar-expand-lg navbar-light navbar-completa">
+      <hgroup class="header-image navbar-left">
+
+      
+      
+      <a class="logo" href="/">
+        <img src="/uploads/admin/2020-01-02-192321.042913LogoBogota2020.jpeg" alt="Datos Abiertos Bogotá"
+          title="Datos Abiertos Bogotá" />
+      </a>
+      
+      
+
+       </hgroup>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-navigation-toggle"
+        aria-controls="main-navigation-toggle" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="fa fa-bars text-white"></span>
+      </button>
+
+      <div class="main-navbar collapse navbar-collapse" id="main-navigation-toggle">
+       <div class="navbar-nav ms-auto mb-2 mb-lg-0">
+      
+          <form class="d-flex site-search" action="/dataset/" method="get">
+              <label class="d-none" for="field-sitewide-search">Buscar conjuntos de datos...</label>
+              <input id="field-sitewide-search" class="form-control me-2"  type="text" name="q" placeholder="Búsqueda de datos" aria-label="Buscar conjuntos de datos..."/>
+              <button class="btn" type="submit" aria-label="Enviar"><i class="fa fa-search"></i></button>
+          </form>
+      
+       </div>
+      </div>
+    </nav>
+  </div>
+</header>
+<div class="masthead masthead2">
+  <div class="container">
+    <nav class="navbar navbar-expand-lg navbar-light">
+     <div class="main-navbar collapse navbar-collapse">
+       <ul class="navbar-nav ms-auto mb-2 mb-lg-0 navbar-completa">
+          
+            
+              
+              
+              <li><a href="/dataset/">Conjuntos de datos</a></li><li><a href="/organization/">Entidades</a></li><li><a href="/group/">Temáticas</a></li><li><a href="/about">Acerca de</a></li>
+            
+             <li><a href='https://datosbogota.gitbook.io/manual-usuario' target='_blank'>Ayuda</a></li>
+          </ul>
+      
+     </div>
+    </nav>
+  </div>
+</div>
+
+  
+  <div class="homepage layout-1">
+    <div id="content" class="container">
+      
+            <div class="flash-messages">
+              
+                
+              
+            </div>
+          
+    </div>
+    
+      <div role="main">
+  <div class="main hero">
+    <div class="">
+      <div class="row">
+        <div class="col-md-12">
+          
+            
+
+<div class="module-promotion card box">
+  <div class="container">
+  <div class="row">
+    
+      <div class="col-md-6">
+        <h1 class="page-heading">Bienvenido a tu<br/>Plataforma Distrital de<br/>Datos Abiertos<!--Bienvenido a CKAN--></h1>
+        <!--
+        
+          <section class="featured media-overlay hidden-xs">
+           <h2 class="media-heading">Esta es una sección destacada</h2>
+            
+              <a class="media-image" href="#">
+                <img class="img-fluid" src="/base/images/placeholder-420x220.png" alt="Placeholder" />
+              </a>
+            
+          </section>
+      
+      -->
+      </div>
+      <div class="col-md-3 home-banner-text">
+	<h1>60</h1><h2>Entidades</h2>
+      </div>
+     <div class="col-md-3 home-banner-text">
+        <h1>1.733</h1><h2>Conjuntos de datos</h2>
+      </div>
+    
+  </div>
+  </div>
+</div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+  <div>
+    <div class="container">
+     
+          <form class="d-flex site-search home-search" action="/dataset/" method="get">
+              <input id="field-sitewide-search" class="form-control me-2 home-search-input" type="text" name="q" placeholder="Ej. ambiente" aria-label="Buscar conjuntos de datos...">
+              <button class="btn home-search-button" type="submit" aria-label="Enviar"><i class="fa fa-search"></i></button>
+          </form>
+          
+    </div>
+  </div>  
+  <div class="main module-feeds">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+            
+
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/agricultura-y-desarrollo-rural">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-001752.640504agricultura.svg" alt="agricultura-y-desarrollo-rural" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/agricultura-y-desarrollo-rural">Agricultura y Desarrollo Rural</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/ambiente-y-desarrollo-sostenible">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-001815.291981ambiente.svg" alt="ambiente-y-desarrollo-sostenible" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/ambiente-y-desarrollo-sostenible">Ambiente y Desarrollo Sostenible</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/archivos-publicos">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2023-09-04-143936.997050Archivos-Publicos2.svg" alt="archivos-publicos" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/archivos-publicos">Archivos Públicos</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/ciencia-tecnologia-e-innovacion">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-001858.732981ciencia.svg" alt="ciencia-tecnologia-e-innovacion" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/ciencia-tecnologia-e-innovacion">Ciencia Tecnología e Innovación</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/comercio-industria-y-turismo">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-001920.017479comercioindustria.svg" alt="comercio-industria-y-turismo" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/comercio-industria-y-turismo">Comercio, Industria y Turismo</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/cultura">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-001939.603603cultura.svg" alt="cultura" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/cultura">Cultura</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/deporte-y-recreacion">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-001956.957587deporterecreacion.svg" alt="deporte-y-recreacion" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/deporte-y-recreacion">Deporte y Recreación</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/economia-y-finanzas">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002130.103852economia.svg" alt="economia-y-finanzas" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/economia-y-finanzas">Economía y Finanzas</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/educacion">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002020.564121educacion.svg" alt="educacion" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/educacion">Educación</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/estadisticas-nacionales">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002108.931437estadisticas.svg" alt="estadisticas-nacionales" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/estadisticas-nacionales">Estadísticas Nacionales</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/funcion-publica">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002210.803446funcionpublica.svg" alt="funcion-publica" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/funcion-publica">Función Pública</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/gastos-gubernamentales">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002255.615331gastos.svg" alt="gastos-gubernamentales" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/gastos-gubernamentales">Gastos Gubernamentales</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/hacienda-y-credito-publico">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002233.462427hacienda.svg" alt="hacienda-y-credito-publico" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/hacienda-y-credito-publico">Hacienda y Crédito Público</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/inclusion-social-y-reconciliacion">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002325.663310inclusion.svg" alt="inclusion-social-y-reconciliacion" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/inclusion-social-y-reconciliacion">Inclusión Social y Reconciliación</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/justicia-y-derecho">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002049.301317justicia.svg" alt="justicia-y-derecho" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/justicia-y-derecho">Justicia y Derecho</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/mapas-nacionales">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002346.483372mapas.svg" alt="mapas-nacionales" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/mapas-nacionales">Mapas Nacionales</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/minas-y-energia">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002405.986477minasenergia.svg" alt="minas-y-energia" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/minas-y-energia">Minas y Energía</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/tem_mujer">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2019-08-14-163810.448913mujerdatosabiertos.svg" alt="tem_mujer" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/tem_mujer">Mujer</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/ordenamiento-territorial">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002453.962823ordenamiento.svg" alt="ordenamiento-territorial" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/ordenamiento-territorial">Ordenamiento Territorial</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/organismos-de-control">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002432.603791organismosdecontrol.svg" alt="organismos-de-control" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/organismos-de-control">Organismos de Control</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/participacion-ciudadana">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002518.902521participacion.svg" alt="participacion-ciudadana" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/participacion-ciudadana">Participación ciudadana</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/presupuestos-gubernamentales">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002608.594954presupuestos.svg" alt="presupuestos-gubernamentales" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/presupuestos-gubernamentales">Presupuestos Gubernamentales</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/resultados-electorales">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002544.363994resultadoselectorales.svg" alt="resultados-electorales" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/resultados-electorales">Resultados Electorales</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/salud-proteccion-social">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002634.258056salud.svg" alt="salud-proteccion-social" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/salud-proteccion-social">Salud y Protección Social</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/seguridad-y-defensa">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002655.422828seguridad.svg" alt="seguridad-y-defensa" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/seguridad-y-defensa">Seguridad y Defensa</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/trabajo">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002722.821313trabajo.svg" alt="trabajo" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/trabajo">Trabajo</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/transporte">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002740.284420transporte.svg" alt="transporte" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/transporte">Transporte</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+  <div class="col-md-3">
+     <div class="card box tematica-home">
+        
+  <section class="group-list module module-narrow module-shallow">
+    
+      <header class="module-heading tematica-modulo">
+        
+        
+          <a class="module-image tematica-imagen" href="/group/vivienda-ciudad-y-territorio">
+            <img src="https://datosabiertos.bogota.gov.co/uploads/group/2018-12-24-002759.719796vivienda.svg" alt="vivienda-ciudad-y-territorio" />
+          </a>
+        
+        
+          <h3 class="media-heading"><a href="/group/vivienda-ciudad-y-territorio">Vivienda, Ciudad y Territorio</a></h3>
+        
+        
+          
+        
+      </header>
+    
+    
+      
+      
+      
+
+  
+
+    
+  </section>
+
+     </div>
+  </div>
+
+          
+          
+        
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" tabindex="-1" aria-labelledby="myModalLabel" style="display: none;" id="mantenimientoModal" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      
+      <div class="modal-body">
+       <p style="text-align: justify">
+		Estimado usuario:<br><br> <b>La Unidad Administrativa Especial de Catastro Distrital</b> informa que se realizará una ventana de mantenimiento sobre la infraestructura de servidores, entre otras actividades técnicas. Como resultado, se presentará indisponibilidad en la página web y demás portales de la entidad.<br><br>
+		<b>Inicio</b>: viernes 25 de julio de 2025 a las 6:00 p.m. <br><b>Finalización</b>: Domingo 27 de julio de 2025 a las 6:00 a.m.<br><br>
+		'Este procedimiento forma parte de nuestro compromiso permanente con la mejora de la experiencia ciudadana y el fortalecimiento de la seguridad de nuestras plataformas digitales.
+		</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal" onclick="$('#mantenimientoModal').modal('hide');">Aceptar</button>
+        
+      </div>
+    </div>
+  </div>
+</div>
+    
+  </div>
+
+    <footer class="site-footer">
+  <div class="container">
+    
+    <div class="row">
+      <div class="col-md-8 footer-links">
+        
+          <ul class="list-unstyled">
+            
+              <li><a href="/about">Acerca de Datos Abiertos Bogotá</a></li>
+            
+          </ul>
+          <ul class="list-unstyled">
+            
+              
+              <li><a href="http://docs.ckan.org/en/2.10/api/">API CKAN</a></li>
+              <li><a href="http://www.ckan.org/">CKAN Association</a></li>
+              <li><a href="http://www.opendefinition.org/okd/"><img src="/base/images/od_80x15_blue.png" alt="Open Data"></a></li>
+            
+          </ul>
+        
+      </div>
+      <div class="col-md-4 attribution">
+        
+          <p style="float: right;"><strong>Gestionado con </strong> <a class="hide-text ckan-footer-logo" href="http://ckan.org">CKAN</a></p>
+        
+        <!--
+        
+          
+<form class="lang-select" action="/util/redirect" data-module="select-switch" method="POST">
+  
+<input type="hidden" name="_csrf_token" value="ImM3MDBhYzkyMGMwODkyYmIzMGU5OGU3ZDc0MmIyNTM0ZjZmYTExMjEi.axJoxw.3YIg7-k6FpiRYec5mTSXMfrPHi8"/> 
+  <div class="form-group">
+    <label for="field-lang-select">Idioma</label>
+    <select id="field-lang-select" name="url" data-module="autocomplete" data-module-dropdown-class="lang-dropdown" data-module-container-class="lang-container">
+      
+        <option value="/es/" selected="selected">
+          español
+        </option>
+      
+        <option value="/en/" >
+          English
+        </option>
+      
+        <option value="/am/" >
+          አማርኛ
+        </option>
+      
+        <option value="/ar/" >
+          العربية
+        </option>
+      
+        <option value="/bg/" >
+          български
+        </option>
+      
+        <option value="/bs/" >
+          bosanski
+        </option>
+      
+        <option value="/ca/" >
+          català
+        </option>
+      
+        <option value="/cs_CZ/" >
+          čeština (Česko)
+        </option>
+      
+        <option value="/da_DK/" >
+          dansk (Danmark)
+        </option>
+      
+        <option value="/de/" >
+          Deutsch
+        </option>
+      
+        <option value="/el/" >
+          Ελληνικά
+        </option>
+      
+        <option value="/en_AU/" >
+          English (Australia)
+        </option>
+      
+        <option value="/en_GB/" >
+          English (United Kingdom)
+        </option>
+      
+        <option value="/es_AR/" >
+          español (Argentina)
+        </option>
+      
+        <option value="/eu/" >
+          euskara
+        </option>
+      
+        <option value="/fa_IR/" >
+          فارسی (ایران)
+        </option>
+      
+        <option value="/fi/" >
+          suomi
+        </option>
+      
+        <option value="/fr/" >
+          français
+        </option>
+      
+        <option value="/gl/" >
+          galego
+        </option>
+      
+        <option value="/he/" >
+          עברית
+        </option>
+      
+        <option value="/hr/" >
+          hrvatski
+        </option>
+      
+        <option value="/hu/" >
+          magyar
+        </option>
+      
+        <option value="/id/" >
+          Indonesia
+        </option>
+      
+        <option value="/is/" >
+          íslenska
+        </option>
+      
+        <option value="/it/" >
+          italiano
+        </option>
+      
+        <option value="/ja/" >
+          日本語
+        </option>
+      
+        <option value="/km/" >
+          ខ្មែរ
+        </option>
+      
+        <option value="/ko_KR/" >
+          한국어 (대한민국)
+        </option>
+      
+        <option value="/lt/" >
+          lietuvių
+        </option>
+      
+        <option value="/lv/" >
+          latviešu
+        </option>
+      
+        <option value="/mk/" >
+          македонски
+        </option>
+      
+        <option value="/mn_MN/" >
+          монгол (Монгол)
+        </option>
+      
+        <option value="/my_MM/" >
+          မြန်မာ (မြန်မာ)
+        </option>
+      
+        <option value="/nb_NO/" >
+          norsk bokmål (Norge)
+        </option>
+      
+        <option value="/ne/" >
+          नेपाली
+        </option>
+      
+        <option value="/nl/" >
+          Nederlands
+        </option>
+      
+        <option value="/no/" >
+          norsk
+        </option>
+      
+        <option value="/pl/" >
+          polski
+        </option>
+      
+        <option value="/pt_BR/" >
+          português (Brasil)
+        </option>
+      
+        <option value="/pt_PT/" >
+          português (Portugal)
+        </option>
+      
+        <option value="/ro/" >
+          română
+        </option>
+      
+        <option value="/ru/" >
+          русский
+        </option>
+      
+        <option value="/sk/" >
+          slovenčina
+        </option>
+      
+        <option value="/sl/" >
+          slovenščina
+        </option>
+      
+        <option value="/sq/" >
+          shqip
+        </option>
+      
+        <option value="/sr/" >
+          српски
+        </option>
+      
+        <option value="/sr_Latn/" >
+          srpski (latinica)
+        </option>
+      
+        <option value="/sv/" >
+          svenska
+        </option>
+      
+        <option value="/th/" >
+          ไทย
+        </option>
+      
+        <option value="/tl/" >
+          Filipino (Pilipinas)
+        </option>
+      
+        <option value="/tr/" >
+          Türkçe
+        </option>
+      
+        <option value="/uk/" >
+          українська
+        </option>
+      
+        <option value="/uk_UA/" >
+          українська (Україна)
+        </option>
+      
+        <option value="/vi/" >
+          Tiếng Việt
+        </option>
+      
+        <option value="/zh_Hans_CN/" >
+          中文 (简体, 中国)
+        </option>
+      
+        <option value="/zh_Hant_TW/" >
+          中文 (繁體, 台灣)
+        </option>
+      
+    </select>
+  </div>
+  <button class="btn btn-default d-none " type="submit">Ir</button>
+</form>
+
+
+        
+        -->
+      </div>
+    </div>
+    
+  </div>
+</footer>
+
+<footer class="footer bg-withe">
+                <div class="px-2 px-md-0">
+                    <div class="container border rounded-20 p-4 pt-5 pb-3 mb-3 bg-light">
+                        <!-- Información institucional -->
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="title">
+                                    <h2 class="h5 fw-bold">Unidad Administrativa Especial de Catastro Distrital</h2>
+                                    <p>
+                                        Ideca: Infraestructura de Datos Espaciales para el Distrito Capital
+                                    </p>
+                                </div>
+                                <address class="mb-2">
+                                    Dirección: Av. Carrera 30 No. 25 - 90, Torre B Piso 2 <br>
+                                    Código postal: 111311 <br>
+                                    Horario de atención: lunes a viernes de 8:00 a. m. a 4:30 p. m. <br>
+                                    Teléfono conmutador: +57 601 234 7600<br>
+                                    Línea de servicio a la ciudadanía: +57 601 234 7600 - Ext. 7600 <br>
+                                    Línea gratuita nacional: 01 8000 9104887 <br>
+                                    Notificaciones judiciales:
+                                    <a href="mailto:notificaciones@catastrobogota.gov.co">notificaciones@catastrobogota.gov.co</a>
+                                </address>
+                            </div>
+                            <!-- Logos -->
+                            <div class="col-md-6 d-flex flex-wrap justify-content-md-end mb-3 footer-logos mt-0">
+                                <img src="/base/images/logo-alcaldia-uikit.svg" alt="Logo Alcaldía Mayor de Bogotá" class="footer-logo">
+                            </div>
+                        </div>
+                        <!-- Redes sociales -->
+                        <nav aria-label="Redes sociales" class="mb-3">
+                            <ul class="list-inline footer-social">
+                                <li class="list-inline-item">
+                                    <a href="https://www.instagram.com/catastrobogota_" target="_blank" rel="noopener noreferrer" aria-label="Instagram Catastro Bogotá" class="d-flex align-items-center">
+                                    <img class="me-1" src="/base/images/icons/instagram.svg" alt=""> @catastrobogota_
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="https://www.facebook.com/CatastroBogota/" target="_blank" rel="noopener noreferrer" aria-label="Facebook Catastro Bogotá" class="d-flex align-items-center">
+                                    <img class="me-1" src="/base/images/icons/facebook.svg" alt=""> @CatastroBogota
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="https://twitter.com/CatastroBogota" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter) Catastro Bogotá" class="d-flex align-items-center">
+                                    <img class="me-1" src="/base/images/icons/twitter.svg" alt=""> @CatastroBogota
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="https://www.youtube.com/@catastrobogota3985" target="_blank" rel="noopener noreferrer" aria-label="YouTube Catastro Bogotá" class="d-flex align-items-center">
+                                    <img class="me-1" src="/base/images/icons/youtube.svg" alt=""> Catastro Bogotá
+                                    </a>
+                                </li>
+                            </ul>
+                        </nav>
+                        <!-- Enlaces institucionales -->
+                        <nav aria-label="Enlaces institucionales" class="mb-3">
+                            <ul class="list-inline footer-links flex-wrap">
+                                <li class="list-inline-item me-3"><a href="https://www.ideca.gov.co/ayuda#mapa-del-sitio" rel="noopener noreferrer">Mapa del sitio</a></li>
+                                <li class="list-inline-item me-3"><a href="https://outlook.office.com/owa/" target="_blank" rel="noopener noreferrer">Correo institucional</a></li>
+                                <li class="list-inline-item me-3"><a href="http://intranet.catastrobogota.gov.co/" target="_blank" rel="noopener noreferrer">Intranet</a></li>
+                                <li class="list-inline-item me-3"><a href="https://mesadeservicio.catastrobogota.gov.co/CAisd/pdmweb.exe" target="_blank" rel="noopener noreferrer">Mesa de servicio</a></li>
+                                <li class="list-inline-item me-3"><a href="https://www.catastrobogota.gov.co/declaracion-de-accesibilidad" target="_blank" rel="noopener noreferrer">Accesibilidad</a></li>
+                                <li class="list-inline-item w-100"><a href="http://www.catastrobogota.gov.co/contacto/politicas-de-seguridad-privacidad-condiciones-de-uso-y-proteccion-de-datos-personales" target="_blank" rel="noopener noreferrer">Políticas de seguridad, privacidad, condiciones de uso y protección de datos personales</a></li>
+                                <li class="list-inline-item"><a href="http://www.catastrobogota.gov.co/transparencia-y-acceso-a-la-informacion-publica" target="_blank" rel="noopener noreferrer">Transparencia y acceso a la información pública</a></li>
+                            </ul>
+                        </nav>
+                        <p class="text">
+                            Consulte aquí el documento:
+                            <a href="https://mesacomisionideca.gitbook.io/manual-de-usuario-pig/" target="_blank" rel="noopener noreferrer">
+                            Manual de usuario de la Plataforma de Información
+                            </a>
+                        </p>
+                    </div>
+                </div>
+                <div class="container-fluid">
+                    <div class="container d-flex justify-content-between align-items-center py-2">
+                        <div class="d-flex align-items-center">
+                            <img src="https://cdn.www.gov.co/assets/images/logo.png" style="width: 112px;" alt="Logo GOV.CO" class="footer-bottom-logo me-2">
+                            <img src="/base/images/logo-colombia.svg" style="width: 40px;" alt="Logo Colombia" class="footer-bottom-logo">
+                        </div>
+                        <p class="d-flex justify-content-md-end text-start text-white mb-0">
+                            &copy; <span id="current-year" class="me-1"></span> Ideca. Todos los derechos reservados.
+                        </p>
+                        <!-- Actualizar año -->
+                        <script>
+                            document.getElementById("current-year").textContent = new Date().getFullYear();
+                        </script>
+                    </div>
+                </div>
+            </footer>
+
+
+        <div class="position-fixed p-3" style="right: 0; bottom: 0; z-index: 1055;">
+			            <span class="usr"></span>
+        </div>
+
+
+        <script>
+		            window._userway_config = {
+		                color: "#003A5B"
+		            };
+		            (function (d) {
+		            var s = d.createElement("script");
+		            s.setAttribute("data-account", "YxU09HPa9Z");
+		            s.setAttribute("data-position", "bottom-right");
+		            s.setAttribute("src", "https://cdn.userway.org/widget.js");
+		            (d.body || d.head).appendChild(s);
+		            })(document);
+        </script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S4XMGCYP1V"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-S4XMGCYP1V');
+</script>
+
+
+  
+  
+  
+  
+  
+    
+  
+  
+    
+
+  
+
+      
+
+    
+    
+    <link href="/webassets/vendor/f3b8236b_select2.css" rel="stylesheet"/>
+<link href="/webassets/vendor/a760c347_fontawesome.css" rel="stylesheet"/>
+    <script src="/webassets/vendor/8c3c143a_jquery.js" type="text/javascript"></script>
+<script src="/webassets/vendor/5027b870_vendor.js" type="text/javascript"></script>
+<script src="/webassets/vendor/6d1ad7e6_bootstrap.js" type="text/javascript"></script>
+<script src="/webassets/base/6fddaa3f_main.js" type="text/javascript"></script>
+<script src="/webassets/base/0d750fad_ckan.js" type="text/javascript"></script>
+<script src="/webassets/base/cd2c0272_tracking.js" type="text/javascript"></script>
+<script src="/webassets/activity/0fdb5ee0_activity.js" type="text/javascript"></script>
+
+
+
+<style>
+  /* Loader simple dentro del modal */
+  .wfsdl-loader {
+    display:none;
+    align-items:center;
+    gap:.5rem;
+    padding:.75rem 1rem;
+    border: 1px solid rgba(0,0,0,.08);
+    border-radius: .5rem;
+    background: rgba(0,0,0,.02);
+    margin-bottom:.75rem;
+  }
+  .wfsdl-loader .spinner-border { width: 1.25rem; height: 1.25rem; }
+  .wfsdl-help { font-size: 12px; opacity: .8; }
+</style>
+
+<script>
+/* =========================
+   CKAN 2.10 - WFS Download Frontend
+   Requiere: jQuery + Bootstrap (modal)
+========================= */
+
+(function (window, $) {
+  'use strict';
+
+  // === Config ===
+  var GP_SUBMIT_URL = 'https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/aplicaciones/DescargaArchivosWFS/GPServer/Descarga%20de%20archivos%20desde%20servicios%20WFS/submitJob';
+  var GP_JOBS_BASE = 'https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/aplicaciones/DescargaArchivosWFS/GPServer/Descarga%20de%20archivos%20desde%20servicios%20WFS/jobs/';
+  var POLL_INTERVAL_MS = 2000;
+  var POLL_TIMEOUT_MS = 10 * 60 * 1000; // 10 min (ajusta si quieres)
+
+  // Estado interno
+  var state = {
+    wfsUrl: null,
+    pollingTimer: null,
+    pollStartedAt: null
+  };
+
+  // Helpers UI
+  function setLoader(on, text) {
+    var $l = $('#wfsdlLoader');
+    var $t = $('#wfsdlLoaderText');
+    $('#wfsdlLoader .spinner-border').show();
+    if (text) $t.text(text);
+    if (on) $l.css('display', 'flex');
+    else $l.hide();
+  }
+
+ function setLoader2(on, text) {
+    var $l = $('#wfsdlLoader');
+    var $t = $('#wfsdlLoaderText');
+    $('#wfsdlLoader .spinner-border').hide();
+    if (text) $t.text(text);
+    if (on) $l.css('display', 'flex');
+    else $l.hide();
+  }
+
+
+  function setError(msg) {
+    $('#wfsdlError').text(msg || '').toggle(!!msg);
+  }
+
+  function setControlsEnabled(enabled) {
+    $('#wfsdlLayerSelect').prop('disabled', !enabled);
+    $('#wfsdlFormatSelect').prop('disabled', !enabled);
+    $('#wfsdlDownloadBtn').prop('disabled', !enabled);
+    $('#wfsdlCloseBtn').prop('disabled', !enabled);
+    $('#wfsDownloadModal .close').prop('disabled', !enabled);
+  }
+
+  function resetModalUI() {
+    setError(null);
+    setLoader(false);
+    $('#wfsdlLayerHelp').text('');
+    $('#wfsdlLayerSelect')
+      .prop('disabled', true)
+      .empty()
+      .append('<option value="">Cargando capas...</option>');
+    $('#wfsdlDownloadBtn').prop('disabled', true);
+    // formato queda con el default
+  }
+
+  function normalizeUrl(url) {
+    // Evita //jobs// o dobles slashes raros (sin romper https://)
+    if (!url) return url;
+    return url.replace(/([^:]\/)\/+/g, '$1');
+  }
+
+  function buildGetCapabilitiesUrl(wfsUrl) {
+    // Si ya trae request=GetCapabilities, lo dejamos. Si no, lo agregamos.
+    // Si wfsUrl ya trae "?" agregamos con "&".
+    if (!wfsUrl) return wfsUrl;
+
+    var u = wfsUrl;
+    var hasReq = /request\s*=\s*GetCapabilities/i.test(u);
+    if (hasReq) return u;
+
+    var sep = (u.indexOf('?') >= 0) ? '&' : '?';
+    // muchas implementaciones aceptan service=WFS&request=GetCapabilities
+    return u + sep + 'service=WFS&request=GetCapabilities';
+  }
+
+  function parseFeatureTypesFromXml(xmlDoc) {
+    // Soporta nodos con o sin prefijos (wfs:)
+    // Intento 1: con prefijo wfs
+    var $xml = $(xmlDoc);
+
+    var $fts = $xml.find('wfs\\:FeatureTypeList wfs\\:FeatureType');
+    if ($fts.length === 0) {
+      // Intento 2: sin prefijo (algunos parsers/servidores)
+      $fts = $xml.find('FeatureTypeList FeatureType');
+    }
+    if ($fts.length === 0) {
+      // Intento 3: busca cualquier FeatureType en el documento
+      $fts = $xml.find('wfs\\:FeatureType, FeatureType');
+    }
+
+    var layers = [];
+    $fts.each(function () {
+      var $ft = $(this);
+
+      // Name y Title con o sin prefijos
+      var name =
+        $ft.find('wfs\\:Name').first().text() ||
+        $ft.find('Name').first().text() ||
+        '';
+
+      var title =
+        $ft.find('wfs\\:Title').first().text() ||
+        $ft.find('Title').first().text() ||
+        '';
+
+      name = (name || '').trim();
+      title = (title || '').trim();
+
+      if (name) {
+        layers.push({ name: name, title: title || name });
+      }
+    });
+
+    // quitar duplicados por name
+    var seen = {};
+    layers = layers.filter(function (l) {
+      if (seen[l.name]) return false;
+      seen[l.name] = true;
+      return true;
+    });
+
+    // ordenar alfabético por título
+    layers.sort(function (a, b) {
+      return a.title.localeCompare(b.title, 'es');
+    });
+
+    return layers;
+  }
+
+  function fillLayerSelect(layers) {
+    var $sel = $('#wfsdlLayerSelect');
+    $sel.empty();
+
+    if (!layers || !layers.length) {
+      $sel.append('<option value="">No se encontraron capas</option>');
+      $sel.prop('disabled', true);
+      $('#wfsdlDownloadBtn').prop('disabled', true);
+      return;
+    }
+
+    $sel.append('<option value="">Seleccione una capa...</option>');
+    layers.forEach(function (l) {
+      // value = wfs:Name, text = wfs:Title
+      var opt = $('<option/>').val(l.name).text(l.title);
+      $sel.append(opt);
+    });
+
+    $sel.prop('disabled', false);
+
+    // habilitar botón si ya hay capa seleccionada
+    $('#wfsdlDownloadBtn').prop('disabled', !$sel.val());
+  }
+
+  function stopPolling() {
+    if (state.pollingTimer) {
+      clearInterval(state.pollingTimer);
+      state.pollingTimer = null;
+    }
+    state.pollStartedAt = null;
+  }
+
+  function tryExtractOutputUrlFromJobInfo(jobInfo) {
+    // Caso 1: ArcGIS devuelve results con paramUrl
+    try {
+      if (jobInfo && jobInfo.results && jobInfo.results.archivo_salida) {
+        var r = jobInfo.results.archivo_salida;
+        if (r && r.paramUrl) return r.paramUrl;
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  function fetchResultValue(jobId, cbOk, cbErr) {
+    // Caso 2: Llamar al endpoint results/archivo_salida
+    var url = normalizeUrl(GP_JOBS_BASE + encodeURIComponent(jobId) + '/results/archivo_salida?f=json');
+    $.getJSON(url)
+      .done(function (res) {
+        // ArcGIS suele devolver: { paramName, dataType, value }
+        if (res && res.value) cbOk(res.value);
+        else cbErr('No se encontró la URL de salida (archivo_salida).');
+      })
+      .fail(function () {
+        cbErr('No fue posible consultar el resultado (archivo_salida).');
+      });
+  }
+
+  function openDownload(url) {
+    setLoader2(true, "Proceso completado. Se iniciará la descarga el zip con los formatos seleccionados");
+    // abre en nueva pestaña
+    try {
+      window.open(url, '_blank', 'noopener');
+    } catch (e) {
+      // fallback: navegar en la misma pestaña si el navegador bloquea popups
+      window.location.href = url;
+    }
+  }
+
+  function pollJob(jobId) {
+    stopPolling();
+    state.pollStartedAt = Date.now();
+
+    var jobUrl = normalizeUrl(GP_JOBS_BASE + encodeURIComponent(jobId) + '?f=json');
+
+    state.pollingTimer = setInterval(function () {
+      // timeout
+      if (Date.now() - state.pollStartedAt > POLL_TIMEOUT_MS) {
+        stopPolling();
+        setLoader(false);
+        setControlsEnabled(true);
+        setError('Tiempo de espera agotado consultando el proceso. Intenta de nuevo.');
+        return;
+      }
+
+      $.getJSON(jobUrl)
+        .done(function (jobInfo) {
+          var status = jobInfo && jobInfo.jobStatus;
+
+          if (status === 'esriJobSubmitted' || status === 'esriJobExecuting' || status === 'esriJobWaiting') {
+            setLoader(true, 'Procesando descarga...');
+            return;
+          }
+
+          if (status === 'esriJobSucceeded') {
+            stopPolling();
+
+            // Si no vino en jobInfo, consultamos results/archivo_salida
+            fetchResultValue(jobId, function (val) {
+              setLoader(false);
+              setControlsEnabled(true);
+              $('#wfsDownloadModal').modal('hide');
+              openDownload(val.url);
+            }, function (msg) {
+              setLoader(false);
+              setControlsEnabled(true);
+              setError(msg);
+            });
+
+            return;
+          }
+
+          // Errores / cancelaciones
+          if (status === 'esriJobFailed' || status === 'esriJobCancelled' || status === 'esriJobCancelling') {
+            stopPolling();
+            setLoader(false);
+            setControlsEnabled(true);
+
+            var msgs = [];
+            try {
+              if (jobInfo && jobInfo.messages && jobInfo.messages.length) {
+                jobInfo.messages.forEach(function (m) {
+                  if (m && m.description) msgs.push(m.description);
+                });
+              }
+            } catch (e) {}
+
+            setError('El proceso falló' + (msgs.length ? (': ' + msgs.join(' | ')) : '.'));
+            return;
+          }
+
+          // Estado desconocido
+          if (status) {
+            setLoader(true, 'Estado: ' + status + ' ...');
+          }
+        })
+        .fail(function () {
+          // Si falla una consulta, no paramos de inmediato; dejamos que el siguiente intento pueda funcionar
+        });
+
+    }, POLL_INTERVAL_MS);
+  }
+
+  function submitGeoprocess(wfsUrl, layerName, formats) {
+    setError(null);
+    setControlsEnabled(false);
+    setLoader(true, 'Enviando solicitud...');
+
+    // MultiValue:GPString (solo 1 seleccionado). En muchos GP basta el string.
+    var payload = {
+      f: 'json',
+      URL_Servicio_WFS: wfsUrl,
+      nombre_layer: layerName,
+      formato_descarga: JSON.stringify(formats)
+    };
+
+    $.ajax({
+      url: GP_SUBMIT_URL,
+      method: 'POST',
+      data: payload,
+      dataType: 'json'
+    })
+      .done(function (res) {
+        if (!res || !res.jobId) {
+          setLoader(false);
+          setControlsEnabled(true);
+          setError('Respuesta inesperada del geoproceso (sin jobId).');
+          return;
+        }
+        // Inicia polling
+        setLoader(true, 'Procesando descarga...');
+        pollJob(res.jobId);
+      })
+      .fail(function (xhr) {
+        setLoader(false);
+        setControlsEnabled(true);
+
+        var msg = 'No fue posible enviar el geoproceso.';
+        try {
+          if (xhr && xhr.responseJSON && xhr.responseJSON.error && xhr.responseJSON.error.message) {
+            msg += ' ' + xhr.responseJSON.error.message;
+          }
+        } catch (e) {}
+        setError(msg);
+      });
+  }
+
+  // =========================
+  // API principal: initDownload(url)
+  // =========================
+  window.initDownload = function initDownload(url) {
+    url = url.replaceAll("&amp;", "&");
+    state.wfsUrl = url;
+    stopPolling();
+    resetModalUI();
+
+    //$('#wfsDownloadModal').modal('show');
+    setControlsEnabled(false);
+    setLoader(true, 'Consultando capas WFS...');
+
+    var capUrl = buildGetCapabilitiesUrl(url);
+
+    $.ajax({
+      url: capUrl,
+      method: 'GET',
+      dataType: 'text',  // recibimos XML como texto
+      cache: false
+    })
+      .done(function (xmlText) {
+        var xmlDoc;
+        try {
+          xmlDoc = $.parseXML(xmlText);
+        } catch (e) {
+          setLoader(false);
+          setControlsEnabled(true);
+          setError('No se pudo interpretar el XML del WFS (GetCapabilities).');
+          return;
+        }
+
+        var layers = parseFeatureTypesFromXml(xmlDoc);
+        fillLayerSelect(layers);
+
+        setLoader(false);
+        setControlsEnabled(true);
+
+        $('#wfsdlLayerHelp').text(layers.length ? ('Capas encontradas: ' + layers.length) : '');
+      })
+      .fail(function (xhr) {
+        setLoader(false);
+        setControlsEnabled(true);
+        setError('No fue posible consultar el WFS (GetCapabilities).');
+      });
+  };
+
+  // =========================
+  // Eventos del modal
+  // =========================
+  $(document).on('change', '#wfsdlLayerSelect', function () {
+    var hasLayer = !!$(this).val();
+    $('#wfsdlDownloadBtn').prop('disabled', !hasLayer);
+  });
+
+  $(document).on('click', '#wfsdlDownloadBtn', function () {
+    setError(null);
+
+    var layerName = $('#wfsdlLayerSelect').val();
+
+    if (!state.wfsUrl) {
+      setError('No se encontró la URL del servicio WFS.');
+      return;
+    }
+    if (!layerName) {
+      setError('Seleccione una capa.');
+      return;
+    }
+    var formats = [];
+    $('.wfsdl-format:checked').each(function () {
+     formats.push($(this).val());
+    });
+    if (!formats.length) {
+     setError('Seleccione al menos un formato.');
+     return;
+    }
+
+    submitGeoprocess(state.wfsUrl, layerName, formats);
+  });
+
+  // Al cerrar modal: parar polling
+  $('#wfsDownloadModal').on('hidden.bs.modal', function () {
+    stopPolling();
+    setLoader(false);
+    setError(null);
+    setControlsEnabled(true);
+  });
+
+  // =========================
+  // (Opcional) Hook para tu select "tipo de formato" en CKAN
+  // Ajusta el selector y la forma de obtener la URL WFS.
+  // =========================
+  /*
+  $(document).on('change', '#field-format', function () {
+    if ($(this).val() === 'descargar') {
+      // EJEMPLO: toma la URL WFS desde otro input
+      var wfsUrl = $('#field-wfs-url').val();
+      initDownload(wfsUrl);
+      // Si quieres "revertir" el select:
+      // $(this).val('').trigger('change');
+    }
+  });
+  */
+
+})(window, jQuery);
+</script>
+
+
+  </body>
+</html>

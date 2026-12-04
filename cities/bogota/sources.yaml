@@ -1,79 +1,141 @@
-# Written by Discover 2026-11-30. All entries are candidates (status listed); none fetched.
-# Descriptions come from search snippets and, where noted, one read of the page in Discover.
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: idu-malla-vial-infografia-2025-i
   name: Infografía de la malla vial 2025-I (IDU, cut-off 30 June 2025)
   publisher: Instituto de Desarrollo Urbano (IDU)
   source_type: pavement_report
   url: https://www.idu.gov.co/Archivos_Portal/Transparencia/Informacion%20de%20interes/SIIPVIALES/Innovaci%C3%B3n/Portafolio/2026/05-mayo/Infograf%C3%ADa-de-la-malla-vial-2025-I.pdf
-  status: listed
-  notes: 'Read once in Discover (summary only). It states the index is the Índice de Condición del Pavimento (PCI), with URCI for unpaved roads, cut-off 30 June 2025, and condition data for about 98% of a network of about 15,139 km-lane. Those figures are unverified until Extract reads the archive. Extract must record the scale, the categories, why the remainder lacks data, and the survey method. Kind: measured_condition.'
+  status: fetched
+  notes: 'Read once in Discover (summary only). It states the index is the Índice de Condición del Pavimento
+    (PCI), with URCI for unpaved roads, cut-off 30 June 2025, and condition data for about 98% of a network
+    of about 15,139 km-lane. Those figures are unverified until Extract reads the archive. Extract must
+    record the scale, the categories, why the remainder lacks data, and the survey method. Kind: measured_condition.
+    Fetch 2026-12-04: HTTP 200, application/pdf, 1219654 bytes.'
+  retrieved: '2026-12-04'
+  archive: sources/4b28850c6c625a5d1081fded8b91ddf0b28d0ff9d7af5828c7bab5724d9cb84a.pdf
+  robots_checked: true
 - id: idu-boletin-malla-vial
   name: Boletín técnico de extensión y estado de la malla vial (IDU, cut-off 30 June 2023 and other editions)
   publisher: Instituto de Desarrollo Urbano (IDU)
   source_type: pavement_report
   url: https://www.idu.gov.co/Archivos_Portal/2022/Transparencia/info-de-interes/siipviales/inovacion/01-enero/Boletin-Malla-Vial.pdf
-  status: listed
-  notes: 'Found by search. Edition and cut-off date not confirmed; a search summary said a bulletin with a 30 June 2023 cut-off exists, broken down by mesh type, locality and condition class. Another edition is at https://www.idu.gov.co/Archivos_Portal/Transparencia/Informacion%20de%20interes/SIIPVIALES/Innovaci%C3%B3n/Portafolio/2022/BOLETIN_MV_VF.pdf. Fetch should record which cut-off each file covers. Kind: measured_condition.'
+  status: fetched
+  notes: 'Found by search. Edition and cut-off date not confirmed; a search summary said a bulletin with
+    a 30 June 2023 cut-off exists, broken down by mesh type, locality and condition class. Another edition
+    is at https://www.idu.gov.co/Archivos_Portal/Transparencia/Informacion%20de%20interes/SIIPVIALES/Innovaci%C3%B3n/Portafolio/2022/BOLETIN_MV_VF.pdf.
+    Fetch should record which cut-off each file covers. Kind: measured_condition. Fetch 2026-12-04: HTTP
+    200, application/pdf, 1491663 bytes.'
+  retrieved: '2026-12-04'
+  archive: sources/774456319beba34cc5e1ad2427b54a32ee9e9a333e44dd637569ab572eee3021.pdf
+  robots_checked: true
 - id: idu-ficha-metodologica-malla-vial
   name: Ficha metodológica, operación estadística Malla Vial (IDU)
   publisher: Instituto de Desarrollo Urbano (IDU)
   source_type: agency_page
   url: https://www.idu.gov.co/Archivos_Portal/Transparencia/Pasiva/Operaciones-Estad%C3%ADsticas-Estrat%C3%A9gicas-PED-IDU/Ficha-metodologica-plantilla-MallaVial-IDU.pdf
-  status: listed
-  notes: 'Methodology sheet for the statistical operation. Expected to give the survey method, coverage and cycle. Companion document: https://www.idu.gov.co/Archivos_Portal/Transparencia/Pasiva/Operaciones-Estad%C3%ADsticas-Estrat%C3%A9gicas-PED-IDU/Doc-PED-Malla-Vial.pdf. The URL was reconstructed from a search result with accents normalised; if Fetch gets a 404, retry with the accent form Estad%C3%ADsticas-Estrat%C3%A9gicas as given.'
+  status: unavailable
+  notes: 'Methodology sheet for the statistical operation. Expected to give the survey method, coverage
+    and cycle. Companion document: https://www.idu.gov.co/Archivos_Portal/Transparencia/Pasiva/Operaciones-Estad%C3%ADsticas-Estrat%C3%A9gicas-PED-IDU/Doc-PED-Malla-Vial.pdf.
+    The URL was reconstructed from a search result with accents normalised; if Fetch gets a 404, retry
+    with the accent form Estad%C3%ADsticas-Estrat%C3%A9gicas as given. Fetch 2026-12-04: HTTP 404 Not
+    Found.'
+  retrieved: '2026-12-04'
 - id: idu-geoportal
   name: Geoportal IDU (ArcGIS Hub), malla vial datasets
   publisher: Instituto de Desarrollo Urbano (IDU)
   source_type: open_data_portal
   url: https://geoportal-idu.hub.arcgis.com
-  status: listed
-  notes: 'A search summary says the condition bulletin and mesh data are served here. Not opened in Discover. Segment-level geometry is not personal data, but Fetch should take only metadata and aggregates.'
+  status: fetched
+  notes: 'A search summary says the condition bulletin and mesh data are served here. Not opened in Discover.
+    Segment-level geometry is not personal data, but Fetch should take only metadata and aggregates. Fetch
+    2026-12-04: HTTP 200, text/html, 67851 bytes.'
+  retrieved: '2026-12-04'
+  archive: sources/22e0df3073cee7c31daab89c5d92899d6633b973b027cf3f5081717e49f6a2ec.html
+  robots_checked: true
 - id: contraloria-informe-estado-malla-vial-2025
   name: Informe estado de la malla vial (Contraloría de Bogotá, March 2025)
   publisher: Contraloría de Bogotá
   source_type: audit
   url: https://www.contraloriabogota.gov.co/sites/default/files/2025-03/INFORME%20ESTADO%20DE%20LA%20MALLA%20VIAL.pdf
   status: listed
-  notes: 'Independent oversight report. A search summary says it includes the PCI and URCI classification scale. Contents unverified. Kind depends on content; any figure must be re-derived from the document itself.'
+  notes: 'Independent oversight report. A search summary says it includes the PCI and URCI classification
+    scale. Contents unverified. Kind depends on content; any figure must be re-derived from the document
+    itself. Fetch 2026-12-04: robots.txt could not be read (temporary network failure); left listed to
+    retry later (attempt 1 of 3).'
 - id: contraloria-auditoria-92-idu-2018
   name: Informe final auditoría 92 IDU 2018 (programme "Por una Bogotá sin huecos")
   publisher: Contraloría de Bogotá, copy hosted by IDU
   source_type: audit
   url: https://www.idu.gov.co/Archivos_Portal/Transparencia/Control/Control%20Interno/02%20Auditor%C3%ADas%20Organismos%20de%20Control/2018/Informe_Final_Auditoria_92_IDU_D_2018.pdf
-  status: listed
-  notes: 'Historical audit (period 2016-2018) of pothole contracts. A search summary mentioned 14 contracts and a target of 90 thousand repairs by end 2017; unverified. Historical context only, not current. Spending (COP) and program_output must stay separate.'
+  status: fetched
+  notes: 'Historical audit (period 2016-2018) of pothole contracts. A search summary mentioned 14 contracts
+    and a target of 90 thousand repairs by end 2017; unverified. Historical context only, not current.
+    Spending (COP) and program_output must stay separate. Fetch 2026-12-04: HTTP 200, application/pdf,
+    1295866 bytes.'
+  retrieved: '2026-12-04'
+  archive: sources/6c8c094a4832f805ac348d93c4406a1597777ab69d07ee16271e552991d953dc.pdf
+  robots_checked: true
 - id: umv-huecos-tapados-2024-2026
-  name: Bogotá supera los 200.000 huecos tapados durante la Alcaldía de Carlos Fernando Galán (Portal Bogotá)
+  name: Bogotá supera los 200.000 huecos tapados durante la Alcaldía de Carlos Fernando Galán (Portal
+    Bogotá)
   publisher: Alcaldía de Bogotá, from the Unidad de Mantenimiento Vial (UMV)
   source_type: agency_page
   url: https://bogota.gov.co/mi-ciudad/movilidad/bogota-supera-200000-huecos-tapados-barrios-durante-alcaldia-galan
-  status: listed
-  notes: 'Press release of March 2026. A search summary says 211,471 potholes filled between 2024 and 11 March 2026; unverified. Self-reported by the agency, so it is a program_output claim with a caveat that it is not an audit. Counting rules for a hueco are likely undefined.'
+  status: fetched
+  notes: 'Press release of March 2026. A search summary says 211,471 potholes filled between 2024 and
+    11 March 2026; unverified. Self-reported by the agency, so it is a program_output claim with a caveat
+    that it is not an audit. Counting rules for a hueco are likely undefined. Fetch 2026-12-04: HTTP 200,
+    text/html, 52040 bytes.'
+  retrieved: '2026-12-04'
+  archive: sources/aa5665b3a73fa957d533dbe06773becf12f7970aad57aa36965481d53bdf468a.html
+  robots_checked: true
 - id: umv-cuadras-sin-huecos-2025
   name: UMV dejó 3.083 cuadras sin huecos y mejoró la infraestructura vial en 2025 (Portal Bogotá)
   publisher: Alcaldía de Bogotá, from the Secretaría Distrital de Movilidad / UMV
   source_type: agency_page
   url: https://bogota.gov.co/mi-ciudad/movilidad/bogota-dejo-3083-cuadras-sin-huecos-y-mejoro-vias-de-bogota-en-2025
-  status: listed
-  notes: 'Read once in Discover. Published 2025-12-15. Reports 3,083 blocks free of potholes and 383,367 m2 of mesh as of 30 November 2025. The page does not define cuadra or hueco and links to no underlying data. Kind: program_output.'
+  status: fetched
+  notes: 'Read once in Discover. Published 2025-12-15. Reports 3,083 blocks free of potholes and 383,367
+    m2 of mesh as of 30 November 2025. The page does not define cuadra or hueco and links to no underlying
+    data. Kind: program_output. Fetch 2026-12-04: HTTP 200, text/html, 49667 bytes.'
+  retrieved: '2026-12-04'
+  archive: sources/1022b534ba996d00a7d7d8b3cef888ecbe004883258b50f37697ada5af777410.html
+  robots_checked: true
 - id: umv-balance-huecos-tapados-113-mil
   name: La UMV ha tapado más de 113 mil huecos y ha llegado a 645 barrios en el último año (Portal Bogotá)
   publisher: Alcaldía de Bogotá, from the UMV
   source_type: agency_page
   url: https://bogota.gov.co/mi-ciudad/movilidad/la-umv-ha-tapado-mas-de-113-mil-huecos-y-ha-llegado-645-barrios
-  status: listed
-  notes: 'Annual balance press release found by search; period and counting rule unconfirmed. Overlaps with the other UMV pages, so Extract must not add them together. Kind: program_output.'
+  status: fetched
+  notes: 'Annual balance press release found by search; period and counting rule unconfirmed. Overlaps
+    with the other UMV pages, so Extract must not add them together. Kind: program_output. Fetch 2026-12-04:
+    HTTP 200, text/html, 50905 bytes.'
+  retrieved: '2026-12-04'
+  archive: sources/0262075a01ab860d5eda908bf234cc6e8c59e0f252cfd2e400f8450ded15b734.html
+  robots_checked: true
 - id: bogota-sdqs-huecos
   name: Reporta SDQS, huecos (Portal Bogotá reporting page and Bogotá Te Escucha / SDQS)
   publisher: Alcaldía de Bogotá
   source_type: agency_page
   url: https://bogota.gov.co/yo-participo/reporta-sdqs/huecos
-  status: listed
-  notes: 'Describes the citizen channel for pothole reports (Sistema Distrital de Quejas y Soluciones). Records are the demand side, kind reported_demand. Whether a record-level or aggregate dataset is published is not established. Request records may carry addresses and names (rule 7); aggregate only.'
+  status: fetched
+  notes: 'Describes the citizen channel for pothole reports (Sistema Distrital de Quejas y Soluciones).
+    Records are the demand side, kind reported_demand. Whether a record-level or aggregate dataset is
+    published is not established. Request records may carry addresses and names (rule 7); aggregate only.
+    Fetch 2026-12-04: HTTP 200, text/html, 52111 bytes.'
+  retrieved: '2026-12-04'
+  archive: sources/6408407914cbb95ab1a44e886a701d1ded5aae773eb31213edf997c4bf0e79c6.html
+  robots_checked: true
 - id: bogota-datos-abiertos
   name: Datos Abiertos Bogotá (district open data portal)
   publisher: Unidad Administrativa Especial de Catastro Distrital (UAECD)
   source_type: open_data_portal
   url: https://datosabiertos.bogota.gov.co
-  status: listed
-  notes: 'A search summary says UAECD runs the portal, with over 2,000 datasets from over 70 entities. A fetch in Discover returned HTTP 500, so the portal was not read and no dataset was identified. Search for an SDQS/PQRS or road-damage dataset is still open. Fetch should try again and record unavailable if it keeps failing.'
+  status: fetched
+  notes: 'A search summary says UAECD runs the portal, with over 2,000 datasets from over 70 entities.
+    A fetch in Discover returned HTTP 500, so the portal was not read and no dataset was identified. Search
+    for an SDQS/PQRS or road-damage dataset is still open. Fetch should try again and record unavailable
+    if it keeps failing. Fetch 2026-12-04: HTTP 200, text/html, 129989 bytes.'
+  retrieved: '2026-12-04'
+  archive: sources/6c6649f1483ef763ac926641d5917e8d99fa7d215edf5b1c3ad5c7bd920178db.html
+  robots_checked: true
