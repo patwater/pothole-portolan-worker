@@ -1,0 +1,23 @@
+[{"yr":"2010","status":"Completed","type_of_service_request":"Pot Hole in Street","cases":"551","potholes_filled":"4631"}
+,{"yr":"2010","status":"Completed - Dup","type_of_service_request":"Pot Hole in Street","cases":"57"}
+,{"yr":"2011","status":"Completed","type_of_service_request":"Pot Hole in Street","cases":"62742","potholes_filled":"569759"}
+,{"yr":"2011","status":"Completed - Dup","type_of_service_request":"Pot Hole in Street","cases":"17420","potholes_filled":"1311"}
+,{"yr":"2012","status":"Completed","type_of_service_request":"Pot Hole in Street","cases":"38685","potholes_filled":"361639"}
+,{"yr":"2012","status":"Completed - Dup","type_of_service_request":"Pot Hole in Street","cases":"4552","potholes_filled":"306"}
+,{"yr":"2013","status":"Completed","type_of_service_request":"Pothole in Street","cases":"14","potholes_filled":"72"}
+,{"yr":"2013","status":"Completed","type_of_service_request":"Pot Hole in Street","cases":"52639","potholes_filled":"586356.3"}
+,{"yr":"2013","status":"Completed - Dup","type_of_service_request":"Pot Hole in Street","cases":"16976","potholes_filled":"108"}
+,{"yr":"2014","status":"Completed","type_of_service_request":"Pothole in Street","cases":"47822","potholes_filled":"466311.3"}
+,{"yr":"2014","status":"Completed","type_of_service_request":"Pot Hole in Street","cases":"22583","potholes_filled":"381239.36"}
+,{"yr":"2014","status":"Completed - Dup","type_of_service_request":"Pothole in Street","cases":"42682","potholes_filled":"577"}
+,{"yr":"2014","status":"Completed - Dup","type_of_service_request":"Pot Hole in Street","cases":"19852","potholes_filled":"55"}
+,{"yr":"2015","status":"Completed","type_of_service_request":"Pothole in Street","cases":"47849","potholes_filled":"625279"}
+,{"yr":"2015","status":"Completed - Dup","type_of_service_request":"Pothole in Street","cases":"12062","potholes_filled":"54"}
+,{"yr":"2016","status":"Completed","type_of_service_request":"Pothole in Street","cases":"37990","potholes_filled":"451013"}
+,{"yr":"2016","status":"Completed - Dup","type_of_service_request":"Pothole in Street","cases":"13522","potholes_filled":"8"}
+,{"yr":"2017","status":"Completed","type_of_service_request":"Pothole in Street","cases":"42040","potholes_filled":"478207"}
+,{"yr":"2017","status":"Completed - Dup","type_of_service_request":"Pothole in Street","cases":"19820","potholes_filled":"0"}
+,{"yr":"2018","status":"Completed","type_of_service_request":"Pothole in Street","cases":"39173","potholes_filled":"429963"}
+,{"yr":"2018","status":"Completed - Dup","type_of_service_request":"Pothole in Street","cases":"14095","potholes_filled":"53"}
+,{"yr":"2018","status":"Open","type_of_service_request":"Pothole in Street","cases":"3699","potholes_filled":"632"}
+,{"yr":"2018","status":"Open - Dup","type_of_service_request":"Pothole in Street","cases":"3649","potholes_filled":"3"}]

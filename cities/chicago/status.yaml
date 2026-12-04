@@ -2,5 +2,5 @@ stage: discovered
 blocked_on: null
 last_run:
   behavior: fetch
-  date: '2026-12-02'
-  workflow_run: '46825138283'
+  date: '2026-12-04'
+  workflow_run: '47287068083'
