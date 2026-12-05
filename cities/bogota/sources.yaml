@@ -62,6 +62,16 @@
     scale. Contents unverified. Kind depends on content; any figure must be re-derived from the document
     itself. Fetch 2026-12-04: robots.txt could not be read (temporary network failure); left listed to
     retry later (attempt 1 of 3).'
+- id: contraloria-informe-malla-vial-2025-alt
+  name: Informe malla vial (Contraloría de Bogotá, March 2025), copy on the host without www
+  publisher: Contraloría de Bogotá
+  source_type: audit
+  url: https://contraloriabogota.gov.co/sites/default/files/2025-03/Informe%20Malla%20Vial.pdf
+  status: listed
+  notes: 'Added 2026-12-05 because reading robots.txt on www.contraloriabogota.gov.co timed out on 2026-12-04.
+    A web search listed this file on the host without www, in the same March 2025 folder. It may be the
+    same report as contraloria-informe-estado-malla-vial-2025 or a different one; its contents are unverified.
+    Kind depends on content; any figure must be re-derived from the document itself.'
 - id: contraloria-auditoria-92-idu-2018
   name: Informe final auditoría 92 IDU 2018 (programme "Por una Bogotá sin huecos")
   publisher: Contraloría de Bogotá, copy hosted by IDU
