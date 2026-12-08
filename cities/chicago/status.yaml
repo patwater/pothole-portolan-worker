@@ -1,6 +1,6 @@
-stage: extracted
+stage: assessed
 blocked_on: null
 last_run:
-  behavior: extract
+  behavior: assess
   date: '2026-12-08'
   workflow_run: duet-20261208

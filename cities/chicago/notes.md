@@ -43,3 +43,7 @@ No claims written. The archived copies of the two 311 datasets are metadata only
 ## Extract result (2026-12-08)
 
 38 claims written by `scripts/extract_chicago.py` from the two grouped-count archives and the archived catalog page. Current feed (v6vf-nfxy): total and non-duplicate requests per calendar year 2019 to 2025, a 2026 to-date total, and the open non-duplicate requests on the retrieval date (kind backlog). Historical dataset (7as2-ds3y): total and non-duplicate requests per year 2011 to 2017, and recorded potholes filled for Completed requests (program_output). One stated 7-day repair target from a metric last modified in 2014 (response_time, a target, not a measured result). 2010 and 2018 are left out as partial or overlapping years. The historical type label changed around 2013 to 2014; both labels are summed, and 2014 holds both. The potholes-filled sums carry fractions in 2013 and 2014, so the field's entry practice is unclear. No condition or spending claim is possible from what is archived: the OIG audits and the CIP are unavailable, and the STP list and BGA snapshot hold nothing citable for this ledger.
+
+## Assess result (2026-12-08)
+
+`scripts/assess_chicago.py` re-derived all 38 claims by a second path (SQLite queries over the grouped rows, html.parser for the catalog page). 31 are supported. The 7 potholes-filled claims stay provisional because the field's entry practice is undocumented and some yearly sums are fractional.

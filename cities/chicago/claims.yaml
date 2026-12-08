@@ -13,7 +13,7 @@
   method: Sum of the grouped counts for type 'Pothole in Street Complaint' and created year 2019, over every status
     and both values of the duplicate flag, with legacy_record false, from the aggregate portal query archived as
     this source.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -30,7 +30,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for type 'Pothole in Street Complaint', created year 2019, duplicate false and
     legacy_record false, over every status.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -49,7 +49,7 @@
   method: Sum of the grouped counts for type 'Pothole in Street Complaint' and created year 2020, over every status
     and both values of the duplicate flag, with legacy_record false, from the aggregate portal query archived as
     this source.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -66,7 +66,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for type 'Pothole in Street Complaint', created year 2020, duplicate false and
     legacy_record false, over every status.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -85,7 +85,7 @@
   method: Sum of the grouped counts for type 'Pothole in Street Complaint' and created year 2021, over every status
     and both values of the duplicate flag, with legacy_record false, from the aggregate portal query archived as
     this source.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -102,7 +102,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for type 'Pothole in Street Complaint', created year 2021, duplicate false and
     legacy_record false, over every status.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -121,7 +121,7 @@
   method: Sum of the grouped counts for type 'Pothole in Street Complaint' and created year 2022, over every status
     and both values of the duplicate flag, with legacy_record false, from the aggregate portal query archived as
     this source.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -138,7 +138,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for type 'Pothole in Street Complaint', created year 2022, duplicate false and
     legacy_record false, over every status.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -157,7 +157,7 @@
   method: Sum of the grouped counts for type 'Pothole in Street Complaint' and created year 2023, over every status
     and both values of the duplicate flag, with legacy_record false, from the aggregate portal query archived as
     this source.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -174,7 +174,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for type 'Pothole in Street Complaint', created year 2023, duplicate false and
     legacy_record false, over every status.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -193,7 +193,7 @@
   method: Sum of the grouped counts for type 'Pothole in Street Complaint' and created year 2024, over every status
     and both values of the duplicate flag, with legacy_record false, from the aggregate portal query archived as
     this source.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -210,7 +210,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for type 'Pothole in Street Complaint', created year 2024, duplicate false and
     legacy_record false, over every status.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -229,7 +229,7 @@
   method: Sum of the grouped counts for type 'Pothole in Street Complaint' and created year 2025, over every status
     and both values of the duplicate flag, with legacy_record false, from the aggregate portal query archived as
     this source.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -246,7 +246,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for type 'Pothole in Street Complaint', created year 2025, duplicate false and
     legacy_record false, over every status.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -264,7 +264,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for type 'Pothole in Street Complaint' and created year 2026, over every status
     and duplicate flag, legacy_record false.
-  confidence: provisional
+  confidence: supported
   caveats: 'Counts resident service requests of the type ''Pothole in Street Complaint'', not potholes and not road
     condition: one pothole can draw several requests, and how often people report depends on app use, trust and
     habit. The query returns only groups of 10 or more requests (by year, status, duplicate flag and legacy flag),
@@ -282,7 +282,7 @@
   kind: backlog
   method: Sum of the grouped counts for type 'Pothole in Street Complaint', status Open, duplicate false, legacy_record
     false, over created years 2024, 2025, 2026 (the years with such a group of 10 or more).
-  confidence: provisional
+  confidence: supported
   caveats: 'Open requests, not potholes. A snapshot on the retrieval date: the count moves daily and is seasonal.
     Open groups under 10 requests in a year are not returned, so this is a lower bound.'
 - source_url: https://data.cityofchicago.org/resource/7as2-ds3y.json?$select=date_extract_y(creation_date)%20as%20yr,%20status,%20type_of_service_request,%20count(*)%20as%20cases,%20sum(number_of_potholes_filled_on_block)%20as%20potholes_filled&$group=yr,%20status,%20type_of_service_request&$having=count(*)%20%3E%3D%2010&$order=yr&$limit=5000
@@ -297,7 +297,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for created year 2011 over both statuses (Completed and Completed - Dup) and
     both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -315,7 +315,7 @@
   period: 2011
   kind: reported_demand
   method: Sum of the grouped counts for created year 2011 and status Completed, over both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -351,7 +351,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for created year 2012 over both statuses (Completed and Completed - Dup) and
     both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -369,7 +369,7 @@
   period: 2012
   kind: reported_demand
   method: Sum of the grouped counts for created year 2012 and status Completed, over both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -405,7 +405,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for created year 2013 over both statuses (Completed and Completed - Dup) and
     both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -423,7 +423,7 @@
   period: 2013
   kind: reported_demand
   method: Sum of the grouped counts for created year 2013 and status Completed, over both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -460,7 +460,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for created year 2014 over both statuses (Completed and Completed - Dup) and
     both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -478,7 +478,7 @@
   period: 2014
   kind: reported_demand
   method: Sum of the grouped counts for created year 2014 and status Completed, over both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -515,7 +515,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for created year 2015 over both statuses (Completed and Completed - Dup) and
     both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -533,7 +533,7 @@
   period: 2015
   kind: reported_demand
   method: Sum of the grouped counts for created year 2015 and status Completed, over both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -569,7 +569,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for created year 2016 over both statuses (Completed and Completed - Dup) and
     both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -587,7 +587,7 @@
   period: 2016
   kind: reported_demand
   method: Sum of the grouped counts for created year 2016 and status Completed, over both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -623,7 +623,7 @@
   kind: reported_demand
   method: Sum of the grouped counts for created year 2017 over both statuses (Completed and Completed - Dup) and
     both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -641,7 +641,7 @@
   period: 2017
   kind: reported_demand
   method: Sum of the grouped counts for created year 2017 and status Completed, over both type labels.
-  confidence: provisional
+  confidence: supported
   caveats: Counts resident service requests in the city's historical pothole dataset, not potholes and not road
     condition. The type label changed from 'Pot Hole in Street' to 'Pothole in Street' around 2013 to 2014, and
     both are summed. The query returns only groups of 10 or more requests. Every request in these years has the
@@ -677,6 +677,6 @@
   method: 'Read from the archived catalog page for the Performance Metrics - Transportation - Pothole Repair dataset:
     ''target response time for pothole repairs is within 7 days''; the page gives the dataset''s modified date as
     2014-07-10.'
-  confidence: provisional
+  confidence: supported
   caveats: A stated target, not a measured result. The dataset has not been modified since 2014, so the target may
     no longer be current, and the measured weekly averages in that dataset were not retrieved.
