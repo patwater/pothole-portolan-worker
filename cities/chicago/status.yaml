@@ -1,6 +1,6 @@
-stage: assessed
+stage: drafted
 blocked_on: null
 last_run:
-  behavior: assess
+  behavior: draft
   date: '2026-12-08'
   workflow_run: duet-20261208
