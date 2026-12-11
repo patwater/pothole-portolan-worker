@@ -57,12 +57,15 @@
   publisher: Contraloría de Bogotá
   source_type: audit
   url: https://www.contraloriabogota.gov.co/sites/default/files/2025-03/INFORME%20ESTADO%20DE%20LA%20MALLA%20VIAL.pdf
-  status: listed
+  status: unavailable
   notes: 'Independent oversight report. A search summary says it includes the PCI and URCI classification
     scale. Contents unverified. Kind depends on content; any figure must be re-derived from the document
     itself. Fetch 2026-12-04: robots.txt could not be read (temporary network failure); left listed to
     retry later (attempt 1 of 3). Fetch 2026-12-07: robots.txt could not be read (temporary network failure);
-    left listed to retry later (attempt 2 of 3).'
+    left listed to retry later (attempt 2 of 3). Fetch 2026-12-11: robots.txt could not be read (temporary
+    network failure). Attempt 3 of 3, so recorded as unavailable because of repeated temporary failures,
+    not because the source refused.'
+  retrieved: '2026-12-11'
 - id: contraloria-informe-malla-vial-2025-alt
   name: Informe malla vial (Contraloría de Bogotá, March 2025), copy on the host without www
   publisher: Contraloría de Bogotá
@@ -74,7 +77,8 @@
     same report as contraloria-informe-estado-malla-vial-2025 or a different one; its contents are unverified.
     Kind depends on content; any figure must be re-derived from the document itself. Fetch 2026-12-07:
     robots.txt could not be read (temporary network failure); left listed to retry later (attempt 1 of
-    3).'
+    3). Fetch 2026-12-11: robots.txt could not be read (temporary network failure); left listed to retry
+    later (attempt 2 of 3).'
 - id: contraloria-auditoria-92-idu-2018
   name: Informe final auditoría 92 IDU 2018 (programme "Por una Bogotá sin huecos")
   publisher: Contraloría de Bogotá, copy hosted by IDU
