@@ -2,6 +2,15 @@
 # Maps each city to its item in the Pothole Portolan Studio, and records the sha256 of the
 # Markdown last sent, so an unchanged draft is not sent again.
 items:
+  chicago:
+    content_sha256: 7caf4366371257aaa8881af643b1fb8ef6355daebb47feb3b7d54a8dd996c803
+    dossier_version: 1
+    draft: queue/drafts/chicago-v1.md
+    item_id: 5h8gx8t8etrsa39wfzjj5j1ybq
+    published_version: 0
+    pushed: '2026-12-11T18:02:55Z'
+    revision: 1
+    status: draft
   san-francisco:
     content_sha256: 4d3264d012793537efa0e0bd2f0f9cec5c2762ee14c6624040248acdcb14fd3e
     dossier_version: 1
