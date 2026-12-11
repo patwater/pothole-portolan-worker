@@ -47,3 +47,7 @@ No claims written. The archived copies of the two 311 datasets are metadata only
 ## Assess result (2026-12-08)
 
 `scripts/assess_chicago.py` re-derived all 38 claims by a second path (SQLite queries over the grouped rows, html.parser for the catalog page). 31 are supported. The 7 potholes-filled claims stay provisional because the field's entry practice is undocumented and some yearly sums are fractional.
+
+## Merge note (2026-12-11)
+
+The scheduled fetch on 2026-12-11 ran on main before this branch merged and archived the lighter fallback query `chi-311-pothole-by-year` (yearly totals, no status split, no small-group cut). Its 2019 to 2025 totals match the claims' totals within 15 requests a year, and are never lower, which fits the claims' caveat that groups under ten requests are dropped from the status query. The claims are unchanged; the fallback is kept as fetched for a later Assess to use as a cross-check.

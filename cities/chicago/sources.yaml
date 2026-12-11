@@ -139,6 +139,21 @@
   retrieved: '2026-12-07'
   archive: sources/d2db4527770e9aa6a02b82dc6437e0db53c0e3870db03170791fb3d0400a9529.json
   robots_checked: true
+- id: chi-311-pothole-by-year
+  name: 311 pothole requests by type and year (v6vf-nfxy, grouped counts, lighter fallback)
+  publisher: City of Chicago
+  source_type: open_data_portal
+  url: https://data.cityofchicago.org/resource/v6vf-nfxy.json?$select=sr_type,%20date_extract_y(created_date)%20as%20yr,%20count(*)%20as%20cases&$where=sr_short_code%20%3D%20'PHF'%20OR%20sr_type%20%3D%20'Pothole%20in%20Street%20Complaint'&$group=sr_type,%20yr&$having=count(*)%20%3E%3D%2010&$order=yr,%20sr_type&$limit=5000
+  status: fetched
+  notes: 'Aggregate query, no records. Added 2026-12-05 as a lighter fallback for chi-311-pothole-by-year-status,
+    whose broader form timed out on 2026-12-04. Yearly totals only, with the same exact filter (code PHF
+    or type "Pothole in Street Complaint", both unverified). Purpose: reported_demand counts per year
+    for the current feed. Totals include duplicates and legacy records, which the status query separates.
+    Fetch 2026-12-07: HTTP 503; left listed to retry later (attempt 1 of 3). Fetch 2026-12-11: HTTP 200,
+    application/json, 639 bytes.'
+  retrieved: '2026-12-11'
+  archive: sources/3164ebcc877cf22605a853b1d6a948911581392ff4f7ca92cad8be5ca8d34f61.json
+  robots_checked: true
 - id: chi-311-pothole-historical-by-year
   name: Historical pothole requests by year, status and request type (7as2-ds3y, grouped counts)
   publisher: City of Chicago
