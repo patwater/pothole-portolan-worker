@@ -39,3 +39,15 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Extract result (2026-11-24)
 
 No claims written. The archived copies of the two 311 datasets are metadata only (column lists), and no archived source holds a count, so any number would have come from memory. Two grouped-count queries were listed in `sources.yaml` instead: `chi-311-pothole-by-year-status` (current feed, pothole-type rows by year, status, duplicate and legacy flags) and `chi-311-pothole-historical-by-year` (historical dataset, by year, status and request type, plus the recorded potholes-filled sum). Both pass the aggregate-only policy. The stage goes back to discovered so Fetch archives them. Still unread: the CDOT service page text (a stated target, if any) and the BGA snapshot; the official 2026 budget book URL is still needed. OIG audits remain unavailable (robots 403).
+
+## Extract result (2026-12-08)
+
+38 claims written by `scripts/extract_chicago.py` from the two grouped-count archives and the archived catalog page. Current feed (v6vf-nfxy): total and non-duplicate requests per calendar year 2019 to 2025, a 2026 to-date total, and the open non-duplicate requests on the retrieval date (kind backlog). Historical dataset (7as2-ds3y): total and non-duplicate requests per year 2011 to 2017, and recorded potholes filled for Completed requests (program_output). One stated 7-day repair target from a metric last modified in 2014 (response_time, a target, not a measured result). 2010 and 2018 are left out as partial or overlapping years. The historical type label changed around 2013 to 2014; both labels are summed, and 2014 holds both. The potholes-filled sums carry fractions in 2013 and 2014, so the field's entry practice is unclear. No condition or spending claim is possible from what is archived: the OIG audits and the CIP are unavailable, and the STP list and BGA snapshot hold nothing citable for this ledger.
+
+## Assess result (2026-12-08)
+
+`scripts/assess_chicago.py` re-derived all 38 claims by a second path (SQLite queries over the grouped rows, html.parser for the catalog page). 31 are supported. The 7 potholes-filled claims stay provisional because the field's entry practice is undocumented and some yearly sums are fractional.
+
+## Merge note (2026-12-11)
+
+The scheduled fetch on 2026-12-11 ran on main before this branch merged and archived the lighter fallback query `chi-311-pothole-by-year` (yearly totals, no status split, no small-group cut). Its 2019 to 2025 totals match the claims' totals within 15 requests a year, and are never lower, which fits the claims' caveat that groups under ten requests are dropped from the status query. The claims are unchanged; the fallback is kept as fetched for a later Assess to use as a cross-check.
