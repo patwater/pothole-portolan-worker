@@ -1,1 +1,170 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-11: every entry below was found by web search only. No page was opened, so
+# titles, coverage and contents are as the search results described them and are unconfirmed.
+- id: dft-rdc-data-tables
+  name: Road condition statistics data tables (RDC)
+  publisher: Department for Transport
+  source_type: statistics_body
+  url: https://www.gov.uk/government/statistical-data-sets/road-condition-statistics-data-tables-rdc
+  status: listed
+  notes: 'Index page of the national road condition tables. An old upload named rdc0120.xls appeared
+    in search results, which suggests a table by local highway authority, but its current id, content
+    and whether it lists the London boroughs and TfL are unconfirmed. Fetch archives this index page
+    only; any table it links to must be listed by a later Discover from the fetched page, not built
+    from a guessed id. Kind when extracted: measured_condition.'
+- id: dft-road-conditions-england-2026
+  name: Road conditions in England to March 2026
+  publisher: Department for Transport
+  source_type: statistics_body
+  url: https://www.gov.uk/government/statistics/road-conditions-in-england-to-march-2026
+  status: listed
+  notes: 'The latest annual release seen in search results. Expected to give national and regional
+    condition indicators by road class and survey year. Whether London appears as a region or by
+    authority is unconfirmed. Kind when extracted: measured_condition.'
+- id: dft-road-conditions-notes
+  name: Road conditions notes and definitions
+  publisher: Department for Transport
+  source_type: statistics_body
+  url: https://www.gov.uk/government/publications/road-network-size-and-condition-statistics-guidance/road-conditions-notes-and-definitions
+  status: listed
+  notes: 'Method page for the condition statistics: indicator names, road classes, survey methods.
+    Needed so Extract can record the index name, scale and method behind any condition figure. The
+    search result gave this address without www; the www form is the same gov.uk page.'
+- id: dft-local-road-maintenance-ratings
+  name: Local road maintenance ratings
+  publisher: Department for Transport
+  source_type: statistics_body
+  url: https://www.gov.uk/government/publications/local-road-maintenance-ratings
+  status: listed
+  notes: 'Red, amber and green ratings for local highway authorities in England, published as
+    transparency data. Whether London boroughs are rated is unconfirmed. A rating is a judgement on
+    several inputs, not a condition measurement; Extract must record what it combines (see the
+    methodology source) and must not use it to rank authorities. Kind depends on content, likely
+    policy.'
+- id: dft-local-road-maintenance-ratings-method
+  name: Methodology used to calculate ratings for local road maintenance
+  publisher: Department for Transport
+  source_type: statistics_body
+  url: https://www.gov.uk/government/publications/methodology-used-to-calculate-ratings-for-local-road-maintenance/methodology-used-to-calculate-ratings-for-local-road-maintenance
+  status: listed
+  notes: 'How the ratings above are built. Read before any rating is described.'
+- id: dft-transparency-reports-2026
+  name: Local highway maintenance transparency reports 2026
+  publisher: Department for Transport
+  source_type: other
+  url: https://www.gov.uk/government/publications/local-highways-maintenance-transparency-reports/local-highway-maintenance-transparency-reports-2026
+  status: listed
+  notes: 'Index of the transparency reports that each local highway authority in England publishes
+    on its own site. Search results show 2025 and 2026 reports from at least Bromley, Camden, City of
+    London, Croydon, Hammersmith and Fulham, Havering, Hillingdon, Kensington and Chelsea, Lambeth,
+    Lewisham, Southwark, Tower Hamlets and Wandsworth, with sections on the condition of local roads,
+    spending and plans. Fetch archives the index; the borough reports are listed one by one by a
+    later Discover from the fetched index. Kinds: measured_condition, spending, program_output.'
+- id: col-transparency-report-2026
+  name: City of London highway maintenance transparency report 2026
+  publisher: City of London Corporation
+  source_type: pavement_report
+  url: https://www.cityoflondon.gov.uk/assets/Services-Environment/Col-dft-funding-transparency-report-2026.pdf
+  status: listed
+  notes: 'One borough-level report, listed to test the format before all 33 are listed. An annex is
+    at Col-dft-funding-transparency-report-annex-2026.pdf on the same path, per search results.
+    Covers the Square Mile only. Kinds: measured_condition, spending, program_output.'
+- id: lambeth-transparency-report-2026-27-annex
+  name: Lambeth highways transparency report 2026-27, annex
+  publisher: London Borough of Lambeth
+  source_type: pavement_report
+  url: https://www.lambeth.gov.uk/sites/default/files/2026-09/LBL_Highways_Transparency_Report_2026-27_ANNEX.pdf
+  status: listed
+  notes: 'A second borough report, from an inner borough, to test the format. Financial year
+    2026-27; keep that period as given.'
+- id: tfl-road-network-kpis
+  name: Key performance indicators on the TfL road network
+  publisher: Transport for London
+  source_type: open_data_portal
+  url: https://www.data.gov.uk/dataset/key-performance-indicators-on-the-tfl-road-network1
+  status: listed
+  notes: 'data.gov.uk listing for TfL road network indicators. Whether it includes carriageway
+    condition or only traffic and journey time indicators is unconfirmed, and so is how current it
+    is. Covers TfL roads only.'
+- id: gla-tfl-capital-renewals-letter-2026
+  name: Letter from TfL Chief Finance Officer on TfL's capital renewals, 29 July 2026
+  publisher: London Assembly Budget and Performance Committee
+  source_type: council_document
+  url: https://www.london.gov.uk/about-us/londonassembly/meetings/documents/s123305/Appendix%201-%20Letter%20from%20TfL%20Chief%20Finance%20Officer%20-%20TfLs%20Capital%20Renewals%20-%2029%20July%202026.pdf
+  status: listed
+  notes: 'Committee paper that appeared in searches about the condition of the TfL road network.
+    May state condition or renewal backlog figures for TfL carriageways; unconfirmed. The search
+    result URL had literal spaces, encoded here as %20. Covers TfL assets only.'
+- id: gla-road-maintenance-backlog-motion
+  name: London's road maintenance backlog (Assembly motion)
+  publisher: London Assembly
+  source_type: council_document
+  url: https://www.london.gov.uk/motions/londons-road-maintenance-backlog
+  status: listed
+  notes: 'An Assembly motion on the backlog. A motion states a position; any figure it quotes must be
+    traced to its own source before use. Date unconfirmed.'
+- id: gla-pothole-city
+  name: Pothole City (London Assembly press release)
+  publisher: London Assembly
+  source_type: council_document
+  url: https://www.london.gov.uk/press-releases/assembly/pothole-city
+  status: listed
+  notes: 'Assembly press release, date unconfirmed, possibly tied to a Transport Committee report.
+    Figures in a press release are leads to the report behind it, not claims in themselves.'
+- id: london-councils-highways
+  name: London Councils page on London's highways (node 36010)
+  publisher: London Councils
+  source_type: other
+  url: https://www.londoncouncils.gov.uk/node/36010
+  status: listed
+  notes: 'Appeared in a search for the boroughs'' London-wide highway condition report, but the
+    result gave no title, so what the page holds is unknown. A 2021 London Councils release on a
+    backlog above one billion pounds also appeared, on a beta subdomain. Fetch should confirm what
+    this page is.'
+- id: lotag-state-of-the-city-2019
+  name: State of the City report 2019 (London highway condition)
+  publisher: London Technical Advisory Group, as hosted by the London Borough of Hounslow
+  source_type: pavement_report
+  url: https://www.hounslow.gov.uk/download/downloads/id/2253/report_2019.pdf
+  status: listed
+  notes: 'A London-wide condition report for borough roads, apparently the 2019 edition, re-hosted on
+    a borough site. Old, and the publisher must be confirmed from the document itself. A newer edition
+    was not found in this run. Kind when extracted: measured_condition.'
+- id: alarm-survey-2026
+  name: Annual Local Authority Road Maintenance (ALARM) survey 2026
+  publisher: Asphalt Industry Alliance
+  source_type: other
+  url: https://www.asphaltuk.org/wp-content/uploads/ALARM-Survey-2026.pdf
+  status: listed
+  notes: 'Industry survey of highway authorities in England and Wales, run for an asphalt trade body.
+    A trade site''s headline "No quick fix for London''s roads: ALARM 2026 findings" suggests a London
+    breakdown. Its figures are what authorities reported to the survey, not measurements, and must be
+    labelled as such with the survey''s response rate.'
+- id: fixmystreet-geographic-counts
+  name: FixMyStreet geographic counts
+  publisher: mySociety
+  source_type: open_data_portal
+  url: https://data.mysociety.org/datasets/fms-geographic/
+  status: listed
+  notes: 'Aggregate counts of FixMyStreet reports by area, which may allow a pothole or road-defect
+    count for London authorities without touching record-level reports. Covers only reports made
+    through FixMyStreet, not borough or TfL channels. Kind: reported_demand. Never archive
+    record-level reports.'
+- id: fixmystreet-understanding-report-data
+  name: Understanding FixMyStreet report data
+  publisher: mySociety
+  source_type: other
+  url: https://osm.fixmystreet.com/about/understanding-report-data
+  status: listed
+  notes: 'mySociety''s own caveats on what FixMyStreet counts do and do not show. Needed for the
+    caveats of any reported_demand claim. Search returned this page on the osm and cy subdomains; the
+    osm one is listed.'
+- id: londontravelwatch-road-footway-standards
+  name: Standards of roads and footways (LTW378)
+  publisher: London TravelWatch
+  source_type: other
+  url: https://www.londontravelwatch.org.uk/wp-content/uploads/2021/02/LTW378_Standards_of_roads_and_footways.pdf
+  status: listed
+  notes: 'A 2021 report by the statutory transport users watchdog for London on road and footway
+    standards. May describe how TfL and borough condition is measured. Date and contents unconfirmed.'

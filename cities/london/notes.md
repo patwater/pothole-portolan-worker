@@ -41,3 +41,9 @@ An earlier scout of London (2026-11-26, scheduled run 45885560800) failed before
 ## Scout result (2026-12-11)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-11)
+
+Eighteen sources listed, found by web search only; no page was opened. The national strand is the Department for Transport's road condition tables and annual release, their method page, and the new local road maintenance ratings with their method. The borough strand turned out richer than the scout expected: since 2025 every local highway authority in England publishes a highway maintenance transparency report, and at least 13 London authorities' reports showed up in search. The Department's 2026 index of those reports is listed, with the City of London and Lambeth reports as format tests; the other boroughs should be listed from the fetched index rather than one search at a time. TfL's own network has only weak leads so far (a data.gov.uk indicator listing and a July 2026 Assembly committee letter on capital renewals). The London-wide borough condition report found is the 2019 edition, re-hosted by Hounslow; no newer edition turned up. The 2026 ALARM industry survey appears to have a London breakdown and is listed as a survey, not a measurement. Demand has one aggregate lead, mySociety's FixMyStreet geographic counts.
+
+Open after this run: whether the national tables list London authorities, whether TfL publishes a condition indicator, and whether a current London-wide condition report exists.
