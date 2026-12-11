@@ -81,8 +81,8 @@ No spending figure for street repair or resurfacing could be stated.
 
 ## What could not be found
 
-- **A pavement condition index or survey.** None was found in a fetchable source. The Inspector General's 2015 audit of the pavement management program and its 2017 follow-up may describe arterial surveys, but both were refused by the site's robots.txt, so this dossier cannot say whether a survey exists or when it last ran.
-- **Measured repair times.** The Inspector General's audit of the department's performance reporting was refused in the same way, and the weekly repair-time data behind the stated target was not retrieved.
+- **A pavement condition index or survey.** None was found in a fetchable source. The Inspector General's [2015 audit of the pavement management program](https://devigchicago.igchicago.org/wp-content/uploads/2023/08/CDOT-Pavement-Management-Audit.pdf) and its [2017 follow-up](https://devigchicago.igchicago.org/wp-content/uploads/2023/08/CDOT-Pavement-Management-Audit-Follow-Up.pdf) may describe arterial surveys, but both were refused by the site's robots.txt, so this dossier cannot say whether a survey exists or when it last ran.
+- **Measured repair times.** The Inspector General's [audit of the department's performance reporting](https://igchicago.org/wp-content/uploads/2023/08/CDOT-Serv-Reqs-Performance-Reporting-Audit.pdf) was refused in the same way, and the weekly repair-time data behind the stated target was not retrieved.
 - **Spending.** The city's Capital Improvement Program summary returned an access error, and the official budget book was not located. A federal-aid project list from the regional planning agency was archived but has not been read for street repair spending. A secondary budget analysis by the Better Government Association was archived only as a pointer to official documents.
 - **The duplicate rule.** How the city decides that a request is a duplicate is not documented in any archived source.
 
