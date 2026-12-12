@@ -1,1 +1,53 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: mtl-311-dataset
+  name: Demandes de services citoyennes (Requêtes 311)
+  publisher: Ville de Montréal
+  source_type: open311
+  url: https://www.donneesquebec.ca/recherche/fr/dataset/vmtl-requete-311
+  status: listed
+  notes: 'Record-level; aggregate pothole request types only. Kinds: reported_demand, response_time.'
+- id: mtl-311-2022-on
+  name: Requêtes 3-1-1 (2022 à ce jour)
+  publisher: Ville de Montréal
+  source_type: open311
+  url: https://donnees.montreal.ca/fr/dataset/requete-311/resource/2cfa0e06-9be4-49a6-b7f1-ee9f2363a872
+  status: listed
+  notes: Current resource.
+- id: mtl-311-2019-2021
+  name: Requêtes 3-1-1 (archives 2019 à 2021)
+  publisher: Ville de Montréal
+  source_type: open311
+  url: https://donnees.montreal.ca/dataset/requete-311/resource/dbfc05f8-b939-4639-ae52-2e77f738e43f
+  status: listed
+  notes: Archive for trend.
+- id: mtl-pothole-filling-works
+  name: Travaux de colmatage mécanisé de nid-de-poule des chaussées
+  publisher: Ville de Montréal
+  source_type: open_data_portal
+  url: https://www.donneesquebec.ca/recherche/fr/dataset/vmtl-refection-de-chaussee-par-remplissage-mecanise-de-nid-de-poule
+  status: listed
+  notes: 'Repair works. Kind: program_output.'
+- id: mtl-pothole-filling-summary
+  name: Tableau récapitulatif de bilan (filling works)
+  publisher: Ville de Montréal
+  source_type: open_data_portal
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-refection-de-chaussee-par-remplissage-mecanise-de-nid-de-poule/resource/160c672d-337f-428e-8eff-e4db7510dda1
+  status: listed
+  notes: Summary table; check units.
+- id: mtl-pavement-condition-indicators
+  name: Indicateurs de condition des chaussées du réseau routier
+  publisher: Ville de Montréal
+  source_type: open_data_portal
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-condition-chaussees-reseau-routier
+  status: listed
+  notes: 'Condition indicators; record index name and method. Kind: measured_condition.'
+- id: mtl-road-maintenance
+  name: Entretenir les chaussées toute l'année
+  publisher: Ville de Montréal
+  source_type: agency_page
+  url: https://montreal.ca/articles/entretenir-les-chaussees-toute-lannee-20383
+  status: listed
+  notes: 'Context on the repair program. Kind: policy.'

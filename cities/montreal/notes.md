@@ -33,3 +33,9 @@ A Quebec open data regime in French. The city appears to publish 311 requests an
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Seven sources listed, found by web search only; no page was opened. Montreal is the strongest open-data city in this batch. Demand has the 311 requests dataset in three resources (archives to 2021, and 2022 to date); repair has a dataset of mechanised pothole filling works with a summary table; condition has a dataset of pavement condition indicators for the road network. The city's page on year-round road maintenance is context.
+
+Open after this run: the index name, scale and survey year in the condition indicators dataset; whether the filling works dataset counts potholes or tonnes; how the 311 dataset codes potholes.
