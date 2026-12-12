@@ -33,3 +33,9 @@ A Latin American open data regime in Spanish. The city government appears to pub
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Ten sources listed, found by web search only; no page was opened. Buenos Aires has a large open data portal and a public API, and its citizen contact system takes pothole complaints, but this run did not find the contacts dataset itself; the public administration group on the portal is the place to look. The city's pothole works page and road complaints page are repair and policy leads. The statistics office has two older reports on citizen contacts, and the city's audit office reviewed Buenos Aires Data. Two La Nación stories on potholes and complaints are leads.
+
+Open after this run: the address of the citizen contacts dataset and whether it codes potholes; whether the city publishes any road condition measure; the subject of the SGCBA report 58.

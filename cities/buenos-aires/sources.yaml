@@ -1,1 +1,74 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: ba-data-admin-publica
+  name: BA Data, administración pública group
+  publisher: Gobierno de la Ciudad de Buenos Aires
+  source_type: open_data_portal
+  url: https://data.buenosaires.gob.ar/id/group/administracion-publica
+  status: listed
+  notes: 'Where the citizen contact datasets are expected. Kind: reported_demand.'
+- id: ba-data-api-guide
+  name: BA Data API usage guide (November 2026)
+  publisher: Gobierno de la Ciudad de Buenos Aires
+  source_type: agency_page
+  url: https://buenosaires.gob.ar/sites/default/files/2026-11/BA_Data_API_Guia_Uso_GCBA_estilo_institucional.pdf
+  status: listed
+  notes: How to query datasets by API.
+- id: ba-bacheos
+  name: Bacheos en la Ciudad
+  publisher: Gobierno de la Ciudad de Buenos Aires
+  source_type: agency_page
+  url: https://buenosaires.gob.ar/gcaba_historico/trabajos-en-las-calles-de-la-ciudad/bacheos-en-la-ciudad
+  status: listed
+  notes: 'Historic page on pothole works. Kind: program_output.'
+- id: ba-denuncias-viales
+  name: Denuncias viales
+  publisher: Gobierno de la Ciudad de Buenos Aires
+  source_type: agency_page
+  url: https://buenosaires.gob.ar/denuncias-viales
+  status: listed
+  notes: 'How road complaints are made. Kind: policy.'
+- id: ba-estadistica-2017-1178
+  name: Informe de resultados 1178 (2017)
+  publisher: Dirección General de Estadística y Censos
+  source_type: statistics_body
+  url: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2017/08/ir_2017_1178.pdf
+  status: listed
+  notes: 'Statistics office report on citizen contacts; check whether it breaks out potholes. Kind: reported_demand.'
+- id: ba-estadistica-2012-520
+  name: Informe de resultados 520 (2012)
+  publisher: Dirección General de Estadística y Censos
+  source_type: statistics_body
+  url: https://estadisticaciudad.gob.ar/eyc/wp-content/uploads/2015/04/ir_2012_520.pdf
+  status: listed
+  notes: Older edition for trend.
+- id: agcba-buenos-aires-data
+  name: Informe 2161, Buenos Aires Data (October 2022)
+  publisher: Auditoría General de la Ciudad de Buenos Aires
+  source_type: audit
+  url: https://agcba.gov.ar/docs/inf-20221018_2161---BUENOS-AIRES-DATA..pdf
+  status: listed
+  notes: Audit of the open data portal; may say how complete the contact data is.
+- id: sgcba-informe-58
+  name: SGCBA Informe 58 (2023)
+  publisher: Sindicatura General de la Ciudad de Buenos Aires
+  source_type: audit
+  url: https://buenosaires.gob.ar/sites/default/files/2024-07/IF-2023-37125176-GCABA-SGCBA%20Informe%20N%C2%B0%2058-SGCBA-23.pdf
+  status: listed
+  notes: Subject unconfirmed; came up for complaints searches.
+- id: lanacion-centro-baches
+  name: El centro porteño, el lugar más afectado por los baches (La Nación)
+  publisher: La Nación
+  source_type: other
+  url: https://lanacion.com.ar/buenos-aires/el-centro-porteno-el-lugar-mas-afectado-por-los-baches-nid1995806
+  status: listed
+  notes: Journalism; find the data it cites.
+- id: lanacion-devoto-reclamos
+  name: Villa Devoto, el barrio porteño con más reclamos (La Nación)
+  publisher: La Nación
+  source_type: other
+  url: https://lanacion.com.ar/buenos-aires/villa-devoto-el-barrio-porteno-con-mas-reclamos-nid1733185
+  status: listed
+  notes: Journalism on complaints by neighbourhood; reported demand only.
