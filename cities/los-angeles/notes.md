@@ -34,3 +34,9 @@ A segment-level condition regime. The city's street services bureau appears to p
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Nine sources listed, found by web search only; no page was opened. Condition has a strong lead: a PCI scores dataset, a historical PCI dataset, an ArcGIS PCI layer from October 2020, and StreetsLA's pages on current statistics and how streets are rated. Demand has an archived 311 dataset for 2013 and 2014 and the MyLA311 FAQ; a current 311 dataset was not found in this run. Repair and policy have the mayor's pothole surge release and a March 2026 Crosstown analysis, which is journalism and can be a lead only. No City Controller paving audit turned up.
+
+Open after this run: the PCI survey year and share of the network surveyed; whether a current MyLA311 dataset exists; whether the Controller has audited street resurfacing.
