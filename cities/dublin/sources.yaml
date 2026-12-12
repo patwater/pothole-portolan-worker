@@ -1,1 +1,81 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: dcc-report-07-2020-psci
+  name: Report 07-2020, road network appendices, PSCI ratings
+  publisher: Dublin City Council
+  source_type: council_document
+  url: https://councilmeetings.dublincity.ie/documents/s28437/Report%2007-2020%20Road%20Network%20-%20Appendices%20-%20PSCI%20Ratings.pdf
+  status: listed
+  notes: 'PSCI distribution for city roads; survey year unconfirmed. Kind: measured_condition.'
+- id: dcc-report-07-2020
+  name: Report 07-2020, additional investment in road network maintenance
+  publisher: Dublin City Council
+  source_type: council_document
+  url: https://councilmeetings.dublincity.ie/documents/s28436/Report%2007-2020%20Additional%20Investment%20in%20Road%20Network%20Maintenance.pdf
+  status: listed
+  notes: 'Spending case and method. Kinds: spending, policy.'
+- id: dcc-road-network-dataset
+  name: Dublin City Council road network (dataset)
+  publisher: Dublin City Council
+  source_type: open_data_portal
+  url: https://data.gov.ie/en_GB/dataset/dashboard/dublin-city-council-road-network
+  status: listed
+  notes: Network extent; may carry a condition field.
+- id: dcc-road-schedule
+  name: Road schedule DCC (dataset)
+  publisher: Dublin City Council
+  source_type: open_data_portal
+  url: https://data.gov.ie/dataset/road-schedule-dcc
+  status: listed
+  notes: Road lengths by class, for denominators.
+- id: dcc-annual-works-programme
+  name: Roads maintenance annual works programme DCC (dataset)
+  publisher: Dublin City Council
+  source_type: open_data_portal
+  url: https://data.gov.ie/en_GB/dataset/dc654aa0-9b0a-46cc-9d40-dd19143984b7/resource/116dc53c-fe00-478d-8321-5fded68ea938
+  status: listed
+  notes: 'Planned resurfacing schemes. Kind: program_output.'
+- id: dcc-maintaining-roads
+  name: Maintaining roads in Dublin City
+  publisher: Dublin City Council
+  source_type: agency_page
+  url: https://www.dublincity.ie/road-maintenance/maintaining-roads-dublin
+  status: listed
+  notes: How the council inspects and repairs; may give targets.
+- id: dcc-online-road-maintenance
+  name: Online road maintenance services
+  publisher: Dublin City Council
+  source_type: agency_page
+  url: https://www.dublincity.ie/residential/transportation/road-maintenance-services/online-road-maintenance-services
+  status: listed
+  notes: Reporting channel; context for any demand figure.
+- id: dot-needs-study
+  name: Non-national (regional and local) roads needs study
+  publisher: Department of Transport
+  source_type: statistics_body
+  url: https://www.gov.ie/en/department-of-transport/publications/non-national-regional-and-local-roads-needs-study
+  status: listed
+  notes: National study of funding need; may give PSCI by council.
+- id: dot-focussed-policy-assessment
+  name: 'Focussed policy assessment: protection and renewal of regional and local roads'
+  publisher: Department of Transport
+  source_type: statistics_body
+  url: https://www.gov.ie/en/department-of-transport/publications/focussed-policy-assessment-protection-and-renewal-of-irelands-regional-and-local-roads
+  status: listed
+  notes: Evaluation of the national programme.
+- id: lasntg-regional-survey-2018-2024
+  name: 2018 to 2024 regional road network survey analysis
+  publisher: Local Authority Services National Training Group
+  source_type: statistics_body
+  url: https://lasntg.ie/wp-content/uploads/2026/05/2018-to-2024-Regional-Road-Network-Survey-Analysis.pdf
+  status: listed
+  notes: 'National survey analysis; check whether Dublin City is broken out. Kind: measured_condition.'
+- id: tii-network-indicators-2024
+  name: TII national road and greenway network indicators 2024
+  publisher: Transport Infrastructure Ireland
+  source_type: statistics_body
+  url: https://www.tii.ie/media/sxrd4efi/tii-national-road-greenway-network-indicators-2024.pdf
+  status: listed
+  notes: National roads only; context, not city roads.

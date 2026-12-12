@@ -34,3 +34,9 @@ A national standard-index regime. Irish local roads appear to be rated on a nati
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Eleven sources listed, found by web search only; no page was opened. Dublin's regime is a national rating system applied by the council, as the scout expected. Dublin City Council's 2020 report on additional road maintenance investment has an appendix of PSCI ratings, and data.gov.ie carries the council's road network, road schedule and annual roads maintenance works programme. National context comes from the Department of Transport's needs study and focussed policy assessment on regional and local roads, a 2018 to 2024 regional road survey analysis, and TII's national road network indicators for 2024. The council's road maintenance pages explain how defects are reported.
+
+Open after this run: whether a newer PSCI survey of the city exists than the 2020 report; whether the council publishes request counts from its online reporting; how the needs study treats Dublin City.
