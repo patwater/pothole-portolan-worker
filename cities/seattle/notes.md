@@ -39,3 +39,9 @@ The supervisor added Seattle to the queue on 2026-12-12.
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Eighteen sources listed, found by web search only; no page was opened. Condition has a strong lead in an SDOT pavement types and condition document and the 2020 asset status and condition report (with a 2015 edition for comparison), plus the asset management page that may link a newer one; the street network dataset may also carry a condition field. Demand and repair have three open data leads: the customer service request dataset, an SDOT Pothole Status dataset, and the ArcGIS service behind it, all record-level and to be fetched as aggregates only. The levy strand is as rich as the scout expected: the current levy's 2025 annual report, its oversight committee's January 2026 materials and an April 2026 SDOT post, plus the earlier Levy to Move Seattle page and its Q3 2024 report. Oversight has one unconfirmed auditor report on SDOT and the auditor's report index.
+
+Open after this run: the condition index's name, scale and street classes; whether the Pothole Status dataset records completion dates; and whether any audit covers pavement.

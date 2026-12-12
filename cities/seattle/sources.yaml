@@ -1,1 +1,156 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: sdot-pavement-types-condition
+  name: Pavement management, Seattle pavement types and condition
+  publisher: Seattle Department of Transportation
+  source_type: pavement_report
+  url: https://www.seattle.gov/documents/Departments/SDOT/MaintenanceProgram/PavementManagementSeattlePavementTypesCondition.pdf
+  status: listed
+  notes: 'Top search result for Seattle''s pavement condition index. Date, index name, scale and
+    street classes covered are unconfirmed. Kind when extracted: measured_condition.'
+- id: sdot-asset-status-condition-2020
+  name: SDOT asset management status and condition report 2020
+  publisher: Seattle Department of Transportation
+  source_type: pavement_report
+  url: https://www.seattle.gov/documents/Departments/SDOT/About/DocumentLibrary/Reports/AMStatusCondRpt2020Final.pdf
+  status: listed
+  notes: 'Asset status and condition report, apparently the 2020 edition; may give pavement condition
+    and a maintenance backlog estimate. No newer edition turned up in search. Kinds: measured_condition,
+    backlog.'
+- id: sdot-status-condition-2015
+  name: SDOT status and condition report, December 2015
+  publisher: Seattle Department of Transportation
+  source_type: pavement_report
+  url: https://www.seattle.gov/documents/Departments/SDOT/About/DocumentLibrary/Reports/sdot2015screportfinal12-7-2015.pdf
+  status: listed
+  notes: 'An earlier edition, judging by its file name (dated 2015-12-07). Useful only for a time
+    series against the 2020 edition if both use the same method.'
+- id: sdot-asset-performance-management
+  name: SDOT asset and performance management page
+  publisher: Seattle Department of Transportation
+  source_type: agency_page
+  url: https://www.seattle.gov/transportation/about-sdot/asset-management
+  status: listed
+  notes: 'Landing page for SDOT''s asset management work. Fetch archives the page so a later Discover
+    can list any newer status and condition report it links to.'
+- id: sdot-maintenance-paving
+  name: SDOT maintenance and paving, what we do
+  publisher: Seattle Department of Transportation
+  source_type: agency_page
+  url: https://seattle.gov/transportation/projects-and-programs/programs/maintenance-and-paving/what-we-do
+  status: listed
+  notes: 'Program page for street maintenance and paving. May state program scope and annual
+    output. Figures on a program page need a date before they can be used.'
+- id: seattle-streets-dataset
+  name: Seattle Streets (open dataset)
+  publisher: City of Seattle
+  source_type: open_data_portal
+  url: https://catalog.data.gov/dataset/seattle-streets
+  status: listed
+  notes: 'data.gov listing of the city''s street network dataset. It came up in a search for the
+    pavement condition index, and data.gov harvest records hint that segments may carry a condition
+    field, but that is unconfirmed. Fetch archives the listing and its metadata only, and must find
+    the dataset''s own portal address from it rather than a guessed id.'
+- id: seattle-customer-service-requests
+  name: Customer Service Requests (open dataset)
+  publisher: City of Seattle
+  source_type: open_data_portal
+  url: https://catalog.data.gov/dataset/customer-service-requests
+  status: listed
+  notes: 'data.gov listing of the city''s customer service request dataset, which appears to include
+    requests made through the Find It, Fix It app. Whether a pothole type exists and its date range
+    are unconfirmed. Record-level: aggregate-only fetch, never archive rows. Kind: reported_demand.'
+- id: seattle-pothole-status-dataset
+  name: Pothole Status (open dataset)
+  publisher: City of Seattle, Seattle Department of Transportation
+  source_type: open_data_portal
+  url: https://catalog.data.gov/dataset/pothole-status
+  status: listed
+  notes: 'data.gov listing of an SDOT dataset of pothole work orders and their status. Its date range
+    and whether it records completion dates (which would allow response times) are unconfirmed.
+    Record-level with locations: aggregate-only fetch. Kinds: program_output, response_time.'
+- id: seattle-pothole-status-service
+  name: Pothole Status data for Work Management (ArcGIS feature service)
+  publisher: City of Seattle, Seattle Department of Transportation
+  source_type: open_data_portal
+  url: https://services.arcgis.com/ZOyb2t4B0UYuYNYH/ArcGIS/rest/services/Pothole_Status/FeatureServer
+  status: listed
+  notes: 'The ArcGIS service that appears to back the Pothole Status dataset, the official API for
+    it. Fetch archives the service description only; any counts must come from grouped statistics
+    queries, never from feature rows.'
+- id: sdot-potholes-page
+  name: SDOT potholes page
+  publisher: Seattle Department of Transportation
+  source_type: agency_page
+  url: https://www.seattle.gov/transportation/potholes/default.htm
+  status: listed
+  notes: 'SDOT''s page on reporting and repairing potholes. May state a repair target and annual
+    counts; any figure needs a date.'
+- id: sdot-facts-about-potholes
+  name: Facts about potholes
+  publisher: Seattle Department of Transportation
+  source_type: agency_page
+  url: https://www.seattle.gov/Documents/Departments/SDOT/MaintenanceProgram/FactsAboutPotholes.pdf
+  status: listed
+  notes: 'SDOT fact sheet on potholes; date unconfirmed. May state the repair goal and how requests
+    are handled.'
+- id: levy-annual-report-2025
+  name: Seattle Transportation Levy 2025 annual report
+  publisher: Seattle Department of Transportation
+  source_type: budget
+  url: https://seattle.gov/documents/Departments/SDOT/About/Funding/Levy/Reports/2025_Levy_Annual_Report.pdf
+  status: listed
+  notes: 'First annual report on the levy that appears to have replaced the Levy to Move Seattle.
+    Expected to give paving targets, lane-miles delivered and spending for 2025. Keep its figures
+    apart from the earlier levy''s. Kinds: spending, program_output.'
+- id: levy-blog-april-2026
+  name: Seattle Transportation Levy on track to meet commitments to voters (SDOT blog, 2026-04-06)
+  publisher: Seattle Department of Transportation
+  source_type: agency_page
+  url: https://sdotblog.seattle.gov/2026/04/06/seattle-transportation-levy-on-track-to-meet-commitments-to-voters-report-shows-levy-dollars-at-work/
+  status: listed
+  notes: 'Blog post announcing the levy report. Figures in it are leads to the report, which is
+    the source to cite.'
+- id: tloc-january-2026
+  name: Transportation Levy Oversight Committee meeting, January 2026
+  publisher: Seattle Transportation Levy Oversight Committee
+  source_type: council_document
+  url: https://www.seattle.gov/documents/BoardsAndCommissions/SDOT/TLOC/January%202026%20Levy%20Oversight%20Committee%20Meeting.pdf
+  status: listed
+  notes: 'Meeting materials from the oversight committee for the current levy. May give paving
+    progress by quarter. The search result URL had literal spaces, encoded here as %20.'
+- id: levy-to-move-seattle
+  name: 2015 Seattle Transportation Levy (Levy to Move Seattle)
+  publisher: Seattle Department of Transportation
+  source_type: agency_page
+  url: https://www.seattle.gov/transportation/levytomoveseattle.htm
+  status: listed
+  notes: 'Page for the earlier nine-year levy (2016 to 2024, if the name holds). Should link to its
+    final report and its paving commitments.'
+- id: levy-to-move-seattle-q3-2024
+  name: Levy to Move Seattle Q3 2024 report
+  publisher: Seattle Department of Transportation
+  source_type: budget
+  url: https://seattle.gov/documents/departments/sdot/about/funding/loc/q3%202024%20levy%20to%20move%20seattle%20report_final.pdf
+  status: listed
+  notes: 'One of the last quarterly reports under the earlier levy. May give cumulative lane-miles
+    paved against the levy''s target. The search result URL had literal spaces, encoded here as %20.
+    Kinds: spending, program_output.'
+- id: auditor-sdot-report
+  name: City Auditor report on SDOT (SDOTReportFinalSept)
+  publisher: Seattle Office of City Auditor
+  source_type: audit
+  url: https://seattle.gov/Documents/Departments/CityAuditor/auditreports/SDOTReportFinalSept.pdf
+  status: listed
+  notes: 'Top result for an auditor report on SDOT paving or potholes, but its title, year and subject
+    are unconfirmed from the search result. It may be about something other than pavement.'
+- id: auditor-reports-index
+  name: Office of City Auditor reports
+  publisher: Seattle Office of City Auditor
+  source_type: audit
+  url: https://seattle.gov/cityauditor/reports
+  status: listed
+  notes: 'Index of audit reports, archived so a later Discover can list any pavement or street
+    maintenance audit from it.'
