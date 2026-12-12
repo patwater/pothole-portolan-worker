@@ -1,1 +1,67 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: philly-311-requests
+  name: 311 Service and Information Requests (dataset)
+  publisher: City of Philadelphia
+  source_type: open311
+  url: https://opendataphilly.org/datasets/311-service-and-information-requests/
+  status: listed
+  notes: 'Record-level; aggregate pothole service names only. Kinds: reported_demand, response_time.'
+- id: philly-311-visualization
+  name: 311 requests visualization
+  publisher: City of Philadelphia
+  source_type: agency_page
+  url: https://data.phila.gov/visualizations/311-requests/
+  status: listed
+  notes: City's own summary view; check its figures against the dataset.
+- id: philly-controller-paving-potholes
+  name: 'Data release: paving and potholes'
+  publisher: Philadelphia City Controller
+  source_type: audit
+  url: https://controller.phila.gov/philadelphia-audits/data-release-paving-and-potholes/
+  status: listed
+  notes: 'May give miles paved against plan and pothole repair times. Kinds: program_output, response_time.'
+- id: philly-controller-pothole-2016
+  name: Pothole response and repair (November 2016)
+  publisher: Philadelphia City Controller
+  source_type: audit
+  url: https://controller.phila.gov/wp-content/uploads/2018/06/PotholeResponse_Repair_November2016.pdf
+  status: listed
+  notes: 'Older audit. Kind: response_time.'
+- id: philly-controller-2019-release
+  name: Controller release, June 11 2019
+  publisher: Philadelphia City Controller
+  source_type: audit
+  url: https://controller.phila.gov/?p=2601
+  status: listed
+  notes: Subject unconfirmed; came up for paving. Read the title first.
+- id: philly-report-pothole
+  name: Report a pothole or other street damage
+  publisher: City of Philadelphia
+  source_type: agency_page
+  url: https://phila.gov/services/streets-sidewalks-alleys/report-a-pothole-or-other-street-damage/
+  status: listed
+  notes: 'May state the repair standard. Kind: policy.'
+- id: philly-hole-truth-2008
+  name: The Hole Truth (Streets Department, archived 2008)
+  publisher: Philadelphia Streets Department
+  source_type: pavement_report
+  url: https://webarchive.library.unt.edu/eot2008/20080916140342/http://www.phila.gov/streets/HoleTruth.pdf
+  status: listed
+  notes: Archived copy; historical only.
+- id: phillyvoice-83-miles
+  name: Controller says Streets Department missed 83 miles of paving (PhillyVoice)
+  publisher: PhillyVoice
+  source_type: other
+  url: https://www.phillyvoice.com/city-controller-streets-department-misses-83-miles-street-paving-aiding-pothole-epidemic
+  status: listed
+  notes: Journalism; points to a Controller report.
+- id: inquirer-pothole-map-2025
+  name: Philadelphia potholes map (Inquirer, May 2025)
+  publisher: Philadelphia Inquirer
+  source_type: other
+  url: https://www.inquirer.com/news/philadelphia/a/philadelphia-potholes-map-city-streets-repairs-damage-20250519.html
+  status: listed
+  notes: Journalism; a lead only.

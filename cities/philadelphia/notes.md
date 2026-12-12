@@ -32,3 +32,9 @@ An open-data regime with a strong 311 dataset. The city appears to publish 311 s
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Nine sources listed, found by web search only; no page was opened. Demand has the 311 service and information requests dataset on OpenDataPhilly and the city's own 311 visualization. Oversight is the strongest strand: the City Controller published a 2016 pothole response report, a 2019 release, and a paving and potholes data release, and press coverage says the Controller found the Streets Department missed 83 miles of paving. No published condition index turned up; an archived 2008 Streets Department pothole PDF is a historical lead.
+
+Open after this run: whether the Streets Department publishes any condition index; the date and figures in the Controller's paving and potholes data release; whether 311 pothole cases carry a closed date.
