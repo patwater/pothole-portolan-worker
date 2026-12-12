@@ -1,1 +1,67 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: kc-street-preservation
+  name: Street Preservation Program
+  publisher: Kansas City Public Works
+  source_type: agency_page
+  url: https://www.kcmo.gov/city-hall/departments/public-works/street-preservation-program
+  status: listed
+  notes: 'May give lane miles treated and a condition rating. Kinds: program_output, measured_condition.'
+- id: kc-report-pothole
+  name: Report a pothole
+  publisher: City of Kansas City, Missouri
+  source_type: agency_page
+  url: https://kcmo.gov/i-want-to/report-a-pothole
+  status: listed
+  notes: 'May state the repair standard. Kind: policy.'
+- id: kc-311
+  name: '311'
+  publisher: City of Kansas City, Missouri
+  source_type: agency_page
+  url: https://www.kcmo.gov/city-hall/311
+  status: listed
+  notes: May link the 311 dataset and dashboards.
+- id: kc-public-works
+  name: Public Works
+  publisher: City of Kansas City, Missouri
+  source_type: agency_page
+  url: https://www.kcmo.gov/city-hall/departments/public-works
+  status: listed
+  notes: Department index.
+- id: kc-doc-649
+  name: City document 649
+  publisher: City of Kansas City, Missouri
+  source_type: other
+  url: https://kcmo.gov/home/showpublisheddocument/649/636953491950100000
+  status: listed
+  notes: Subject unconfirmed; came up for pothole and 311 searches.
+- id: kc-doc-3876
+  name: City document 3876
+  publisher: City of Kansas City, Missouri
+  source_type: other
+  url: https://kcmo.gov/home/showpublisheddocument/3876/637183198422370000
+  status: listed
+  notes: Subject unconfirmed; came up for pothole searches.
+- id: icma-kc-311-report
+  name: Kansas City, MO 311 data report
+  publisher: ICMA
+  source_type: other
+  url: https://icma.org/documents/kansas-city-mo-311-data-report
+  status: listed
+  notes: Third-party report on the 311 data; may name the dataset.
+- id: kc-2022-complaints-chart
+  name: 2022 Kansas City pothole complaints resolved (chart)
+  publisher: Datawrapper chart, publisher unconfirmed
+  source_type: other
+  url: https://datawrapper.dwcdn.net/egd3V/1/
+  status: listed
+  notes: Chart only; find its underlying data.
+- id: kshb-patch-first
+  name: How KCMO decides where to patch first (KSHB)
+  publisher: KSHB
+  source_type: other
+  url: https://www.kshb.com/news/local-news/got-a-pothole-this-is-how-kcmo-decides-where-to-patch-first
+  status: listed
+  notes: Journalism on triage policy; a lead only.

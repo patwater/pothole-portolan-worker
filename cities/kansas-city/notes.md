@@ -33,3 +33,9 @@ A performance-data regime. The city appears to publish 311 call centre service r
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Nine sources listed, found by web search only; no page was opened. Kansas City's 311 data has been studied (an ICMA data report, a 2022 chart of pothole complaints resolved) and the city runs a street preservation program, but the open data portal itself did not turn up by search in this run. City pages on reporting a pothole, 311 and Public Works are listed, with two city documents whose subjects are unconfirmed. Local reporting on how the city decides which potholes to patch first is a policy lead.
+
+Open after this run: the address of the city's 311 dataset; whether the street preservation program publishes a condition index; the subjects of city documents 649 and 3876.
