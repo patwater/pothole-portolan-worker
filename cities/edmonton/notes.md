@@ -33,3 +33,9 @@ A dashboard and open data regime. Edmonton appears to publish 311 service reques
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Eight sources listed, found by web search only; no page was opened. Edmonton publishes 311 open data and its public 311 site lists over 600,000 requests, so demand is well covered. Repair has city pages on roadway repair types and pothole damage claims, a city story on a new pothole tool, and press reports of more than 30,000 potholes filled in a year, which point to a city figure to find. No condition index or pavement audit turned up.
+
+Open after this run: whether the open data portal has a pothole repair or condition dataset; the year behind the 30,000 figure and its city source; whether 311 records carry close dates.
