@@ -1,0 +1,36 @@
+# Los Angeles: working notes
+
+Behavior: Scout, 2026-12-12. Nothing here is a claim. Every statement below is a hypothesis drawn from background knowledge, not from a fetched page, and no search or fetch was made in this run. No figure below may be used until Fetch archives its source and Extract writes a claim. Names of agencies, datasets, programmes and reports are leads for Discover to confirm, not facts.
+
+The supervisor asked on 2026-12-12 for a dozen more cities; Los Angeles is one of them.
+
+## Data regime (appears to be)
+
+A segment-level condition regime. The city's street services bureau appears to publish a pavement condition index for each street segment, alongside MyLA311 service requests on the open data portal and controller audits of the paving program. If that holds, Los Angeles tests a city that may publish condition street by street rather than as one network score.
+
+| Strand | What appears to exist | Kind when extracted |
+|--------|-----------------------|---------------------|
+| Condition | A pavement condition index by street segment, possibly with a network average and a letter grade | `measured_condition` |
+| Demand | MyLA311 service requests with a pothole or street repair type | `reported_demand` |
+| Repair performance | Potholes repaired and miles resurfaced, possibly on a bureau dashboard | `program_output` |
+| Spending | Paving budgets, including state and county transportation sales-tax money | `spending` |
+| Audit | City Controller audits of street paving or pothole repair | depends on content |
+
+## Things to watch for in later behaviors
+
+- **Segment data.** If the index is published per segment, any network figure must say how segments were weighted (by length, by area or by count).
+- **Fiscal year.** Keep July-to-June fiscal years as stated.
+- **Demand is not condition.** Any count of reports stays `reported_demand`, is never placed beside a condition figure as a measure of the road, and is never used to rank this city against another.
+- **Record-level data.** Request and repair datasets can hold addresses and free text. Rule 7 applies: aggregates only, never rows that point to a person or a private address.
+- **Index.** Do not assume a PCI. Record the index name, scale, survey year, share of the network surveyed and method as the source gives them, and never convert without a cited crosswalk.
+- **Identifiers.** Any dataset id or page name in this file is a guess until Discover confirms it; Fetch must not build a URL from one.
+
+## Open questions for Discover and Fetch
+
+1. Is the condition index published per segment, and with what scale and survey year?
+2. Which MyLA311 request types are potholes?
+3. What did controller audits find about paving and repair?
+
+## Scout result (2026-12-12)
+
+No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
