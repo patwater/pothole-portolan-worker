@@ -1,1 +1,53 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: denver-311-audit
+  name: Denver 311 and select agency case management (audit)
+  publisher: Denver Auditor's Office
+  source_type: audit
+  url: https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/Audit-Services/Audit-Reports/Denver-311-and-Select-Agency-Case-Management
+  status: listed
+  notes: 'May report how pothole cases are closed and how long they take. Kind: response_time.'
+- id: denver-doti-level-of-service
+  name: Resident level of service for DOTI requests
+  publisher: Denver Department of Transportation and Infrastructure
+  source_type: agency_page
+  url: https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Transportation-and-Infrastructure/Resident-Level-of-Service-for-DOTI-Requests
+  status: listed
+  notes: 'Pothole response targets. Kinds: policy, response_time.'
+- id: denver-street-maintenance
+  name: Street maintenance and improvement
+  publisher: Denver Department of Transportation and Infrastructure
+  source_type: agency_page
+  url: https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Transportation-and-Infrastructure/Programs-Services/Street-Maintenance
+  status: listed
+  notes: 'May give lane miles paved and potholes filled. Kind: program_output.'
+- id: denver-streets
+  name: Streets
+  publisher: City and County of Denver
+  source_type: agency_page
+  url: https://denvergov.org/Vehicles-Parking/Streets
+  status: listed
+  notes: Index page; may link the paving program.
+- id: denver-data-and-maps
+  name: Data and maps
+  publisher: City and County of Denver
+  source_type: open_data_portal
+  url: https://www.denvergov.org/Government/Data-and-Maps
+  status: listed
+  notes: Portal entry; look here for 311 and street datasets.
+- id: denver-auditor-2025-annual
+  name: Auditor's Office 2025 annual report
+  publisher: Denver Auditor's Office
+  source_type: audit
+  url: https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/Audit-Services/2025-Annual-Report
+  status: listed
+  notes: May list any street or 311 follow-up audits.
+- id: capa-infrastructure-2025
+  name: Transportation Infrastructure Summary 2025
+  publisher: Colorado Asphalt Pavement Association
+  source_type: other
+  url: https://capa.memberclicks.net/assets/docs/Transportation%20Infrastructure%20Summary%202025.pdf
+  status: listed
+  notes: Industry summary; may quote Denver's condition figure. A lead to the primary source only.

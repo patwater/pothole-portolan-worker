@@ -32,3 +32,9 @@ An open data and dashboard regime. Denver appears to publish 311 service request
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Seven sources listed, found by web search only; no page was opened. Open data is thinner here than the scouting hoped: no 311 dataset or condition dataset turned up in this run, only the city's data and maps page. The strongest leads are the Auditor's audit of Denver 311 and agency case management and DOTI's resident level of service page, which may give response times. The street maintenance page and an industry summary of Colorado pavement are context.
+
+Open after this run: whether Denver publishes 311 records or a PCI at all; the date and findings of the 311 audit; whether the level of service page reports actual times or only targets.
