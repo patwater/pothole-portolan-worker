@@ -34,3 +34,9 @@ A two-tier German regime. Main roads appear to sit with the state-level transpor
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Eleven sources listed, found by web search only; no page was opened. Berlin's record runs through parliamentary questions and the audit office, as the scout expected. The Abgeordnetenhaus's written questions from the 19th term (S19-22501, S19-23934, S19-24436, S19-24691, S19-25224, S19-25239, S19-25423, S19-26727) came up for road condition and potholes, and an 18th-term question on road infrastructure maintenance management. The Rechnungshof's 2026 annual report and its 2026 press release lead the audit strand, and the Senate's 2020 release on surveying the main road network points to the condition survey. Friedrichshain-Kreuzberg's road supervision page shows how a district handles repairs.
+
+Open after this run: what the main road network survey found and when; which written questions give pothole or repair counts by district; whether the Rechnungshof report covers road maintenance.
