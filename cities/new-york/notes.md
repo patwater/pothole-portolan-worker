@@ -34,3 +34,9 @@ A performance-management regime layered over very large open data. The city appe
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Twelve sources listed, found by web search only; no page was opened. Condition has a strong lead in the Street Pavement Rating dataset and the Mayor's Management Report DOT chapters, which appear to report the share of streets rated good and pothole repair times across several years. Repair has the closed pothole work orders dataset and its metadata; demand has the 311 dataset from 2010 on, record-level and to be fetched as aggregates only. Oversight is unusually rich: three Comptroller audits on pothole repair, repair tracking and the MMR's own indicators. The mayor's September 2026 release on the 200,000th pothole is a program_output claim at most.
+
+Open after this run: which street ratings method the MMR uses and its survey cycle; whether the work orders dataset carries both report and repair dates; the dates of the three Comptroller audits.

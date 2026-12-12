@@ -1,1 +1,91 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: mmr-2026-dot
+  name: Mayor's Management Report FY2026, Department of Transportation chapter
+  publisher: NYC Mayor's Office of Operations
+  source_type: pavement_report
+  url: https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/dot.pdf
+  status: listed
+  notes: 'May report the share of streets rated good and average days to close a pothole work order. Kinds:
+    measured_condition, response_time, program_output.'
+- id: pmmr-2026-dot
+  name: Preliminary Mayor's Management Report FY2026, DOT chapter
+  publisher: NYC Mayor's Office of Operations
+  source_type: pavement_report
+  url: https://www.nyc.gov/assets/operations/downloads/pdf/pmmr2026/dot.pdf
+  status: listed
+  notes: Mid-year edition; useful only to check periods against the full report.
+- id: mmr-2025-dot
+  name: Mayor's Management Report FY2025, DOT chapter
+  publisher: NYC Mayor's Office of Operations
+  source_type: pavement_report
+  url: https://www.nyc.gov/assets/operations/downloads/pdf/mmr2025/dot.pdf
+  status: listed
+  notes: Prior year for trend; same indicators expected.
+- id: mmr-2020-dot
+  name: Mayor's Management Report FY2020, DOT chapter
+  publisher: NYC Mayor's Office of Operations
+  source_type: pavement_report
+  url: https://www.nyc.gov/assets/operations/downloads/pdf/mmr2020/dot.pdf
+  status: listed
+  notes: Older edition for a five-year comparison.
+- id: nyc-street-pavement-rating
+  name: Street Pavement Rating (dataset)
+  publisher: NYC Department of Transportation
+  source_type: open_data_portal
+  url: https://catalog.data.gov/dataset/street-pavement-rating
+  status: listed
+  notes: 'Catalog entry for the segment-level pavement rating; the actual download link must come from
+    the catalog page. Kind: measured_condition.'
+- id: nyc-pothole-work-orders-closed
+  name: Street Pothole Work Orders, Closed (dataset)
+  publisher: NYC Department of Transportation
+  source_type: open_data_portal
+  url: https://catalog.data.gov/dataset/street-pothole-work-orders-closed-dataset
+  status: listed
+  notes: 'Record-level work orders; aggregate only. Kinds: program_output, response_time.'
+- id: nyc-pothole-metadata
+  name: Street potholes dataset metadata
+  publisher: NYC Department of Transportation
+  source_type: agency_page
+  url: https://www.nyc.gov/html/dot/downloads/pdf/street-potholes-metadata.pdf
+  status: listed
+  notes: Field definitions for the work orders dataset; needed to know which date is which.
+- id: nyc-311-requests
+  name: 311 Service Requests from 2010 to Present (dataset)
+  publisher: NYC Office of Technology and Innovation
+  source_type: open311
+  url: https://catalog.data.gov/dataset/311-service-requests-from-2010-to-present
+  status: listed
+  notes: 'Very large and record-level; fetch an aggregated query for pothole complaint types only. Kind:
+    reported_demand.'
+- id: comptroller-pothole-repair-audit
+  name: Audit of the performance of DOT's pothole repair program
+  publisher: NYC Comptroller
+  source_type: audit
+  url: https://comptroller.nyc.gov/reports/audit-report-on-the-performance-of-the-new-york-city-department-of-transportations-pothole-repair-program
+  status: listed
+  notes: 'Date unconfirmed. Kinds: response_time, policy.'
+- id: comptroller-pothole-tracking-audit
+  name: Audit of DOT's tracking of pothole repairs
+  publisher: NYC Comptroller
+  source_type: audit
+  url: https://comptroller.nyc.gov/reports/audit-report-on-the-department-of-transportations-tracking-of-pothole-repairs
+  status: listed
+  notes: Date unconfirmed; may question how repairs are counted.
+- id: comptroller-mmr-indicators-audit
+  name: Audit of DOT's performance indicators in the Mayor's Management Report
+  publisher: NYC Comptroller
+  source_type: audit
+  url: https://comptroller.nyc.gov/reports/audit-report-on-the-department-of-transportations-performance-indicators-as-reported-in-the-mayors-management-report
+  status: listed
+  notes: May say whether the MMR pothole and street rating figures can be relied on.
+- id: nyc-mayor-200000th-pothole
+  name: Mayor's release on the 200,000th pothole repaired (September 2026)
+  publisher: Office of the Mayor of New York City
+  source_type: agency_page
+  url: https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-repairs-200-000th-pothole-as-city-accelerates-stre.html
+  status: listed
+  notes: 'Press release; a count it gives is the mayor''s statement. Kind: program_output.'
