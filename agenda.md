@@ -22,6 +22,18 @@ These five are a proposal for the supervisor to confirm. The one-line regime des
 4. bogota: status `discovered`; one Contraloría report has a last fetch try at the next scheduled run.
 5. nairobi: status `proposed`
 6. seattle: added by the supervisor on 2026-12-12 (owner request). Hypothesis: a US city that appears to publish a pavement condition index from its transportation department, a citywide service request app with an open dataset, and voter-approved levy reports that count paving output, so it tests how levy accountability reporting sits beside condition and demand data.
+7. new-york: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests how an official performance report sits beside the raw data it summarises.
+8. los-angeles: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests a city that may publish condition street by street rather than as one network score.
+9. toronto: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests a Canadian index and the asset management plans that Ontario requires.
+10. mexico-city: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests a regime where the main public number is a political campaign's output count.
+11. sao-paulo: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests a Portuguese-language regime split between central and district bodies.
+12. johannesburg: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests a regime where an arm's-length agency reports to the city in annual reports.
+13. mumbai: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests a regime where courts and the monsoon drive what is published.
+14. melbourne: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests a standard council indicator reported the same way across a state.
+15. auckland: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests nationally mandated measures reported by a single unitary council.
+16. dublin: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests one national index reported council by council.
+17. berlin: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests a two-tier city-state and German condition methods.
+18. singapore: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests a single centralised authority that may publish little.
 
 ## Research questions
 
