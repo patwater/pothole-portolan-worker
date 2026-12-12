@@ -1,1 +1,60 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: dc-311-2026
+  name: 311 City Service Requests in 2026 (dataset)
+  publisher: DC Office of the Chief Technology Officer
+  source_type: open311
+  url: https://catalog.data.gov/dataset/311-city-service-requests-in-2026
+  status: listed
+  notes: 'Record-level; aggregate pothole service codes only. Kinds: reported_demand, response_time.'
+- id: dc-311-2025
+  name: 311 City Service Requests in 2025 (dataset)
+  publisher: DC Office of the Chief Technology Officer
+  source_type: open311
+  url: https://catalog-beta.data.gov/dataset/311-city-service-requests-in-2025
+  status: listed
+  notes: Last full year.
+- id: dc-pci
+  name: Pavement Condition Index (dataset)
+  publisher: District Department of Transportation
+  source_type: open_data_portal
+  url: https://catalog.data.gov/dataset/pavement-condition-index
+  status: listed
+  notes: 'Segment-level; aggregate by length. Kind: measured_condition.'
+- id: dc-pci-2022
+  name: Pavement Condition Index 2022 (dataset)
+  publisher: District Department of Transportation
+  source_type: open_data_portal
+  url: https://catalog.data.gov/dataset/pavement-condition-index-2022
+  status: listed
+  notes: Earlier edition for trend.
+- id: dc-pci-2019
+  name: Pavement Condition Index 2019 (dataset)
+  publisher: Publisher unconfirmed
+  source_type: open_data_portal
+  url: https://catalog.data.gov/dataset/pavement-condition-index-2019
+  status: listed
+  notes: Came up in a DC search; confirm it is DDOT's before use.
+- id: dc-pci-feature-service
+  name: PavementConditionIndex feature service
+  publisher: District Department of Transportation
+  source_type: open_data_portal
+  url: https://rh.dcgis.dc.gov/dcgis/rest/services/DDOT/PavementConditionIndex/FeatureServer
+  status: listed
+  notes: Live layer behind the dataset.
+- id: dc-pavement-map-layers
+  name: DDOT Pavement map service layers
+  publisher: District Department of Transportation
+  source_type: open_data_portal
+  url: https://maps2.dcgis.dc.gov/DCGIS/rest/services/DDOT/Pavement/MapServer/layers
+  status: listed
+  notes: Layer list; may include paving plans.
+- id: dc-request-repairs
+  name: Request repairs
+  publisher: District Department of Transportation
+  source_type: agency_page
+  url: https://ddot.dc.gov/page/request-repairs
+  status: listed
+  notes: 'May state the pothole repair standard in business days. Kind: policy.'

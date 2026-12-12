@@ -32,3 +32,9 @@ A district open data regime. The District appears to publish 311 city service re
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Eight sources listed, found by web search only; no page was opened. Both strands have yearly open datasets. Demand has the 311 City Service Requests datasets published by year, 2025 and 2026 found here. Condition has DDOT's Pavement Condition Index datasets, including a 2022 edition and a feature service, plus a pavement map service. A PCI 2019 dataset came up in the same search and needs its publisher confirmed. DDOT's request repairs page sets out the pothole standard.
+
+Open after this run: the PCI scale, survey year and network share in each edition; whether the 2019 dataset is DDOT's; whether 311 pothole requests carry resolution dates.
