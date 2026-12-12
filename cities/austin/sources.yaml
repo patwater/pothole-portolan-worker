@@ -1,1 +1,67 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: austin-segment-condition-aggregated
+  name: Strategic measure, street segment condition data aggregated (dataset)
+  publisher: City of Austin
+  source_type: open_data_portal
+  url: https://data.amerigeoss.org/dataset/strategic-measure-street-segment-condition-data-aggregated
+  status: listed
+  notes: 'Mirror of a city dataset; find the city''s own download. Kind: measured_condition.'
+- id: austin-me8-percentage
+  name: M.E.8 percentage of street network lane miles in fair to excellent condition (dataset)
+  publisher: City of Austin
+  source_type: open_data_portal
+  url: https://catalog.data.gov/dataset/m-e-8-percentage-of-street-network-lane-miles-in-fair-to-excellent-condition
+  status: listed
+  notes: 'Headline condition measure. Kind: measured_condition.'
+- id: austin-me8-number
+  name: M.E.8 number and percentage of lane miles in fair to excellent condition (dataset)
+  publisher: City of Austin
+  source_type: open_data_portal
+  url: https://catalog.data.gov/dataset/m-e-8-number-and-percentage-of-street-network-lane-miles-in-fair-to-excellent-condition
+  status: listed
+  notes: Gives lane miles as well as the share.
+- id: austin-conditions-by-district
+  name: Street conditions by council district, draft (dataset)
+  publisher: City of Austin
+  source_type: open_data_portal
+  url: https://catalog.data.gov/dataset/street-conditions-by-council-district-draft
+  status: listed
+  notes: Marked draft; confirm status before any claim.
+- id: austin-condition-scores-layer
+  name: Street condition scores feature service
+  publisher: Austin Transportation and Public Works
+  source_type: open_data_portal
+  url: https://services.arcgis.com/0L95CJ0VTaxqcmED/ArcGIS/rest/services/TRANSPORTATION_pw_street_condition_scores/FeatureServer
+  status: listed
+  notes: Segment-level; aggregate by length only.
+- id: austin-311-tpw
+  name: 311 service requests, Austin Transportation and Public Works (dataset)
+  publisher: City of Austin
+  source_type: open311
+  url: https://catalog.data.gov/dataset/311-service-requests-austin-transportation-and-public-works-64c42
+  status: listed
+  notes: 'Record-level; aggregate pothole types only. Kinds: reported_demand, response_time.'
+- id: austin-preventative-maintenance
+  name: Street preventative maintenance
+  publisher: Austin Transportation and Public Works
+  source_type: agency_page
+  url: https://austintexas.gov/page/street-preventative-maintenance
+  status: listed
+  notes: 'May give lane miles treated and the condition goal. Kinds: program_output, policy.'
+- id: austin-council-doc-465119
+  name: Council document 465119
+  publisher: City of Austin
+  source_type: council_document
+  url: https://services.austintexas.gov/edims/document.cfm?id=465119
+  status: listed
+  notes: Subject unconfirmed; came up for street condition.
+- id: austin-report-pothole-faq
+  name: Where can I report a pothole or other street maintenance issue
+  publisher: City of Austin
+  source_type: agency_page
+  url: https://www.austintexas.gov/faq/where-can-i-report-pothole-or-other-street-maintenance-issue
+  status: listed
+  notes: Context on intake; no figures expected.

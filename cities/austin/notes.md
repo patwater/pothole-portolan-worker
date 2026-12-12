@@ -33,3 +33,9 @@ A Socrata-portal regime. The city appears to publish 311 requests, a street segm
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Nine sources listed, found by web search only; no page was opened. Condition is unusually well covered in open data: a street segment condition dataset aggregated by the city's strategic measure, the M.E.8 measure of lane miles in fair to excellent condition in two forms, a draft dataset of street conditions by council district, and an ArcGIS layer of street condition scores. Demand has a 311 dataset for Transportation and Public Works. The preventative maintenance page and a council document are policy leads.
+
+Open after this run: the rating scale and survey cycle behind the M.E.8 measure; whether the council district dataset is still a draft; the subject of council document 465119.
