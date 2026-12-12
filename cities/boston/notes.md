@@ -33,3 +33,9 @@ An open-data-first US regime. The city appears to publish its 311 service reques
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Eight sources listed, found by web search only; no page was opened. Open data is the strength. Demand has the 311 service requests dataset on data.boston.gov; condition has a Public Works pavement condition layer on the city's ArcGIS server; repair speed has CityScore, which reports on-time pothole repair, and Boston About Results. The analytics team's automated pothole detection page and the Globe's pothole tracker are leads, and a boston.com piece from December 2 2026 on repeat potholes is journalism to check against the 311 data. No pavement audit turned up.
+
+Open after this run: the survey year, scale and coverage behind the pavement condition layer; whether CityScore publishes its pothole target and history; whether the 311 dataset separates potholes from other street defects.

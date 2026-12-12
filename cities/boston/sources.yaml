@@ -1,1 +1,60 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: boston-311-requests
+  name: 311 Service Requests (dataset)
+  publisher: City of Boston
+  source_type: open311
+  url: https://data.boston.gov/dataset/311-service-requests
+  status: listed
+  notes: 'Record-level; aggregate pothole case types only. Kinds: reported_demand, response_time.'
+- id: boston-pavement-condition-layer
+  name: Pavement and sidewalk condition, pavement condition layer
+  publisher: Boston Public Works
+  source_type: open_data_portal
+  url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3
+  status: listed
+  notes: 'Segment-level condition; aggregate by length only. Kind: measured_condition.'
+- id: boston-cityscore
+  name: CityScore
+  publisher: City of Boston Analytics Team
+  source_type: agency_page
+  url: https://www.boston.gov/cityscore
+  status: listed
+  notes: 'May report on-time pothole repair against a target. Kind: response_time.'
+- id: boston-about-results
+  name: Boston About Results
+  publisher: City of Boston Finance
+  source_type: budget
+  url: https://www.boston.gov/finance/boston-about-results
+  status: listed
+  notes: 'Performance measures by department. Kinds: program_output, response_time.'
+- id: boston-automated-pothole-detection
+  name: Automated pothole detection
+  publisher: City of Boston Analytics Team
+  source_type: agency_page
+  url: https://boston.gov/departments/analytics-team/automated-pothole-detection-0
+  status: listed
+  notes: 'Method or pilot page; figures uncertain. Kind: policy.'
+- id: boston-streets-safety-projects
+  name: Projects to improve safety on Boston's streets
+  publisher: Boston Streets Cabinet
+  source_type: agency_page
+  url: https://boston.gov/government/cabinets/streets-cabinet/projects-improve-safety-bostons-streets
+  status: listed
+  notes: 'May list paving programs. Kind: program_output.'
+- id: boston-globe-pothole-tracker
+  name: Boston Globe pothole tracker (open data showcase)
+  publisher: Analyze Boston
+  source_type: other
+  url: https://data.boston.gov/showcase/boston-globe-pothole-tracker
+  status: listed
+  notes: Journalism built on the 311 data; a lead only.
+- id: bostoncom-repeat-potholes-2026
+  name: Boston's potholes keep coming back (boston.com, December 2 2026)
+  publisher: boston.com
+  source_type: other
+  url: https://www.boston.com/news/local-news/2026/12/02/bostons-potholes-keep-coming-back-heres-where-the-same-ones-have-been-reported-for-years/
+  status: listed
+  notes: Journalism; use only to find the data it cites.
