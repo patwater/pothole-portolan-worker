@@ -34,3 +34,9 @@ A campaign-driven regime. The city government appears to run a large pothole pro
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Nine sources listed, found by web search only; no page was opened. Mexico City's published record is mostly programme announcements, not data. The one primary document found is the Secretaría de Obras y Servicios' page on maintaining the primary road network; INFO CDMX's open data diagnostics for 2023 and 2024 may say whether Locatel request data is published at all. The rest is press coverage of the Bachetón programmes, a 2025 INEGI perception finding and a report on repair times, listed so Fetch and Extract can trace the primary figures they cite. No open pothole request dataset turned up.
+
+Open after this run: whether Locatel or the 311 line publishes request data; whether the Bachetón totals come from a government report; whether any condition survey of the primary network exists.

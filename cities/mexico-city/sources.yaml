@@ -1,1 +1,68 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: cdmx-obras-red-vial-primaria
+  name: Mantenimiento y conservación de la red vial primaria
+  publisher: Secretaría de Obras y Servicios de la Ciudad de México
+  source_type: agency_page
+  url: https://www.obras.cdmx.gob.mx/storage/app/media/uploaded-files/mantenimiento-y-conservacion-red-vial-primaria.pdf
+  status: listed
+  notes: 'Primary network maintenance document; date unconfirmed. Kinds: program_output, policy.'
+- id: infocdmx-open-data-2024
+  name: Diagnóstico de datos abiertos 2024
+  publisher: INFO CDMX
+  source_type: statistics_body
+  url: https://portal.infocdmx.org.mx/sites/default/files/2025-08/2024.05.29_Diagnostico_DatosAbiertos-2024.pdf
+  status: listed
+  notes: May list which city datasets exist, including Locatel requests.
+- id: infocdmx-open-data-2023
+  name: Diagnóstico de datos abiertos 2023
+  publisher: INFO CDMX
+  source_type: statistics_body
+  url: https://portal.infocdmx.org.mx/sites/default/files/2025-08/2023.10.02_Diagnostico_DatosAbiertos-2023-VF.pdf
+  status: listed
+  notes: Prior edition for comparison.
+- id: expansion-inegi-baches-2025
+  name: Capitalinos aún ven los baches como un problema pese a programa, según INEGI (Expansión, January
+    2025)
+  publisher: Expansión Política
+  source_type: other
+  url: https://politica.expansion.mx/cdmx/2025/01/28/capitalinos-aun-ven-los-baches-como-un-problema-pese-a-programa-segun-inegi
+  status: listed
+  notes: Journalism on an INEGI perception survey; the survey is the primary source to find.
+- id: expansion-bacheton-94pct-2025
+  name: Autoridades reportan 94% de avance en Bachetón en vías primarias (Expansión, July 2025)
+  publisher: Expansión Política
+  source_type: other
+  url: https://politica.expansion.mx/cdmx/2025/07/01/autoridades-de-cdmx-reportan-94-de-avance-en-bacheton-en-vias-primarias
+  status: listed
+  notes: Journalism quoting officials; lead only.
+- id: expansion-cuarta-estrategia-2025
+  name: CDMX pone en marcha cuarta estrategia para acabar con los baches (Expansión, September 2025)
+  publisher: Expansión Política
+  source_type: other
+  url: https://politica.expansion.mx/cdmx/2025/09/04/cdmx-pone-en-marcha-cuarta-estrategia-para-acabar-con-los-baches
+  status: listed
+  notes: Journalism; lead only.
+- id: jornada-cuadrillas-2026
+  name: 30 cuadrillas atienden baches en vías primarias (La Jornada, August 2026)
+  publisher: La Jornada
+  source_type: other
+  url: https://www.jornada.com.mx/2026/08/05/capital/028n1cap
+  status: listed
+  notes: Journalism; lead only.
+- id: universal-48-horas
+  name: Tardan más de 48 horas en tapar baches tras reportarlos (El Universal)
+  publisher: El Universal
+  source_type: other
+  url: https://www.eluniversal.com.mx/metropoli/tardan-mas-de-48-horas-en-tapar-baches-tras-reportarlos/
+  status: listed
+  notes: Journalism on repair times; find the data behind it.
+- id: xataka-repavimentacion-gasto
+  name: CDMX gastó 4 mil millones de pesos para pavimentar (Xataka)
+  publisher: Xataka México
+  source_type: other
+  url: https://www.xataka.com.mx/automovil/cdmx-gasto-4-mil-millones-pesos-para-pavimentar-distancia-similar-cdmx-a-queretaro
+  status: listed
+  notes: Journalism on resurfacing spending; find the budget source.
