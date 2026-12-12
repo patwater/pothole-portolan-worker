@@ -35,3 +35,9 @@ A seasonal and court-watched regime. The municipal corporation appears to take p
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Ten sources listed, found by web search only; no page was opened. Mumbai's sources are, as the scout expected, seasonal and press-heavy. No BMC primary document turned up in this run: the complaint counts from the Pothole QuickFix app and the live dashboard, the concreting cost claims and the High Court proceedings were all found through Free Press Journal, Outlook, ThePrint and Indian Kanoon. They are listed so Fetch and Extract can trace each figure to a BMC or court record, and none can be a claim on its own. Indian Kanoon carries one judgment text, which is a court record.
+
+Open after this run: the address of the BMC live pothole dashboard and whether it can be archived; the BMC budget document for roads; which High Court orders carry figures.

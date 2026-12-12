@@ -1,1 +1,74 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: fpj-quickfix-64pct
+  name: BMC's Pothole QuickFix app sees 64% redressal rate (Free Press Journal)
+  publisher: Free Press Journal
+  source_type: other
+  url: https://www.freepressjournal.in/mumbai/mumbai-news-bmcs-pothole-quickfix-app-sees-64-redressal-rate-with-3193-complaints-logged-in-one-month
+  status: listed
+  notes: 'Journalism quoting BMC complaint counts; lead to the app''s data. Kind if traced: reported_demand.'
+- id: fpj-10000-complaints
+  name: BMC receives over 10,000 pothole complaints between June and August (Free Press Journal)
+  publisher: Free Press Journal
+  source_type: other
+  url: https://www.freepressjournal.in/mumbai/mumbai-roads-bmc-receives-over-10000-pothole-complaints-between-june-to-august-amid-heavy-rains-8983-cases-resolved
+  status: listed
+  notes: Journalism; year unconfirmed.
+- id: fpj-live-dashboard
+  name: Despite concretisation, city records 6,758 potholes; BMC launches live dashboard (Free Press Journal)
+  publisher: Free Press Journal
+  source_type: other
+  url: https://www.freepressjournal.in/mumbai/mumbai-news-despite-concretisation-city-records-6758-potholes-since-june-bmc-launches-live-dashboard-issues-notices
+  status: listed
+  notes: Names a BMC dashboard to find.
+- id: fpj-7600-complaints-sward
+  name: Over 7,600 pothole complaints since June, S ward worst hit (Free Press Journal)
+  publisher: Free Press Journal
+  source_type: other
+  url: https://www.freepressjournal.in/mumbai/mumbai-news-over-7600-pothole-complaints-filed-since-june-s-ward-worst-hit-bmc-yet-to-resolve-1178-cases
+  status: listed
+  notes: Journalism; ward-level counts are demand, never condition.
+- id: fpj-repair-cost-89-42
+  name: Road concretisation cuts pothole repair cost from 89 crore to 42 crore, says BMC (Free Press Journal)
+  publisher: Free Press Journal
+  source_type: other
+  url: https://www.freepressjournal.in/mumbai/mumbai-monsoon-update-road-concretisation-drive-cuts-pothole-repair-cost-from-89-crore-to-42-crore-says-bmc
+  status: listed
+  notes: 'BMC''s spending claim as reported; lead only. Kind if traced: spending.'
+- id: fpj-154-crore-tender
+  name: BMC advances a 154 crore pothole repair tender (Free Press Journal)
+  publisher: Free Press Journal
+  source_type: other
+  url: https://www.freepressjournal.in/mumbai/mumbai-road-concretisation-bmc-advances-major-upgrades-with-154-crore-pothole-repair-tender-amid-budget-cut
+  status: listed
+  notes: Journalism on a tender; lead only.
+- id: outlook-bmc-budget-fy27
+  name: BMC presents Rs 80,952 crore budget for FY27 (Outlook)
+  publisher: Outlook India
+  source_type: other
+  url: https://www.outlookindia.com/national/bmc-presents-highest-ever-rs-80952-cr-budget-for-fy27-focus-on-infra-transport-sewerage
+  status: listed
+  notes: Journalism; lead to the budget document.
+- id: fpj-hc-concretisation
+  name: BMC justifies road concretisation in Bombay High Court (Free Press Journal)
+  publisher: Free Press Journal
+  source_type: other
+  url: https://www.freepressjournal.in/mumbai/mumbai-bmc-justifies-road-concretisation-cites-heavy-rainfall-and-pothole-woes-in-bombay-high-court
+  status: listed
+  notes: Reports a BMC affidavit; lead to the court record.
+- id: theprint-hc-potholes
+  name: BMC's responsibility to ensure motorable roads, says High Court (ThePrint)
+  publisher: ThePrint
+  source_type: other
+  url: https://theprint.in/india/bmcs-responsibility-to-ensure-motorable-roads-in-mumbai-hc-on-accidents-due-to-potholes/1996214
+  status: listed
+  notes: Journalism on a High Court hearing.
+- id: indiankanoon-105890786
+  name: Judgment text, Indian Kanoon document 105890786
+  publisher: Indian Kanoon
+  source_type: council_document
+  url: https://future.indiankanoon.org/doc/105890786/
+  status: listed
+  notes: 'Court record surfaced for the pothole cases; case and date unconfirmed. Kind: policy.'
