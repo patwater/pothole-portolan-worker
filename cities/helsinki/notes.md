@@ -33,3 +33,9 @@ A Nordic open data regime. Helsinki appears to publish citizen feedback through 
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Nine sources listed, found by web search only; no page was opened. Helsinki runs an Open311 feedback API, documented in a 2025 description and on its developer site, so demand can be read as aggregates by service code. Condition has a rare open dataset: pavement condition measurements of the main street network, with a WFS API. Repair has the city's asphalting news, and the feedback statistics page and maintenance satisfaction surveys are context, not condition.
+
+Open after this run: which Open311 service codes cover potholes; the measurement method, scale and year in the pavement dataset; whether it covers only main streets; the subject of the 2022 city publication.
