@@ -34,3 +34,9 @@ A national mandatory-measure regime under one council. Roads appear to be run by
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Ten sources listed, found by web search only; no page was opened. Auckland's leads are mostly Auckland Transport's own reporting under national standards. They are the 2024 annual report, quarterly reports to the council, monthly indicators reports, the pothole promise page and its releases, the road renewal record release, an asset management plan, and NZTA's Road Efficiency Group reports for Auckland Transport (2019-20 and 2020-21), which should carry national condition measures such as smooth travel exposure. The Auditor-General's transport reports index may hold a review of local road maintenance.
+
+Open after this run: which condition measures AT reports and for which year; how the pothole promise's 24-hour target is measured; whether NZTA has newer RCA reports for Auckland.

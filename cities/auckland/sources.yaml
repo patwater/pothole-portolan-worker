@@ -1,1 +1,74 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: at-annual-report-2024
+  name: Auckland Transport annual report 2024
+  publisher: Auckland Transport
+  source_type: pavement_report
+  url: https://aucklandcouncil.govt.nz/plans-projects-policies-reports-bylaws/our-annual-reports/docsccosannualreports/at-annual-report-2024.pdf
+  status: listed
+  notes: 'May report road condition targets and renewals. Kinds: measured_condition, program_output, spending.'
+- id: at-quarterly-2024-25-q2
+  name: AT quarterly report 2024/25 Q2
+  publisher: Auckland Transport
+  source_type: council_document
+  url: https://aucklandcouncil.govt.nz/plans-projects-policies-reports-bylaws/our-annual-reports/ccoatquarterlyreports20242025/at-quarterly-report-2024-2025-q2.pdf
+  status: listed
+  notes: Quarterly performance against council targets.
+- id: at-monthly-indicators
+  name: AT business report, monthly indicators (attachment 2)
+  publisher: Auckland Transport
+  source_type: council_document
+  url: https://at.govt.nz/media/1991328/business-report-monthly-indicators-report-attachment2-auckland-transport.pdf
+  status: listed
+  notes: 'Month unconfirmed; may give pothole response within 24 hours. Kind: response_time.'
+- id: at-pothole-promise
+  name: AT pothole promise
+  publisher: Auckland Transport
+  source_type: agency_page
+  url: https://at.govt.nz/potholepromise
+  status: listed
+  notes: The 24-hour repair promise and possibly its results.
+- id: at-pothole-promise-kept
+  name: A pothole promise made is a pothole promise kept (release)
+  publisher: Auckland Transport
+  source_type: agency_page
+  url: https://at.govt.nz/about-us/news-events/media-centre/2024-media-releases/a-pothole-promise-made-is-a-pothole-promise-kept
+  status: listed
+  notes: 'Release with repair figures. Kinds: program_output, response_time.'
+- id: at-road-reno-record
+  name: AT sets new road reno record (2026 release)
+  publisher: Auckland Transport
+  source_type: agency_page
+  url: https://at.govt.nz/about-us/news-events/media-centre/2026-media-releases/at-sets-new-road-reno-record
+  status: listed
+  notes: 'Renewal kilometres. Kind: program_output.'
+- id: at-asset-management-plan
+  name: AT asset management plan (board item 13, attachment 3)
+  publisher: Auckland Transport
+  source_type: pavement_report
+  url: https://aucklandtransport.govt.nz/media/1986322/item-13_attachment-3-asset-management-plan.pdf
+  status: listed
+  notes: 'Date unconfirmed; may give condition and renewal backlog. Kinds: measured_condition, backlog.'
+- id: nzta-rca-at-2020-21
+  name: Road Efficiency Group RCA report 2020-21, Auckland Transport
+  publisher: NZ Transport Agency Waka Kotahi
+  source_type: statistics_body
+  url: https://nzta2.cwp.govt.nz/assets/Road-Efficiency-Group/docs/rca-reports/2020-21/2020-21-RCA-Report-Auckland-Transport.pdf
+  status: listed
+  notes: 'National benchmarking with standard condition measures. Kind: measured_condition.'
+- id: nzta-rca-at-2019-20
+  name: Road Efficiency Group RCA report 2019-20, Auckland Transport
+  publisher: NZ Transport Agency Waka Kotahi
+  source_type: statistics_body
+  url: https://nzta2.cwp.govt.nz/assets/Road-Efficiency-Group/docs/rca-reports/2019-20/2019-20-RCA-Report-Auckland-Transport.pdf
+  status: listed
+  notes: Prior year for trend.
+- id: oag-transport-reports
+  name: Auditor-General reports on transport
+  publisher: Office of the Auditor-General New Zealand
+  source_type: audit
+  url: https://oag.parliament.nz/reports/transport
+  status: listed
+  notes: Index; read to find any local road maintenance review.
