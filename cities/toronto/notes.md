@@ -34,3 +34,9 @@ A Canadian asset-management regime. The city appears to publish 311 service requ
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Eleven sources listed, found by web search only; no page was opened. Toronto's sources lean on service standards and asset management rather than a published PCI. Leads are the potholes page, the 311 service standard dashboard, the corporate asset management plan release and the 2025 Transportation Services budget book. The Auditor General has many Transportation Services files, and two auditee index pages list them, but no pavement audit is confirmed; seven background files from 2023 to 2026 are listed so Fetch can read their titles.
+
+Open after this run: whether Toronto publishes a pavement condition index; whether the 311 dashboard gives pothole repair times; which Auditor General files, if any, cover roads.

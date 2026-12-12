@@ -1,1 +1,81 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: toronto-potholes-page
+  name: Potholes
+  publisher: City of Toronto
+  source_type: agency_page
+  url: https://www.toronto.ca/services-payments/streets-parking-transportation/road-maintenance/potholes
+  status: listed
+  notes: 'May give annual potholes repaired. Kind: program_output.'
+- id: toronto-311-service-standards
+  name: 311 service standard dashboard
+  publisher: City of Toronto
+  source_type: agency_page
+  url: https://www.toronto.ca/home/311-toronto-at-your-service/311-frequently-asked-questions/311-service-standard-dashboard/
+  status: listed
+  notes: 'May report pothole repair within standard. Kind: response_time.'
+- id: toronto-corporate-amp-release
+  name: City releases corporate asset management plan (news release)
+  publisher: City of Toronto
+  source_type: agency_page
+  url: https://www.toronto.ca/news/city-of-toronto-releases-corporate-asset-management-plan-and-reports-significant-progress-on-infrastructure-backlog/
+  status: listed
+  notes: 'May give road condition and backlog. Kinds: measured_condition, backlog.'
+- id: toronto-ts-budget-2025
+  name: 2025 budget, Transportation Services public book
+  publisher: City of Toronto
+  source_type: budget
+  url: https://www.toronto.ca/wp-content/uploads/2025/04/8d7e-2025-Public-Book-TS-V1.pdf
+  status: listed
+  notes: 'Spending and service levels. Kind: spending.'
+- id: toronto-ag-transportation-index
+  name: Auditor General reports, Transportation Services
+  publisher: Toronto Auditor General
+  source_type: audit
+  url: https://www.torontoauditor.ca/reports/auditee/transportation-services
+  status: listed
+  notes: Index of audits of the department; read to find any road maintenance audit.
+- id: toronto-ag-2025-256794
+  name: Audit Committee background file 256794 (2025)
+  publisher: Toronto Auditor General
+  source_type: audit
+  url: https://www.toronto.ca/legdocs/mmis/2025/au/bgrd/backgroundfile-256794.pdf
+  status: listed
+  notes: Subject unconfirmed; came up for road repair audits.
+- id: toronto-ag-2025-256795
+  name: Audit Committee background file 256795 (2025)
+  publisher: Toronto Auditor General
+  source_type: audit
+  url: https://www.toronto.ca/legdocs/mmis/2025/au/bgrd/backgroundfile-256795.pdf
+  status: listed
+  notes: Subject unconfirmed; likely a companion to 256794.
+- id: toronto-ag-2026-264764
+  name: Audit Committee background file 264764 (2026)
+  publisher: Toronto Auditor General
+  source_type: audit
+  url: https://www.toronto.ca/legdocs/mmis/2026/au/bgrd/backgroundfile-264764.pdf
+  status: listed
+  notes: Subject unconfirmed.
+- id: toronto-ag-2026-284240
+  name: Audit Committee background file 284240 (2026)
+  publisher: Toronto Auditor General
+  source_type: audit
+  url: https://www.toronto.ca/legdocs/mmis/2026/au/bgrd/backgroundfile-284240.pdf
+  status: listed
+  notes: Subject unconfirmed.
+- id: toronto-ag-2023-238070
+  name: Audit Committee background file 238070 (2023)
+  publisher: Toronto Auditor General
+  source_type: audit
+  url: https://www.toronto.ca/legdocs/mmis/2023/au/bgrd/backgroundfile-238070.pdf
+  status: listed
+  notes: Subject unconfirmed.
+- id: toronto-ag-2017-102119
+  name: Audit Committee background file 102119 (2017)
+  publisher: Toronto Auditor General
+  source_type: audit
+  url: https://www.toronto.ca/legdocs/mmis/2017/au/bgrd/backgroundfile-102119.pdf
+  status: listed
+  notes: Subject unconfirmed; older.
