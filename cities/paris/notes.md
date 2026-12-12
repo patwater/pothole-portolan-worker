@@ -33,3 +33,9 @@ A French open data regime. The city appears to publish anomalies reported throug
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Eight sources listed, found by web search only; no page was opened. Demand has DansMaRue, the city's anomaly reporting dataset, published on data.gouv.fr; the city's annual report pages on DansMaRue for 2022 and 2023 may give totals by category. Condition is the gap: no road condition index turned up, only a road surface plan dataset that maps carriageways. The Cour des comptes report on road policy in Ile-de-France (September 2025) is the oversight lead.
+
+Open after this run: whether DansMaRue codes potholes separately from other road defects; whether Paris publishes any pavement condition measure; whether the Cour des comptes report covers the city's own streets.

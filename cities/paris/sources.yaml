@@ -1,1 +1,60 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: paris-dansmarue
+  name: Dans Ma Rue, anomalies signalées (dataset)
+  publisher: Ville de Paris
+  source_type: open_data_portal
+  url: https://www.data.gouv.fr/datasets/dans-ma-rue-anomalies-signalees
+  status: listed
+  notes: 'Record-level reports; aggregate road surface categories only. Kind: reported_demand.'
+- id: paris-dansmarue-info
+  name: Dans Ma Rue dataset information
+  publisher: Ville de Paris
+  source_type: open_data_portal
+  url: https://www.data.gouv.fr/datasets/dans-ma-rue-anomalies-signalees/informations
+  status: listed
+  notes: Field and update details.
+- id: paris-plan-voirie-chaussees
+  name: Plan de voirie, chaussées (dataset discussion page)
+  publisher: Ville de Paris
+  source_type: open_data_portal
+  url: https://www.data.gouv.fr/datasets/plan-de-voirie-chaussees/discussions
+  status: listed
+  notes: Carriageway geometry, not condition; useful for network length only.
+- id: paris-ra2023-dansmarue
+  name: Rapport d'activité 2023, DansMaRue pages
+  publisher: Ville de Paris
+  source_type: agency_page
+  url: https://cdn.paris.fr/paris/2024/12/12/paris_ra2023-dans-ma-rue-1-page-08-10-copie-OTCQ.pdf
+  status: listed
+  notes: 'May give report totals by category. Kinds: reported_demand, response_time.'
+- id: paris-ra2022-dansmarue
+  name: Rapport d'activité 2022, DansMaRue pages
+  publisher: Ville de Paris
+  source_type: agency_page
+  url: https://cdn.paris.fr/paris/2023/11/21/paris_ra2022-dans-ma-rue-1-page-14-11-copie-dWYF.pdf
+  status: listed
+  notes: Prior year for trend.
+- id: paris-dansmarue-page
+  name: Problème de voirie, qui prévenir ?
+  publisher: Ville de Paris
+  source_type: agency_page
+  url: https://www.paris.fr/dansmarue
+  status: listed
+  notes: Context on intake.
+- id: ccomptes-politique-routiere-idf
+  name: Politique routière en Ile-de-France (September 2025)
+  publisher: Cour des comptes
+  source_type: audit
+  url: https://www.ccomptes.fr/sites/default/files/2025-09/20250926-Politique-routiere-Ile-de-France.pdf
+  status: listed
+  notes: 'May give network condition and spending. Kinds: measured_condition, spending.'
+- id: paris-cdn-2022-11
+  name: City document, November 2022
+  publisher: Ville de Paris
+  source_type: other
+  url: https://cdn.paris.fr/paris/2022/11/15/93ef57281f2d5b81c4c224954214d740.pdf
+  status: listed
+  notes: Subject unconfirmed; came up for DansMaRue.
