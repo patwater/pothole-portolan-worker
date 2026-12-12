@@ -1,1 +1,53 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: van-311-requests
+  name: 3-1-1 service requests (dataset)
+  publisher: City of Vancouver
+  source_type: open311
+  url: https://opendata.vancouver.ca/explore/dataset/3-1-1-service-requests/
+  status: listed
+  notes: 'Record-level; aggregate pothole case types only. Kinds: reported_demand, response_time.'
+- id: van-311-2009-2021
+  name: 3-1-1 service requests 2009 to 2021 (dataset)
+  publisher: City of Vancouver
+  source_type: open311
+  url: https://opendata.vancouver.ca/explore/dataset/3-1-1-service-requests-2009-2021
+  status: listed
+  notes: Archive for trend.
+- id: van-311-case-volume
+  name: 3-1-1 case volume (dataset)
+  publisher: City of Vancouver
+  source_type: open311
+  url: https://opendata.vancouver.ca/explore/dataset/3-1-1-case-volume/information/
+  status: listed
+  notes: Pre-aggregated counts; check against the record dataset.
+- id: van-pavement-condition-rating
+  name: Pavement condition rating (dataset)
+  publisher: City of Vancouver
+  source_type: open_data_portal
+  url: https://opendata.vancouver.ca/explore/dataset/pavement-condition-rating/
+  status: listed
+  notes: 'Kind: measured_condition. Record the scale and survey year.'
+- id: van-data-and-maps
+  name: Data and maps
+  publisher: City of Vancouver
+  source_type: agency_page
+  url: https://vancouver.ca/your-government/data-and-maps.aspx
+  status: listed
+  notes: Portal index.
+- id: van-release-2024-313
+  name: Records release 2024-313
+  publisher: City of Vancouver
+  source_type: other
+  url: https://vancouver.ca/files/cov/2024-313-release.pdf
+  status: listed
+  notes: Subject unconfirmed; came up for pavement and potholes.
+- id: van-release-2023-464
+  name: Records release 2023-464
+  publisher: City of Vancouver
+  source_type: other
+  url: https://vancouver.ca/files/cov/2023-464-release.pdf
+  status: listed
+  notes: Subject unconfirmed.

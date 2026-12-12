@@ -33,3 +33,9 @@ A Canadian open data regime. The City of Vancouver appears to publish 311 contac
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Seven sources listed, found by web search only; no page was opened. Open data covers both strands. Demand has the 3-1-1 service requests dataset, its 2009 to 2021 archive and a case volume dataset; condition has a pavement condition rating dataset on the same portal. Two city records releases came up in pavement and pothole searches and may hold internal figures; their subjects are unconfirmed.
+
+Open after this run: the rating scale and survey year in the pavement condition dataset; whether 3-1-1 pothole cases carry close dates; the subjects of releases 2024-313 and 2023-464.
