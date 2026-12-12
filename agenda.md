@@ -17,10 +17,11 @@ These five are a proposal for the supervisor to confirm. The one-line regime des
 ## Queue
 
 1. san-francisco: status `queued` (see `cities/san-francisco/status.yaml`). Draft v1 was written on 2026-11-17 and rendered at `queue/drafts/san-francisco-v1.md`, where it waits for the supervisor's review and hand publication. The ledger has 78 claims (70 supported, 8 provisional), including the 311 aggregates and the Public Works scorecard measures, which were fetched, extracted and assessed; the four block-count claims are `program_output`, and the Open311 endpoint and the Board of Supervisors audit are recorded as unavailable by supervisor decision (approval `2026-11-17-001`). Open: proposals 003 (branch history) and 004 (a check warning), and whether Blygger renders footnotes. See `cities/san-francisco/notes.md`.
-2. chicago: status `proposed`
-3. london: status `proposed`
-4. bogota: status `proposed`
+2. chicago: status `queued`. Draft v1 is in `queue/drafts/chicago-v1.md` and in the Studio as a private draft, awaiting the supervisor's hand publication.
+3. london: status `discovered` (2026-12-11); the next scheduled run fetches its sources.
+4. bogota: status `discovered`; one Contraloría report has a last fetch try at the next scheduled run.
 5. nairobi: status `proposed`
+6. seattle: added by the supervisor on 2026-12-12 (owner request). Hypothesis: a US city that appears to publish a pavement condition index from its transportation department, a citywide service request app with an open dataset, and voter-approved levy reports that count paving output, so it tests how levy accountability reporting sits beside condition and demand data.
 
 ## Research questions
 
