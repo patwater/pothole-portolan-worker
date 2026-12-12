@@ -1,1 +1,55 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: com-road-management-plan-2025
+  name: City of Melbourne road management plan 2025
+  publisher: City of Melbourne
+  source_type: council_document
+  url: https://mvga-prod-files.s3.ap-southeast-4.amazonaws.com/public/2025-09/road-management-plan-2025.docx
+  status: listed
+  notes: 'Word file on the council''s document host; sets inspection intervals and repair times. Kinds:
+    policy, response_time.'
+- id: com-road-management-plan-page
+  name: Road management plan (council page)
+  publisher: City of Melbourne
+  source_type: agency_page
+  url: https://www.melbourne.vic.gov.au/parking-and-transport/roads/road-management/pages/road-management-plan.aspx
+  status: listed
+  notes: Page that should link the current plan.
+- id: lgprf-dataset
+  name: Know Your Council, local government performance reporting (dataset)
+  publisher: Local Government Victoria
+  source_type: statistics_body
+  url: https://data.gov.au/data/dataset/41076ac6-b70a-4ba1-8143-38227c275e78
+  status: listed
+  notes: 'Council-by-council indicators, possibly including sealed local roads maintained to condition
+    standards and road requests. Kinds: measured_condition, reported_demand.'
+- id: lgprf-indicator-guide-2025-26
+  name: Local government performance reporting indicator guide 2025-26
+  publisher: Local Government Victoria
+  source_type: statistics_body
+  url: https://www.localgovernment.vic.gov.au/__data/assets/pdf_file/0016/216223/LG-BPG-Performance-Reporting-Indicator-Guide-2025-26.pdf
+  status: listed
+  notes: Definitions for the roads indicators; needed before any figure is used.
+- id: vago-local-roads-2021
+  name: Maintaining Local Roads (report, March 2021)
+  publisher: Victorian Auditor-General's Office
+  source_type: audit
+  url: https://www.audit.vic.gov.au/sites/default/files/2021-03/20210317-Local-Roads-report.pdf
+  status: listed
+  notes: Audit of council road maintenance; councils audited unconfirmed.
+- id: vago-local-roads-dashboard
+  name: Maintaining Local Roads dashboard
+  publisher: Victorian Auditor-General's Office
+  source_type: audit
+  url: https://www.audit.vic.gov.au/dashboards/maintaining-local-roads
+  status: listed
+  notes: Data companion to the report.
+- id: vago-state-roadways
+  name: Maintaining State-Controlled Roadways
+  publisher: Victorian Auditor-General's Office
+  source_type: audit
+  url: https://www.audit.vic.gov.au/report/maintaining-state-controlled-roadways/?section=
+  status: listed
+  notes: State roads, which carry much of the city's traffic; date unconfirmed.

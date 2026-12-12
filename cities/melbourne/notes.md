@@ -35,3 +35,9 @@ A performance-framework regime split by road ownership. State arterial roads app
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Seven sources listed, found by web search only; no page was opened. Victoria's regime is a statewide reporting framework plus audit, and the leads fit it. The City of Melbourne's road management plan (a 2025 edition and the council page) sets inspection and repair standards; the Local Government Performance Reporting Framework dataset on data.gov.au and its 2025-26 indicator guide may give each council's sealed local road condition and requests; and the Victorian Auditor-General's 2021 Maintaining Local Roads report and dashboard audit council road maintenance. VAGO's report on state-controlled roadways covers the roads the state runs through the city.
+
+Open after this run: whether the reporting framework gives the City of Melbourne a sealed road condition figure and how condition is defined; which edition of the road management plan is current; whether the state roads report gives a figure for metropolitan Melbourne.
