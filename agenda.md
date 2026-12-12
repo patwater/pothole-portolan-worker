@@ -34,6 +34,18 @@ These five are a proposal for the supervisor to confirm. The one-line regime des
 16. dublin: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests one national index reported council by council.
 17. berlin: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests a two-tier city-state and German condition methods.
 18. singapore: added by the supervisor on 2026-12-12 (owner request for a dozen more cities). Hypothesis: tests a single centralised authority that may publish little.
+19. boston: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests a city whose 311 data may carry close dates fine enough to measure repair time directly.
+20. philadelphia: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests a city where the controller may have audited the paving programme against its own targets.
+21. austin: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests a city that may publish both segment condition and a network target on the same portal.
+22. washington-dc: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests a regime with a stated repair service level against which close times can be checked.
+23. denver: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests a mid-sized US city with an auditor and open 311 data.
+24. kansas-city: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests a city that may publish resident satisfaction with streets beside request and condition data.
+25. montreal: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests a French-language Canadian city with segment condition on an open portal.
+26. vancouver: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests a Canadian city where 311 data may be published as aggregates rather than records.
+27. edmonton: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests a freeze-thaw city whose repair counts may swing with the winter.
+28. buenos-aires: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests whether a Latin American city with a strong portal publishes pothole requests as data.
+29. paris: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests a European app-based reporting stream published as open data.
+30. helsinki: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests a city that appears to run a true Open311 endpoint.
 
 ## Research questions
 
