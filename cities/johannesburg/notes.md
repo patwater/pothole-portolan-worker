@@ -34,3 +34,9 @@ A municipal-entity regime. Roads appear to be run by a city-owned roads agency t
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Eleven sources listed, found by web search only; no page was opened. Johannesburg's regime is agency reporting under audit, as the scout expected. The Johannesburg Roads Agency's 2024/25 integrated report, its 2022/23 report, two Q2 performance reports and its State of Joburg's Road Network paper are the main leads, with the city's 2025 annual integrated report, the citizens' version, the council oversight report, the 30 June 2025 financial statements and a 2026 SCOPA presentation. Daily Maverick's March 2026 pothole analysis and its September 2026 report on a R10bn need are journalism and leads only.
+
+Open after this run: whether JRA reports a visual condition index and its survey year; how JRA counts potholes repaired; what the Auditor-General found on the road performance indicators.

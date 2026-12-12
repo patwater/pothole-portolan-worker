@@ -1,1 +1,82 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: jra-integrated-report-2024-25
+  name: JRA Integrated Report 2024/25
+  publisher: Johannesburg Roads Agency
+  source_type: pavement_report
+  url: https://www.jra.org.za/wp-content/uploads/2026/02/Final-JRA-Integrated-Report-24-25.pdf
+  status: listed
+  notes: 'Main lead for potholes repaired, resurfacing and condition. Kinds: program_output, measured_condition,
+    spending.'
+- id: jra-integrated-report-2022-23
+  name: JRA Integrated Report 2022/23
+  publisher: Johannesburg Roads Agency
+  source_type: pavement_report
+  url: https://www.jra.org.za/wp-content/uploads/2024/07/2022-2023_Integrated_Report.pdf
+  status: listed
+  notes: Earlier year for trend.
+- id: jra-q2-performance-2026
+  name: JRA Q2 performance report (published February 2026)
+  publisher: Johannesburg Roads Agency
+  source_type: agency_page
+  url: https://www.jra.org.za/wp-content/uploads/2026/02/Final-JRA-Q2-Performance-Report.pdf
+  status: listed
+  notes: 'Quarterly targets and actuals. Kinds: program_output, response_time.'
+- id: jra-q2-performance-2025
+  name: JRA Q2 performance report (published February 2025)
+  publisher: Johannesburg Roads Agency
+  source_type: agency_page
+  url: https://www.jra.org.za/wp-content/uploads/2025/02/Q2-JRA-Performance-Report.pdf
+  status: listed
+  notes: Prior year's quarter.
+- id: jra-state-of-network
+  name: State of Joburg's road network
+  publisher: Johannesburg Roads Agency
+  source_type: pavement_report
+  url: https://jra.org.za/wp-content/uploads/2021/10/State_Joburgs_Road_Network.pdf
+  status: listed
+  notes: 'Date unconfirmed; may give a visual condition index distribution. Kind: measured_condition.'
+- id: coj-annual-report-2025
+  name: City of Johannesburg Annual Integrated Report 2025
+  publisher: City of Johannesburg
+  source_type: council_document
+  url: https://joburg.org.za/work_/Documents/Annual-Integrated-Report-2025/City-of-Johannesburg-Annual-Intergrated-Report-2025.pdf
+  status: listed
+  notes: City-level indicators and the Auditor-General's findings.
+- id: coj-iar-citizens-2024-25
+  name: City of Johannesburg 2024/25 integrated annual report, citizens' version
+  publisher: City of Johannesburg
+  source_type: council_document
+  url: https://joburg.org.za/documents_/Documents/CITY-OF-JOHANNESBURG-2024-25-INTEGRATED-ANNUAL-REPORT/CoJ2024-25-IAR-Citizens-Version-Improved-final.pdf
+  status: listed
+  notes: Short version; check figures against the full report.
+- id: coj-oversight-report-2024-25
+  name: Oversight report on the 2024/25 integrated annual report
+  publisher: City of Johannesburg
+  source_type: council_document
+  url: https://joburg.org.za/documents_/Documents/CIty-of-Johannesburg-Oversight-Report-on-the-2024-25_Integarted-Annual-Report.pdf
+  status: listed
+  notes: Council committee's view of the report, including roads.
+- id: coj-afs-2025
+  name: Financial statements, 30 June 2025
+  publisher: City of Johannesburg
+  source_type: budget
+  url: https://joburg.org.za/documents_/Documents/CITY-OF-JOHANNESBURG-2024-25-INTEGRATED-ANNUAL-REPORT/30-June-2025-Financial-Statements.pdf
+  status: listed
+  notes: 'Spending on roads. Kind: spending.'
+- id: coj-scopa-2026
+  name: City of Johannesburg presentation to SCOPA, 29 May 2026
+  publisher: City of Johannesburg
+  source_type: council_document
+  url: https://static.pmg.org.za/260602CoJ_SCOPA_Slides_29_May_final.pdf
+  status: listed
+  notes: Parliamentary committee slides; may cover audit outcomes.
+- id: dm-hole-story-2026
+  name: 'The hole story: facts and figures of Joburg''s pothole problem (Daily Maverick, March 2026)'
+  publisher: Daily Maverick
+  source_type: other
+  url: https://www.dailymaverick.co.za/article/2026-03-17-the-hole-story-the-facts-and-figures-of-joburgs-pothole-problem/
+  status: listed
+  notes: Journalism; lead to primary figures.
