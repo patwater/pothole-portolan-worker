@@ -34,3 +34,9 @@ A decentralised municipal regime in Portuguese. Citizen requests appear to go th
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Twelve sources listed, found by web search only; no page was opened. São Paulo has an ouvidoria and a 156 service channel that publish summaries, and auditors who have looked at resurfacing. Leads are the Ouvidoria Geral's executive summaries for August 2025, September and March 2026, a news item on the 156 centre's daily volume, the tapa-buraco programme release, the Subprefeituras' access-to-information and accounts pages, the Controladoria's 2018 technical note on SIURB, the Obras audits pages, and a TCM judgement plus press on TCM findings about the Asfalto Novo resurfacing programme.
+
+Open after this run: whether 156 request data is published as a dataset; what the TCM judgement covers; whether any condition survey of the network exists.

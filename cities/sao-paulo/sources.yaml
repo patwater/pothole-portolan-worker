@@ -1,1 +1,88 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: sp-ouvidoria-ago25
+  name: Relatório da Ouvidoria Geral, resumo executivo, agosto 2025
+  publisher: Ouvidoria Geral do Município de São Paulo
+  source_type: agency_page
+  url: https://prefeitura.sp.gov.br/documents/d/ouvidoria/relatorioogm_resumoexecutivo_ago25-pdf
+  status: listed
+  notes: 'May rank complaint subjects, with potholes among them. Kind: reported_demand.'
+- id: sp-ouvidoria-set
+  name: Relatório da Ouvidoria Geral, resumo executivo, setembro
+  publisher: Ouvidoria Geral do Município de São Paulo
+  source_type: agency_page
+  url: https://prefeitura.sp.gov.br/documents/d/ouvidoria/relatorioogm_resumoexecutivo_setembro-pdf
+  status: listed
+  notes: Year unconfirmed.
+- id: sp-ouvidoria-mar26
+  name: Relatório da Ouvidoria Geral, resumo executivo, março 2026
+  publisher: Ouvidoria Geral do Município de São Paulo
+  source_type: agency_page
+  url: https://www2.prefeitura.sp.gov.br/documents/d/ouvidoria/relatorioogm_resumoexecutivo_mar26-pdf
+  status: listed
+  notes: Newest edition found.
+- id: sp-156-volume
+  name: Central SP 156 atende cerca de 30 mil solicitações por dia
+  publisher: Prefeitura de São Paulo
+  source_type: agency_page
+  url: https://prefeitura.sp.gov.br/w/noticia/central-sp-156-atende-cerca-de-30-mil-solicitacoes-por-dia
+  status: listed
+  notes: 'News item; all-subject volume, useful only as context. Kind: reported_demand.'
+- id: sp-mutirao-tapa-buraco
+  name: Prefeitura faz mutirão de tapa-buraco com asfalto melhor e mais durável
+  publisher: Prefeitura de São Paulo
+  source_type: agency_page
+  url: https://prefeitura.sp.gov.br/w/noticia/prefeitura-faz-mutirao-de-tapa-buraco-com-asfalto-melhor-e-mais-duravel
+  status: listed
+  notes: 'Programme release. Kind: program_output.'
+- id: sp-smsub-acesso-informacao
+  name: Secretaria Municipal das Subprefeituras, acesso à informação
+  publisher: Secretaria Municipal das Subprefeituras
+  source_type: agency_page
+  url: https://prefeitura.sp.gov.br/web/subprefeituras/w/acesso_a_informacao/178401
+  status: listed
+  notes: May link service indicators and contracts.
+- id: sp-smsub-pc2025
+  name: Prestação de contas 2025, SMSUB
+  publisher: Secretaria Municipal das Subprefeituras
+  source_type: budget
+  url: https://prefeitura.sp.gov.br/documents/d/licenciamento/6-pc2025_smsub_compressed-pdf
+  status: listed
+  notes: 'Accounts that may include paving spending. Kind: spending.'
+- id: sp-cgm-nota-tecnica-2018
+  name: Nota Técnica 006/2018 CGM AUDI SIURB
+  publisher: Controladoria Geral do Município
+  source_type: audit
+  url: https://www.prefeitura.sp.gov.br/cidade/secretarias/upload/controladoria_geral/arquivos/Nota_Tecnica_006-2018-CGM_AUDI_SIURB.pdf
+  status: listed
+  notes: Internal audit note on the infrastructure secretariat; subject unconfirmed.
+- id: sp-obras-auditorias
+  name: Infraestrutura Urbana e Obras, auditorias
+  publisher: Secretaria Municipal de Infraestrutura Urbana e Obras
+  source_type: audit
+  url: https://prefeitura.sp.gov.br/web/obras/w/auditorias-1
+  status: listed
+  notes: Index of audits of the works secretariat.
+- id: sp-tcm-acordao-2024
+  name: TCM acórdão TC 024573/2024
+  publisher: Tribunal de Contas do Município de São Paulo
+  source_type: audit
+  url: https://portal.tcm.sp.gov.br/Management/AcordaoItem/Documento/TC0245732024
+  status: listed
+  notes: Subject unconfirmed; came up for resurfacing audits.
+- id: sp-tcm-recapeamento-press
+  name: TCM aponta falhas em recapeamento na cidade de São Paulo (Jornal de Brasília)
+  publisher: Jornal de Brasília
+  source_type: other
+  url: https://jornaldebrasilia.com.br/noticias/politica-e-poder/tcm-aponta-falhas-em-recapeamento-na-cidade-de-sao-paulo/
+  status: listed
+  notes: Journalism; lead to the TCM report.
+- id: sp-tcm-asfalto-novo-press
+  name: Vistoria do tribunal de contas aponta novas falhas no Asfalto Novo (Gazeta SP)
+  publisher: Gazeta SP
+  source_type: other
+  url: https://www.gazetasp.com.br/cotidiano/41049-vistoria-do-tribunal-de-contas-aponta-novas-falhas-no-a/
+  status: listed
+  notes: Journalism; lead to the TCM inspection.
