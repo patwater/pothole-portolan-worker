@@ -34,3 +34,9 @@ A centralised city-state regime. One national land transport agency appears to m
 ## Scout result (2026-12-12)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-12)
+
+Twelve sources listed, found by web search only; no page was opened. Singapore's record is ministerial answers and national statistics, as the scout expected. The Ministry of Transport's written and oral replies to parliamentary questions cover pothole prevalence, inspection frequency, weather-induced problems, long-term solutions, and resurfacing quality and coordination; they may carry pothole counts and inspection standards. The Land Transport Authority's road length statistics and the data.gov.sg dataset of road length maintained give the network denominator, and the LTA reports page and its 2023/24 sustainability report may give maintenance outputs. A 2021 report of a record 2,570 potholes in January is journalism and a lead only.
+
+Open after this run: whether LTA publishes a condition index; the dates of the parliamentary replies and whether their counts are detected potholes or complaints; whether OneService request data is published.

@@ -1,1 +1,88 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
+# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
+- id: mot-pq-pothole-prevalence
+  name: Written reply to parliamentary question on prevalence of potholes on public roads
+  publisher: Ministry of Transport
+  source_type: council_document
+  url: https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-prevalence-of-pot-holes-on-public-roads/
+  status: listed
+  notes: 'Date unconfirmed; may give pothole counts. Kind: depends on whether counts are detected or reported.'
+- id: mot-pq-inspection-frequency
+  name: Written reply on frequency of inspections to detect potholes and review of road design and materials
+  publisher: Ministry of Transport
+  source_type: council_document
+  url: https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-frequency-of-inspections-to-detect-potholes-on-roads--and-review-of-design-and-materials-for-road-construction/
+  status: listed
+  notes: 'Inspection standards. Kind: policy.'
+- id: mot-oral-weather-induced
+  name: Oral reply by Senior Minister of State Amy Khor on weather-induced problems on public roads
+  publisher: Ministry of Transport
+  source_type: council_document
+  url: https://www.mot.gov.sg/news-resources/newsroom/oral-reply-by-senior-minister-of-state-for-transport-dr-amy-khor-to-parliamentary-questions-on-weather-induced-problems-on-public-roads/
+  status: listed
+  notes: May give the 2021 pothole surge figures from the ministry.
+- id: mot-pq-long-term-solutions
+  name: Written reply by Minister Ong Ye Kung on long-term solutions to minimise potholes
+  publisher: Ministry of Transport
+  source_type: council_document
+  url: https://www.mot.gov.sg/news-resources/newsroom/written-reply-by-minister-for-transport-ong-ye-kung-to-parliamentary-question-on-long-term-solutions-to-minimise-number-of-potholes-on-our-roads-in-all-weather-conditions/
+  status: listed
+  notes: Policy and possibly counts.
+- id: mot-pq-complete-vs-spot
+  name: Written reply on complete road resurfacing versus spot resurfacing
+  publisher: Ministry of Transport
+  source_type: council_document
+  url: https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-considerations-of-complete-road-resurfacing-versus-spot-resurfacing/
+  status: listed
+  notes: 'Resurfacing policy. Kind: policy.'
+- id: mot-pq-reviewing-quality
+  name: Written reply by Minister Khaw Boon Wan on reviewing quality of roads
+  publisher: Ministry of Transport
+  source_type: council_document
+  url: https://www.mot.gov.sg/news-resources/newsroom/written-reply-by-minister-for-transport-khaw-boon-wan-to-parliamentary-question-on-reviewing-quality-of-roads/
+  status: listed
+  notes: Older; may describe condition monitoring.
+- id: mot-pq-monitoring-surfacing
+  name: Written reply on monitoring road surfacing works for safety and comfort
+  publisher: Ministry of Transport
+  source_type: council_document
+  url: https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-monitoring-road-surfacing-and-related-works-to-ensure-safety-and-comfortable-ride-for-motorists/
+  status: listed
+  notes: Monitoring of works; policy.
+- id: lta-road-length
+  name: Road length (km)
+  publisher: Land Transport Authority
+  source_type: statistics_body
+  url: https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/statistics/pdf/Road-Length-km.pdf
+  status: listed
+  notes: Network denominator.
+- id: datagov-road-length-maintained
+  name: Length of road maintained by LTA (dataset)
+  publisher: Land Transport Authority via data.gov.sg
+  source_type: open_data_portal
+  url: https://data.gov.sg/dataset/length-of-road-maintained-by-lta
+  status: listed
+  notes: Lane-kilometres by year.
+- id: lta-reports
+  name: LTA reports and publications
+  publisher: Land Transport Authority
+  source_type: agency_page
+  url: https://lta.gov.sg/content/ltagov/en/who_we_are/statistics_and_publications/reports.html
+  status: listed
+  notes: Index; may list annual reports with maintenance figures.
+- id: lta-sustainability-2023-24
+  name: LTA sustainability report 2023/24
+  publisher: Land Transport Authority
+  source_type: agency_page
+  url: https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/report/pdf/LTA_SR2324.pdf
+  status: listed
+  notes: 'May give resurfacing outputs. Kind: program_output.'
+- id: malaymail-record-potholes-2021
+  name: Record 2,570 potholes identified on Singapore roads in January (Malay Mail, February 2021)
+  publisher: Malay Mail
+  source_type: other
+  url: https://www.malaymail.com/news/singapore/2021/02/01/record-2570-potholes-identified-on-singapore-roads-in-january/1946055
+  status: listed
+  notes: Journalism; lead to the LTA or ministry figure.
