@@ -1,55 +1,70 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: com-road-management-plan-2025
   name: City of Melbourne road management plan 2025
   publisher: City of Melbourne
   source_type: council_document
   url: https://mvga-prod-files.s3.ap-southeast-4.amazonaws.com/public/2025-09/road-management-plan-2025.docx
-  status: listed
+  status: unavailable
   notes: 'Word file on the council''s document host; sets inspection intervals and repair times. Kinds:
-    policy, response_time.'
+    policy, response_time. Fetch 2026-12-13: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: com-road-management-plan-page
   name: Road management plan (council page)
   publisher: City of Melbourne
   source_type: agency_page
   url: https://www.melbourne.vic.gov.au/parking-and-transport/roads/road-management/pages/road-management-plan.aspx
-  status: listed
-  notes: Page that should link the current plan.
+  status: unavailable
+  notes: 'Page that should link the current plan. Fetch 2026-12-13: HTTP 403 Forbidden.'
+  retrieved: '2026-12-13'
 - id: lgprf-dataset
   name: Know Your Council, local government performance reporting (dataset)
   publisher: Local Government Victoria
   source_type: statistics_body
   url: https://data.gov.au/data/dataset/41076ac6-b70a-4ba1-8143-38227c275e78
-  status: listed
+  status: unavailable
   notes: 'Council-by-council indicators, possibly including sealed local roads maintained to condition
-    standards and road requests. Kinds: measured_condition, reported_demand.'
+    standards and road requests. Kinds: measured_condition, reported_demand. Fetch 2026-12-13: not retrieved,
+    disallowed by robots.txt for this user agent.'
+  retrieved: '2026-12-13'
 - id: lgprf-indicator-guide-2025-26
   name: Local government performance reporting indicator guide 2025-26
   publisher: Local Government Victoria
   source_type: statistics_body
   url: https://www.localgovernment.vic.gov.au/__data/assets/pdf_file/0016/216223/LG-BPG-Performance-Reporting-Indicator-Guide-2025-26.pdf
-  status: listed
-  notes: Definitions for the roads indicators; needed before any figure is used.
+  status: unavailable
+  notes: 'Definitions for the roads indicators; needed before any figure is used. Fetch 2026-12-13: not
+    retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: vago-local-roads-2021
   name: Maintaining Local Roads (report, March 2021)
   publisher: Victorian Auditor-General's Office
   source_type: audit
   url: https://www.audit.vic.gov.au/sites/default/files/2021-03/20210317-Local-Roads-report.pdf
-  status: listed
-  notes: Audit of council road maintenance; councils audited unconfirmed.
+  status: fetched
+  notes: 'Audit of council road maintenance; councils audited unconfirmed. Fetch 2026-12-13: HTTP 200,
+    application/pdf, 20195280 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/44943a48553ee0ff42208a886680ae3fbe2630a60fb359539e82e4f3877c9a27.pdf
+  robots_checked: true
 - id: vago-local-roads-dashboard
   name: Maintaining Local Roads dashboard
   publisher: Victorian Auditor-General's Office
   source_type: audit
   url: https://www.audit.vic.gov.au/dashboards/maintaining-local-roads
-  status: listed
-  notes: Data companion to the report.
+  status: fetched
+  notes: 'Data companion to the report. Fetch 2026-12-13: HTTP 200, text/html, 32773 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/1d26ea03f34a195e4a446897036cfa8cbe57edcdce94b2bc91f774d76bd7a501.html
+  robots_checked: true
 - id: vago-state-roadways
   name: Maintaining State-Controlled Roadways
   publisher: Victorian Auditor-General's Office
   source_type: audit
   url: https://www.audit.vic.gov.au/report/maintaining-state-controlled-roadways/?section=
-  status: listed
-  notes: State roads, which carry much of the city's traffic; date unconfirmed.
+  status: fetched
+  notes: 'State roads, which carry much of the city''s traffic; date unconfirmed. Fetch 2026-12-13: HTTP
+    200, text/html, 191718 bytes, final URL https://www.audit.vic.gov.au/report/maintaining-state-controlled-roadways?section=.'
+  retrieved: '2026-12-13'
+  archive: sources/50c3ff5a1f96577085ffc996d94b4ae75d083a8a054c72945968c81745d775e7.html
+  robots_checked: true
