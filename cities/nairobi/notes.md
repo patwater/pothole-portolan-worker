@@ -37,3 +37,9 @@ A sparse-data regime split between two road authorities. Nairobi City County app
 ## Scout result (2026-12-13)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-13)
+
+Nine sources listed, found by web search only; no page was opened. Condition is likeliest in the Kenya Roads Board's Annual Public Roads Programme (FY 2024/25, with the FY 2021/22 summary for a second year) and its Road Sector Investment Programme, though these are national and may not break out Nairobi. Spending and repair output may be in the urban roads authority's FY 2022/23 accounts, the Auditor-General's reports on that authority and on its share of the road maintenance levy, and Nairobi City County's FY 2024/25 itemized budget. Two news stories are leads only. No complaints channel publishing counts turned up, which fits the sparse-data hypothesis.
+
+The two Auditor-General entries are Parliament library item pages; the PDF links sit on those pages and are not listed until a page is fetched and the link read from it. Open after this run: whether any source breaks condition out for Nairobi; which authority each spending figure covers.
