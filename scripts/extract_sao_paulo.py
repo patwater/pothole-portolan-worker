@@ -178,7 +178,7 @@ def build(root):
         "sp-tcm-recapeamento-press", id="sp-tcm-pothole-sites-inspected-2023",
         statement=f"In late August 2023, {auditors} auditors from São Paulo's municipal court of accounts (TCM) visited "
                   f"more than {sites} pothole repair sites and reported faults in the work.",
-        value=sites, unit="pothole repair sites inspected", period="2023", kind="program_output",
+        value=sites, unit="pothole repair sites", period="2023", kind="program_output",
         method="Read from a Folhapress report republished by Jornal de Brasília on 1 September 2023.",
         confidence="provisional",
         caveats="A press report, not the TCM's own document; the report says the auditors would write up their "
