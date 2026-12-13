@@ -40,3 +40,15 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Eleven sources listed, found by web search only; no page was opened. Toronto's sources lean on service standards and asset management rather than a published PCI. Leads are the potholes page, the 311 service standard dashboard, the corporate asset management plan release and the 2025 Transportation Services budget book. The Auditor General has many Transportation Services files, and two auditee index pages list them, but no pavement audit is confirmed; seven background files from 2023 to 2026 are listed so Fetch can read their titles.
 
 Open after this run: whether Toronto publishes a pavement condition index; whether the 311 dashboard gives pothole repair times; which Auditor General files, if any, cover roads.
+
+## Extract result (2026-12-13)
+
+Eighteen claims written, all provisional, by `scripts/extract_toronto.py`.
+
+- **2025 Budget, Transportation Services program summary.** Road condition for 2024 as the share of Major Roads (49 percent) and Local Roads (77 percent) in good or fair condition by the Pavement Quality Index, and the PQI poor thresholds (55 major, 45 local). 2024 is the first year reported this way, and the budget says the converted data will be refined. The pothole service level, potholes made safe within 4 days of an emergency request, as printed: 69 percent in 2022, 16 percent in 2023, a 50 percent projection for 2024, against a 90 percent target. The 2023 figure is far below the years on either side; it is taken as printed and Assess should check the layout. Potholes filled in 2024 (284,738; a footnote says almost 300,000), about 80 km resurfaced or reconstructed, the road rehabilitation backlog at the end of 2024 and projected to 2034, and the ten-year rehabilitation plan. Spending and backlog are in Canadian dollars, which the kind_units check reads as a currency.
+- **Not written:** the budget's 2034 condition projections (38 and 50 percent good or fair), because a projection is not a measured condition; the corporate asset management release's citywide figures, which cover all assets, not roads.
+- **Potholes page.** The 4-day repair standard. The budget's version is narrower (made safe, emergency requests).
+- **Auditor General, utility cut audit (June 25, 2025).** About 35,000 utility cut permits a year. The at-a-glance PDF's figures (12 percent inspected a year, 22 percent of sampled permanent repairs with no inspection work order) are interleaved in two columns and were not extracted.
+- **Other audits** (2017 bid rigging, 2023 winter maintenance follow-up, 2026 common themes and annual report) hold no road or pothole figure.
+
+**For a later version:** the 311 service standard page links two 2025 dashboards that include potholes, `https://www.toronto.ca/wp-content/uploads/2025/10/8fda-311-Service-Standard-Dashboard-2025-Q1-Q2.pdf` and `https://www.toronto.ca/wp-content/uploads/2026/03/962d-CXD-Service-Standard-Dashboard-2025-Q3-Q4.pdf`. They were not listed now, so this version can go forward on the budget's figures; list them at the next Monitor or a second Discover.
