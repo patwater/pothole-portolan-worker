@@ -51,3 +51,7 @@ Open after this run: whether 156 request data is published as a dataset; what th
 - **No claim.** The TCM judgement ACO-UTR-265/2026 rejected a challenge to the 2024 road maintenance tender (Edital 01/SMSUB/Cogel/2024) and gives no figure. The SMSUB and Obras audit pages list no current-year audit of paving.
 
 Not found in any archived source: a pavement condition survey or index, SP156 pothole request counts by year, and actual citywide spending on pothole repair. The SP156 open data, if it exists, would be the next source to look for.
+
+## Assess result (2026-12-13)
+
+`scripts/assess_sao_paulo.py` re-derived all 13 claims by a second path: the Ouvidoria pairs from the `pdftotext -layout` lines of each comparison chart (September's pair also agrees with the report's +60.9 percent), and the news figures from html.parser lines. 6 are supported (the Ouvidoria counts) and 7 stay provisional by judgment, because they come from news releases or a press account. None is speculative.

@@ -12,7 +12,7 @@
   kind: reported_demand
   method: Read from the chart comparing the most requested subjects in August 2024 and August 2025 in the Ouvidoria
     Geral's executive summary for August 2025, and checked against that month's ranking chart.
-  confidence: provisional
+  confidence: supported
   caveats: Counts manifestations (complaints, requests, suggestions and praise, excluding whistleblower reports)
     that the Ouvidoria Geral do Município classed under the subject "Buraco e Pavimentação", which the report defines
     as paving of unpaved streets, repairs to bridges, viaducts and tunnels, and pothole repair. They are manifestations
@@ -30,7 +30,7 @@
   kind: reported_demand
   method: Read from the chart comparing the most requested subjects in August 2024 and August 2025 in the Ouvidoria
     Geral's executive summary for August 2025, and checked against that month's ranking chart.
-  confidence: provisional
+  confidence: supported
   caveats: Counts manifestations (complaints, requests, suggestions and praise, excluding whistleblower reports)
     that the Ouvidoria Geral do Município classed under the subject "Buraco e Pavimentação", which the report defines
     as paving of unpaved streets, repairs to bridges, viaducts and tunnels, and pothole repair. They are manifestations
@@ -48,7 +48,7 @@
   kind: reported_demand
   method: Read from the chart comparing the most requested subjects in September 2025 and September 2026 in the
     Ouvidoria Geral's executive summary for September 2026, and checked against that month's ranking chart.
-  confidence: provisional
+  confidence: supported
   caveats: Counts manifestations (complaints, requests, suggestions and praise, excluding whistleblower reports)
     that the Ouvidoria Geral do Município classed under the subject "Buraco e Pavimentação", which the report defines
     as paving of unpaved streets, repairs to bridges, viaducts and tunnels, and pothole repair. They are manifestations
@@ -66,7 +66,7 @@
   kind: reported_demand
   method: Read from the chart comparing the most requested subjects in September 2025 and September 2026 in the
     Ouvidoria Geral's executive summary for September 2026, and checked against that month's ranking chart.
-  confidence: provisional
+  confidence: supported
   caveats: Counts manifestations (complaints, requests, suggestions and praise, excluding whistleblower reports)
     that the Ouvidoria Geral do Município classed under the subject "Buraco e Pavimentação", which the report defines
     as paving of unpaved streets, repairs to bridges, viaducts and tunnels, and pothole repair. They are manifestations
@@ -84,7 +84,7 @@
   kind: reported_demand
   method: Read from the chart comparing the most requested subjects in March 2025 and March 2026 in the Ouvidoria
     Geral's executive summary for March 2026, and checked against that month's ranking chart.
-  confidence: provisional
+  confidence: supported
   caveats: Counts manifestations (complaints, requests, suggestions and praise, excluding whistleblower reports)
     that the Ouvidoria Geral do Município classed under the subject "Buraco e Pavimentação", which the report defines
     as paving of unpaved streets, repairs to bridges, viaducts and tunnels, and pothole repair. They are manifestations
@@ -102,7 +102,7 @@
   kind: reported_demand
   method: Read from the chart comparing the most requested subjects in March 2025 and March 2026 in the Ouvidoria
     Geral's executive summary for March 2026, and checked against that month's ranking chart.
-  confidence: provisional
+  confidence: supported
   caveats: Counts manifestations (complaints, requests, suggestions and praise, excluding whistleblower reports)
     that the Ouvidoria Geral do Município classed under the subject "Buraco e Pavimentação", which the report defines
     as paving of unpaved streets, repairs to bridges, viaducts and tunnels, and pothole repair. They are manifestations
