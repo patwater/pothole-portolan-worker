@@ -151,7 +151,7 @@ def build(root):
         raise ExtractError("district count wording changed")
     claims.append(led.base(
         "berlin-rechnungshof-2026", id="berlin-districts-not-using-condition-data-2025",
-        statement="Seven of Berlin's twelve district offices told the Rechnungshof that they do not consult the "
+        statement="Of Berlin's 12 district offices, 7 told the Rechnungshof that they do not consult the "
                   "condition values held in the maintenance management system when planning maintenance.",
         value=7, unit="district offices of 12", period="31 December 2025", kind="policy",
         method="Read from chapter 7, T 266 of the 2026 annual report.",
@@ -168,11 +168,11 @@ def build(root):
         statement="Under Berlin's road inspection regulation (AV Straßenüberwachung), main roads are walked twice a "
                   "month and side roads once every two months, as the Pankow district office told the "
                   "Abgeordnetenhaus.",
-        value="twice a month (main roads); once every two months (side roads)", unit="inspection frequency",
+        value="twice a month", unit="inspection frequency on main roads",
         period="in force March 2026", kind="policy",
         method="Read from the Senate department's answer to written question S19-25239, quoting Pankow.",
         confidence="provisional",
-        caveats="Quoted by one district; the audit court says the districts record these inspections on paper."))
+        caveats="Side roads are walked once every two months. Quoted by one district; the audit court says the districts record these inspections on paper."))
 
     # ---- S19-22501: footpaths (answer of 19 May 2025), defects repaired per district ----------------
     fp = led.arc("berlin-s19-22501")

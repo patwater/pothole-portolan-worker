@@ -23,7 +23,7 @@
   method: Read from chapter 7, T 264 and Ansicht 44 of the 2026 annual report ("Darstellung Rechnungshof auf Basis
     der Zahlenangaben der Senatsverwaltung"). The audit court's chart gives the five value bands; the two worst
     (28 and 27 per cent) sum to the figure its text states.
-  confidence: provisional
+  confidence: supported
   caveats: Covers the main road network (StEP I to III, about 1,200 km of the roughly 5,400 km of roads in Berlin's
     care), not the side roads, whose condition data were not yet loaded into the EMS in December 2025. The survey
     did not cover every lane, so the shares describe the surveyed carriageway, not the full road surface. Homogeneous
@@ -51,7 +51,7 @@
       value and an overall value. Not all lanes were driven and footpaths and cycle paths were not surveyed.
   method: Read from the last band (4.50 to 5.00) of the overall-value row of Ansicht 44 in chapter 7 of the 2026
     annual report.
-  confidence: provisional
+  confidence: supported
   caveats: Covers the main road network (StEP I to III, about 1,200 km of the roughly 5,400 km of roads in Berlin's
     care), not the side roads, whose condition data were not yet loaded into the EMS in December 2025. The survey
     did not cover every lane, so the shares describe the surveyed carriageway, not the full road surface. Read from
@@ -78,7 +78,7 @@
       value and an overall value. Not all lanes were driven and footpaths and cycle paths were not surveyed.
   method: Read from chapter 7, T 263 and Ansicht 43 of the 2026 annual report. The audit court's chart gives the
     five value bands; the two worst (17 and 20 per cent) sum to the figure its text states.
-  confidence: provisional
+  confidence: supported
   caveats: Covers the main road network (StEP I to III, about 1,200 km of the roughly 5,400 km of roads in Berlin's
     care), not the side roads, whose condition data were not yet loaded into the EMS in December 2025. The survey
     did not cover every lane, so the shares describe the surveyed carriageway, not the full road surface. The press
@@ -96,7 +96,7 @@
   kind: policy
   method: Read from chapter 7, T 254 and T 262, and the audit court's own calculation in footnote 339 (4,200 km
     of side roads less 230 km recorded in Lichtenberg, divided by 5,400 km).
-  confidence: provisional
+  confidence: supported
   caveats: Describes the state of the management system's data, not the condition of the roads. The text rounds
     it to about three quarters.
 - source_url: https://www.berlin.de/rechnungshof/veroeffentlichungen/archiv/jahresbericht-2026_web.pdf
@@ -110,21 +110,21 @@
   period: December 2024 to 2025
   kind: policy
   method: Read from chapter 7, T 247 of the 2026 annual report.
-  confidence: provisional
+  confidence: supported
   caveats: Where layer data are missing the system generates fictitious ones, which the audit says tends to improve
     the condition values of districts with low data coverage.
 - source_url: https://www.berlin.de/rechnungshof/veroeffentlichungen/archiv/jahresbericht-2026_web.pdf
   retrieved: '2026-12-13'
   archive: sources/734d3d1ef46af1629ffd8c2cd9d4c0fdc18041f5159068dff9d0dcd37ae42ea3.pdf
   id: berlin-districts-not-using-condition-data-2025
-  statement: Seven of Berlin's twelve district offices told the Rechnungshof that they do not consult the condition
-    values held in the maintenance management system when planning maintenance.
+  statement: Of Berlin's 12 district offices, 7 told the Rechnungshof that they do not consult the condition values
+    held in the maintenance management system when planning maintenance.
   value: 7
   unit: district offices of 12
   period: 31 December 2025
   kind: policy
   method: Read from chapter 7, T 266 of the 2026 annual report.
-  confidence: provisional
+  confidence: supported
   caveats: Self-reported by the districts to the audit court.
 - source_url: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25239.pdf
   retrieved: '2026-12-13'
@@ -132,13 +132,14 @@
   id: berlin-street-inspection-intervals
   statement: Under Berlin's road inspection regulation (AV Straßenüberwachung), main roads are walked twice a month
     and side roads once every two months, as the Pankow district office told the Abgeordnetenhaus.
-  value: twice a month (main roads); once every two months (side roads)
-  unit: inspection frequency
+  value: twice a month
+  unit: inspection frequency on main roads
   period: in force March 2026
   kind: policy
   method: Read from the Senate department's answer to written question S19-25239, quoting Pankow.
-  confidence: provisional
-  caveats: Quoted by one district; the audit court says the districts record these inspections on paper.
+  confidence: supported
+  caveats: Side roads are walked once every two months. Quoted by one district; the audit court says the districts
+    record these inspections on paper.
 - source_url: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-22501.pdf
   retrieved: '2026-12-13'
   archive: sources/0d9ca83fcee05137e81652e74d3b0700d74e5c8d7ae62bd0731d34f80fb12604.pdf
@@ -168,7 +169,7 @@
   kind: program_output
   method: Read from Steglitz-Zehlendorf's table ("Jahr Menge in Produkt 78783") in the answer to question 3 of written
     question S19-22501.
-  confidence: provisional
+  confidence: supported
   caveats: Product 78783 (Mängelbeseitigung) of the districts' cost accounting counts all defects in the street
     space, including footpath damage, potholes in the carriageway and damaged signs, so the count is not of potholes
     alone. Districts' figures are not comparable with one another. The district's figures for 2020 to 2023 are 38,108,
@@ -185,7 +186,7 @@
   kind: program_output
   method: Read from Charlottenburg-Wilmersdorf's answer to question 7 of written question S19-22501, which gives
     the districts' comparison report (KLR) quantities for product 78783 in pieces.
-  confidence: provisional
+  confidence: supported
   caveats: Product 78783 (Mängelbeseitigung) of the districts' cost accounting counts all defects in the street
     space, including footpath damage, potholes in the carriageway and damaged signs, so the count is not of potholes
     alone. Districts' figures are not comparable with one another. The district's figures for 2021 to 2023 are 54,972,

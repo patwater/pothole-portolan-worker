@@ -51,3 +51,7 @@ Ten claims, all provisional (scripts/extract_berlin.py). Berlin keeps no pothole
 - **Repair counts (S19-22501).** Three districts' 2024 counts under the cost accounting product 78783 (Mängelbeseitigung): Mitte about 48,900 small defects, Steglitz-Zehlendorf 40,765, Charlottenburg-Wilmersdorf 72,592. These count every defect in the street space, not potholes alone, and are not comparable between districts.
 - **Held.** The audit court's estimate that Berlin under-invested EUR 233 million in road maintenance 2020-2025 (press release), the 2026 budget figures in S19-25423 and the district sums in S19-22501 are in euros, which the currency check does not accept yet (proposal 2026-12-13-001).
 - **No claim.** S19-24436 (one street in Treptow-Köpenick), S19-24691 (special-use fees), S19-26727 (lists of main-road sections at the worst grade and the 2025-2029 renewal plan; the StEP I travel-time figures are not pavement), the 2018 answer on the system's procurement, and the Friedrichshain-Kreuzberg page (no figures; it lists 2024 projects and says potholes are reported by email or the Ordnungsamt app).
+
+## Assess result (2026-12-13)
+
+Each figure re-derived by a second path (scripts/assess_berlin.py): the `pdftotext -raw` text for the audit and the parliamentary answers, and, for the condition charts, the `-layout` line of the chart's own page, checked against the shares the audit's text states. Nine claims supported. Mitte's 2024 defect count stays provisional because the district gives a rounded figure.
