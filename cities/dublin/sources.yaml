@@ -104,3 +104,39 @@
   retrieved: '2026-12-13'
   archive: sources/c8327e2ecdf0c269f5fe0730410eeab47a153c6d3680532cd96ab5bf695e8873.pdf
   robots_checked: true
+- id: dcc-annual-report-2024
+  name: Dublin City Council annual report and accounts 2024
+  publisher: Dublin City Council
+  source_type: council_document
+  url: https://www.dublincity.ie/sites/default/files/2025-11/dublin-city-council-annual-report-and-accounts-2024.pdf
+  status: listed
+  notes: 'Listed by Extract 2026-12-13 from a web search; not opened. Irish council annual reports usually
+    carry the national performance indicators, including the share of regional and local roads in each
+    PSCI band (R1) and the kilometres resurfaced or strengthened (R2). Kinds: measured_condition, program_output,
+    spending.'
+- id: dcc-service-delivery-progress-2025
+  name: Annual service delivery plan progress report 2025
+  publisher: Dublin City Council
+  source_type: council_document
+  url: https://www.dublincity.ie/sites/default/files/2026-05/annual-service-delivery-plan-progress-report-2025.pdf
+  status: listed
+  notes: 'Listed by Extract 2026-12-13 from a web search; not opened. May report road maintenance targets
+    and results for 2025. Kinds: program_output, response_time.'
+- id: noac-pi-report-2023
+  name: NOAC performance indicators in local authorities 2023 (copy hosted by Monaghan County Council)
+  publisher: National Oversight and Audit Commission
+  source_type: statistics_body
+  url: https://monaghan.ie/corporateservices/wp-content/uploads/sites/9/2024/11/20240918-NOAC-PI-Report-2023-1.pdf
+  status: listed
+  notes: 'Listed by Extract 2026-12-13 from a web search; not opened. The commission''s report for all 31
+    councils, so it should give Dublin City''s road condition indicator beside the national figures. This
+    is a copy on another council''s site; record that, and prefer the commission''s own copy if one is found.
+    Kinds: measured_condition, program_output.'
+- id: noac-pi-trend-2014-2019
+  name: National performance indicator trend report 2014 to 2019
+  publisher: Local Government Management Agency
+  source_type: statistics_body
+  url: https://localgov.ie/sites/default/files/2024-04/national-performance-indicator-trend-report-2014-2019.pdf
+  status: listed
+  notes: 'Listed by Extract 2026-12-13 from a web search; not opened. Trend of the same indicators by council,
+    for an earlier baseline. Kind: measured_condition.'
