@@ -39,3 +39,13 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Eight sources listed, found by web search only; no page was opened. Demand has DansMaRue, the city's anomaly reporting dataset, published on data.gouv.fr; the city's annual report pages on DansMaRue for 2022 and 2023 may give totals by category. Condition is the gap: no road condition index turned up, only a road surface plan dataset that maps carriageways. The Cour des comptes report on road policy in Ile-de-France (September 2025) is the oversight lead.
 
 Open after this run: whether DansMaRue codes potholes separately from other road defects; whether Paris publishes any pavement condition measure; whether the Cour des comptes report covers the city's own streets.
+
+## Extract result (2026-12-13)
+
+Three claims written, all reported demand from the city's annual report pages on Dans Ma Rue. The 2021 page (archived as paris-cdn-2022-11, whose PDF title names a 2020 cycling page though its contents are the 2021 Dans Ma Rue page) gives 4,206 roadway (Chaussée) reports among 55,937 handled by the road services, with counts by category. The 2023 page gives 62,598 reports for the road services and the roadway's share, 6.1 per cent, but no counts by category. The 2022 page gives the same kind of shares and is not used, since 2023 is newer. The roadway category covers any carriageway defect, not potholes alone.
+
+The Cour des comptes report on road policy in Ile-de-France (September 2025) says Paris has no complete diagnosis of the condition of the boulevard périphérique's roadway, bought a computer-aided management tool in 2024 with 2025 survey data still to be integrated, and renews road surfaces late in their life. It states the city's 2023 road spending in euros (operating and investment, with the périphérique split out), which stays out of the ledger until the publish check accepts a euro unit (proposal 2026-12-13-001). The data.gouv.fr dataset pages and the road surface plan page have no aggregate figures, and the record-level Dans Ma Rue CSV is not used.
+
+Follow-up for Monitor: the dataset page links the city's own copy at opendata.paris.fr (dataset id dans-ma-rue), whose Explore API could give counts by type and year without records. Not listed this run.
+
+Next: Assess.
