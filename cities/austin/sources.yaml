@@ -1,67 +1,88 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: austin-segment-condition-aggregated
   name: Strategic measure, street segment condition data aggregated (dataset)
   publisher: City of Austin
   source_type: open_data_portal
   url: https://data.amerigeoss.org/dataset/strategic-measure-street-segment-condition-data-aggregated
-  status: listed
-  notes: 'Mirror of a city dataset; find the city''s own download. Kind: measured_condition.'
+  status: fetched
+  notes: 'Mirror of a city dataset; find the city''s own download. Kind: measured_condition. Fetch 2026-12-13:
+    HTTP 200, text/html, 42027 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/c1387258d21a40edcf3eba5bb3a67f490f5143b23c0d7c8370aa15d7ef154a25.html
+  robots_checked: true
 - id: austin-me8-percentage
   name: M.E.8 percentage of street network lane miles in fair to excellent condition (dataset)
   publisher: City of Austin
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/m-e-8-percentage-of-street-network-lane-miles-in-fair-to-excellent-condition
-  status: listed
-  notes: 'Headline condition measure. Kind: measured_condition.'
+  status: unavailable
+  notes: 'Headline condition measure. Kind: measured_condition. Fetch 2026-12-13: HTTP 404 Not Found.'
+  retrieved: '2026-12-13'
 - id: austin-me8-number
   name: M.E.8 number and percentage of lane miles in fair to excellent condition (dataset)
   publisher: City of Austin
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/m-e-8-number-and-percentage-of-street-network-lane-miles-in-fair-to-excellent-condition
-  status: listed
-  notes: Gives lane miles as well as the share.
+  status: unavailable
+  notes: 'Gives lane miles as well as the share. Fetch 2026-12-13: HTTP 404 Not Found.'
+  retrieved: '2026-12-13'
 - id: austin-conditions-by-district
   name: Street conditions by council district, draft (dataset)
   publisher: City of Austin
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/street-conditions-by-council-district-draft
-  status: listed
-  notes: Marked draft; confirm status before any claim.
+  status: fetched
+  notes: 'Marked draft; confirm status before any claim. Fetch 2026-12-13: HTTP 200, text/html, 139174
+    bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/7ba9161d0faad2781f5a251729adb0932b558a23e2aee351fa485d1e6014edc8.html
+  robots_checked: true
 - id: austin-condition-scores-layer
   name: Street condition scores feature service
   publisher: Austin Transportation and Public Works
   source_type: open_data_portal
   url: https://services.arcgis.com/0L95CJ0VTaxqcmED/ArcGIS/rest/services/TRANSPORTATION_pw_street_condition_scores/FeatureServer
-  status: listed
-  notes: Segment-level; aggregate by length only.
+  status: unavailable
+  notes: 'Segment-level; aggregate by length only. Fetch 2026-12-13: not retrieved, robots.txt returned
+    HTTP 403.'
+  retrieved: '2026-12-13'
 - id: austin-311-tpw
   name: 311 service requests, Austin Transportation and Public Works (dataset)
   publisher: City of Austin
   source_type: open311
   url: https://catalog.data.gov/dataset/311-service-requests-austin-transportation-and-public-works-64c42
-  status: listed
-  notes: 'Record-level; aggregate pothole types only. Kinds: reported_demand, response_time.'
+  status: unavailable
+  notes: 'Record-level; aggregate pothole types only. Kinds: reported_demand, response_time. Fetch 2026-12-13:
+    HTTP 404 Not Found.'
+  retrieved: '2026-12-13'
 - id: austin-preventative-maintenance
   name: Street preventative maintenance
   publisher: Austin Transportation and Public Works
   source_type: agency_page
   url: https://austintexas.gov/page/street-preventative-maintenance
-  status: listed
-  notes: 'May give lane miles treated and the condition goal. Kinds: program_output, policy.'
+  status: fetched
+  notes: 'May give lane miles treated and the condition goal. Kinds: program_output, policy. Fetch 2026-12-13:
+    HTTP 200, text/html, 118934 bytes, final URL https://www.austintexas.gov/transportation-public-works/programs/street-maintenance-program.'
+  retrieved: '2026-12-13'
+  archive: sources/143235cd6da7b1349175cbed5087c50ee19c0ea6d6864dc5868b5a7dc836c35f.html
+  robots_checked: true
 - id: austin-council-doc-465119
   name: Council document 465119
   publisher: City of Austin
   source_type: council_document
   url: https://services.austintexas.gov/edims/document.cfm?id=465119
-  status: listed
-  notes: Subject unconfirmed; came up for street condition.
+  status: fetched
+  notes: 'Subject unconfirmed; came up for street condition. Fetch 2026-12-13: HTTP 200, application/pdf,
+    1915512 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/ffb2a78b864e04bd7ff11c9f4e73c07983d9c0624593afeed73f5bcdeee65d05.pdf
+  robots_checked: true
 - id: austin-report-pothole-faq
   name: Where can I report a pothole or other street maintenance issue
   publisher: City of Austin
   source_type: agency_page
   url: https://www.austintexas.gov/faq/where-can-i-report-pothole-or-other-street-maintenance-issue
-  status: listed
-  notes: Context on intake; no figures expected.
+  status: unavailable
+  notes: 'Context on intake; no figures expected. Fetch 2026-12-13: HTTP 404 Not Found.'
+  retrieved: '2026-12-13'
