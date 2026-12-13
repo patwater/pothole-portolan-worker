@@ -49,3 +49,7 @@ The Cour des comptes report on road policy in Ile-de-France (September 2025) say
 Follow-up for Monitor: the dataset page links the city's own copy at opendata.paris.fr (dataset id dans-ma-rue), whose Explore API could give counts by type and year without records. Not listed this run.
 
 Next: Assess.
+
+## Assess result (2026-12-13)
+
+All three claims re-derived from `pdftotext -raw` lines and marked supported. Each year's road services total comes from the chart's series line rather than the trend text; the 2023 page's series repeats the 2021 total, which confirms that the oddly titled 2021 file is the 2021 page. The roadway count of 2021 divided by that year's total rounds to the shown 8 per cent. Next: Draft.

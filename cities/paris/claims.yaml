@@ -12,7 +12,7 @@
   kind: reported_demand
   method: Read from the category chart on the city's 2021 annual report page on Dans Ma Rue, row 'Chaussée'; its
     share of the road services' total on the same page was recomputed and matches the rounded percentage shown.
-  confidence: provisional
+  confidence: supported
   caveats: Reports through Dans Ma Rue, the city's app for problems in public space, are counts of what residents
     reported, not a measure of the streets; the city's own page says raw counts should be weighed against each district's
     area and population. The roadway category covers any defect in the carriageway, not potholes alone. The total
@@ -30,7 +30,7 @@
   kind: reported_demand
   method: Read from the trend text on the city's 2023 annual report page on Dans Ma Rue, which matches the last
     bar of the road services series in the chart.
-  confidence: provisional
+  confidence: supported
   caveats: Reports through Dans Ma Rue, the city's app for problems in public space, are counts of what residents
     reported, not a measure of the streets; the city's own page says raw counts should be weighed against each district's
     area and population. The count covers every road service category, from street furniture and lighting to signs
@@ -46,7 +46,7 @@
   period: '2023'
   kind: reported_demand
   method: Read from the category chart on the city's 2023 annual report page on Dans Ma Rue, row 'Chaussée'.
-  confidence: provisional
+  confidence: supported
   caveats: Reports through Dans Ma Rue, the city's app for problems in public space, are counts of what residents
     reported, not a measure of the streets; the city's own page says raw counts should be weighed against each district's
     area and population. The 2023 page gives shares only, not counts by category. The roadway category covers any
