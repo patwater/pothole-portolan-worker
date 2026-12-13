@@ -1,67 +1,89 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: hel-open311-api
   name: The Issue Reporting API of the City of Helsinki
   publisher: City of Helsinki
   source_type: open311
   url: https://hri.fi/data/en/dataset/helsingin-kaupungin-palauterajapinta
-  status: listed
-  notes: 'Open311 endpoint; aggregate by service code. Kinds: reported_demand, response_time.'
+  status: unavailable
+  notes: 'Open311 endpoint; aggregate by service code. Kinds: reported_demand, response_time. Fetch 2026-12-13:
+    not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: hel-open311-description
   name: Open311 API description (October 2025)
   publisher: City of Helsinki
   source_type: open311
   url: https://www.hel.fi/static/avoindata/kanslia/Open311_API_description_011025.pdf
-  status: listed
-  notes: Service codes and fields.
+  status: fetched
+  notes: 'Service codes and fields. Fetch 2026-12-13: HTTP 200, application/pdf, 246792 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/695ac89f81de5ca1999b269d268a1bdc53240e1fb4e38a7881cc4eb29cd9ed97.pdf
+  robots_checked: true
 - id: hel-dev-open311
   name: Open311 on the developer site
   publisher: City of Helsinki
   source_type: open311
   url: https://dev.hel.fi/apis/open311/
   status: listed
-  notes: Developer notes for the same API.
+  notes: 'Developer notes for the same API. Fetch 2026-12-13: robots.txt could not be read (temporary
+    network failure); left listed to retry later (attempt 1 of 3).'
 - id: hel-pavement-condition
   name: Measurements of the pavement condition of the main street network in Helsinki
   publisher: City of Helsinki
   source_type: open_data_portal
   url: https://hri.fi/data/en/dataset/3ef1345d-10b6-4768-98a7-ba55496cdd2c
-  status: listed
-  notes: 'Measured condition on main streets. Kind: measured_condition.'
+  status: unavailable
+  notes: 'Measured condition on main streets. Kind: measured_condition. Fetch 2026-12-13: not retrieved,
+    robots.txt returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: hel-pavement-condition-wfs
   name: Pavement condition measurements, WFS API
   publisher: City of Helsinki
   source_type: open_data_portal
   url: https://hri.fi/data/en/dataset/helsingin-paakatuverkon-paallysteiden-kuntomittaukset/resource/d1257f74-f0af-4b63-bf24-b19c412afcd1
-  status: listed
-  notes: Segment-level; aggregate by length only.
+  status: unavailable
+  notes: 'Segment-level; aggregate by length only. Fetch 2026-12-13: not retrieved, robots.txt returned
+    HTTP 403.'
+  retrieved: '2026-12-13'
 - id: hel-feedback-statistics
   name: Statistics and utilization of feedback
   publisher: City of Helsinki
   source_type: agency_page
   url: https://www.hel.fi/en/decision-making/get-involved/develop-the-city/statistics-and-utilization-of-feedback
-  status: listed
-  notes: 'May give feedback totals by topic. Kind: reported_demand.'
+  status: fetched
+  notes: 'May give feedback totals by topic. Kind: reported_demand. Fetch 2026-12-13: HTTP 200, text/html,
+    121490 bytes, final URL https://www.hel.fi/en/decision-making/get-involved/develop-the-city/palautteiden-hyodyntaminen-ja-tilastot.'
+  retrieved: '2026-12-13'
+  archive: sources/f728ec75957b07017cc21ac88e1f5aa807c7051386a7fa166f604f6c97957df0.html
+  robots_checked: true
 - id: hel-maintenance-surveys
   name: Answers to the surveys on summer and winter maintenance
   publisher: City of Helsinki
   source_type: other
   url: https://hri.fi/data/en/dataset/93c5db99-e8f3-4085-a3ca-695365908a38
-  status: listed
-  notes: Satisfaction surveys; never a condition measure.
+  status: unavailable
+  notes: 'Satisfaction surveys; never a condition measure. Fetch 2026-12-13: not retrieved, robots.txt
+    returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: hel-asphalting-news
   name: Asphalting of streets begins
   publisher: City of Helsinki
   source_type: agency_page
   url: https://www.hel.fi/en/news/asphalting-of-streets-begins-see-worksites-in-helsinki-map-service
-  status: listed
-  notes: 'Yearly repaving program. Kind: program_output.'
+  status: fetched
+  notes: 'Yearly repaving program. Kind: program_output. Fetch 2026-12-13: HTTP 200, text/html, 116716
+    bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/8d4b4e70d96ca838d39103deccfb95bda3de03676da49a7dc0ba5cbdd9e6f02d.html
+  robots_checked: true
 - id: hel-aineistoja-05-22
   name: Kaupunkiympäristö publication 05/22
   publisher: City of Helsinki Urban Environment
   source_type: pavement_report
   url: https://www.hel.fi/static/liitteet/kaupunkiymparisto/julkaisut/aineistot/aineistoja-05-22.pdf
-  status: listed
-  notes: Subject unconfirmed; came up for pavement condition.
+  status: fetched
+  notes: 'Subject unconfirmed; came up for pavement condition. Fetch 2026-12-13: HTTP 200, application/pdf,
+    1872365 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/d6b1cd68ac7103ab4ad682dc617b0f4fbfd49191b505c4b55683997b6981c8ae.pdf
+  robots_checked: true
