@@ -8,7 +8,8 @@
   status: listed
   notes: 'Primary network maintenance document; date unconfirmed. Kinds: program_output, policy. Fetch
     2026-12-13: robots.txt could not be read (temporary network failure); left listed to retry later (attempt
-    1 of 3).'
+    1 of 3). Fetch 2026-12-13: robots.txt could not be read (temporary network failure); left listed to
+    retry later (attempt 2 of 3).'
 - id: infocdmx-open-data-2024
   name: Diagnóstico de datos abiertos 2024
   publisher: INFO CDMX
