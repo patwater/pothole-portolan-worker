@@ -1,60 +1,79 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: dc-311-2026
   name: 311 City Service Requests in 2026 (dataset)
   publisher: DC Office of the Chief Technology Officer
   source_type: open311
   url: https://catalog.data.gov/dataset/311-city-service-requests-in-2026
-  status: listed
-  notes: 'Record-level; aggregate pothole service codes only. Kinds: reported_demand, response_time.'
+  status: fetched
+  notes: 'Record-level; aggregate pothole service codes only. Kinds: reported_demand, response_time. Fetch
+    2026-12-13: HTTP 200, text/html, 160498 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/8f8edc57e213cae114e747fd8865d1c88b7b7afa03b86a46710b2a24c1d4fbc2.html
+  robots_checked: true
 - id: dc-311-2025
   name: 311 City Service Requests in 2025 (dataset)
   publisher: DC Office of the Chief Technology Officer
   source_type: open311
   url: https://catalog-beta.data.gov/dataset/311-city-service-requests-in-2025
-  status: listed
-  notes: Last full year.
+  status: unavailable
+  notes: 'Last full year. Fetch 2026-12-13: HTTP 404 Not Found.'
+  retrieved: '2026-12-13'
 - id: dc-pci
   name: Pavement Condition Index (dataset)
   publisher: District Department of Transportation
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/pavement-condition-index
-  status: listed
-  notes: 'Segment-level; aggregate by length. Kind: measured_condition.'
+  status: fetched
+  notes: 'Segment-level; aggregate by length. Kind: measured_condition. Fetch 2026-12-13: HTTP 200, text/html,
+    152630 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/b799c02f7b251f3ce618536c42e8dc56f70a0c9f4911767f00ae52d12ad3ea0f.html
+  robots_checked: true
 - id: dc-pci-2022
   name: Pavement Condition Index 2022 (dataset)
   publisher: District Department of Transportation
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/pavement-condition-index-2022
-  status: listed
-  notes: Earlier edition for trend.
+  status: fetched
+  notes: 'Earlier edition for trend. Fetch 2026-12-13: HTTP 200, text/html, 151145 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/e2183196096cb60bb65f178515508f930b7de0f925210a5f4ee5380889db9a60.html
+  robots_checked: true
 - id: dc-pci-2019
   name: Pavement Condition Index 2019 (dataset)
   publisher: Publisher unconfirmed
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/pavement-condition-index-2019
-  status: listed
-  notes: Came up in a DC search; confirm it is DDOT's before use.
+  status: unavailable
+  notes: 'Came up in a DC search; confirm it is DDOT''s before use. Fetch 2026-12-13: HTTP 404 Not Found.'
+  retrieved: '2026-12-13'
 - id: dc-pci-feature-service
   name: PavementConditionIndex feature service
   publisher: District Department of Transportation
   source_type: open_data_portal
   url: https://rh.dcgis.dc.gov/dcgis/rest/services/DDOT/PavementConditionIndex/FeatureServer
   status: listed
-  notes: Live layer behind the dataset.
+  notes: 'Live layer behind the dataset. Fetch 2026-12-13: robots.txt could not be read (temporary network
+    failure); left listed to retry later (attempt 1 of 3).'
 - id: dc-pavement-map-layers
   name: DDOT Pavement map service layers
   publisher: District Department of Transportation
   source_type: open_data_portal
   url: https://maps2.dcgis.dc.gov/DCGIS/rest/services/DDOT/Pavement/MapServer/layers
-  status: listed
-  notes: Layer list; may include paving plans.
+  status: fetched
+  notes: 'Layer list; may include paving plans. Fetch 2026-12-13: HTTP 200, text/html, 18736 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/f74abf7675c5c724ca55f1ca1623820351110e84ce11b65898d6935f5ecc987f.html
+  robots_checked: true
 - id: dc-request-repairs
   name: Request repairs
   publisher: District Department of Transportation
   source_type: agency_page
   url: https://ddot.dc.gov/page/request-repairs
-  status: listed
-  notes: 'May state the pothole repair standard in business days. Kind: policy.'
+  status: fetched
+  notes: 'May state the pothole repair standard in business days. Kind: policy. Fetch 2026-12-13: HTTP
+    200, text/html, 133574 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/12f2051b708d95a4d91e51cb1cafaaca36eefe1e0cf68a102cc64270997bf839.html
+  robots_checked: true
