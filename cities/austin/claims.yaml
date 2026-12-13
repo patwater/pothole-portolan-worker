@@ -21,7 +21,7 @@
       value aggregates the three most recent survey years.
   method: Read from the Streets Condition slide of the RAMP presentation; recomputed from the lane miles by grade,
     which give the same share.
-  confidence: provisional
+  confidence: supported
   caveats: The grade table covers 7,952 lane miles; the same presentation gives the network as 7,979 lane miles.
     City-maintained streets only; state highways are not included.
 - source_url: https://services.austintexas.gov/edims/document.cfm?id=465119
@@ -44,7 +44,7 @@
       tables says a contract vendor surveys one third to one half of the city each year and that each year's reported
       value aggregates the three most recent survey years.
   method: Read from the lane-miles column of the Streets Condition slide of the RAMP presentation.
-  confidence: provisional
+  confidence: supported
   caveats: The grade table covers 7,952 lane miles; the same presentation gives the network as 7,979 lane miles.
     City-maintained streets only; state highways are not included. Together D and F make up 29.8 per cent of graded
     lane miles.
@@ -83,7 +83,7 @@
   period: stated December 2026
   kind: policy
   method: Read from the street maintenance program page; the RAMP presentation gives the same goal.
-  confidence: provisional
+  confidence: supported
   caveats: A goal, not a measurement.
 - source_url: https://services.austintexas.gov/edims/document.cfm?id=465119
   retrieved: '2026-12-13'
@@ -97,6 +97,6 @@
   kind: program_output
   method: Read from the Planned FY26 Maintenance list on the Streets slide; the four treatments were checked to
     sum to the total.
-  confidence: provisional
+  confidence: supported
   caveats: A plan, not work done. Crack seal 200, fog seal 250, seal coat 275 and overlay 160 lane miles; the slide
     labels them miles and the overview lane miles.

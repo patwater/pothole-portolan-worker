@@ -56,3 +56,7 @@ Not written:
 - **311 and repair times.** The TPW 311 catalog entry and the M-E-8 entries answered 404, and the segment layer was refused by robots.txt.
 
 Follow-up for Monitor: the aggregated condition tables on data.austintexas.gov (Socrata ids `hik3-m8t2`, FY2018 onward, and `un9d-25i8`, FY2018 to FY2019 by council district, marked draft) are small aggregate tables that would give a condition series; neither has been listed as a source yet.
+
+## Assess result (2026-12-13)
+
+Script: `scripts/assess_austin.py`. Four claims supported and one kept provisional. The second path reads the RAMP deck as raw lines, where each grade's lane miles stand on their own line, and recomputes the satisfactory share from them (70.2, matching the slide). The treatments are summed to the planned total. The arterial share stays provisional because the slide does not say whether the class shares are of lane miles or of segments.
