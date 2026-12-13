@@ -1,60 +1,85 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: boston-311-requests
   name: 311 Service Requests (dataset)
   publisher: City of Boston
   source_type: open311
   url: https://data.boston.gov/dataset/311-service-requests
-  status: listed
-  notes: 'Record-level; aggregate pothole case types only. Kinds: reported_demand, response_time.'
+  status: unavailable
+  notes: 'Record-level; aggregate pothole case types only. Kinds: reported_demand, response_time. Fetch
+    2026-12-13: HTTP 403 Forbidden.'
+  retrieved: '2026-12-13'
 - id: boston-pavement-condition-layer
   name: Pavement and sidewalk condition, pavement condition layer
   publisher: Boston Public Works
   source_type: open_data_portal
   url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3
-  status: listed
-  notes: 'Segment-level condition; aggregate by length only. Kind: measured_condition.'
+  status: fetched
+  notes: 'Segment-level condition; aggregate by length only. Kind: measured_condition. Fetch 2026-12-13:
+    HTTP 200, text/html, 14541 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/bf41e427c1de056c8dfecda4abcc88008e440d11f4563c2bed8c4549f3c81506.html
+  robots_checked: true
 - id: boston-cityscore
   name: CityScore
   publisher: City of Boston Analytics Team
   source_type: agency_page
   url: https://www.boston.gov/cityscore
-  status: listed
-  notes: 'May report on-time pothole repair against a target. Kind: response_time.'
+  status: fetched
+  notes: 'May report on-time pothole repair against a target. Kind: response_time. Fetch 2026-12-13: HTTP
+    200, text/html, 117890 bytes, final URL https://www.boston.gov/departments/analytics-team/cityscore.'
+  retrieved: '2026-12-13'
+  archive: sources/f1763b22d58c2c0c3b2f74580029a0a910daacf1b5a650e13dd88c46332a4144.html
+  robots_checked: true
 - id: boston-about-results
   name: Boston About Results
   publisher: City of Boston Finance
   source_type: budget
   url: https://www.boston.gov/finance/boston-about-results
-  status: listed
-  notes: 'Performance measures by department. Kinds: program_output, response_time.'
+  status: fetched
+  notes: 'Performance measures by department. Kinds: program_output, response_time. Fetch 2026-12-13:
+    HTTP 200, text/html, 117868 bytes, final URL https://www.boston.gov/departments/analytics-team/cityscore.'
+  retrieved: '2026-12-13'
+  archive: sources/cdd7b832e8ae3828b1505286f53a303e3c1bf550915bac34c1ec49a18bd734cb.html
+  robots_checked: true
 - id: boston-automated-pothole-detection
   name: Automated pothole detection
   publisher: City of Boston Analytics Team
   source_type: agency_page
   url: https://boston.gov/departments/analytics-team/automated-pothole-detection-0
-  status: listed
-  notes: 'Method or pilot page; figures uncertain. Kind: policy.'
+  status: fetched
+  notes: 'Method or pilot page; figures uncertain. Kind: policy. Fetch 2026-12-13: HTTP 200, text/html,
+    69233 bytes, final URL https://www.boston.gov/departments/analytics-team/automated-pothole-detection-0.'
+  retrieved: '2026-12-13'
+  archive: sources/62fa237be4d0f01f1fcb80246bb2acc15e2480797082f13e68b6a12fefab8f4e.html
+  robots_checked: true
 - id: boston-streets-safety-projects
   name: Projects to improve safety on Boston's streets
   publisher: Boston Streets Cabinet
   source_type: agency_page
   url: https://boston.gov/government/cabinets/streets-cabinet/projects-improve-safety-bostons-streets
-  status: listed
-  notes: 'May list paving programs. Kind: program_output.'
+  status: fetched
+  notes: 'May list paving programs. Kind: program_output. Fetch 2026-12-13: HTTP 200, text/html, 83993
+    bytes, final URL https://www.boston.gov/government/cabinets/streets-cabinet/projects-improve-safety-bostons-streets.'
+  retrieved: '2026-12-13'
+  archive: sources/35e0232d42f7f9c3810d6e01b4a4511c9c13deb08422ce16f54af28a3e34d060.html
+  robots_checked: true
 - id: boston-globe-pothole-tracker
   name: Boston Globe pothole tracker (open data showcase)
   publisher: Analyze Boston
   source_type: other
   url: https://data.boston.gov/showcase/boston-globe-pothole-tracker
-  status: listed
-  notes: Journalism built on the 311 data; a lead only.
+  status: unavailable
+  notes: 'Journalism built on the 311 data; a lead only. Fetch 2026-12-13: HTTP 403 Forbidden.'
+  retrieved: '2026-12-13'
 - id: bostoncom-repeat-potholes-2026
   name: Boston's potholes keep coming back (boston.com, December 2 2026)
   publisher: boston.com
   source_type: other
   url: https://www.boston.com/news/local-news/2026/12/02/bostons-potholes-keep-coming-back-heres-where-the-same-ones-have-been-reported-for-years/
-  status: listed
-  notes: Journalism; use only to find the data it cites.
+  status: fetched
+  notes: 'Journalism; use only to find the data it cites. Fetch 2026-12-13: HTTP 200, text/html, 276660
+    bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/ecaa8324981519c8fc8b955cdfc48f7f67bb436fdb109de4d7dfc45d3d99cdfe.html
+  robots_checked: true
