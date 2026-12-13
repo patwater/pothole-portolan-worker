@@ -1,0 +1,39 @@
+# Nairobi: working notes
+
+Behavior: Scout, 2026-12-13. Nothing here is a claim. Every statement below is a hypothesis drawn from background knowledge, not from a fetched page, and no search or fetch was made in this run. No figure below may be used until Fetch archives its source and Extract writes a claim. Names of agencies, datasets, programmes and reports are leads for Discover to confirm, not facts.
+
+Nairobi is the fifth of the original pilot cities in the agenda, proposed as a sparse-data regime.
+
+## Data regime (appears to be)
+
+A sparse-data regime split between two road authorities. Nairobi City County appears to maintain most local streets, while national bodies (the Kenya Urban Roads Authority for urban trunk roads, under the roads ministry) appear to maintain the major roads, so a pothole on one street and one on the next may belong to different agencies. There appears to be no open service request system that publishes pothole reports as data. What may exist is budget and audit material: the county budget and its implementation reports from the Controller of Budget, the Auditor-General's reports on the county and on the urban roads authority, Kenya Roads Board allocations from the fuel levy, tenders for road maintenance, and the authorities' own annual reports or road condition surveys. If that holds, Nairobi tests how a dossier reads when "not found" is the main finding.
+
+| Strand | What appears to exist | Kind when extracted |
+|--------|-----------------------|---------------------|
+| Demand | Little or nothing published as data; complaints may appear in news or social media only | `reported_demand` |
+| Condition | Possibly a national road condition survey that covers urban roads, as a share in good, fair and poor | `measured_condition` |
+| Spending | County roads budget lines; road maintenance levy allocations to the urban roads authority and the county | `spending` |
+| Repair output | Kilometres maintained or patched, if annual reports state them | `program_output` |
+| Oversight | Auditor-General and Controller of Budget reports | `policy` or caveats |
+
+## Things to watch for in later behaviors
+
+- **Two authorities.** Record which authority each figure covers; a national figure is not a Nairobi figure unless the source breaks it out.
+- **Fiscal year.** Kenya's fiscal year runs July to June; keep each source's fiscal year as it states it.
+- **Currency.** Spending will be in Kenya shillings; a non-dollar spending claim is held until the publish check accepts its currency (proposal 2026-12-13-001).
+- **Demand is not condition.** Any count of reports stays `reported_demand`, is never placed beside a condition figure as a measure of the road, and is never used to rank this city against another.
+- **Journalism.** Press coverage of potholes is likely to be the most plentiful material; it is a lead only, never a claim.
+- **Record-level data.** Rule 7 applies: aggregates only.
+- **Index.** Do not assume a PCI. Record the index name, scale, survey year, share of the network surveyed and method as the source gives them.
+- **Identifiers.** Any dataset id or page name in this file is a guess until Discover confirms it; Fetch must not build a URL from one.
+
+## Open questions for Discover and Fetch
+
+1. Does the county or the urban roads authority publish any road condition survey for Nairobi?
+2. Which county budget line and which levy allocation cover road maintenance in Nairobi?
+3. Do the Auditor-General's reports on the county or the urban roads authority say anything about road maintenance or potholes?
+4. Is there any public complaints channel whose counts are published?
+
+## Scout result (2026-12-13)
+
+No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
