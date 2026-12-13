@@ -1,91 +1,123 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: mmr-2026-dot
   name: Mayor's Management Report FY2026, Department of Transportation chapter
   publisher: NYC Mayor's Office of Operations
   source_type: pavement_report
   url: https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/dot.pdf
-  status: listed
+  status: unavailable
   notes: 'May report the share of streets rated good and average days to close a pothole work order. Kinds:
-    measured_condition, response_time, program_output.'
+    measured_condition, response_time, program_output. Fetch 2026-12-13: not retrieved, robots.txt returned
+    HTTP 403.'
+  retrieved: '2026-12-13'
 - id: pmmr-2026-dot
   name: Preliminary Mayor's Management Report FY2026, DOT chapter
   publisher: NYC Mayor's Office of Operations
   source_type: pavement_report
   url: https://www.nyc.gov/assets/operations/downloads/pdf/pmmr2026/dot.pdf
-  status: listed
-  notes: Mid-year edition; useful only to check periods against the full report.
+  status: unavailable
+  notes: 'Mid-year edition; useful only to check periods against the full report. Fetch 2026-12-13: not
+    retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: mmr-2025-dot
   name: Mayor's Management Report FY2025, DOT chapter
   publisher: NYC Mayor's Office of Operations
   source_type: pavement_report
   url: https://www.nyc.gov/assets/operations/downloads/pdf/mmr2025/dot.pdf
-  status: listed
-  notes: Prior year for trend; same indicators expected.
+  status: unavailable
+  notes: 'Prior year for trend; same indicators expected. Fetch 2026-12-13: not retrieved, robots.txt
+    returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: mmr-2020-dot
   name: Mayor's Management Report FY2020, DOT chapter
   publisher: NYC Mayor's Office of Operations
   source_type: pavement_report
   url: https://www.nyc.gov/assets/operations/downloads/pdf/mmr2020/dot.pdf
-  status: listed
-  notes: Older edition for a five-year comparison.
+  status: unavailable
+  notes: 'Older edition for a five-year comparison. Fetch 2026-12-13: not retrieved, robots.txt returned
+    HTTP 403.'
+  retrieved: '2026-12-13'
 - id: nyc-street-pavement-rating
   name: Street Pavement Rating (dataset)
   publisher: NYC Department of Transportation
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/street-pavement-rating
-  status: listed
+  status: fetched
   notes: 'Catalog entry for the segment-level pavement rating; the actual download link must come from
-    the catalog page. Kind: measured_condition.'
+    the catalog page. Kind: measured_condition. Fetch 2026-12-13: HTTP 200, text/html, 151313 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/e5e48fa989fccb5b1219f9d524b246cc2ad2643692122d54b83cac3dc85924bb.html
+  robots_checked: true
 - id: nyc-pothole-work-orders-closed
   name: Street Pothole Work Orders, Closed (dataset)
   publisher: NYC Department of Transportation
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/street-pothole-work-orders-closed-dataset
-  status: listed
-  notes: 'Record-level work orders; aggregate only. Kinds: program_output, response_time.'
+  status: fetched
+  notes: 'Record-level work orders; aggregate only. Kinds: program_output, response_time. Fetch 2026-12-13:
+    HTTP 200, text/html, 153301 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/76ded56d95b0074ec4d8beadde66d093650f649bcaf8e654773977a930588f9c.html
+  robots_checked: true
 - id: nyc-pothole-metadata
   name: Street potholes dataset metadata
   publisher: NYC Department of Transportation
   source_type: agency_page
   url: https://www.nyc.gov/html/dot/downloads/pdf/street-potholes-metadata.pdf
-  status: listed
-  notes: Field definitions for the work orders dataset; needed to know which date is which.
+  status: unavailable
+  notes: 'Field definitions for the work orders dataset; needed to know which date is which. Fetch 2026-12-13:
+    not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: nyc-311-requests
   name: 311 Service Requests from 2010 to Present (dataset)
   publisher: NYC Office of Technology and Innovation
   source_type: open311
   url: https://catalog.data.gov/dataset/311-service-requests-from-2010-to-present
-  status: listed
+  status: fetched
   notes: 'Very large and record-level; fetch an aggregated query for pothole complaint types only. Kind:
-    reported_demand.'
+    reported_demand. Fetch 2026-12-13: HTTP 200, text/html, 155062 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/c0f2f8784d8279ae67db5cbb8c5936e4979c722c4832a252d55aab47de5ce6c2.html
+  robots_checked: true
 - id: comptroller-pothole-repair-audit
   name: Audit of the performance of DOT's pothole repair program
   publisher: NYC Comptroller
   source_type: audit
   url: https://comptroller.nyc.gov/reports/audit-report-on-the-performance-of-the-new-york-city-department-of-transportations-pothole-repair-program
-  status: listed
-  notes: 'Date unconfirmed. Kinds: response_time, policy.'
+  status: fetched
+  notes: 'Date unconfirmed. Kinds: response_time, policy. Fetch 2026-12-13: HTTP 200, text/html, 104967
+    bytes, final URL https://comptroller.nyc.gov/reports/audit-report-on-the-performance-of-the-new-york-city-department-of-transportations-pothole-repair-program/.'
+  retrieved: '2026-12-13'
+  archive: sources/4739f79a92f6d2e587166591fe767eca95bfc5dae7e06c66ba654c2e4898533a.html
+  robots_checked: true
 - id: comptroller-pothole-tracking-audit
   name: Audit of DOT's tracking of pothole repairs
   publisher: NYC Comptroller
   source_type: audit
   url: https://comptroller.nyc.gov/reports/audit-report-on-the-department-of-transportations-tracking-of-pothole-repairs
-  status: listed
-  notes: Date unconfirmed; may question how repairs are counted.
+  status: fetched
+  notes: 'Date unconfirmed; may question how repairs are counted. Fetch 2026-12-13: HTTP 200, text/html,
+    102234 bytes, final URL https://comptroller.nyc.gov/reports/audit-report-on-the-department-of-transportations-tracking-of-pothole-repairs/.'
+  retrieved: '2026-12-13'
+  archive: sources/37c215520294cb75c2e89c3f56b7288141bf4578f7c3489a3dab0c431d430d5d.html
+  robots_checked: true
 - id: comptroller-mmr-indicators-audit
   name: Audit of DOT's performance indicators in the Mayor's Management Report
   publisher: NYC Comptroller
   source_type: audit
   url: https://comptroller.nyc.gov/reports/audit-report-on-the-department-of-transportations-performance-indicators-as-reported-in-the-mayors-management-report
-  status: listed
-  notes: May say whether the MMR pothole and street rating figures can be relied on.
+  status: fetched
+  notes: 'May say whether the MMR pothole and street rating figures can be relied on. Fetch 2026-12-13:
+    HTTP 200, text/html, 101325 bytes, final URL https://comptroller.nyc.gov/reports/audit-report-on-the-department-of-transportations-performance-indicators-as-reported-in-the-mayors-management-report/.'
+  retrieved: '2026-12-13'
+  archive: sources/6acc2483a82ea2b3e318b53f48247ad7db56aaa4390b5679366890bf529c4112.html
+  robots_checked: true
 - id: nyc-mayor-200000th-pothole
   name: Mayor's release on the 200,000th pothole repaired (September 2026)
   publisher: Office of the Mayor of New York City
   source_type: agency_page
   url: https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-repairs-200-000th-pothole-as-city-accelerates-stre.html
-  status: listed
-  notes: 'Press release; a count it gives is the mayor''s statement. Kind: program_output.'
+  status: unavailable
+  notes: 'Press release; a count it gives is the mayor''s statement. Kind: program_output. Fetch 2026-12-13:
+    not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-13'
