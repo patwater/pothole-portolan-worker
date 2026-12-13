@@ -47,3 +47,7 @@ One claim written, from the statistics office's report on 2016 complaints about 
 Nothing else gave a figure. The 2012 statistics report has yearly totals with no pavement row. The auditor's audit of the open data portal is about portal systems. Report 58 has no figures in the pages fetched. The open data group page archived as a 247 byte shell, and the API guide says the portal's CKAN API has no datastore, so a contacts dataset would have to be found through package_search and read as a file. The two La Nación stories stay leads. The pothole works page and the road complaints page were unavailable.
 
 Next: Assess. A later Discover could search the portal for the SUACI contacts dataset; nothing was listed this run, because no dataset id was confirmed.
+
+## Assess result (2026-12-13)
+
+The one claim re-derived from `pdftotext -raw` lines: the pavement row of Cuadro 1 and the first column of both by-comuna tables all give 12,098, and 12,098 of 266,156 reproduces the listed 4.5 per cent. It stays provisional because the report marks its data provisional. Next: Draft.
