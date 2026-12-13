@@ -20,4 +20,13 @@ items:
     pushed: '2026-11-24T06:04:13Z'
     revision: 3
     status: public
+  seattle:
+    content_sha256: 900474bf077da55149c65f8cb4fe3cf369fa9d5f8788344dc81e829ee49c9cec
+    dossier_version: 1
+    draft: queue/drafts/seattle-v1.md
+    item_id: 7wksh08gw33wknh6mncaxykmfr
+    published_version: 0
+    pushed: '2026-12-13T15:29:32Z'
+    revision: 1
+    status: draft
 studio: https://potholeportolan.org/
