@@ -103,4 +103,5 @@
   status: listed
   notes: 'Court record surfaced for the pothole cases; case and date unconfirmed. Kind: policy. Fetch
     2026-12-13: robots.txt could not be read (temporary network failure); left listed to retry later (attempt
-    1 of 3).'
+    1 of 3). Fetch 2026-12-13: robots.txt could not be read (temporary network failure); left listed to
+    retry later (attempt 2 of 3).'
