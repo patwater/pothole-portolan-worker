@@ -12,7 +12,7 @@
   period: stated February 2021
   kind: policy
   method: Read from paragraph 1 of the oral reply of 1 February 2021.
-  confidence: provisional
+  confidence: supported
   caveats: The inspections cover more than 9,000 lane-kilometres of road. Major roads are inspected fortnightly
     and other roads once every two months. The 2018 written reply gives the same three intervals (weekly, every
     two weeks, every eight weeks).
@@ -28,7 +28,7 @@
   period: January 2021
   kind: program_output
   method: Read from paragraph 2 of the oral reply of 1 February 2021.
-  confidence: provisional
+  confidence: supported
   caveats: A count of potholes the LTA found, through its own inspections and through public feedback. It is neither
     a measure of pavement condition nor a count of residents' requests, and the ministry gives no series to set
     it against beyond its own comparisons. January 2021 was exceptionally wet; the reply ties the count to heavy,
@@ -44,7 +44,7 @@
   period: stated February 2021
   kind: policy
   method: Read from paragraph 3 of the oral reply of 1 February 2021.
-  confidence: provisional
+  confidence: supported
   caveats: A stated practice, not a published service standard with results. The 2018 written reply says defects
     such as potholes are typically repaired within 24 hours of discovery. No figure for how often the 24 hours is
     met is published.
@@ -73,7 +73,7 @@
   period: 2024
   kind: program_output
   method: Read from paragraph 1 of the written reply of 4 February 2025, where "last year" is 2024.
-  confidence: provisional
+  confidence: supported
   caveats: A count of potholes the LTA found, through its own inspections and through public feedback. It is neither
     a measure of pavement condition nor a count of residents' requests, and the ministry gives no series to set
     it against beyond its own comparisons. The year is read from the reply's date, since the reply says "last year".

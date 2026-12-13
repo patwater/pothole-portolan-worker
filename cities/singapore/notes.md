@@ -46,3 +46,7 @@ Open after this run: whether LTA publishes a condition index; the dates of the p
 Six claims, all provisional, from two ministerial replies (`scripts/extract_singapore.py`). The 1 February 2021 oral reply gives the inspection intervals, the 2,570 potholes identified in January 2021, the practice of trying to repair within 24 hours and the share repaired by month end. The 4 February 2025 written reply gives the 2024 split between inspections and public feedback and the fall of almost 70 per cent in potholes detected a year from 2021 to 2024. The 2018 written reply is checked for the same intervals and repair practice but yields no separate claim.
 
 Not written: the network denominator (the LTA table stops at 2014 at 3,496 km; the 2021 reply says more than 9,000 lane-km, kept in a caveat), the "nearly 100 potholes in the first 12 days of 2025" (it is in the member's question, not the reply), and the sustainability report's AI inspection figures (productivity and detection accuracy, not potholes). The pothole counts are detections, not a condition index and not residents' requests; no condition index is published and no OneService request data was found.
+
+## Assess result (2026-12-13)
+
+All six claims re-derived from the HTML text read by a second parser (`scripts/assess_singapore.py`). Four are supported. Two stay provisional because the ministry rounds them: the share repaired by 31 January 2021 ("about") and the fall in potholes detected from 2021 to 2024 ("almost", with no yearly totals published). The 2024 detection split was checked to sum to 100.
