@@ -1,0 +1,386 @@
+<!doctype html>
+<!--[if IE 9]>   <html class="no-js ie9" lang="en-gb"><![endif]-->
+<!--[if gt IE 9]><!--><html class="no-js" lang="en-gb"><!--<![endif]-->
+    <head>
+        <meta charset="utf-8">
+<meta name="viewport" content="initial-scale=1.0, width=device-width, viewport-fit=cover">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+
+<title>
+    Understanding FixMyStreet report data :: 
+    
+    FixMyStreet</title>
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/static/vendor/OpenLayers/theme/default/style.836778f74ad9.css">
+<link rel="stylesheet" href="/static/vendor/lite-youtube-embed/lite-yt-embed.851293d3ef9b.css">
+<link rel="stylesheet" href="/static/cobrands/fixmystreet.com/base.d6b4d7ddee3e.css">
+
+<link rel="stylesheet" href="/static/cobrands/fixmystreet.com/layout.48b1c053d95f.css" media="screen and (min-width:48em)">
+<!--[if (lt IE 9) & (!IEMobile)]>
+    <link rel="stylesheet" href="/static/cobrands/fixmystreet.com/layout.48b1c053d95f.css">
+<![endif]-->
+
+
+
+
+
+    <link rel="manifest" href="/.well-known/manifest-fms.webmanifest">
+
+
+    <meta name='theme-color' content='#ffd000'>
+    
+        <link rel="apple-touch-icon" sizes="192x192" href="/cobrands/fixmystreet/images/192.png">
+    
+        <link rel="apple-touch-icon" sizes="512x512" href="/cobrands/fixmystreet/images/512.png">
+    
+
+
+
+
+<!--[if (lt IE 9)]>
+    <script src="/static/vendor/html5shiv.4614227df64d.js"></script>
+<![endif]-->
+<script nonce="ddae686665083b141395d1f19ad510ab">
+(function(d,e,k){function m(b,n,a,l){var f=e.createElement("div");var c=e.body;c||(c=e.createElement("body"),c.fake=!0);if(parseInt(a,10))for(;a--;){var d=e.createElement("div");d.id=l?l[a]:"modernizr"+(a+1);f.appendChild(d)}a=e.createElement("style");a.type="text/css";a.id="smodernizr";(c.fake?c:f).appendChild(a);c.appendChild(f);a.styleSheet?a.styleSheet.cssText=b:a.appendChild(e.createTextNode(b));f.id="modernizr";if(c.fake){c.style.background="";c.style.overflow="hidden";var g=h.style.overflow;
+h.style.overflow="hidden";h.appendChild(c)}b=n(f,b);c.fake?(c.parentNode.removeChild(c),h.style.overflow=g,h.offsetHeight):f.parentNode.removeChild(f);return!!b}k={_version:"3.11.4"};var g=function(){};g.prototype=k;g=new g;var h=e.documentElement,p=function(){var b=d.matchMedia||d.msMatchMedia;return b?function(d){return(d=b(d))&&d.matches||!1}:function(b){var a=!1;m("@media "+b+" { #modernizr { position: absolute; } }",function(b){a="absolute"===("getComputedStyle"in d?getComputedStyle(b):b.currentStyle).position});
+return a}}();k.mq=p;d.Modernizr=g})(window,document);
+    var fixmystreet=fixmystreet||{};fixmystreet.page="";fixmystreet.cobrand="fixmystreet";fixmystreet.password_minimum_length=8;fixmystreet.photo_first=0;
+    (function(a){a=a.documentElement;a.className=a.className.replace(/\bno-js\b/,"js");var b=Modernizr.mq("(min-width: 48em)")?"desktop":"mobile";"IntersectionObserver"in window&&(a.className+=" lazyload");"mobile"===b&&(a.className+=" mobile")})(document);
+</script>
+
+<script nonce="ddae686665083b141395d1f19ad510ab">
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function() {
+        navigator.serviceWorker.register('/service-worker.js');
+    });
+}
+</script>
+
+
+
+<meta name="format-detection" content="telephone=no">
+<meta name="google" content="notranslate">
+
+
+
+
+
+
+    
+        <link rel="prefetch" href="/static/vendor/OpenLayers/OpenLayers.wfs.c20e25c9d659.js">
+    
+        <link rel="prefetch" href="/static/js/map-OpenLayers.auto.min.3955d9ca8eff.js">
+    
+        <link rel="prefetch" href="/static/js/map-OpenStreetMap.auto.min.d5abe766033c.js">
+    
+        <link rel="prefetch" href="/static/js/map-osm-aerial.auto.min.e44df266a7b4.js">
+    
+    <link rel="prefetch" href="/static/cobrands/fixmystreet/map.auto.min.ea73f7151bdc.js">
+    <link rel="prefetch" href="/static/vendor/dropzone.min.1c52d40bf872.js">
+    <link rel="prefetch" href="/static/vendor/fancybox/jquery.fancybox-1.3.4.pack.d243d1742854.js">
+
+
+
+
+        <meta property="og:url" content="https://www.fixmystreet.com/about/understanding-report-data">
+        <meta property="og:title" content="Understanding FixMyStreet report data">
+        <meta property="og:site_name" content="FixMyStreet">
+        
+        <meta property="og:type" content="website">
+                
+        
+        <meta property="og:image" content="https://www.fixmystreet.com/cobrands/fixmystreet/images/fms-og_image.jpg">
+        <meta property="og:image:type" content="image/jpeg">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        
+
+
+
+<link rel="prefetch" href="/static/vendor/OpenLayers.Projection.OrdnanceSurvey.auto.min.7f7126a2aca4.js">
+
+
+
+
+
+
+
+    <link rel="canonical" href="https://www.fixmystreet.com/about/understanding-report-data">
+
+
+
+<script nonce="ddae686665083b141395d1f19ad510ab" defer>Object.defineProperty(document,"cookie",{get:function(){var t=Object.getOwnPropertyDescriptor(Document.prototype,"cookie").get.call(document);return t.trim().length>0&&(t+="; "),t+="_ga=GA1.1."+Math.floor(1e9*Math.random())+"."+Math.floor(1e9*Math.random())},set:function(t){t.trim().startsWith("_ga")||Object.getOwnPropertyDescriptor(Document.prototype,"cookie").set.call(document,t)}});</script>
+<script nonce="ddae686665083b141395d1f19ad510ab" defer src="https://www.googletagmanager.com/gtag/js?id=G-QG7Y41TZLL"></script>
+<script nonce="ddae686665083b141395d1f19ad510ab">
+    var client_id = Math.floor(Math.random() * 1000000000) + '.' + Math.floor(Math.random() * 1000000000);
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config','G-QG7Y41TZLL', {'client_id': client_id, 'cookie_expires': 1});
+</script>
+
+
+
+
+    </head>
+    
+    <body class="">
+
+        <a class="skiplink" href="#content">Skip to main content</a>
+
+    
+
+    
+
+    <div class="wrapper">
+        <div class="table-cell">
+            <header id="site-header" role="banner">
+    <div class="container">
+        
+
+<a href="/" id="site-logo" aria-label="Fix My Street"><span class="site-logo__fallback"></span></a>
+
+<a id="lang-switcher" href="//cy.fixmystreet.com/about/understanding-report-data">Cymraeg
+</a>
+
+<a href="/" id="report-cta" title="Report a problem">Report</a>
+
+        <label id="nav-link" for="main-nav-btn" aria-label="Open main navigation"></label>
+    </div>
+</header>
+
+<div class="nav-wrapper">
+    <div class="container">
+        
+
+
+
+    <div id="js-menu-open-modal"></div>
+    <input role="button" type="checkbox" id="main-nav-btn" autocomplete="off" aria-expanded="false">
+    <nav id="main-nav" role="navigation">
+
+
+    <ul class="nav-menu nav-menu--main">
+        <li ><a href="/" class="report-a-problem-btn">Report a problem</a></li><li ><a href="/auth" >Sign in</a></li><li ><a href="/reports" >All reports</a></li><li ><a href="/alert" >Local alerts</a></li><li ><a href="/faq" >Help</a></li><li class="nav-menu__item--privacy"><a href="/about/privacy" >Privacy</a></li><li class="hidden js-continue-draft"><a href="/report/new" >Continue draft report...</a></li>
+    </ul>
+
+
+    </nav>
+
+
+    </div>
+</div>
+
+
+            
+
+            <a name="content"></a>
+            
+
+
+            <div class="container container--sidebar">
+              
+                <button id="mobile-sticky-sidebar-button" aria-label="Open menu to navigate this page content"></button>
+
+<div class="sticky-sidebar sticky-sidebar--help">
+    <aside>
+        <ul>
+            <li><a href="/faq">Information for citizens</a></li>
+            <li><a href="/about/information-for-councils">Information for councils</a></li>
+            <li><a href="/about/press">Information for press</a></li>
+            <li><a href="/about/connecting">Connecting to FixMyStreet</a></li>
+            <li><a href="/about/posters">Promotional material</a></li>
+            <li><a href="/about/faq-parishes">FixMyStreet for Town &amp; Parish councils</a></li>
+            <li><a href="/about/house-rules">Conditions of use</a></li>
+            <li><a href="/about/privacy">Privacy and cookies</a></li>
+            <li><a href="/contact">Contact FixMyStreet</a></li>
+        </ul>
+    </aside>
+</div>
+
+
+
+              
+                <div class="content" role="main">
+
+
+<h1>Understanding FixMyStreet report data</h1>
+<hr style="border-color:#fff6cc; margin: 2em 0">
+
+<p>FixMyStreet is a reporting service for local problems like potholes and fly-tipping built and run by civic technology charity <a href="https://www.mysociety.org/">mySociety</a>. It sends reports to the people that can fix them and helps to construct a snapshot of communities by displaying on the map everything that’s been reported.</p>
+
+<p>FixMyStreet report data can tell you lots of interesting things, such as:</p>
+<ul>
+  <li>What is being reported in a certain area and where;</li>
+  <li>Who is reporting problems;</li>
+  <li>When and where certain issues peak and trough throughout the year.</li>
+</ul>
+
+<p>If you’re reading this page, you’re probably interested in analysing some FixMyStreet report data – which is great!</p>
+
+<p>Before you get started, there are some really important things to understand about FixMyStreet report data.
+</p>
+
+<p>If you’re short on time, the key things you need to know are:</p>
+<ul>
+  <li>FixMyStreet report data should NOT be used to make comparisons at the national or local level;</li>
+  <li>An increase or decrease in FixMyStreet reports within a category over a certain time period does not directly indicate more or fewer instances of the problem; only that more or fewer reports started to be made via FixMyStreet;</li>
+  <li>The only way to know exactly how many reports have been made in an area and how this differs over time is to ask the responsible authority directly. You might find mySociety’s Freedom of Information service <a href="https://www.whatdotheyknow.com/">WhatDoTheyKnow</a> useful for this.</li>
+</ul>
+
+<p>If you’re interested in the details, keep reading!</p>
+
+<h2>Why FixMyStreet data cannot be used to fairly compare areas</h2>
+<ol>
+  <li>FixMyStreet is one of many ways in which citizens across the UK can report a problem to their local council or authority. In many cases, <strong>FixMyStreet works alongside authorities’ own online reporting services</strong>. Reports are also made to authorities via social media, via telephone, via email and even via word of mouth to local councillors. As such, FixMyStreet reports alone do not tell the full story. </li>
+  <li>Meanwhile, <strong>a growing number of councils use the platform as their own integrated service via <a href="https://www.societyworks.org/services/highways/">FixMyStreet Pro</a></strong>, which is run by <a href="https://www.societyworks.org/">SocietyWorks</a>, the wholly owned subsidiary of mySociety. As a result, these areas may seem to have more reports about an issue than others, but this doesn’t suggest the problem is more prevalent there; it suggests that more reports are being made via FixMyStreet instead of another service or channel.</li>
+  <li>There’s also the matter of <strong>individual bias</strong>. Where there are high numbers of reports in an area, it’s important to understand whether those reports are coming from lots of people or from a handful of (or even just one!) very active user(s) – and if such a user moved house during that time, how would this affect the report rate?</li>
+  <li>Another thing to note is that <strong>different councils use the service in different ways</strong>, and a small number of councils refuse to accept reports from residents via third parties like FixMyStreet full stop, so in those areas the data would make it look as though there are no problems there at all.</li>
+  <li>It is also worth noting that reports on FixMyStreet display a status to say whether the issue is fixed or not. This helps people in a community to understand what is being done, but unless the council integrates with FixMyStreet to manage their own reports, it generally relies on users coming back to mark an issue as fixed when it has been. This limits the reliability of data looking at, for example, all open reports within a certain category, because some of those issues may actually have been resolved. Follow-ups sent to report-makers help to mitigate this, while reports whose statuses haven’t changed for a long time eventually become marked as ‘unknown’.</li>
+<li>Furthermore, categories on FixMyStreet and FixMyStreet Pro are set by each individual council to reflect the issues they can deal with and the terminology used by their internal systems. Report-makers select the category they think best matches the problem they want to report. For that reason <strong>there is no such thing as a simple way to compare reports of a problem in an area</strong>, because reports of the same issue might also be listed under other categories.
+</li>
+<li><p>Perhaps the most crucial reason comparison is unfair using FixMyStreet data alone is the disparity in where it is used, how it is used and who it is used by across the UK. <a href="https://www.ipa.ie/research-papers/local-authority-times.4494.html">A joint research article</a> published in the Spring 2023 edition of the Irish Local Authority Times by mySociety and the University of Stirling found that people in areas of middle deprivation report the most problems via FixMyStreet, but that does not mean those areas have the most problems.
+    <p>Another example of this can be found in mySociety <a href="https://www.mysociety.org/2019/10/11/how-do-different-forms-of-deprivation-affect-fixmystreet-reports/">research into incidents of deprivation</a> from 2019 which found that reports of dog fouling have a peak in areas of middle deprivation, but this does not reflect the real world incidence of dog fouling, which was found to be most prevalent in the highest areas of deprivation.
+    <p>More generally, <a href="https://research.mysociety.org/html/fms-report/#start">joint research in 2018 by the University of Stirling, the University of Sheffield and mySociety into the geography of FixMyStreet reports</a> found that there are clear differences between areas in relation to the kinds of things that are reported most frequently, making comparison on a national scale wholly unreliable.
+</li>
+</ol>
+
+<h2>About FixMyStreet</h2>
+
+<p>mySociety built FixMyStreet in 2007 to make it easier for people to report problems in their neighbourhood online, with a simple reporting process and no need for any prior knowledge of council boundaries or responsibilities.</p>
+
+<p>These days FixMyStreet acts as a national reporting platform, triaging reports between councils at all levels, as well as to highways agencies and housing associations.</p>
+
+<p>For more information about FixMyStreet, you’ll find lots of answers to our most commonly asked questions in <a href="/faq">our FAQs</a>. If your question is not answered there, then <a href="/contact">send us a message</a>!</p>
+
+
+                </div><!-- .content role=main -->
+            </div><!-- .container -->
+        </div><!-- .table-cell -->
+    </div> <!-- .wrapper -->
+
+    
+
+<div class="mysoc-footer" role="contentinfo">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-sm-5">
+                <h2 class="mysoc-footer__site-name">FixMyStreet</h2>
+                <div class="mysoc-footer__site-description">
+                    <p>Mapping and reporting street problems to the councils responsible for fixing them &ndash; anywhere in the UK.</p>
+                </div>
+                
+
+                <div class="fms-app-badges">
+                    <a class="js-lazyload fms-app-badge fms-app-badge--ios" href="https://itunes.apple.com/gb/app/fixmystreet/id297456545">
+                        FixMyStreet app on the App Store
+                    </a>
+                    <a class="js-lazyload fms-app-badge fms-app-badge--android" href="https://play.google.com/store/apps/details?id=org.mysociety.FixMyStreet">
+                        FixMyStreet Android app on Google Play
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-sm-4">
+                <nav class="mysoc-footer__links">
+                    <ul>
+                        <li><a href="/" class="report-a-problem-btn"
+                            >Report a problem</a></li>
+                        <li><a href="/my">Your reports</a></li>
+                        <li><a href="/reports">All reports</a></li>
+                        <li><a href="/alert">Local alerts</a></li>
+                        <li><a href="/faq">Help</a></li>
+                    </ul>
+                    <ul>
+                        <li><a href="https://www.societyworks.org/services/highways/">FixMyStreet Pro</a></li>
+                        <li><a href="/about/posters">Promotional material</a></li>
+                        <li><a href="/about/press">Press</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                        <li><a href="/about/privacy">Privacy</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="col-sm-3">
+                <div class="mysoc-footer__donate">
+                    <p>We are a charity – donate today to invest in safer, more accessible communities</p>
+                    <a href="https://www.mysociety.org/donate/support-fixmystreet-and-mysociety?utm_source=fixmystreet.com&amp;utm_content=footer+donate+now&amp;utm_medium=link&amp;utm_campaign=mysoc_footer" class="mysoc-footer__donate__button">Donate now 💛</a>
+                </div>
+            </div>
+
+        </div>
+        <hr class="mysoc-footer__divider" role="presentation">
+        <div class="row">
+
+            <div class="col-sm-6">
+                <div class="mysoc-footer__orgs">
+                    <p class="mysoc-footer__org">
+                        Built by
+                        <a href="https://www.mysociety.org?utm_source=fixmystreet.com&amp;utm_content=footer+logo&amp;utm_medium=link&amp;utm_campaign=mysoc_footer" class="js-lazyload mysoc-footer__org__logo mysoc-footer__org__logo--mysociety">mySociety</a>
+                    </p>
+                    <p class="mysoc-footer__org">
+                        Powered by
+                        <a href="https://fixmystreet.org" class="js-lazyload mysoc-footer__org__logo mysoc-footer__org__logo--fms-platform">FixMyStreet Platform</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-sm-4">
+                <div class="mysoc-footer__legal">
+                    <p>
+                        <a href="https://www.societyworks.org?utm_source=fixmystreet.com&amp;utm_content=footer+full+legal+details&amp;utm_medium=link&amp;utm_campaign=mysoc_footer">SocietyWorks</a> is a limited company (05798215). It is a trading subsidiary of <a href="https://www.mysociety.org?utm_source=fixmystreet.com&amp;utm_content=footer+full+legal+details&amp;utm_medium=link&amp;utm_campaign=mysoc_footer">mySociety</a>, a registered charity in England and Wales (1076346).
+
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-sm-2">
+                <ul class="mysoc-footer__badges">
+                    <li role="presentation"><a href="https://github.com/mysociety/fixmystreet" class="js-lazyload mysoc-footer__badge mysoc-footer__badge--github">Github</a></li>
+                    <li role="presentation"><a href="https://twitter.com/fixmystreet/" class="js-lazyload mysoc-footer__badge mysoc-footer__badge--twitter">Twitter</a></li>
+                    <li role="presentation"><a href="https://www.facebook.com/FixMyStreet" class="js-lazyload mysoc-footer__badge mysoc-footer__badge--facebook">Facebook</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+<!--[if lte IE 9]>
+  <script src="/static/vendor/history.polyfill.min.a514228c8898.js"></script>
+<![endif]-->
+<script src="/static/js/translation_strings.en-gb.ba9c23ce46b4.js"></script>
+<script src="/static/js/validation_rules.auto.min.9617a6ea5034.js"></script>
+<script src="/static/vendor/jquery-3.7.1.min.2c872dbe60f4.js"></script>
+<script src="/static/vendor/jquery.multi-select.min.9788b7bbb1e3.js"></script>
+<script src="/static/vendor/jquery.validate.min.f15265a2f8ea.js"></script>
+<script src="/static/vendor/jquery.validate.additional-methods.require-from-group.min.85bcc61adad9.js"></script>
+<script src="/static/vendor/idb-keyval-iife.min.08bfe56c11c7.js"></script>
+<script src="/static/js/offline_draft.auto.min.d1bdd2d1353a.js"></script>
+<script src="/static/cobrands/fixmystreet/offline_report.auto.min.93522809286b.js"></script>
+<script src="/static/cobrands/fixmystreet/fixmystreet.auto.min.83f8a0df0790.js"></script>
+<script src="/static/cobrands/fixmystreet/prefetch-polyfill.auto.min.2da37c91514a.js"></script>
+<script src="/static/js/lazyload.auto.min.e56ccc995182.js"></script>
+<script src="/static/cobrands/fixmystreet.com/js.auto.min.50ce84c6c2f6.js"></script>
+
+
+
+
+
+</body>
+</html>
+
