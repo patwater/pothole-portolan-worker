@@ -26,7 +26,8 @@
   url: https://dev.hel.fi/apis/open311/
   status: listed
   notes: 'Developer notes for the same API. Fetch 2026-12-13: robots.txt could not be read (temporary
-    network failure); left listed to retry later (attempt 1 of 3).'
+    network failure); left listed to retry later (attempt 1 of 3). Fetch 2026-12-13: robots.txt could
+    not be read (temporary network failure); left listed to retry later (attempt 2 of 3).'
 - id: hel-pavement-condition
   name: Measurements of the pavement condition of the main street network in Helsinki
   publisher: City of Helsinki
