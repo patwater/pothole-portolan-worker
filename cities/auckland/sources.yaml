@@ -80,7 +80,8 @@
   status: listed
   notes: 'National benchmarking with standard condition measures. Kind: measured_condition. Fetch 2026-12-13:
     robots.txt could not be read (temporary network failure); left listed to retry later (attempt 1 of
-    3).'
+    3). Fetch 2026-12-13: robots.txt could not be read (temporary network failure); left listed to retry
+    later (attempt 2 of 3).'
 - id: nzta-rca-at-2019-20
   name: Road Efficiency Group RCA report 2019-20, Auckland Transport
   publisher: NZ Transport Agency Waka Kotahi
@@ -88,7 +89,8 @@
   url: https://nzta2.cwp.govt.nz/assets/Road-Efficiency-Group/docs/rca-reports/2019-20/2019-20-RCA-Report-Auckland-Transport.pdf
   status: listed
   notes: 'Prior year for trend. Fetch 2026-12-13: robots.txt could not be read (temporary network failure);
-    left listed to retry later (attempt 1 of 3).'
+    left listed to retry later (attempt 1 of 3). Fetch 2026-12-13: robots.txt could not be read (temporary
+    network failure); left listed to retry later (attempt 2 of 3).'
 - id: oag-transport-reports
   name: Auditor-General reports on transport
   publisher: Office of the Auditor-General New Zealand
