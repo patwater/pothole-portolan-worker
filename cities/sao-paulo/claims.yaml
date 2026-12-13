@@ -184,7 +184,7 @@
   statement: In late August 2023, 12 auditors from São Paulo's municipal court of accounts (TCM) visited more than
     40 pothole repair sites and reported faults in the work.
   value: 40
-  unit: pothole repair sites inspected (more than)
+  unit: pothole repair sites inspected
   period: '2023'
   kind: program_output
   method: Read from a Folhapress report republished by Jornal de Brasília on 1 September 2023.
