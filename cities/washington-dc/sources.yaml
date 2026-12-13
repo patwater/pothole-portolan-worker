@@ -55,7 +55,8 @@
   url: https://rh.dcgis.dc.gov/dcgis/rest/services/DDOT/PavementConditionIndex/FeatureServer
   status: listed
   notes: 'Live layer behind the dataset. Fetch 2026-12-13: robots.txt could not be read (temporary network
-    failure); left listed to retry later (attempt 1 of 3).'
+    failure); left listed to retry later (attempt 1 of 3). Fetch 2026-12-13: robots.txt could not be read
+    (temporary network failure); left listed to retry later (attempt 2 of 3).'
 - id: dc-pavement-map-layers
   name: DDOT Pavement map service layers
   publisher: District Department of Transportation
