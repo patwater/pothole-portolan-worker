@@ -83,3 +83,24 @@
   retrieved: '2026-12-13'
   archive: sources/ecaa8324981519c8fc8b955cdfc48f7f67bb436fdb109de4d7dfc45d3d99cdfe.html
   robots_checked: true
+- id: boston-pci-by-inspection-year
+  name: 'Pavement condition layer: segments, length, area and mean PCI by inspection year'
+  publisher: Boston Public Works
+  source_type: open_data_portal
+  url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22pci%22%2C%22outStatisticFieldName%22%3A%22pci_avg%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=inspyear&orderByFields=inspyear
+  status: listed
+  notes: 'Aggregate statistics query on the confirmed layer, no records or geometry. Purpose: survey years, network covered and mean condition per year. Kind: measured_condition. Listed by Extract 2026-12-13.'
+- id: boston-pci-length-by-value
+  name: 'Pavement condition layer: segments, length and area at each PCI value'
+  publisher: Boston Public Works
+  source_type: open_data_portal
+  url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=pci&orderByFields=pci
+  status: listed
+  notes: 'Aggregate statistics query on the confirmed layer, no records or geometry. Purpose: distribution of length and area by PCI (the layer renders bands at 100, 75, 50 and 25 or less). Kind: measured_condition. Listed by Extract 2026-12-13.'
+- id: boston-pci-by-functional-class
+  name: 'Pavement condition layer: segments, length, area and mean TodaysPCI by functional class'
+  publisher: Boston Public Works
+  source_type: open_data_portal
+  url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=functional&orderByFields=functional
+  status: listed
+  notes: 'Aggregate statistics query on the confirmed layer, no records or geometry. Purpose: condition by road class. Kind: measured_condition. Listed by Extract 2026-12-13.'

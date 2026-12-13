@@ -39,3 +39,11 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Eight sources listed, found by web search only; no page was opened. Open data is the strength. Demand has the 311 service requests dataset on data.boston.gov; condition has a Public Works pavement condition layer on the city's ArcGIS server; repair speed has CityScore, which reports on-time pothole repair, and Boston About Results. The analytics team's automated pothole detection page and the Globe's pothole tracker are leads, and a boston.com piece from December 2 2026 on repeat potholes is journalism to check against the 311 data. No pavement audit turned up.
 
 Open after this run: the survey year, scale and coverage behind the pavement condition layer; whether CityScore publishes its pothole target and history; whether the 311 dataset separates potholes from other street defects.
+
+## Extract result (2026-12-13)
+
+One claim, provisional (`scripts/extract_boston.py`): the CityScore target to repair at least 80 per cent of potholes reported through 311 within one business day. The page states the target but not the share achieved.
+
+The rest of Boston's record is not yet archived in a form that holds numbers. The 311 dataset on data.boston.gov answered 403. The pavement condition layer was archived as its ArcGIS service page, which names the fields (PCI, TodaysPCI, InspYear, Length, PavementAr, Functional) and says the layer supports statistics queries, but holds no values. Three aggregate statistics queries on that confirmed layer are now listed (by inspection year, by PCI value and by functional class); they return grouped sums and means only, with no records or geometry. The stage is back at discovered for Fetch.
+
+Open for the next extract: whether Length is in feet (the layer's spatial reference is Massachusetts State Plane in feet) or miles; what TodaysPCI is (it may be a modelled current value from the inspected PCI); and which survey method lies behind the PCI. Leads not used: the 2023 Mercedes-Benz pilot (findings in words only), the Sidewalk Condition Index average on the streets projects page (sidewalks, not roads), and the boston.com analysis of 251 repeat pothole locations (journalism; it also quotes the department saying more than half of what residents report as potholes are other roadway defects).
