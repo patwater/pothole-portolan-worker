@@ -1,5 +1,3 @@
-# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
-# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: kc-street-preservation
   name: Street Preservation Program
   publisher: Kansas City Public Works
@@ -84,3 +82,22 @@
   retrieved: '2026-12-13'
   archive: sources/671548fb9d9381426126d31c4f8cd1e5520b0f97056513e1ed688dc1549992ca.html
   robots_checked: true
+- id: kc-pothole-tracker-2022-count
+  name: 'Open Data KC, Pothole Tracker 2022: total row count'
+  publisher: City of Kansas City, Missouri (Open Data KC)
+  source_type: open_data_portal
+  url: https://data.kcmo.org/resource/frqd-pm5w.json?%24select=count%28%2A%29
+  status: listed
+  notes: 'Aggregate count only, no records. Dataset id taken from the source link of the archived 2022
+    chart of pothole complaints resolved (kc-2022-complaints-chart). Purpose: the number of 2022 pothole
+    requests; column names are not yet known, so status and close-date breakdowns wait for a schema read.
+    Kind: reported_demand. Listed by Extract 2026-12-13.'
+- id: kc-pothole-requests-2019-count
+  name: 'Open Data KC, 2019 Pothole Requests: total row count'
+  publisher: City of Kansas City, Missouri (Open Data KC)
+  source_type: open_data_portal
+  url: https://data.kcmo.org/resource/suq8-xyy7.json?%24select=count%28%2A%29
+  status: listed
+  notes: 'Aggregate count only, no records. Dataset id taken from the dataset link in the archived KSHB
+    article (kshb-patch-first). Purpose: the number of 2019 pothole requests. Kind: reported_demand. Listed
+    by Extract 2026-12-13.'

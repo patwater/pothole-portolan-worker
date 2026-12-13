@@ -39,3 +39,13 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Nine sources listed, found by web search only; no page was opened. Kansas City's 311 data has been studied (an ICMA data report, a 2022 chart of pothole complaints resolved) and the city runs a street preservation program, but the open data portal itself did not turn up by search in this run. City pages on reporting a pothole, 311 and Public Works are listed, with two city documents whose subjects are unconfirmed. Local reporting on how the city decides which potholes to patch first is a policy lead.
 
 Open after this run: the address of the city's 311 dataset; whether the street preservation program publishes a condition index; the subjects of city documents 649 and 3876.
+
+## Extract result (2026-12-13)
+
+No claims. Every city source failed at fetch (kcmo.gov answered 403 under robots.txt), and the three fetched pages give no city figure that can be checked.
+
+- **ICMA 311 data report page.** A landing page with no figures in the archived text.
+- **2022 chart of pothole complaints resolved (datawrapper).** The chart's data is loaded from a linked spreadsheet and is not in the archived page. Its source line names Open Data KC's Pothole Tracker 2022 dataset (`frqd-pm5w` on data.kcmo.org).
+- **KSHB article on how the city decides where to patch first (2019).** Journalism. It reports a year-to-date count of pothole requests, a winter count of potholes filled and its own reading of two days of cases; these stay leads, as with news reports elsewhere, and are not claims. It links Open Data KC's 2019 Pothole Requests dataset (`suq8-xyy7`).
+
+Listed for the next fetch: a total row count from each of the two Open Data KC datasets, as aggregate queries with no records. The data.kcmo.org host has not been tried, so robots.txt may refuse it as it did kcmo.gov. Column names are unknown, so breakdowns by status and close date wait until a schema can be read without pulling rows. Stage set back to discovered.
