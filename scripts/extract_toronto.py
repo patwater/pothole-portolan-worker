@@ -27,6 +27,12 @@ BUDGET_DOC = "the Transportation Services program summary in Toronto's 2025 Oper
 CAD = "million Canadian dollars"
 
 
+def whole(x):
+    """A float that is a whole number becomes an int, so the statement and the value read alike."""
+    x = round(x, 3)
+    return int(x) if x == int(x) else x
+
+
 def pqi(year):
     return {"name": "Pavement Quality Index (PQI), reported as the share of roads in good or fair condition",
             "scale": "PQI score; a road is poor below 55 for major roads and below 45 for local roads. The full range "
@@ -64,8 +70,8 @@ def build(root):
     for key, label, value in (("major", "Major Roads", major_poor), ("local", "Local Roads", local_poor)):
         claims.append(led.base(
             BUDGET, id=f"tor-pqi-poor-threshold-{key}",
-            statement=f"Toronto counts one of its {label} as poor when its Pavement Quality Index is below {value}.",
-            value=value, unit="PQI score", period="2024", kind="policy",
+            statement=f"Toronto's 2025 budget counts one of its {label} as poor when its Pavement Quality Index is below {value}.",
+            value=value, unit="PQI score", period="2025", kind="policy",
             method=f"Read from the service outcomes panel of {BUDGET_DOC}.",
             confidence="provisional", caveats="The full range of the PQI score is not stated in this source."))
 
@@ -95,7 +101,9 @@ def build(root):
                   "service request.",
         value=target, unit="percent of roadway potholes", period="2024-2026", kind="policy",
         method=f"Read from the service level measures table of {BUDGET_DOC}; the target is the same for 2024, 2025 and 2026.",
-        confidence="provisional", caveats=""))
+        confidence="provisional",
+        caveats="Performance has fallen short of it: the same table gives 69 percent in 2022, 16 percent in 2023 and a "
+                "50 percent projection for 2024. The measure counts potholes made safe, which can be a temporary patch."))
     b.require(r"% of roadway potholes made safe \d+% \d+% (\d+)% 3 \1% \1%", "same target in each year")
     filled = num(b.get(r"Filled ([\d,]+) potholes in 2024", "potholes filled in 2024"))
     claims.append(led.base(
@@ -127,8 +135,8 @@ def build(root):
     backlog_caveat = ("The budget's estimate of road rehabilitation needs not yet funded, updated for recent cost escalation; "
                       "it is not a survey of the pavement.")
     for key, label, now, later, share, now_m in (
-            ("major", "Major Roads", maj_now, maj_2034, maj_share, round(float(maj_now) * 1000, 3)),
-            ("local", "Local Roads", loc_now, loc_2034, loc_share, float(loc_now))):
+            ("major", "Major Roads", maj_now, maj_2034, maj_share, whole(float(maj_now) * 1000)),
+            ("local", "Local Roads", loc_now, loc_2034, loc_share, whole(float(loc_now)))):
         claims.append(led.base(
             BUDGET, id=f"tor-{key}-roads-backlog-2024",
             statement=f"Toronto estimates the rehabilitation backlog for its {label} at {now_m:,.0f} million Canadian dollars "
@@ -137,7 +145,7 @@ def build(root):
             method=f"Read from the state of good repair section of {BUDGET_DOC}"
                    + (", converted from billions to millions." if key == "major" else "."),
             confidence="provisional", caveats=backlog_caveat))
-        later_m = round(float(later) * 1000, 3)
+        later_m = whole(float(later) * 1000)
         claims.append(led.base(
             BUDGET, id=f"tor-{key}-roads-backlog-2034-projection",
             statement=f"Toronto projects the rehabilitation backlog for its {label} to reach {later_m:,.0f} million Canadian "
@@ -170,7 +178,7 @@ def build(root):
         raise ExtractError(f"potholes page repair standard is {days}, not four days")
     claims.append(led.base(
         "toronto-potholes-page", id="tor-pothole-repair-standard-days",
-        statement=f"Toronto's potholes page says crews will repair potholes within {days_n} days of a report.",
+        statement=f"Toronto's potholes page, as retrieved in 2026, says crews will repair potholes within {days_n} days of a report.",
         value=days_n, unit="days", period="2026", kind="policy",
         method="Read from the City of Toronto potholes page (the text says four days).",
         confidence="provisional",
@@ -186,7 +194,7 @@ def build(root):
     claims.append(led.base(
         "toronto-ag-2025-256794", id="tor-utility-cut-permits-per-year",
         statement=f"Toronto issues about {cuts:,} utility cut permits a year, each allowing a utility to excavate part of the "
-                  "public right-of-way, according to the Auditor General.",
+                  "public right-of-way, according to the Auditor General's 2025 audit.",
         value=cuts, unit="permits per year", period="2025", kind="program_output",
         method="Read from the summary of the Auditor General's June 25, 2025 report on utility cut permits.",
         confidence="provisional",

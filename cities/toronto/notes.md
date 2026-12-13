@@ -52,3 +52,7 @@ Eighteen claims written, all provisional, by `scripts/extract_toronto.py`.
 - **Other audits** (2017 bid rigging, 2023 winter maintenance follow-up, 2026 common themes and annual report) hold no road or pothole figure.
 
 **For a later version:** the 311 service standard page links two 2025 dashboards that include potholes, `https://www.toronto.ca/wp-content/uploads/2025/10/8fda-311-Service-Standard-Dashboard-2025-Q1-Q2.pdf` and `https://www.toronto.ca/wp-content/uploads/2026/03/962d-CXD-Service-Standard-Dashboard-2025-Q3-Q4.pdf`. They were not listed now, so this version can go forward on the budget's figures; list them at the next Monitor or a second Discover.
+
+## Assess result (2026-12-13)
+
+`scripts/assess_toronto.py` re-derived all 18 claims by a second path (the budget's `pdftotext -raw` lines, the potholes page through html.parser): 12 supported, 6 kept provisional, none speculative. The raw reading prints the pothole service row as one line in column order, `69% 16% 90% 50%`, so the low 2023 figure is what the table says, not a layout slip. Kept provisional: the 2024 projection, the two 2034 backlog projections, potholes filled (the same document also says almost 300,000), the approximate 80 km and the approximate 35,000 permits. Before this run, the extract script was amended so whole-number backlog values are integers, the threshold, page and permit statements name their year, and the service target carries a caveat.

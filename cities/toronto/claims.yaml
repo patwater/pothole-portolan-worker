@@ -12,7 +12,7 @@
   kind: measured_condition
   method: Read from the service outcomes panel of the Transportation Services program summary in Toronto's 2025
     Operating Budget and 2025-2034 Capital Budget and Plan.
-  confidence: provisional
+  confidence: supported
   caveats: 2024 is the first year the city reports road condition as the share of roads in each category rather
     than as an average PQI, and the budget says the accuracy of the converted data will be refined. The survey method
     and the share of the network surveyed are not stated.
@@ -35,7 +35,7 @@
   kind: measured_condition
   method: Read from the service outcomes panel of the Transportation Services program summary in Toronto's 2025
     Operating Budget and 2025-2034 Capital Budget and Plan.
-  confidence: provisional
+  confidence: supported
   caveats: 2024 is the first year the city reports road condition as the share of roads in each category rather
     than as an average PQI, and the budget says the accuracy of the converted data will be refined. The survey method
     and the share of the network surveyed are not stated.
@@ -50,27 +50,29 @@
   retrieved: '2026-12-13'
   archive: sources/6cb2b4c2409c5d27e90b42149bdfafd5d1d723cf09e834bffce1bcd04ac21b58.pdf
   id: tor-pqi-poor-threshold-major
-  statement: Toronto counts one of its Major Roads as poor when its Pavement Quality Index is below 55.
+  statement: Toronto's 2025 budget counts one of its Major Roads as poor when its Pavement Quality Index is below
+    55.
   value: 55
   unit: PQI score
-  period: '2024'
+  period: '2025'
   kind: policy
   method: Read from the service outcomes panel of the Transportation Services program summary in Toronto's 2025
     Operating Budget and 2025-2034 Capital Budget and Plan.
-  confidence: provisional
+  confidence: supported
   caveats: The full range of the PQI score is not stated in this source.
 - source_url: https://www.toronto.ca/wp-content/uploads/2025/04/8d7e-2025-Public-Book-TS-V1.pdf
   retrieved: '2026-12-13'
   archive: sources/6cb2b4c2409c5d27e90b42149bdfafd5d1d723cf09e834bffce1bcd04ac21b58.pdf
   id: tor-pqi-poor-threshold-local
-  statement: Toronto counts one of its Local Roads as poor when its Pavement Quality Index is below 45.
+  statement: Toronto's 2025 budget counts one of its Local Roads as poor when its Pavement Quality Index is below
+    45.
   value: 45
   unit: PQI score
-  period: '2024'
+  period: '2025'
   kind: policy
   method: Read from the service outcomes panel of the Transportation Services program summary in Toronto's 2025
     Operating Budget and 2025-2034 Capital Budget and Plan.
-  confidence: provisional
+  confidence: supported
   caveats: The full range of the PQI score is not stated in this source.
 - source_url: https://www.toronto.ca/wp-content/uploads/2025/04/8d7e-2025-Public-Book-TS-V1.pdf
   retrieved: '2026-12-13'
@@ -84,7 +86,7 @@
   kind: response_time
   method: Read from the service level measures table of the Transportation Services program summary in Toronto's
     2025 Operating Budget and 2025-2034 Capital Budget and Plan (actual column for 2022).
-  confidence: provisional
+  confidence: supported
   caveats: The target is 90 percent. A footnote ties the shortfall to a rise in repairs, almost 300,000 in 2024
     and 40 percent more than in 2023, which delayed work past the 4-day timeline.
 - source_url: https://www.toronto.ca/wp-content/uploads/2025/04/8d7e-2025-Public-Book-TS-V1.pdf
@@ -99,7 +101,7 @@
   kind: response_time
   method: Read from the service level measures table of the Transportation Services program summary in Toronto's
     2025 Operating Budget and 2025-2034 Capital Budget and Plan (actual column for 2023).
-  confidence: provisional
+  confidence: supported
   caveats: The target is 90 percent. A footnote ties the shortfall to a rise in repairs, almost 300,000 in 2024
     and 40 percent more than in 2023, which delayed work past the 4-day timeline.
 - source_url: https://www.toronto.ca/wp-content/uploads/2025/04/8d7e-2025-Public-Book-TS-V1.pdf
@@ -130,8 +132,9 @@
   kind: policy
   method: Read from the service level measures table of the Transportation Services program summary in Toronto's
     2025 Operating Budget and 2025-2034 Capital Budget and Plan; the target is the same for 2024, 2025 and 2026.
-  confidence: provisional
-  caveats: ''
+  confidence: supported
+  caveats: 'Performance has fallen short of it: the same table gives 69 percent in 2022, 16 percent in 2023 and
+    a 50 percent projection for 2024. The measure counts potholes made safe, which can be a temporary patch.'
 - source_url: https://www.toronto.ca/wp-content/uploads/2025/04/8d7e-2025-Public-Book-TS-V1.pdf
   retrieved: '2026-12-13'
   archive: sources/6cb2b4c2409c5d27e90b42149bdfafd5d1d723cf09e834bffce1bcd04ac21b58.pdf
@@ -167,13 +170,13 @@
   id: tor-major-roads-backlog-2024
   statement: Toronto estimates the rehabilitation backlog for its Major Roads at 1,291 million Canadian dollars
     at the end of 2024.
-  value: 1291.0
+  value: 1291
   unit: million Canadian dollars
   period: end of 2024
   kind: backlog
   method: Read from the state of good repair section of the Transportation Services program summary in Toronto's
     2025 Operating Budget and 2025-2034 Capital Budget and Plan, converted from billions to millions.
-  confidence: provisional
+  confidence: supported
   caveats: The budget's estimate of road rehabilitation needs not yet funded, updated for recent cost escalation;
     it is not a survey of the pavement.
 - source_url: https://www.toronto.ca/wp-content/uploads/2025/04/8d7e-2025-Public-Book-TS-V1.pdf
@@ -182,7 +185,7 @@
   id: tor-major-roads-backlog-2034-projection
   statement: Toronto projects the rehabilitation backlog for its Major Roads to reach 2,905 million Canadian dollars,
     about 35 percent of the asset value, by 2034 without added state of good repair funding.
-  value: 2905.0
+  value: 2905
   unit: million Canadian dollars
   period: 2034 (projection)
   kind: backlog
@@ -197,13 +200,13 @@
   id: tor-local-roads-backlog-2024
   statement: Toronto estimates the rehabilitation backlog for its Local Roads at 965 million Canadian dollars at
     the end of 2024.
-  value: 965.0
+  value: 965
   unit: million Canadian dollars
   period: end of 2024
   kind: backlog
   method: Read from the state of good repair section of the Transportation Services program summary in Toronto's
     2025 Operating Budget and 2025-2034 Capital Budget and Plan.
-  confidence: provisional
+  confidence: supported
   caveats: The budget's estimate of road rehabilitation needs not yet funded, updated for recent cost escalation;
     it is not a survey of the pavement.
 - source_url: https://www.toronto.ca/wp-content/uploads/2025/04/8d7e-2025-Public-Book-TS-V1.pdf
@@ -212,7 +215,7 @@
   id: tor-local-roads-backlog-2034-projection
   statement: Toronto projects the rehabilitation backlog for its Local Roads to reach 3,492 million Canadian dollars,
     about 27 percent of the asset value, by 2034 without added state of good repair funding.
-  value: 3492.0
+  value: 3492
   unit: million Canadian dollars
   period: 2034 (projection)
   kind: backlog
@@ -233,7 +236,7 @@
   kind: spending
   method: Read from the state of good repair section of the Transportation Services program summary in Toronto's
     2025 Operating Budget and 2025-2034 Capital Budget and Plan.
-  confidence: provisional
+  confidence: supported
   caveats: Planned funding over ten years, not money spent. It excludes the Gardiner Expressway and Don Valley Parkway.
     The budget reports that capital spending from 2020 to 2024 averaged 85 percent of plan.
 - source_url: https://www.toronto.ca/wp-content/uploads/2025/04/8d7e-2025-Public-Book-TS-V1.pdf
@@ -247,20 +250,20 @@
   kind: spending
   method: Read from the state of good repair section of the Transportation Services program summary in Toronto's
     2025 Operating Budget and 2025-2034 Capital Budget and Plan.
-  confidence: provisional
+  confidence: supported
   caveats: Planned funding over ten years, not money spent. It excludes the Gardiner Expressway and Don Valley Parkway.
     The budget reports that capital spending from 2020 to 2024 averaged 85 percent of plan.
 - source_url: https://www.toronto.ca/services-payments/streets-parking-transportation/road-maintenance/potholes
   retrieved: '2026-12-13'
   archive: sources/28861a12d82229261a6cfa8fc3d7157c89cc86c25b135fd2ebfdc74eaee6f8d0.html
   id: tor-pothole-repair-standard-days
-  statement: Toronto's potholes page says crews will repair potholes within 4 days of a report.
+  statement: Toronto's potholes page, as retrieved in 2026, says crews will repair potholes within 4 days of a report.
   value: 4
   unit: days
   period: '2026'
   kind: policy
   method: Read from the City of Toronto potholes page (the text says four days).
-  confidence: provisional
+  confidence: supported
   caveats: 'The budget''s version of the standard is narrower: a pothole made safe within 4 days of an emergency
     service request. In winter, potholes are patched with cold mix as a temporary repair.'
 - source_url: https://www.toronto.ca/legdocs/mmis/2025/au/bgrd/backgroundfile-256794.pdf
@@ -268,7 +271,7 @@
   archive: sources/4e3dfb25f8ef5bd3c1dfd661d7aac4553f5bd3fd688f5a1377883dc799c4de89.pdf
   id: tor-utility-cut-permits-per-year
   statement: Toronto issues about 35,000 utility cut permits a year, each allowing a utility to excavate part of
-    the public right-of-way, according to the Auditor General.
+    the public right-of-way, according to the Auditor General's 2025 audit.
   value: 35000
   unit: permits per year
   period: '2025'
