@@ -1,68 +1,92 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: cdmx-obras-red-vial-primaria
   name: Mantenimiento y conservación de la red vial primaria
   publisher: Secretaría de Obras y Servicios de la Ciudad de México
   source_type: agency_page
   url: https://www.obras.cdmx.gob.mx/storage/app/media/uploaded-files/mantenimiento-y-conservacion-red-vial-primaria.pdf
   status: listed
-  notes: 'Primary network maintenance document; date unconfirmed. Kinds: program_output, policy.'
+  notes: 'Primary network maintenance document; date unconfirmed. Kinds: program_output, policy. Fetch
+    2026-12-13: robots.txt could not be read (temporary network failure); left listed to retry later (attempt
+    1 of 3).'
 - id: infocdmx-open-data-2024
   name: Diagnóstico de datos abiertos 2024
   publisher: INFO CDMX
   source_type: statistics_body
   url: https://portal.infocdmx.org.mx/sites/default/files/2025-08/2024.05.29_Diagnostico_DatosAbiertos-2024.pdf
-  status: listed
-  notes: May list which city datasets exist, including Locatel requests.
+  status: fetched
+  notes: 'May list which city datasets exist, including Locatel requests. Fetch 2026-12-13: HTTP 200,
+    application/pdf, 5887115 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/6d19042aebbd8df56f8b3c50ca88e07cbe759279364ef5632087d24e4b56e7c2.pdf
+  robots_checked: true
 - id: infocdmx-open-data-2023
   name: Diagnóstico de datos abiertos 2023
   publisher: INFO CDMX
   source_type: statistics_body
   url: https://portal.infocdmx.org.mx/sites/default/files/2025-08/2023.10.02_Diagnostico_DatosAbiertos-2023-VF.pdf
-  status: listed
-  notes: Prior edition for comparison.
+  status: fetched
+  notes: 'Prior edition for comparison. Fetch 2026-12-13: HTTP 200, application/pdf, 4146288 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/e84f78f54deb255920b4c7e736c605e0ed61290eed9dd2790519a91b96be3a98.pdf
+  robots_checked: true
 - id: expansion-inegi-baches-2025
   name: Capitalinos aún ven los baches como un problema pese a programa, según INEGI (Expansión, January
     2025)
   publisher: Expansión Política
   source_type: other
   url: https://politica.expansion.mx/cdmx/2025/01/28/capitalinos-aun-ven-los-baches-como-un-problema-pese-a-programa-segun-inegi
-  status: listed
-  notes: Journalism on an INEGI perception survey; the survey is the primary source to find.
+  status: fetched
+  notes: 'Journalism on an INEGI perception survey; the survey is the primary source to find. Fetch 2026-12-13:
+    HTTP 200, text/html, 133983 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/b8f201c03dc7eb1436699ad536e5be86169538efd592a37c3aee3a079bcd3185.html
+  robots_checked: true
 - id: expansion-bacheton-94pct-2025
   name: Autoridades reportan 94% de avance en Bachetón en vías primarias (Expansión, July 2025)
   publisher: Expansión Política
   source_type: other
   url: https://politica.expansion.mx/cdmx/2025/07/01/autoridades-de-cdmx-reportan-94-de-avance-en-bacheton-en-vias-primarias
-  status: listed
-  notes: Journalism quoting officials; lead only.
+  status: fetched
+  notes: 'Journalism quoting officials; lead only. Fetch 2026-12-13: HTTP 200, text/html, 138973 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/07a9d95316b16e83d9530e96bccd1a75d2fcc906b91f64cb72d705e60971f1fa.html
+  robots_checked: true
 - id: expansion-cuarta-estrategia-2025
   name: CDMX pone en marcha cuarta estrategia para acabar con los baches (Expansión, September 2025)
   publisher: Expansión Política
   source_type: other
   url: https://politica.expansion.mx/cdmx/2025/09/04/cdmx-pone-en-marcha-cuarta-estrategia-para-acabar-con-los-baches
-  status: listed
-  notes: Journalism; lead only.
+  status: fetched
+  notes: 'Journalism; lead only. Fetch 2026-12-13: HTTP 200, text/html, 143198 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/80f43aae9c8b48a912cb532e5591d89cbf2b6144442f57962794da1a264d52fa.html
+  robots_checked: true
 - id: jornada-cuadrillas-2026
   name: 30 cuadrillas atienden baches en vías primarias (La Jornada, August 2026)
   publisher: La Jornada
   source_type: other
   url: https://www.jornada.com.mx/2026/08/05/capital/028n1cap
-  status: listed
-  notes: Journalism; lead only.
+  status: unavailable
+  notes: 'Journalism; lead only. Fetch 2026-12-13: HTTP 403 Forbidden.'
+  retrieved: '2026-12-13'
 - id: universal-48-horas
   name: Tardan más de 48 horas en tapar baches tras reportarlos (El Universal)
   publisher: El Universal
   source_type: other
   url: https://www.eluniversal.com.mx/metropoli/tardan-mas-de-48-horas-en-tapar-baches-tras-reportarlos/
-  status: listed
-  notes: Journalism on repair times; find the data behind it.
+  status: unavailable
+  notes: 'Journalism on repair times; find the data behind it. Fetch 2026-12-13: not retrieved, disallowed
+    by robots.txt for this user agent.'
+  retrieved: '2026-12-13'
 - id: xataka-repavimentacion-gasto
   name: CDMX gastó 4 mil millones de pesos para pavimentar (Xataka)
   publisher: Xataka México
   source_type: other
   url: https://www.xataka.com.mx/automovil/cdmx-gasto-4-mil-millones-pesos-para-pavimentar-distancia-similar-cdmx-a-queretaro
-  status: listed
-  notes: Journalism on resurfacing spending; find the budget source.
+  status: fetched
+  notes: 'Journalism on resurfacing spending; find the budget source. Fetch 2026-12-13: HTTP 200, text/html,
+    117789 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/e961924ab95cc37040312cf74a9662e4478e5e617270abd55f95c767b933586a.html
+  robots_checked: true
