@@ -56,3 +56,7 @@ Nothing was taken from the SDQS reporting form, the open data portal's front pag
 ## Assess result (2026-12-13)
 
 `scripts/assess_bogota.py` re-derived all 17 claims from the `pdftotext -raw` lines and html.parser text, recomputing each share from the km-carril parts. Twelve are supported: the IDU condition shares for 2025-I and 2021-I and the 2017 target. Five stay provisional: UMV's three yearly repair counts (the item's yearly figures and its stated total disagree by 11,000), its 2025 area intervened (undefined), and the rounded, undated petitions figure. The shared machinery now lives in `scripts/assess_common.py`.
+
+## Draft result (2026-12-13)
+
+Dossier written from all 17 claims. While drafting, the share claims' unit was shortened from "percent of rated lane area" to "percent" so the rendered sentences do not repeat it, and the 2017 target's unit to "potholes"; the extract and assess scripts were re-run, with the same values and confidences.

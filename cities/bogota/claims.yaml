@@ -6,7 +6,7 @@
   id: bog-idu-network-good-2025-i
   statement: IDU rated 37.1 percent of Bogotá's rated road network (by lane area) good (bueno) at 30 June 2025.
   value: 37.1
-  unit: percent of rated lane area
+  unit: percent
   period: 2025-I (to 30 June 2025)
   kind: measured_condition
   method: 'Table ''Estado general de la red vial'', row ''Total General'': 5,514.4 km-carril bueno of 14,846.8 km-carril
@@ -33,7 +33,7 @@
   id: bog-idu-network-poor-2025-i
   statement: IDU rated 7.2 percent of Bogotá's rated road network (by lane area) poor (pobre) at 30 June 2025.
   value: 7.2
-  unit: percent of rated lane area
+  unit: percent
   period: 2025-I (to 30 June 2025)
   kind: measured_condition
   method: 'Table ''Estado general de la red vial'', row ''Total General'': 1,071.1 km-carril pobre of 14,846.8 km-carril
@@ -60,7 +60,7 @@
   id: bog-idu-network-failed-2025-i
   statement: IDU rated 6.4 percent of Bogotá's rated road network (by lane area) failed (fallado) at 30 June 2025.
   value: 6.4
-  unit: percent of rated lane area
+  unit: percent
   period: 2025-I (to 30 June 2025)
   kind: measured_condition
   method: 'Table ''Estado general de la red vial'', row ''Total General'': 951.4 km-carril fallado of 14,846.8 km-carril
@@ -87,7 +87,7 @@
   id: bog-idu-network-poor-or-worse-2025-i
   statement: IDU rated 22.8 percent of Bogotá's rated road network (by lane area) poor or worse at 30 June 2025.
   value: 22.8
-  unit: percent of rated lane area
+  unit: percent
   period: 2025-I (to 30 June 2025)
   kind: measured_condition
   method: Sum of the pobre, muy pobre, grave and fallado columns of the 'Total General' row (1,071.1 + 806.8 + 562.9
@@ -115,7 +115,7 @@
   id: bog-idu-arterial-good-2025-i
   statement: IDU rated 54.7 percent of Bogotá's arterial roads (by rated lane area) good at 30 June 2025.
   value: 54.7
-  unit: percent of rated lane area
+  unit: percent
   period: 2025-I (to 30 June 2025)
   kind: measured_condition
   method: 'Same table, row ''Arterial'': 2,205.5 of 4,034.7 km-carril with a rating; the table prints 55%.'
@@ -142,7 +142,7 @@
   id: bog-idu-arterial-failed-2025-i
   statement: IDU rated 1.5 percent of Bogotá's arterial roads (by rated lane area) failed at 30 June 2025.
   value: 1.5
-  unit: percent of rated lane area
+  unit: percent
   period: 2025-I (to 30 June 2025)
   kind: measured_condition
   method: 'Same table, row ''Arterial'': 60.8 of 4,034.7 km-carril with a rating; the table prints 2%.'
@@ -169,7 +169,7 @@
   id: bog-idu-local-good-2025-i
   statement: IDU rated 30.6 percent of Bogotá's local roads (by rated lane area) good at 30 June 2025.
   value: 30.6
-  unit: percent of rated lane area
+  unit: percent
   period: 2025-I (to 30 June 2025)
   kind: measured_condition
   method: 'Same table, row ''Local'': 2,423.3 of 7,928.2 km-carril with a rating; the table prints 31%.'
@@ -196,7 +196,7 @@
   id: bog-idu-local-failed-2025-i
   statement: IDU rated 10.0 percent of Bogotá's local roads (by rated lane area) failed at 30 June 2025.
   value: 10.0
-  unit: percent of rated lane area
+  unit: percent
   period: 2025-I (to 30 June 2025)
   kind: measured_condition
   method: 'Same table, row ''Local'': 794.3 of 7,928.2 km-carril with a rating; the table prints 10%.'
@@ -223,7 +223,7 @@
   id: bog-idu-network-good-2021-i
   statement: IDU rated 40.0 percent of Bogotá's rated road network (by lane area) good at 30 June 2021.
   value: 40.0
-  unit: percent of rated lane area
+  unit: percent
   period: 2021-I (to 30 June 2021)
   kind: measured_condition
   method: 'Tabla 2, row ''TOTAL GENERAL'': 5,689.51 km-carril of the seven classes'' sum, 14,236.50.'
@@ -248,7 +248,7 @@
   id: bog-idu-network-failed-2021-i
   statement: IDU rated 6.4 percent of Bogotá's rated road network (by lane area) failed at 30 June 2021.
   value: 6.4
-  unit: percent of rated lane area
+  unit: percent
   period: 2021-I (to 30 June 2021)
   kind: measured_condition
   method: 'Tabla 2, row ''TOTAL GENERAL'': 905.44 km-carril of the seven classes'' sum, 14,236.50.'
@@ -273,7 +273,7 @@
   id: bog-idu-network-poor-or-worse-2021-i
   statement: IDU rated 28.6 percent of Bogotá's rated road network (by lane area) poor or worse at 30 June 2021.
   value: 28.6
-  unit: percent of rated lane area
+  unit: percent
   period: 2021-I (to 30 June 2021)
   kind: measured_condition
   method: Sum of the pobre, muy pobre, grave and fallado columns of Tabla 2's total row (1,442.04 + 1,130.29 + 593.36
@@ -374,7 +374,7 @@
   statement: The 'Por una Bogotá sin huecos' campaign, launched in March 2017, set a target of repairing 90,000
     potholes by the end of 2017; the Comptroller's 2018 audit says it was met.
   value: 90000
-  unit: potholes (target)
+  unit: potholes
   period: '2017'
   kind: policy
   method: 'Read from section 2 of the Comptroller''s audit 92 (October 2018): ''tenía la meta de reparar 90 mil

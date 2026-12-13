@@ -79,7 +79,7 @@ def build(root):
         claims.append(led.base(
             "idu-malla-vial-infografia-2025-i", id=f"bog-idu-network-{cls}-2025-i",
             statement=f"IDU rated {pct[i]} percent of Bogotá's rated road network (by lane area) {cls} ({spanish}) at 30 June 2025.",
-            value=pct[i], unit="percent of rated lane area", period="2025-I (to 30 June 2025)", kind="measured_condition",
+            value=pct[i], unit="percent", period="2025-I (to 30 June 2025)", kind="measured_condition",
             method=(f"Table 'Estado general de la red vial', row 'Total General': {km[i]:,.1f} km-carril {spanish} of "
                     f"{tot:,.1f} km-carril with a rating; the table prints {printed[i]}%. The seven classes sum to the total."),
             confidence="provisional", caveats=cav25, condition_index=ci25))
@@ -87,7 +87,7 @@ def build(root):
     claims.append(led.base(
         "idu-malla-vial-infografia-2025-i", id="bog-idu-network-poor-or-worse-2025-i",
         statement=f"IDU rated {poor_or_worse} percent of Bogotá's rated road network (by lane area) poor or worse at 30 June 2025.",
-        value=poor_or_worse, unit="percent of rated lane area", period="2025-I (to 30 June 2025)", kind="measured_condition",
+        value=poor_or_worse, unit="percent", period="2025-I (to 30 June 2025)", kind="measured_condition",
         method=(f"Sum of the pobre, muy pobre, grave and fallado columns of the 'Total General' row "
                 f"({' + '.join(f'{k:,.1f}' for k in km[3:])} km-carril) divided by {tot:,.1f} km-carril."),
         confidence="provisional", caveats=cav25 + " The grouping of four classes as 'poor or worse' is ours, not IDU's.",
@@ -99,7 +99,7 @@ def build(root):
             claims.append(led.base(
                 "idu-malla-vial-infografia-2025-i", id=f"bog-idu-{label.lower()}-{cls}-2025-i",
                 statement=f"IDU rated {p[i]} percent of Bogotá's {label.lower()} roads (by rated lane area) {cls} at 30 June 2025.",
-                value=p[i], unit="percent of rated lane area", period="2025-I (to 30 June 2025)", kind="measured_condition",
+                value=p[i], unit="percent", period="2025-I (to 30 June 2025)", kind="measured_condition",
                 method=(f"Same table, row '{label}': {k[i]:,.1f} of {t:,.1f} km-carril with a rating; "
                         f"the table prints {pr[i]}%."),
                 confidence="provisional",
@@ -135,14 +135,14 @@ def build(root):
         claims.append(led.base(
             "idu-boletin-malla-vial", id=f"bog-idu-network-{cls}-2021-i",
             statement=f"IDU rated {pct21[i]} percent of Bogotá's rated road network (by lane area) {cls} at 30 June 2021.",
-            value=pct21[i], unit="percent of rated lane area", period="2021-I (to 30 June 2021)", kind="measured_condition",
+            value=pct21[i], unit="percent", period="2021-I (to 30 June 2021)", kind="measured_condition",
             method=(f"Tabla 2, row 'TOTAL GENERAL': {km21[i]:,.2f} km-carril of the seven classes' sum, {rated:,.2f}."),
             confidence="provisional", caveats=cav21, condition_index=ci21))
     p21 = round(sum(km21[3:]) / rated * 100, 1)
     claims.append(led.base(
         "idu-boletin-malla-vial", id="bog-idu-network-poor-or-worse-2021-i",
         statement=f"IDU rated {p21} percent of Bogotá's rated road network (by lane area) poor or worse at 30 June 2021.",
-        value=p21, unit="percent of rated lane area", period="2021-I (to 30 June 2021)", kind="measured_condition",
+        value=p21, unit="percent", period="2021-I (to 30 June 2021)", kind="measured_condition",
         method=(f"Sum of the pobre, muy pobre, grave and fallado columns of Tabla 2's total row "
                 f"({' + '.join(f'{k:,.2f}' for k in km21[3:])} km-carril) divided by {rated:,.2f}."),
         confidence="provisional", caveats=cav21 + " The grouping of four classes as 'poor or worse' is ours.",
@@ -204,7 +204,7 @@ def build(root):
         "contraloria-auditoria-92-idu-2018", id="bog-sin-huecos-target-2017",
         statement=(f"The 'Por una Bogotá sin huecos' campaign, launched in March 2017, set a target of repairing "
                    f"{target:,} potholes by the end of 2017; the Comptroller's 2018 audit says it was met."),
-        value=target, unit="potholes (target)", period="2017", kind="policy",
+        value=target, unit="potholes", period="2017", kind="policy",
         method="Read from section 2 of the Comptroller's audit 92 (October 2018): 'tenía la meta de reparar 90 mil huecos al finalizar el 2017, meta que se cumplió'.",
         confidence="provisional",
         caveats=("The audit restates the target and that it was met; it gives no count of its own. Its findings concern "
