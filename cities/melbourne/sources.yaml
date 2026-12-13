@@ -68,3 +68,25 @@
   retrieved: '2026-12-13'
   archive: sources/50c3ff5a1f96577085ffc996d94b4ae75d083a8a054c72945968c81745d775e7.html
   robots_checked: true
+- id: lgprf-dataset-data-vic
+  name: Local government performance reporting (dataset, Victorian government data directory)
+  publisher: Local Government Victoria
+  source_type: statistics_body
+  url: https://discover.data.vic.gov.au/dataset/local-government-performance-reporting
+  status: listed
+  notes: 'Listed by Extract 2026-12-13 as the state directory''s copy of the dataset whose data.gov.au page
+    robots.txt disallowed (lgprf-dataset). A web search gave this address; no page was opened from this
+    session. Should give each council''s sealed local road indicators, including the City of Melbourne''s
+    share of sealed local roads maintained to its condition standard and requests per 100 km of sealed road.
+    The dataset page should link the annual files; list the file that holds the roads indicators. Kinds:
+    measured_condition, reported_demand.'
+- id: com-customer-service-requests
+  name: Customer service requests (with digital channel information)
+  publisher: unconfirmed, possibly City of Melbourne
+  source_type: open_data_portal
+  url: https://discover.data.vic.gov.au/en_AU/dataset/customer-service-requests-with-digital-channel-information
+  status: listed
+  notes: 'Listed by Extract 2026-12-13 from a web search; not opened. Copies on data.gov.au carry the slug
+    melbourne-customer-service-requests, so it may be the City of Melbourne''s request log, but the publisher
+    is unconfirmed. If it holds a road or pothole category, count requests by year only; rows can hold
+    addresses and free text, so Rule 7 applies (aggregates only). Kind: reported_demand.'
