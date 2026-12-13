@@ -1,5 +1,3 @@
-# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
-# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: van-311-requests
   name: 3-1-1 service requests (dataset)
   publisher: City of Vancouver
@@ -65,3 +63,33 @@
   status: unavailable
   notes: 'Subject unconfirmed. Fetch 2026-12-13: not retrieved, robots.txt returned HTTP 403.'
   retrieved: '2026-12-13'
+- id: van-pavement-condition-rating-meta
+  name: 'City of Vancouver Open Data Portal: dataset metadata for pavement-condition-rating'
+  publisher: City of Vancouver
+  source_type: open_data_portal
+  url: https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/pavement-condition-rating
+  status: listed
+  notes: 'Dataset metadata from the portal''s Explore API (fields, description, record count), no records.
+    The archived portal pages are script-rendered shells that hold only the title. Purpose: the rating''s
+    field names, scale, survey year and description, and the record count. Kind: measured_condition. Aggregate
+    group_by queries follow once the fields are known. Listed by Extract 2026-12-13.'
+- id: van-311-requests-meta
+  name: 'City of Vancouver Open Data Portal: dataset metadata for 3-1-1-service-requests'
+  publisher: City of Vancouver
+  source_type: open_data_portal
+  url: https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/3-1-1-service-requests
+  status: listed
+  notes: 'Dataset metadata from the portal''s Explore API (fields, description, record count), no records.
+    The archived portal pages are script-rendered shells that hold only the title. Purpose: the field
+    names (request type, status, open and close dates), the description and the record count. Kind: reported_demand.
+    Aggregate group_by queries follow once the fields are known. Listed by Extract 2026-12-13.'
+- id: van-311-2009-2021-meta
+  name: 'City of Vancouver Open Data Portal: dataset metadata for 3-1-1-service-requests-2009-2021'
+  publisher: City of Vancouver
+  source_type: open_data_portal
+  url: https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/3-1-1-service-requests-2009-2021
+  status: listed
+  notes: 'Dataset metadata from the portal''s Explore API (fields, description, record count), no records.
+    The archived portal pages are script-rendered shells that hold only the title. Purpose: the archive''s
+    field names and record count, for a longer series. Kind: reported_demand. Aggregate group_by queries
+    follow once the fields are known. Listed by Extract 2026-12-13.'

@@ -39,3 +39,9 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Seven sources listed, found by web search only; no page was opened. Open data covers both strands. Demand has the 3-1-1 service requests dataset, its 2009 to 2021 archive and a case volume dataset; condition has a pavement condition rating dataset on the same portal. Two city records releases came up in pavement and pothole searches and may hold internal figures; their subjects are unconfirmed.
 
 Open after this run: the rating scale and survey year in the pavement condition dataset; whether 3-1-1 pothole cases carry close dates; the subjects of releases 2024-313 and 2023-464.
+
+## Extract result (2026-12-13)
+
+No claims. The three fetched portal pages are script-rendered shells: the archived HTML holds the dataset title and nothing else, so no field, scale or value can be read. The pavement dataset's title reads "Pavement condition rating 2020", which suggests a single survey year. The case volume dataset answered 404, and vancouver.ca (the data and maps page and both records releases) refused by robots.txt.
+
+Listed for the next fetch: dataset metadata from the portal's Explore API for the pavement condition rating, the 3-1-1 service requests and the 2009 to 2021 archive (fields, description and record count, no records). Aggregate group_by queries follow once the field names are known. Stage set back to discovered.
