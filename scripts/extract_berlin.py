@@ -168,7 +168,7 @@ def build(root):
         statement="Under Berlin's road inspection regulation (AV Straßenüberwachung), main roads are walked twice a "
                   "month and side roads once every two months, as the Pankow district office told the "
                   "Abgeordnetenhaus.",
-        value="twice a month", unit="inspection frequency on main roads",
+        value="twice a month", unit="on main roads",
         period="in force March 2026", kind="policy",
         method="Read from the Senate department's answer to written question S19-25239, quoting Pankow.",
         confidence="provisional",
