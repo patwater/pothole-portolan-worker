@@ -52,3 +52,7 @@ Seventeen claims, from `scripts/extract_bogota.py`.
 Nothing was taken from the SDQS reporting form, the open data portal's front page or the IDU geoportal (no figures). Spending in pesos would be held by the kind_units check (proposal 2026-12-13-001), but none was extracted: the audit's peso amounts are contract-level.
 
 **Leads, not listed.** IDU's later semester infographics (2025-II and on) would extend the series; an SDQS open dataset with a pothole category would give demand by year; the Comptroller's 2025 report on the state of the road network is still unavailable at both addresses tried.
+
+## Assess result (2026-12-13)
+
+`scripts/assess_bogota.py` re-derived all 17 claims from the `pdftotext -raw` lines and html.parser text, recomputing each share from the km-carril parts. Twelve are supported: the IDU condition shares for 2025-I and 2021-I and the 2017 target. Five stay provisional: UMV's three yearly repair counts (the item's yearly figures and its stated total disagree by 11,000), its 2025 area intervened (undefined), and the rounded, undated petitions figure. The shared machinery now lives in `scripts/assess_common.py`.
