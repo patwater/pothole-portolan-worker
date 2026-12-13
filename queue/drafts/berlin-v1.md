@@ -11,7 +11,7 @@ ledger: claims.yaml
 
 Berlin publishes no pothole statistics, but its state audit court has published what the city's own pavement survey found. In the 2020 to 2025 measurement survey of the main road network, 55 per cent of homogeneous sections[^1] had an overall condition value in the two worst bands, showing severe to very severe damage, and 27 per cent of homogeneous sections[^2] had reached the threshold at which action is needed.
 
-The same audit found that the management system built to use those data has, in the audit court's words, been elaborately prepared but not yet used. In December 2025, 73.5 per cent of network length[^3] had no condition rating in it at all, and 7 district offices of 12[^4] said they do not consult the condition values it holds. Repairs are counted, where they are counted at all, district by district in cost accounting that lumps potholes together with every other defect in the street.
+The same audit found that the management system built to use those data has, in the audit court's words, been elaborately prepared but not yet used. At the end of the audit, 73.5 per cent of network length[^3] had no condition rating in it at all, and 7 district offices of 12[^4] said they do not consult the condition values it holds. Repairs are counted, where they are counted at all, district by district in cost accounting that lumps potholes together with every other defect in the street.
 
 Every number below carries a footnote with its source address, retrieval date, archived copy, method and caveats. What the sources do not say is listed near the end.
 
