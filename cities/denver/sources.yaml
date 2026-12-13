@@ -1,53 +1,77 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: denver-311-audit
   name: Denver 311 and select agency case management (audit)
   publisher: Denver Auditor's Office
   source_type: audit
   url: https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/Audit-Services/Audit-Reports/Denver-311-and-Select-Agency-Case-Management
-  status: listed
-  notes: 'May report how pothole cases are closed and how long they take. Kind: response_time.'
+  status: fetched
+  notes: 'May report how pothole cases are closed and how long they take. Kind: response_time. Fetch 2026-12-13:
+    HTTP 200, text/html, 146948 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/83c855120b2ae7e2f2230e38401318a85f60f93ae6090cd4dc6387abbeff55d1.html
+  robots_checked: true
 - id: denver-doti-level-of-service
   name: Resident level of service for DOTI requests
   publisher: Denver Department of Transportation and Infrastructure
   source_type: agency_page
   url: https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Transportation-and-Infrastructure/Resident-Level-of-Service-for-DOTI-Requests
-  status: listed
-  notes: 'Pothole response targets. Kinds: policy, response_time.'
+  status: fetched
+  notes: 'Pothole response targets. Kinds: policy, response_time. Fetch 2026-12-13: HTTP 200, text/html,
+    137124 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/d37f72f35cbfa9e31cc5f6982d6c054269d564bc35c14699a23c4a336c34cb9b.html
+  robots_checked: true
 - id: denver-street-maintenance
   name: Street maintenance and improvement
   publisher: Denver Department of Transportation and Infrastructure
   source_type: agency_page
   url: https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Transportation-and-Infrastructure/Programs-Services/Street-Maintenance
-  status: listed
-  notes: 'May give lane miles paved and potholes filled. Kind: program_output.'
+  status: fetched
+  notes: 'May give lane miles paved and potholes filled. Kind: program_output. Fetch 2026-12-13: HTTP
+    200, text/html, 143019 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/50eb7825e1a95bb55de400ae188b1e7fd2da3d53c9ff20686d9a69d06bd33cfd.html
+  robots_checked: true
 - id: denver-streets
   name: Streets
   publisher: City and County of Denver
   source_type: agency_page
   url: https://denvergov.org/Vehicles-Parking/Streets
-  status: listed
-  notes: Index page; may link the paving program.
+  status: fetched
+  notes: 'Index page; may link the paving program. Fetch 2026-12-13: HTTP 200, text/html, 129927 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/d146a3d0aa9b3697eb2a73b73b56a874bc6f3a8229cd31c9dd1ab68e3216a151.html
+  robots_checked: true
 - id: denver-data-and-maps
   name: Data and maps
   publisher: City and County of Denver
   source_type: open_data_portal
   url: https://www.denvergov.org/Government/Data-and-Maps
-  status: listed
-  notes: Portal entry; look here for 311 and street datasets.
+  status: fetched
+  notes: 'Portal entry; look here for 311 and street datasets. Fetch 2026-12-13: HTTP 200, text/html,
+    131156 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/f65dcde62df8babf344024a143b2215c6e32c0d92b82be3353924542127e3c5e.html
+  robots_checked: true
 - id: denver-auditor-2025-annual
   name: Auditor's Office 2025 annual report
   publisher: Denver Auditor's Office
   source_type: audit
   url: https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/Audit-Services/2025-Annual-Report
-  status: listed
-  notes: May list any street or 311 follow-up audits.
+  status: fetched
+  notes: 'May list any street or 311 follow-up audits. Fetch 2026-12-13: HTTP 200, text/html, 228307 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/5f6a1b1ebbf3cab4f5359271d576bc896364dcb5e1cbb4b017a94487daa3d0a1.html
+  robots_checked: true
 - id: capa-infrastructure-2025
   name: Transportation Infrastructure Summary 2025
   publisher: Colorado Asphalt Pavement Association
   source_type: other
   url: https://capa.memberclicks.net/assets/docs/Transportation%20Infrastructure%20Summary%202025.pdf
-  status: listed
-  notes: Industry summary; may quote Denver's condition figure. A lead to the primary source only.
+  status: fetched
+  notes: 'Industry summary; may quote Denver''s condition figure. A lead to the primary source only. Fetch
+    2026-12-13: HTTP 200, application/pdf, 856126 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/a661d1158baf78e4a74ddf17519c1508a5bf1c2e7d103c8fff4f9d2e5a5f61b0.pdf
+  robots_checked: true
