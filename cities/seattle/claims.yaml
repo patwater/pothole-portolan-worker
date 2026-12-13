@@ -12,7 +12,7 @@
   kind: measured_condition
   method: 'Read from the table under Figure 8.5, ''Arterial Average Pavement Condition Index (PCI), Area Weighted'',
     in the 2020 Status and Condition Report: the column for 2003 reads 67.5.'
-  confidence: provisional
+  confidence: supported
   caveats: Arterial streets only; non-arterial streets are not in this series. The figure's year axis labels the
     last survey 2017 while the table labels it 2018, and the text dates that survey to 2017-2018. The report does
     not say whether the earlier surveys used the same automated method, so changes across the series may partly
@@ -35,7 +35,7 @@
   kind: measured_condition
   method: 'Read from the table under Figure 8.5, ''Arterial Average Pavement Condition Index (PCI), Area Weighted'',
     in the 2020 Status and Condition Report: the column for 2005 reads 66.5.'
-  confidence: provisional
+  confidence: supported
   caveats: Arterial streets only; non-arterial streets are not in this series. The figure's year axis labels the
     last survey 2017 while the table labels it 2018, and the text dates that survey to 2017-2018. The report does
     not say whether the earlier surveys used the same automated method, so changes across the series may partly
@@ -58,7 +58,7 @@
   kind: measured_condition
   method: 'Read from the table under Figure 8.5, ''Arterial Average Pavement Condition Index (PCI), Area Weighted'',
     in the 2020 Status and Condition Report: the column for 2007 reads 68.3.'
-  confidence: provisional
+  confidence: supported
   caveats: Arterial streets only; non-arterial streets are not in this series. The figure's year axis labels the
     last survey 2017 while the table labels it 2018, and the text dates that survey to 2017-2018. The report does
     not say whether the earlier surveys used the same automated method, so changes across the series may partly
@@ -81,7 +81,7 @@
   kind: measured_condition
   method: 'Read from the table under Figure 8.5, ''Arterial Average Pavement Condition Index (PCI), Area Weighted'',
     in the 2020 Status and Condition Report: the column for 2010 reads 68.8.'
-  confidence: provisional
+  confidence: supported
   caveats: Arterial streets only; non-arterial streets are not in this series. The figure's year axis labels the
     last survey 2017 while the table labels it 2018, and the text dates that survey to 2017-2018. The report does
     not say whether the earlier surveys used the same automated method, so changes across the series may partly
@@ -104,7 +104,7 @@
   kind: measured_condition
   method: 'Read from the table under Figure 8.5, ''Arterial Average Pavement Condition Index (PCI), Area Weighted'',
     in the 2020 Status and Condition Report: the column for 2013 reads 63.8.'
-  confidence: provisional
+  confidence: supported
   caveats: Arterial streets only; non-arterial streets are not in this series. The figure's year axis labels the
     last survey 2017 while the table labels it 2018, and the text dates that survey to 2017-2018. The report does
     not say whether the earlier surveys used the same automated method, so changes across the series may partly
@@ -128,7 +128,7 @@
   method: 'Read from the table under Figure 8.5, ''Arterial Average Pavement Condition Index (PCI), Area Weighted'',
     in the 2020 Status and Condition Report: the column for 2018 reads 62.2. The report''s text gives the same figure
     as the ''current average system condition (average PCI of 62.2)''.'
-  confidence: provisional
+  confidence: supported
   caveats: Arterial streets only; non-arterial streets are not in this series. The figure's year axis labels the
     last survey 2017 while the table labels it 2018, and the text dates that survey to 2017-2018. The report does
     not say whether the earlier surveys used the same automated method, so changes across the series may partly
@@ -151,7 +151,7 @@
   kind: measured_condition
   method: Sum of the Poor (16.0%) and Very Poor (19.1%) shares in the Arterial row of the Pavement System asset
     class table; the five shares in that row sum to 100 within rounding.
-  confidence: provisional
+  confidence: supported
   caveats: A share of the arterial network by area, rated from PCI ranges. The report's PCI bands (Poor 41-55, Very
     Poor 26-40 in Figure 8.5) come from its own method appendix; other cities may band PCI differently.
   condition_index:
@@ -222,7 +222,7 @@
   kind: measured_condition
   method: Read from the sentence 'Conditions on principal arterials ... have improved measurably, from an average
     PCI of 70 in 2007 to 74 in 2010.'
-  confidence: provisional
+  confidence: supported
   caveats: Principal arterials only, a subset of the arterial network, so this is not comparable with the all-arterial
     averages in the 2020 report. The document is undated; its latest stated year is 2012.
   condition_index:
@@ -243,7 +243,7 @@
   kind: measured_condition
   method: Read from the sentence 'Conditions on principal arterials ... have improved measurably, from an average
     PCI of 70 in 2007 to 74 in 2010.'
-  confidence: provisional
+  confidence: supported
   caveats: Principal arterials only, a subset of the arterial network, so this is not comparable with the all-arterial
     averages in the 2020 report. The document is undated; its latest stated year is 2012.
   condition_index:
@@ -264,7 +264,7 @@
   kind: measured_condition
   method: Read from the sentence 'approximately a quarter of the network (26%, "Poor" or below)'; the same paragraph
     puts 74% at Fair or better.
-  confidence: provisional
+  confidence: supported
   caveats: 'This page''s bands differ from the 2020 report''s: here Poor is PCI 41-55 under a six-band scale with
     Satisfactory, so the 2010 share and the 2018 share are not on quite the same footing.'
   condition_index:
@@ -286,7 +286,7 @@
   kind: backlog
   method: Read from the sentences 'approximately 400 lane-miles' and 'In 2010 dollars, it is estimated that it would
     cost $578 million'.
-  confidence: provisional
+  confidence: supported
   caveats: An estimate of deferred rehabilitation needs on arterials, not money spent or budgeted. The page is undated.
 - source_url: https://www.seattle.gov/documents/Departments/SDOT/MaintenanceProgram/PavementManagementSeattlePavementTypesCondition.pdf
   retrieved: '2026-12-13'
@@ -300,7 +300,7 @@
   kind: program_output
   method: Read from the sentence 'As of 2012, SDOT has two small spot non-arterial paving programs that allow paving
     crews rehabilitate about 0.3 lane-miles per year.'
-  confidence: provisional
+  confidence: supported
   caveats: The same page says SDOT had no funded program to assess non-arterial condition. A statement about 2012,
     not a current rate.
 - source_url: https://www.seattle.gov/Documents/Departments/SDOT/MaintenanceProgram/FactsAboutPotholes.pdf
@@ -314,7 +314,7 @@
   kind: program_output
   method: Total row of the fact sheet's table of potholes filled by month, column 2016; the twelve monthly figures
     sum to the total.
-  confidence: provisional
+  confidence: supported
   caveats: A count of crew work, not of road condition or of requests. The fact sheet is undated.
 - source_url: https://www.seattle.gov/Documents/Departments/SDOT/MaintenanceProgram/FactsAboutPotholes.pdf
   retrieved: '2026-12-13'
@@ -327,7 +327,7 @@
   kind: program_output
   method: Total row of the fact sheet's table of potholes filled by month, column 2017; the twelve monthly figures
     sum to the total.
-  confidence: provisional
+  confidence: supported
   caveats: A count of crew work, not of road condition or of requests. The sheet marks April 2017 and says SDOT
     allocated additional resources to fill potholes that month. The fact sheet is undated.
 - source_url: https://www.seattle.gov/Documents/Departments/SDOT/MaintenanceProgram/FactsAboutPotholes.pdf
@@ -347,8 +347,8 @@
   retrieved: '2026-12-13'
   archive: sources/900937a04a822a89505d1350137b4ed3d028313dea31478b7884bef1b6e8878d.pdf
   id: sea-pothole-repair-goal
-  statement: SDOT's stated goal is to fill potholes within three business days, starting the morning after they
-    are reported.
+  statement: SDOT's stated goal is to fill potholes within 3 business days, starting the morning after they are
+    reported.
   value: 3
   unit: business days (goal)
   period: stated in the undated fact sheet and on the potholes page retrieved 2026-12-13
@@ -356,7 +356,7 @@
   method: 'Read from the fact sheet: ''The goal is to fill potholes within three business days, starting the morning
     after they are reported to SDOT.'' SDOT''s potholes page, archived the same day, states the same three-business-day
     goal.'
-  confidence: provisional
+  confidence: supported
   caveats: A goal, not a measured result. The fact sheet says it excludes pavement defects that cannot be repaired
     as potholes.
 - source_url: https://seattle.gov/documents/Departments/SDOT/About/Funding/Levy/Reports/2025_Levy_Annual_Report.pdf
@@ -400,7 +400,7 @@
   period: 2025-2032 levy commitment
   kind: response_time
   method: 'Read from the progress table: ''(2.3) Fill 80% of reported potholes within 72 hours''.'
-  confidence: provisional
+  confidence: supported
   caveats: A target, not a result.
 - source_url: https://seattle.gov/documents/Departments/SDOT/About/Funding/Levy/Reports/2025_Levy_Annual_Report.pdf
   retrieved: '2026-12-13'
@@ -413,7 +413,7 @@
   period: 2025
   kind: program_output
   method: Read from 'Resurfaced 7.6 lane miles through 65 paving spot improvements', repeated in the progress table.
-  confidence: provisional
+  confidence: supported
   caveats: Spot improvements only. The report says the levy's major corridor repaving was still in design in 2025,
     so no corridor lane-miles were reported.
 - source_url: https://seattle.gov/documents/Departments/SDOT/About/Funding/Levy/Reports/2025_Levy_Annual_Report.pdf
@@ -428,7 +428,7 @@
   kind: program_output
   method: 'Read from the progress table: ''(2.2) Repair approximately 400 locations, totaling about 50 lane-miles
     of pavement on arterial streets''.'
-  confidence: provisional
+  confidence: supported
   caveats: A target, not a result. Separate from the levy's commitment to repave about 15 major corridors.
 - source_url: https://seattle.gov/documents/Departments/SDOT/About/Funding/Levy/Reports/2025_Levy_Annual_Report.pdf
   retrieved: '2026-12-13'
@@ -442,7 +442,7 @@
   kind: spending
   method: 'Read from the financial summary table, row ''Arterial Roadway Maintenance ($330M)'': 2025 Budget $34,413,790,
     2025 Spending $2,996,774.'
-  confidence: provisional
+  confidence: supported
   caveats: Levy funds only, not the city's whole paving budget. $330 million is the program's life-of-levy allocation.
     Most of this program's 2025 budget went unspent; the report says its major corridors were in design.
 - source_url: https://seattle.gov/documents/Departments/SDOT/About/Funding/Levy/Reports/2025_Levy_Annual_Report.pdf
@@ -457,7 +457,7 @@
   kind: spending
   method: 'Read from the financial summary table, row ''Paving Spot Improvements ($67M)'': 2025 Budget $7,872,848,
     2025 Spending $7,938,524.'
-  confidence: provisional
+  confidence: supported
   caveats: Levy funds only, not the city's whole paving budget. $67 million is the program's life-of-levy allocation.
 - source_url: https://seattle.gov/documents/Departments/SDOT/About/Funding/Levy/Reports/2025_Levy_Annual_Report.pdf
   retrieved: '2026-12-13'
@@ -471,7 +471,7 @@
   kind: policy
   method: 'Read from the progress table, item 11.3: ''By January 1, 2029, investigate and propose a comprehensive
     long-range strategy to ... Achieve and maintain an average Pavement Condition Index of 80 for arterial streets''.'
-  confidence: provisional
+  confidence: supported
   caveats: A goal for a strategy to be proposed, not a funded target or a measured result.
 - source_url: https://www.seattle.gov/documents/BoardsAndCommissions/SDOT/TLOC/January%202026%20Levy%20Oversight%20Committee%20Meeting.pdf
   retrieved: '2026-12-13'
@@ -515,6 +515,6 @@
   kind: spending
   method: Read from 'The 9-year, $930 million 2015 Seattle Transportation Levy (Levy to Move Seattle)' and 'expired
     December 31, 2024'.
-  confidence: provisional
+  confidence: supported
   caveats: The whole levy, for every transportation purpose, not paving alone. The page says it was roughly 30%
     of the city's transportation budget.

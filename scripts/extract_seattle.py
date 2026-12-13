@@ -296,7 +296,7 @@ def build(root):
     pot.require(r"Our goal is to respond to pothole repair requests within three business days, starting the day after the receipt of request", "potholes page goal")
     claims.append(base(
         "sdot-facts-about-potholes", id="sea-pothole-repair-goal",
-        statement="SDOT's stated goal is to fill potholes within three business days, starting the morning after they are reported.",
+        statement="SDOT's stated goal is to fill potholes within 3 business days, starting the morning after they are reported.",
         value=3, unit="business days (goal)", period="stated in the undated fact sheet and on the potholes page retrieved 2026-12-13",
         kind="response_time",
         method=f"Read from the fact sheet: 'The goal is to fill potholes within {days} business days, starting the morning after they are reported to SDOT.' "
