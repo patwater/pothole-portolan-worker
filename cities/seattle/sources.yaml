@@ -1,156 +1,215 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: sdot-pavement-types-condition
   name: Pavement management, Seattle pavement types and condition
   publisher: Seattle Department of Transportation
   source_type: pavement_report
   url: https://www.seattle.gov/documents/Departments/SDOT/MaintenanceProgram/PavementManagementSeattlePavementTypesCondition.pdf
-  status: listed
-  notes: 'Top search result for Seattle''s pavement condition index. Date, index name, scale and
-    street classes covered are unconfirmed. Kind when extracted: measured_condition.'
+  status: fetched
+  notes: 'Top search result for Seattle''s pavement condition index. Date, index name, scale and street
+    classes covered are unconfirmed. Kind when extracted: measured_condition. Fetch 2026-12-13: HTTP 200,
+    application/pdf, 198670 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/c04fc1a66b22cb7b5ab4b444bee7c68a24aba15e3a8aa75e0bec985ec66ce63a.pdf
+  robots_checked: true
 - id: sdot-asset-status-condition-2020
   name: SDOT asset management status and condition report 2020
   publisher: Seattle Department of Transportation
   source_type: pavement_report
   url: https://www.seattle.gov/documents/Departments/SDOT/About/DocumentLibrary/Reports/AMStatusCondRpt2020Final.pdf
-  status: listed
+  status: fetched
   notes: 'Asset status and condition report, apparently the 2020 edition; may give pavement condition
     and a maintenance backlog estimate. No newer edition turned up in search. Kinds: measured_condition,
-    backlog.'
+    backlog. Fetch 2026-12-13: HTTP 200, application/pdf, 7205698 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/98ca834efd0923635c6d48c759517c5d55c62694c4ff21aa3585913991374e17.pdf
+  robots_checked: true
 - id: sdot-status-condition-2015
   name: SDOT status and condition report, December 2015
   publisher: Seattle Department of Transportation
   source_type: pavement_report
   url: https://www.seattle.gov/documents/Departments/SDOT/About/DocumentLibrary/Reports/sdot2015screportfinal12-7-2015.pdf
-  status: listed
-  notes: 'An earlier edition, judging by its file name (dated 2015-12-07). Useful only for a time
-    series against the 2020 edition if both use the same method.'
+  status: fetched
+  notes: 'An earlier edition, judging by its file name (dated 2015-12-07). Useful only for a time series
+    against the 2020 edition if both use the same method. Fetch 2026-12-13: HTTP 200, application/pdf,
+    7945215 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/ed5c91194881675ac13d478a8c34b4f3f226b362dee0ec7f0f6a26fe1fc585de.pdf
+  robots_checked: true
 - id: sdot-asset-performance-management
   name: SDOT asset and performance management page
   publisher: Seattle Department of Transportation
   source_type: agency_page
   url: https://www.seattle.gov/transportation/about-sdot/asset-management
-  status: listed
+  status: fetched
   notes: 'Landing page for SDOT''s asset management work. Fetch archives the page so a later Discover
-    can list any newer status and condition report it links to.'
+    can list any newer status and condition report it links to. Fetch 2026-12-13: HTTP 200, text/html,
+    341572 bytes, final URL https://www.seattle.gov/transportation/about-us/asset-and-performance-management.'
+  retrieved: '2026-12-13'
+  archive: sources/f8acca3cd9722df1d4e19e51951ed71acfbf32dadb9cc2e87635412071749e93.html
+  robots_checked: true
 - id: sdot-maintenance-paving
   name: SDOT maintenance and paving, what we do
   publisher: Seattle Department of Transportation
   source_type: agency_page
   url: https://seattle.gov/transportation/projects-and-programs/programs/maintenance-and-paving/what-we-do
-  status: listed
-  notes: 'Program page for street maintenance and paving. May state program scope and annual
-    output. Figures on a program page need a date before they can be used.'
+  status: fetched
+  notes: 'Program page for street maintenance and paving. May state program scope and annual output. Figures
+    on a program page need a date before they can be used. Fetch 2026-12-13: HTTP 200, text/html, 322147
+    bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/9e4e9a7ad613b6ade665d3724c74b2bcd74f074c96ddc977576ac3076b55b033.html
+  robots_checked: true
 - id: seattle-streets-dataset
   name: Seattle Streets (open dataset)
   publisher: City of Seattle
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/seattle-streets
-  status: listed
-  notes: 'data.gov listing of the city''s street network dataset. It came up in a search for the
-    pavement condition index, and data.gov harvest records hint that segments may carry a condition
-    field, but that is unconfirmed. Fetch archives the listing and its metadata only, and must find
-    the dataset''s own portal address from it rather than a guessed id.'
+  status: fetched
+  notes: 'data.gov listing of the city''s street network dataset. It came up in a search for the pavement
+    condition index, and data.gov harvest records hint that segments may carry a condition field, but
+    that is unconfirmed. Fetch archives the listing and its metadata only, and must find the dataset''s
+    own portal address from it rather than a guessed id. Fetch 2026-12-13: HTTP 200, text/html, 179664
+    bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/30e5a547cfd69687c77dcf26d946007c25630cf20fb97c317ef7d0c6e535a603.html
+  robots_checked: true
 - id: seattle-customer-service-requests
   name: Customer Service Requests (open dataset)
   publisher: City of Seattle
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/customer-service-requests
-  status: listed
-  notes: 'data.gov listing of the city''s customer service request dataset, which appears to include
-    requests made through the Find It, Fix It app. Whether a pothole type exists and its date range
-    are unconfirmed. Record-level: aggregate-only fetch, never archive rows. Kind: reported_demand.'
+  status: fetched
+  notes: 'data.gov listing of the city''s customer service request dataset, which appears to include requests
+    made through the Find It, Fix It app. Whether a pothole type exists and its date range are unconfirmed.
+    Record-level: aggregate-only fetch, never archive rows. Kind: reported_demand. Fetch 2026-12-13: HTTP
+    200, text/html, 149805 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/908384c57f11671cc366495e3b043dc7e9477f92a3a2a51987c1b7079622f24d.html
+  robots_checked: true
 - id: seattle-pothole-status-dataset
   name: Pothole Status (open dataset)
   publisher: City of Seattle, Seattle Department of Transportation
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/pothole-status
-  status: listed
+  status: fetched
   notes: 'data.gov listing of an SDOT dataset of pothole work orders and their status. Its date range
-    and whether it records completion dates (which would allow response times) are unconfirmed.
-    Record-level with locations: aggregate-only fetch. Kinds: program_output, response_time.'
+    and whether it records completion dates (which would allow response times) are unconfirmed. Record-level
+    with locations: aggregate-only fetch. Kinds: program_output, response_time. Fetch 2026-12-13: HTTP
+    200, text/html, 172740 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/fe3f99dea0e4ef43f1b0200c586402d87e79ece1bbf386dabf2ac09e97994c9e.html
+  robots_checked: true
 - id: seattle-pothole-status-service
   name: Pothole Status data for Work Management (ArcGIS feature service)
   publisher: City of Seattle, Seattle Department of Transportation
   source_type: open_data_portal
   url: https://services.arcgis.com/ZOyb2t4B0UYuYNYH/ArcGIS/rest/services/Pothole_Status/FeatureServer
-  status: listed
-  notes: 'The ArcGIS service that appears to back the Pothole Status dataset, the official API for
-    it. Fetch archives the service description only; any counts must come from grouped statistics
-    queries, never from feature rows.'
+  status: unavailable
+  notes: 'The ArcGIS service that appears to back the Pothole Status dataset, the official API for it.
+    Fetch archives the service description only; any counts must come from grouped statistics queries,
+    never from feature rows. Fetch 2026-12-13: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: sdot-potholes-page
   name: SDOT potholes page
   publisher: Seattle Department of Transportation
   source_type: agency_page
   url: https://www.seattle.gov/transportation/potholes/default.htm
-  status: listed
-  notes: 'SDOT''s page on reporting and repairing potholes. May state a repair target and annual
-    counts; any figure needs a date.'
+  status: fetched
+  notes: 'SDOT''s page on reporting and repairing potholes. May state a repair target and annual counts;
+    any figure needs a date. Fetch 2026-12-13: HTTP 200, text/html, 319772 bytes, final URL https://www.seattle.gov/transportation/projects-and-programs/programs/maintenance-and-paving/potholes.'
+  retrieved: '2026-12-13'
+  archive: sources/24d9a1e30ac337e240f6cd2f5bb024c534a0cd242968271effcda229a943038a.html
+  robots_checked: true
 - id: sdot-facts-about-potholes
   name: Facts about potholes
   publisher: Seattle Department of Transportation
   source_type: agency_page
   url: https://www.seattle.gov/Documents/Departments/SDOT/MaintenanceProgram/FactsAboutPotholes.pdf
-  status: listed
-  notes: 'SDOT fact sheet on potholes; date unconfirmed. May state the repair goal and how requests
-    are handled.'
+  status: fetched
+  notes: 'SDOT fact sheet on potholes; date unconfirmed. May state the repair goal and how requests are
+    handled. Fetch 2026-12-13: HTTP 200, application/pdf, 112160 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/900937a04a822a89505d1350137b4ed3d028313dea31478b7884bef1b6e8878d.pdf
+  robots_checked: true
 - id: levy-annual-report-2025
   name: Seattle Transportation Levy 2025 annual report
   publisher: Seattle Department of Transportation
   source_type: budget
   url: https://seattle.gov/documents/Departments/SDOT/About/Funding/Levy/Reports/2025_Levy_Annual_Report.pdf
-  status: listed
-  notes: 'First annual report on the levy that appears to have replaced the Levy to Move Seattle.
-    Expected to give paving targets, lane-miles delivered and spending for 2025. Keep its figures
-    apart from the earlier levy''s. Kinds: spending, program_output.'
+  status: fetched
+  notes: 'First annual report on the levy that appears to have replaced the Levy to Move Seattle. Expected
+    to give paving targets, lane-miles delivered and spending for 2025. Keep its figures apart from the
+    earlier levy''s. Kinds: spending, program_output. Fetch 2026-12-13: HTTP 200, application/pdf, 9740319
+    bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/8d3fefdfd7e8263203fb7c59ec33bde562f54f993e09674aa46faf90c8baa693.pdf
+  robots_checked: true
 - id: levy-blog-april-2026
   name: Seattle Transportation Levy on track to meet commitments to voters (SDOT blog, 2026-04-06)
   publisher: Seattle Department of Transportation
   source_type: agency_page
   url: https://sdotblog.seattle.gov/2026/04/06/seattle-transportation-levy-on-track-to-meet-commitments-to-voters-report-shows-levy-dollars-at-work/
-  status: listed
-  notes: 'Blog post announcing the levy report. Figures in it are leads to the report, which is
-    the source to cite.'
+  status: fetched
+  notes: 'Blog post announcing the levy report. Figures in it are leads to the report, which is the source
+    to cite. Fetch 2026-12-13: HTTP 200, text/html, 83615 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/03c7170199ebe5861f5c2e924c994cd039b20656d23ac2a1c5b926d9c4c68180.html
+  robots_checked: true
 - id: tloc-january-2026
   name: Transportation Levy Oversight Committee meeting, January 2026
   publisher: Seattle Transportation Levy Oversight Committee
   source_type: council_document
   url: https://www.seattle.gov/documents/BoardsAndCommissions/SDOT/TLOC/January%202026%20Levy%20Oversight%20Committee%20Meeting.pdf
-  status: listed
-  notes: 'Meeting materials from the oversight committee for the current levy. May give paving
-    progress by quarter. The search result URL had literal spaces, encoded here as %20.'
+  status: fetched
+  notes: 'Meeting materials from the oversight committee for the current levy. May give paving progress
+    by quarter. The search result URL had literal spaces, encoded here as %20. Fetch 2026-12-13: HTTP
+    200, application/pdf, 5107163 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/b2bef8a06baeada8518f1462119aebcd1fa0dc5fec417bd94ebbdd113cb2dbfc.pdf
+  robots_checked: true
 - id: levy-to-move-seattle
   name: 2015 Seattle Transportation Levy (Levy to Move Seattle)
   publisher: Seattle Department of Transportation
   source_type: agency_page
   url: https://www.seattle.gov/transportation/levytomoveseattle.htm
-  status: listed
-  notes: 'Page for the earlier nine-year levy (2016 to 2024, if the name holds). Should link to its
-    final report and its paving commitments.'
+  status: fetched
+  notes: 'Page for the earlier nine-year levy (2016 to 2024, if the name holds). Should link to its final
+    report and its paving commitments. Fetch 2026-12-13: HTTP 200, text/html, 399833 bytes, final URL
+    https://www.seattle.gov/transportation/about-us/funding/seattle-transportation-levy/2015-seattle-transportation-levy.'
+  retrieved: '2026-12-13'
+  archive: sources/c1d6d18387774f4df1e250ca41c4177dd22e2a84b89812e9f866078a75a8b598.html
+  robots_checked: true
 - id: levy-to-move-seattle-q3-2024
   name: Levy to Move Seattle Q3 2024 report
   publisher: Seattle Department of Transportation
   source_type: budget
   url: https://seattle.gov/documents/departments/sdot/about/funding/loc/q3%202024%20levy%20to%20move%20seattle%20report_final.pdf
-  status: listed
-  notes: 'One of the last quarterly reports under the earlier levy. May give cumulative lane-miles
-    paved against the levy''s target. The search result URL had literal spaces, encoded here as %20.
-    Kinds: spending, program_output.'
+  status: fetched
+  notes: 'One of the last quarterly reports under the earlier levy. May give cumulative lane-miles paved
+    against the levy''s target. The search result URL had literal spaces, encoded here as %20. Kinds:
+    spending, program_output. Fetch 2026-12-13: HTTP 200, application/pdf, 3054627 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/1de2033094207e183a0d006bbfb408850c5a9f4b9fca23828124a598cda7791b.pdf
+  robots_checked: true
 - id: auditor-sdot-report
   name: City Auditor report on SDOT (SDOTReportFinalSept)
   publisher: Seattle Office of City Auditor
   source_type: audit
   url: https://seattle.gov/Documents/Departments/CityAuditor/auditreports/SDOTReportFinalSept.pdf
-  status: listed
+  status: unavailable
   notes: 'Top result for an auditor report on SDOT paving or potholes, but its title, year and subject
-    are unconfirmed from the search result. It may be about something other than pavement.'
+    are unconfirmed from the search result. It may be about something other than pavement. Fetch 2026-12-13:
+    HTTP 404 Not Found.'
+  retrieved: '2026-12-13'
 - id: auditor-reports-index
   name: Office of City Auditor reports
   publisher: Seattle Office of City Auditor
   source_type: audit
   url: https://seattle.gov/cityauditor/reports
-  status: listed
-  notes: 'Index of audit reports, archived so a later Discover can list any pavement or street
-    maintenance audit from it.'
+  status: fetched
+  notes: 'Index of audit reports, archived so a later Discover can list any pavement or street maintenance
+    audit from it. Fetch 2026-12-13: HTTP 200, text/html, 138904 bytes, final URL https://seattle.gov/city-auditor/reports.'
+  retrieved: '2026-12-13'
+  archive: sources/61aedecae78df5eb239ade46cc710afbae172dd3af2e881d5970f2d5a3b3e7ae.html
+  robots_checked: true
