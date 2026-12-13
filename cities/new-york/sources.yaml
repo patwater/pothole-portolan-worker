@@ -121,3 +121,13 @@
   notes: 'Press release; a count it gives is the mayor''s statement. Kind: program_output. Fetch 2026-12-13:
     not retrieved, robots.txt returned HTTP 403.'
   retrieved: '2026-12-13'
+- id: nyc-dataset-columns
+  name: Socrata catalog entries for the NYC pothole work order, pavement rating and 311 datasets (column
+    names and descriptions)
+  publisher: Tyler Technologies (Socrata) for NYC Open Data
+  source_type: open_data_portal
+  url: https://api.us.socrata.com/api/catalog/v1?ids=x9wy-ing4&ids=6yyb-pb25&ids=erm2-nwe9
+  status: listed
+  notes: 'Catalog metadata only: column field names, display names and descriptions, no row values. Needed
+    to write the aggregate queries for x9wy-ing4 (closed pothole work orders by year) and 6yyb-pb25 (street
+    pavement ratings by category and year), whose column names the archived catalog pages do not give.'
