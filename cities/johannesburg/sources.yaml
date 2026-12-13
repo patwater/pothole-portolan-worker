@@ -8,7 +8,8 @@
   status: listed
   notes: 'Main lead for potholes repaired, resurfacing and condition. Kinds: program_output, measured_condition,
     spending. Fetch 2026-12-13: robots.txt could not be read (temporary network failure); left listed
-    to retry later (attempt 1 of 3).'
+    to retry later (attempt 1 of 3). Fetch 2026-12-13: robots.txt could not be read (temporary network
+    failure); left listed to retry later (attempt 2 of 3).'
 - id: jra-integrated-report-2022-23
   name: JRA Integrated Report 2022/23
   publisher: Johannesburg Roads Agency
@@ -16,7 +17,8 @@
   url: https://www.jra.org.za/wp-content/uploads/2024/07/2022-2023_Integrated_Report.pdf
   status: listed
   notes: 'Earlier year for trend. Fetch 2026-12-13: robots.txt could not be read (temporary network failure);
-    left listed to retry later (attempt 1 of 3).'
+    left listed to retry later (attempt 1 of 3). Fetch 2026-12-13: robots.txt could not be read (temporary
+    network failure); left listed to retry later (attempt 2 of 3).'
 - id: jra-q2-performance-2026
   name: JRA Q2 performance report (published February 2026)
   publisher: Johannesburg Roads Agency
@@ -24,7 +26,9 @@
   url: https://www.jra.org.za/wp-content/uploads/2026/02/Final-JRA-Q2-Performance-Report.pdf
   status: listed
   notes: 'Quarterly targets and actuals. Kinds: program_output, response_time. Fetch 2026-12-13: robots.txt
-    could not be read (temporary network failure); left listed to retry later (attempt 1 of 3).'
+    could not be read (temporary network failure); left listed to retry later (attempt 1 of 3). Fetch
+    2026-12-13: robots.txt could not be read (temporary network failure); left listed to retry later (attempt
+    2 of 3).'
 - id: jra-q2-performance-2025
   name: JRA Q2 performance report (published February 2025)
   publisher: Johannesburg Roads Agency
@@ -32,7 +36,8 @@
   url: https://www.jra.org.za/wp-content/uploads/2025/02/Q2-JRA-Performance-Report.pdf
   status: listed
   notes: 'Prior year''s quarter. Fetch 2026-12-13: robots.txt could not be read (temporary network failure);
-    left listed to retry later (attempt 1 of 3).'
+    left listed to retry later (attempt 1 of 3). Fetch 2026-12-13: robots.txt could not be read (temporary
+    network failure); left listed to retry later (attempt 2 of 3).'
 - id: jra-state-of-network
   name: State of Joburg's road network
   publisher: Johannesburg Roads Agency
@@ -41,7 +46,8 @@
   status: listed
   notes: 'Date unconfirmed; may give a visual condition index distribution. Kind: measured_condition.
     Fetch 2026-12-13: robots.txt could not be read (temporary network failure); left listed to retry later
-    (attempt 1 of 3).'
+    (attempt 1 of 3). Fetch 2026-12-13: robots.txt could not be read (temporary network failure); left
+    listed to retry later (attempt 2 of 3).'
 - id: coj-annual-report-2025
   name: City of Johannesburg Annual Integrated Report 2025
   publisher: City of Johannesburg
