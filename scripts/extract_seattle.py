@@ -242,7 +242,7 @@ def build(root):
         "sdot-pavement-types-condition", id="sea-arterial-deferred-backlog-2010",
         statement=f"SDOT's pavement types and condition page estimates Seattle's deferred arterial maintenance backlog at about {lm} lane-miles, "
                   f"costing ${usd} million in 2010 dollars.",
-        value=usd, unit="million USD (2010 dollars)", period="2010", kind="backlog",
+        value=usd, unit="million USD", period="2010", kind="backlog",
         method=f"Read from the sentences 'approximately {lm} lane-miles' and 'In 2010 dollars, it is estimated that it would cost ${usd} million'.",
         confidence="provisional",
         caveats="An estimate of deferred rehabilitation needs on arterials, not money spent or budgeted. The page is undated.",
@@ -274,7 +274,7 @@ def build(root):
         claims.append(base(
             "sdot-facts-about-potholes", id=f"sea-potholes-filled-{y}",
             statement=f"SDOT's pothole fact sheet records {t:,} potholes filled in {y}.",
-            value=t, unit="potholes filled", period=y, kind="program_output",
+            value=t, unit="potholes", period=y, kind="program_output",
             method=f"Total row of the fact sheet's table of potholes filled by month, column {y}; the twelve monthly figures sum to the total.",
             confidence="provisional",
             caveats="A count of crew work, not of road condition or of requests. "
@@ -285,7 +285,7 @@ def build(root):
     claims.append(base(
         "sdot-facts-about-potholes", id="sea-pothole-requests-per-year",
         statement=f"SDOT's pothole fact sheet says the public submits more than {req:,} pothole repair requests a year.",
-        value=req, unit="requests a year (lower bound)", period="not stated (undated fact sheet; its table covers 2016 and 2017)",
+        value=req, unit="requests a year", period="not stated (undated fact sheet; its table covers 2016 and 2017)",
         kind="reported_demand",
         method=f"Read from the sentence 'More than {req:,} pothole repair requests a year are submitted by the public.'",
         confidence="provisional",
@@ -297,7 +297,7 @@ def build(root):
     claims.append(base(
         "sdot-facts-about-potholes", id="sea-pothole-repair-goal",
         statement="SDOT's stated goal is to fill potholes within 3 business days, starting the morning after they are reported.",
-        value=3, unit="business days (goal)", period="stated in the undated fact sheet and on the potholes page retrieved 2026-12-13",
+        value=3, unit="business days", period="stated in the undated fact sheet and on the potholes page retrieved 2026-12-13",
         kind="response_time",
         method=f"Read from the fact sheet: 'The goal is to fill potholes within {days} business days, starting the morning after they are reported to SDOT.' "
                "SDOT's potholes page, archived the same day, states the same three-business-day goal.",
@@ -316,7 +316,7 @@ def build(root):
     claims.append(base(
         "levy-annual-report-2025", id="sea-potholes-filled-2025",
         statement=f"The Seattle Transportation Levy 2025 annual report says SDOT filled {filled:,} potholes in 2025.",
-        value=filled, unit="potholes filled", period=2025, kind="program_output",
+        value=filled, unit="potholes", period=2025, kind="program_output",
         method=f"Read from the report's summary ('Repaired {filled:,} potholes') and repeated in its progress table ('{filled:,} potholes filled').",
         confidence="provisional",
         caveats="A count of crew work, not of road condition or of requests. The Levy Oversight Committee's January 2026 materials give "
@@ -325,7 +325,7 @@ def build(root):
     claims.append(base(
         "levy-annual-report-2025", id="sea-pothole-72h-share-2025",
         statement=f"The Seattle Transportation Levy 2025 annual report says over {share} percent of the potholes filled in 2025 were filled within 72 hours of the request.",
-        value=share, unit="percent (lower bound)", period=2025, kind="response_time",
+        value=share, unit="percent", period=2025, kind="response_time",
         method=f"Read from 'with over {share}% completed within 72 hours of the request' in the summary and 'over {share}% in 72 hours' in the progress table.",
         confidence="provisional",
         caveats="Reported by the department, with no method for how the 72 hours are counted. The levy's measure is in hours, while SDOT's "
@@ -334,7 +334,7 @@ def build(root):
     claims.append(base(
         "levy-annual-report-2025", id="sea-pothole-72h-target",
         statement=f"The Seattle Transportation Levy commits SDOT to fill {target} percent of reported potholes within 72 hours, as stated in its 2025 annual report.",
-        value=target, unit="percent (target)", period="2025-2032 levy commitment", kind="response_time",
+        value=target, unit="percent", period="2025-2032 levy commitment", kind="response_time",
         method=f"Read from the progress table: '(2.3) Fill {target}% of reported potholes within 72 hours'.",
         confidence="provisional",
         caveats="A target, not a result.",
@@ -345,7 +345,7 @@ def build(root):
     claims.append(base(
         "levy-annual-report-2025", id="sea-paving-spot-lane-miles-2025",
         statement=f"The Seattle Transportation Levy 2025 annual report says {spot_lm} lane-miles were resurfaced in 2025 through {spot_n} paving spot improvements.",
-        value=spot_lm, unit="lane-miles resurfaced", period=2025, kind="program_output",
+        value=spot_lm, unit="lane-miles", period=2025, kind="program_output",
         method=f"Read from 'Resurfaced {spot_lm} lane miles through {spot_n} paving spot improvements', repeated in the progress table.",
         confidence="provisional",
         caveats="Spot improvements only. The report says the levy's major corridor repaving was still in design in 2025, so no corridor lane-miles were reported.",
@@ -359,7 +359,7 @@ def build(root):
     claims.append(base(
         "levy-annual-report-2025", id="sea-paving-spot-levy-target",
         statement=f"The Seattle Transportation Levy targets about {life_lm} lane-miles of arterial paving spot improvements over its life, per its 2025 annual report.",
-        value=life_lm, unit="lane-miles (target)", period="2025-2032 levy commitment", kind="program_output",
+        value=life_lm, unit="lane-miles", period="2025-2032 levy commitment", kind="program_output",
         method=f"Read from the progress table: '{life}'.",
         confidence="provisional",
         caveats="A target, not a result. Separate from the levy's commitment to repave about 15 major corridors.",
@@ -383,7 +383,7 @@ def build(root):
     claims.append(base(
         "levy-annual-report-2025", id="sea-arterial-pci-goal",
         statement=f"The Seattle Transportation Levy asks SDOT to propose, by January 1, 2029, a long-range strategy to achieve and maintain an average arterial PCI of {goal}.",
-        value=goal, unit="PCI points (goal)", period="strategy due by 2029-01-01", kind="policy",
+        value=goal, unit="PCI points", period="strategy due by 2029-01-01", kind="policy",
         method=f"Read from the progress table, item 11.3: 'By January 1, 2029, investigate and propose a comprehensive long-range strategy to ... "
                f"Achieve and maintain an average Pavement Condition Index of {goal} for arterial streets'.",
         confidence="provisional",
@@ -401,7 +401,7 @@ def build(root):
     claims.append(base(
         "tloc-january-2026", id="sea-potholes-filled-through-q3-2025",
         statement=f"The Levy Oversight Committee's January 2026 materials report {q3n:,} potholes filled through Q3 2025, {q3share} percent within 72 hours.",
-        value=q3n, unit="potholes filled", period="2025, through Q3", kind="program_output",
+        value=q3n, unit="potholes", period="2025, through Q3", kind="program_output",
         method=f"Read from the appendix slide 'Street Maintenance and Modernization Highlights through Q3 2025': '{q3n:,} potholes filled, {q3share}% within 72 hours (goal {q3goal}%)'.",
         confidence="provisional",
         caveats=f"Far below the {filled:,} the levy's 2025 annual report gives for the full year; the sources do not say whether the two count "
@@ -417,7 +417,7 @@ def build(root):
     claims.append(base(
         "levy-to-move-seattle", id="sea-ltms-repaved-lane-miles",
         statement=f"SDOT's page on the 2015 levy (Levy to Move Seattle, 2016-2024) lists {repaved} lane miles of repaved roads among the levy's achievements.",
-        value=repaved, unit="lane-miles repaved", period="2016-2024 (levy life)", kind="program_output",
+        value=repaved, unit="lane-miles", period="2016-2024 (levy life)", kind="program_output",
         method=f"Read from the page's list of achievements under Maintenance and Repair: '{repaved} lane miles of repaved roads'. The page says it was updated January 2025.",
         confidence="provisional",
         caveats="The page does not say whether this counts arterial repaving only or all levy paving, or how lane-miles were tallied.",

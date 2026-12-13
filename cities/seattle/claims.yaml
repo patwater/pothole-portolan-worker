@@ -281,7 +281,7 @@
   statement: SDOT's pavement types and condition page estimates Seattle's deferred arterial maintenance backlog
     at about 400 lane-miles, costing $578 million in 2010 dollars.
   value: 578
-  unit: million USD (2010 dollars)
+  unit: million USD
   period: '2010'
   kind: backlog
   method: Read from the sentences 'approximately 400 lane-miles' and 'In 2010 dollars, it is estimated that it would
@@ -309,7 +309,7 @@
   id: sea-potholes-filled-2016
   statement: SDOT's pothole fact sheet records 19,074 potholes filled in 2016.
   value: 19074
-  unit: potholes filled
+  unit: potholes
   period: '2016'
   kind: program_output
   method: Total row of the fact sheet's table of potholes filled by month, column 2016; the twelve monthly figures
@@ -322,7 +322,7 @@
   id: sea-potholes-filled-2017
   statement: SDOT's pothole fact sheet records 35,447 potholes filled in 2017.
   value: 35447
-  unit: potholes filled
+  unit: potholes
   period: '2017'
   kind: program_output
   method: Total row of the fact sheet's table of potholes filled by month, column 2017; the twelve monthly figures
@@ -336,7 +336,7 @@
   id: sea-pothole-requests-per-year
   statement: SDOT's pothole fact sheet says the public submits more than 5,000 pothole repair requests a year.
   value: 5000
-  unit: requests a year (lower bound)
+  unit: requests a year
   period: not stated (undated fact sheet; its table covers 2016 and 2017)
   kind: reported_demand
   method: Read from the sentence 'More than 5,000 pothole repair requests a year are submitted by the public.'
@@ -350,7 +350,7 @@
   statement: SDOT's stated goal is to fill potholes within 3 business days, starting the morning after they are
     reported.
   value: 3
-  unit: business days (goal)
+  unit: business days
   period: stated in the undated fact sheet and on the potholes page retrieved 2026-12-13
   kind: response_time
   method: 'Read from the fact sheet: ''The goal is to fill potholes within three business days, starting the morning
@@ -365,7 +365,7 @@
   id: sea-potholes-filled-2025
   statement: The Seattle Transportation Levy 2025 annual report says SDOT filled 17,276 potholes in 2025.
   value: 17276
-  unit: potholes filled
+  unit: potholes
   period: 2025
   kind: program_output
   method: Read from the report's summary ('Repaired 17,276 potholes') and repeated in its progress table ('17,276
@@ -381,7 +381,7 @@
   statement: The Seattle Transportation Levy 2025 annual report says over 90 percent of the potholes filled in 2025
     were filled within 72 hours of the request.
   value: 90
-  unit: percent (lower bound)
+  unit: percent
   period: 2025
   kind: response_time
   method: Read from 'with over 90% completed within 72 hours of the request' in the summary and 'over 90% in 72
@@ -396,7 +396,7 @@
   statement: The Seattle Transportation Levy commits SDOT to fill 80 percent of reported potholes within 72 hours,
     as stated in its 2025 annual report.
   value: 80
-  unit: percent (target)
+  unit: percent
   period: 2025-2032 levy commitment
   kind: response_time
   method: 'Read from the progress table: ''(2.3) Fill 80% of reported potholes within 72 hours''.'
@@ -409,7 +409,7 @@
   statement: The Seattle Transportation Levy 2025 annual report says 7.6 lane-miles were resurfaced in 2025 through
     65 paving spot improvements.
   value: 7.6
-  unit: lane-miles resurfaced
+  unit: lane-miles
   period: 2025
   kind: program_output
   method: Read from 'Resurfaced 7.6 lane miles through 65 paving spot improvements', repeated in the progress table.
@@ -423,7 +423,7 @@
   statement: The Seattle Transportation Levy targets about 50 lane-miles of arterial paving spot improvements over
     its life, per its 2025 annual report.
   value: 50
-  unit: lane-miles (target)
+  unit: lane-miles
   period: 2025-2032 levy commitment
   kind: program_output
   method: 'Read from the progress table: ''(2.2) Repair approximately 400 locations, totaling about 50 lane-miles
@@ -466,7 +466,7 @@
   statement: The Seattle Transportation Levy asks SDOT to propose, by January 1, 2029, a long-range strategy to
     achieve and maintain an average arterial PCI of 80.
   value: 80
-  unit: PCI points (goal)
+  unit: PCI points
   period: strategy due by 2029-01-01
   kind: policy
   method: 'Read from the progress table, item 11.3: ''By January 1, 2029, investigate and propose a comprehensive
@@ -480,7 +480,7 @@
   statement: The Levy Oversight Committee's January 2026 materials report 4,127 potholes filled through Q3 2025,
     90 percent within 72 hours.
   value: 4127
-  unit: potholes filled
+  unit: potholes
   period: 2025, through Q3
   kind: program_output
   method: 'Read from the appendix slide ''Street Maintenance and Modernization Highlights through Q3 2025'': ''4,127
@@ -495,7 +495,7 @@
   statement: SDOT's page on the 2015 levy (Levy to Move Seattle, 2016-2024) lists 233 lane miles of repaved roads
     among the levy's achievements.
   value: 233
-  unit: lane-miles repaved
+  unit: lane-miles
   period: 2016-2024 (levy life)
   kind: program_output
   method: 'Read from the page''s list of achievements under Maintenance and Repair: ''233 lane miles of repaved
