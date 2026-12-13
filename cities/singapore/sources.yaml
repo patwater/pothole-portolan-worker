@@ -1,88 +1,127 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: mot-pq-pothole-prevalence
   name: Written reply to parliamentary question on prevalence of potholes on public roads
   publisher: Ministry of Transport
   source_type: council_document
   url: https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-prevalence-of-pot-holes-on-public-roads/
-  status: listed
-  notes: 'Date unconfirmed; may give pothole counts. Kind: depends on whether counts are detected or reported.'
+  status: fetched
+  notes: 'Date unconfirmed; may give pothole counts. Kind: depends on whether counts are detected or reported.
+    Fetch 2026-12-13: HTTP 200, text/html, 226720 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/a1c5d804c961698e6037e7bb1ac6520c7ee2c2924c185d5ff4a73fbbac6dfab1.html
+  robots_checked: true
 - id: mot-pq-inspection-frequency
   name: Written reply on frequency of inspections to detect potholes and review of road design and materials
   publisher: Ministry of Transport
   source_type: council_document
   url: https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-frequency-of-inspections-to-detect-potholes-on-roads--and-review-of-design-and-materials-for-road-construction/
-  status: listed
-  notes: 'Inspection standards. Kind: policy.'
+  status: fetched
+  notes: 'Inspection standards. Kind: policy. Fetch 2026-12-13: HTTP 200, text/html, 226544 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/0c825739bbc99b2624dc3dcbfae4ccf88c03d55b5cd39e3d777ce516ab4f4fed.html
+  robots_checked: true
 - id: mot-oral-weather-induced
   name: Oral reply by Senior Minister of State Amy Khor on weather-induced problems on public roads
   publisher: Ministry of Transport
   source_type: council_document
   url: https://www.mot.gov.sg/news-resources/newsroom/oral-reply-by-senior-minister-of-state-for-transport-dr-amy-khor-to-parliamentary-questions-on-weather-induced-problems-on-public-roads/
-  status: listed
-  notes: May give the 2021 pothole surge figures from the ministry.
+  status: fetched
+  notes: 'May give the 2021 pothole surge figures from the ministry. Fetch 2026-12-13: HTTP 200, text/html,
+    247325 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/10c17566dd8f803dad39f24b0e4a8f679ed44629c3835b71fb70d0fbe0789b33.html
+  robots_checked: true
 - id: mot-pq-long-term-solutions
   name: Written reply by Minister Ong Ye Kung on long-term solutions to minimise potholes
   publisher: Ministry of Transport
   source_type: council_document
   url: https://www.mot.gov.sg/news-resources/newsroom/written-reply-by-minister-for-transport-ong-ye-kung-to-parliamentary-question-on-long-term-solutions-to-minimise-number-of-potholes-on-our-roads-in-all-weather-conditions/
-  status: listed
-  notes: Policy and possibly counts.
+  status: fetched
+  notes: 'Policy and possibly counts. Fetch 2026-12-13: HTTP 200, text/html, 218683 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/2004f2820dd5b286323f6c18f279fdf94a8ab420c2dbd7d6a0da08b50b30620f.html
+  robots_checked: true
 - id: mot-pq-complete-vs-spot
   name: Written reply on complete road resurfacing versus spot resurfacing
   publisher: Ministry of Transport
   source_type: council_document
   url: https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-considerations-of-complete-road-resurfacing-versus-spot-resurfacing/
-  status: listed
-  notes: 'Resurfacing policy. Kind: policy.'
+  status: fetched
+  notes: 'Resurfacing policy. Kind: policy. Fetch 2026-12-13: HTTP 200, text/html, 221247 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/862c17b5aad091a4245b841beb6480a113d6246cb0d77ee4ca0c25c13d9d7970.html
+  robots_checked: true
 - id: mot-pq-reviewing-quality
   name: Written reply by Minister Khaw Boon Wan on reviewing quality of roads
   publisher: Ministry of Transport
   source_type: council_document
   url: https://www.mot.gov.sg/news-resources/newsroom/written-reply-by-minister-for-transport-khaw-boon-wan-to-parliamentary-question-on-reviewing-quality-of-roads/
-  status: listed
-  notes: Older; may describe condition monitoring.
+  status: fetched
+  notes: 'Older; may describe condition monitoring. Fetch 2026-12-13: HTTP 200, text/html, 219753 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/2192e4bb275c65be47d0c426323e26baa5148a19f413f4471de59ae6ca126064.html
+  robots_checked: true
 - id: mot-pq-monitoring-surfacing
   name: Written reply on monitoring road surfacing works for safety and comfort
   publisher: Ministry of Transport
   source_type: council_document
   url: https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-monitoring-road-surfacing-and-related-works-to-ensure-safety-and-comfortable-ride-for-motorists/
-  status: listed
-  notes: Monitoring of works; policy.
+  status: fetched
+  notes: 'Monitoring of works; policy. Fetch 2026-12-13: HTTP 200, text/html, 226738 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/08eba08334d5d627f4c86188de1f202d0c2bf90907663bd8def434fc1e7c731d.html
+  robots_checked: true
 - id: lta-road-length
   name: Road length (km)
   publisher: Land Transport Authority
   source_type: statistics_body
   url: https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/statistics/pdf/Road-Length-km.pdf
-  status: listed
-  notes: Network denominator.
+  status: fetched
+  notes: 'Network denominator. Fetch 2026-12-13: HTTP 200, application/pdf, 50580 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/af2df849dab511a940a4c50adaa49ed786c1b093fdc23abcd4d6c5659e2de7f7.pdf
+  robots_checked: true
 - id: datagov-road-length-maintained
   name: Length of road maintained by LTA (dataset)
   publisher: Land Transport Authority via data.gov.sg
   source_type: open_data_portal
   url: https://data.gov.sg/dataset/length-of-road-maintained-by-lta
-  status: listed
-  notes: Lane-kilometres by year.
+  status: fetched
+  notes: 'Lane-kilometres by year. Fetch 2026-12-13: HTTP 200, text/html, 167682 bytes, final URL https://data.gov.sg/collections/360/view.'
+  retrieved: '2026-12-13'
+  archive: sources/043898bb8ac8cff5102440173c7a0af08f4f9e3827b1354b64e2a0981417b219.html
+  robots_checked: true
 - id: lta-reports
   name: LTA reports and publications
   publisher: Land Transport Authority
   source_type: agency_page
   url: https://lta.gov.sg/content/ltagov/en/who_we_are/statistics_and_publications/reports.html
-  status: listed
-  notes: Index; may list annual reports with maintenance figures.
+  status: fetched
+  notes: 'Index; may list annual reports with maintenance figures. Fetch 2026-12-13: HTTP 200, text/html,
+    134571 bytes, final URL https://www.lta.gov.sg/content/ltagov/en/who_we_are/statistics_and_publications/reports.html.'
+  retrieved: '2026-12-13'
+  archive: sources/8dd8db0f5fc90e6112ce77e5b4b1d30040fdcae032edd2008ccb772230651f9a.html
+  robots_checked: true
 - id: lta-sustainability-2023-24
   name: LTA sustainability report 2023/24
   publisher: Land Transport Authority
   source_type: agency_page
   url: https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/report/pdf/LTA_SR2324.pdf
-  status: listed
-  notes: 'May give resurfacing outputs. Kind: program_output.'
+  status: fetched
+  notes: 'May give resurfacing outputs. Kind: program_output. Fetch 2026-12-13: HTTP 200, application/pdf,
+    9542752 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/aa3fb5a364241eb31f4641c8a23cb68cfd5b53e60083765cf37bb92f89bfe24f.pdf
+  robots_checked: true
 - id: malaymail-record-potholes-2021
   name: Record 2,570 potholes identified on Singapore roads in January (Malay Mail, February 2021)
   publisher: Malay Mail
   source_type: other
   url: https://www.malaymail.com/news/singapore/2021/02/01/record-2570-potholes-identified-on-singapore-roads-in-january/1946055
-  status: listed
-  notes: Journalism; lead to the LTA or ministry figure.
+  status: fetched
+  notes: 'Journalism; lead to the LTA or ministry figure. Fetch 2026-12-13: HTTP 200, text/html, 125601
+    bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/b808822bd1d010b7b2b59032bb427a991f08c2d913620722edcc9e88ae329ba7.html
+  robots_checked: true
