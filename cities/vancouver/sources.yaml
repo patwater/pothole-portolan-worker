@@ -1,53 +1,67 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: van-311-requests
   name: 3-1-1 service requests (dataset)
   publisher: City of Vancouver
   source_type: open311
   url: https://opendata.vancouver.ca/explore/dataset/3-1-1-service-requests/
-  status: listed
-  notes: 'Record-level; aggregate pothole case types only. Kinds: reported_demand, response_time.'
+  status: fetched
+  notes: 'Record-level; aggregate pothole case types only. Kinds: reported_demand, response_time. Fetch
+    2026-12-13: HTTP 200, text/html, 98096 bytes, final URL https://opendata.vancouver.ca/explore/assets/3-1-1-service-requests/.'
+  retrieved: '2026-12-13'
+  archive: sources/692b82e5dd3096af469752725b92076415a3548a2bf06e0ab2db856011376d38.html
+  robots_checked: true
 - id: van-311-2009-2021
   name: 3-1-1 service requests 2009 to 2021 (dataset)
   publisher: City of Vancouver
   source_type: open311
   url: https://opendata.vancouver.ca/explore/dataset/3-1-1-service-requests-2009-2021
-  status: listed
-  notes: Archive for trend.
+  status: fetched
+  notes: 'Archive for trend. Fetch 2026-12-13: HTTP 200, text/html, 97820 bytes, final URL https://opendata.vancouver.ca/explore/assets/3-1-1-service-requests-2009-2021/.'
+  retrieved: '2026-12-13'
+  archive: sources/2a59a88c40c0f6e94f16522e06291b7a87083a32bd4b85d7eeed1a9a201bc51d.html
+  robots_checked: true
 - id: van-311-case-volume
   name: 3-1-1 case volume (dataset)
   publisher: City of Vancouver
   source_type: open311
   url: https://opendata.vancouver.ca/explore/dataset/3-1-1-case-volume/information/
-  status: listed
-  notes: Pre-aggregated counts; check against the record dataset.
+  status: unavailable
+  notes: 'Pre-aggregated counts; check against the record dataset. Fetch 2026-12-13: HTTP 404 Not Found.'
+  retrieved: '2026-12-13'
 - id: van-pavement-condition-rating
   name: Pavement condition rating (dataset)
   publisher: City of Vancouver
   source_type: open_data_portal
   url: https://opendata.vancouver.ca/explore/dataset/pavement-condition-rating/
-  status: listed
-  notes: 'Kind: measured_condition. Record the scale and survey year.'
+  status: fetched
+  notes: 'Kind: measured_condition. Record the scale and survey year. Fetch 2026-12-13: HTTP 200, text/html,
+    98990 bytes, final URL https://opendata.vancouver.ca/explore/assets/pavement-condition-rating/.'
+  retrieved: '2026-12-13'
+  archive: sources/ddc29fd6a24e994f66248b5227a2c5677b3c3b1419fcfa83c55279de217b43a7.html
+  robots_checked: true
 - id: van-data-and-maps
   name: Data and maps
   publisher: City of Vancouver
   source_type: agency_page
   url: https://vancouver.ca/your-government/data-and-maps.aspx
-  status: listed
-  notes: Portal index.
+  status: unavailable
+  notes: 'Portal index. Fetch 2026-12-13: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: van-release-2024-313
   name: Records release 2024-313
   publisher: City of Vancouver
   source_type: other
   url: https://vancouver.ca/files/cov/2024-313-release.pdf
-  status: listed
-  notes: Subject unconfirmed; came up for pavement and potholes.
+  status: unavailable
+  notes: 'Subject unconfirmed; came up for pavement and potholes. Fetch 2026-12-13: not retrieved, robots.txt
+    returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: van-release-2023-464
   name: Records release 2023-464
   publisher: City of Vancouver
   source_type: other
   url: https://vancouver.ca/files/cov/2023-464-release.pdf
-  status: listed
-  notes: Subject unconfirmed.
+  status: unavailable
+  notes: 'Subject unconfirmed. Fetch 2026-12-13: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-13'
