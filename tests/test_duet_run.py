@@ -99,6 +99,56 @@ class DuetRunTest(unittest.TestCase):
         self.set_status("alpha", "assessed")
         self.assertEqual(self.finish(self.funnel()), 1)
 
+    # ---- the queue step: only the renderer's output may be queued --------------------------------
+
+    def queue_alpha(self, draft_text):
+        self.set_status("alpha", "queued")
+        self.write("cities/alpha/dossier.md", "---\nslug: alpha\ncity: Alpha\nversion: 1\ndrafted: 2026-12-02\n"
+                                              "ledger: claims.yaml\n---\n# Alpha\n\nNo numbers here.\n")
+        self.write("cities/alpha/claims.yaml", "[]\n")
+        self.write("cities/alpha/sources.yaml", "[]\n")
+        self.write("queue/drafts/alpha-v1.md", draft_text)
+
+    def publish(self, funnel):
+        return duet_run.finish(funnel, "alpha", "publish", "drafted", "Queued the draft.")
+
+    def test_a_draft_with_claim_markers_is_refused(self):
+        self.queue_alpha("# Alpha\n\nThe city filled {{claim:alpha-fills}}.\n")
+        head = self.git("rev-parse", "HEAD")
+        self.assertEqual(self.publish(self.funnel()), 1)
+        self.assertEqual(self.git("rev-parse", "HEAD"), head, "an unrendered draft must not be committed")
+
+    def test_a_draft_that_is_not_the_render_output_is_refused(self):
+        self.queue_alpha("# Alpha, edited by hand\n")
+        self.assertIn("is not the current output", duet_run.draft_problem(self.root, "alpha"))
+
+    def test_the_rendered_draft_is_accepted(self):
+        self.queue_alpha("")
+        import render_dossier
+        self.write("queue/drafts/alpha-v1.md", render_dossier.render(self.root, "alpha"))
+        self.assertIsNone(duet_run.draft_problem(self.root, "alpha"))
+        self.assertEqual(self.publish(self.funnel()), 0)
+
+    def test_the_duet_publish_prompt_renders_rather_than_copies(self):
+        registry = yaml.safe_load((self.root / "registry.yaml").read_text())
+        prompt = duet_run.prompt_for(registry, "publish", "alpha")
+        self.assertIn("python3 -I scripts/render_dossier.py alpha", prompt)
+        self.assertNotIn("<slug>", prompt)
+        self.assertEqual(duet_run.prompt_for(registry, "extract", "alpha"),
+                         " ".join(registry["behaviors"]["extract"]["prompt"].split()).replace("<slug>", "alpha"))
+
+    # ---- picking a named city -------------------------------------------------------------------
+
+    def test_pick_city_names_the_city_s_next_duet_behavior(self):
+        self.assertEqual(duet_run.pick_city(self.root, "alpha")[0], {"city": "alpha", "behavior": "extract", "stage": "fetched"})
+
+    def test_pick_city_explains_a_city_waiting_on_fetch(self):
+        self.set_status("alpha", "discovered")
+        choice, reason = duet_run.pick_city(self.root, "alpha")
+        self.assertIsNone(choice)
+        self.assertEqual(reason, "alpha: fetch is not run here")
+        self.assertEqual(duet_run.FETCH_SKIP.match(reason).group(1), "alpha")
+
 
 if __name__ == "__main__":
     unittest.main()
