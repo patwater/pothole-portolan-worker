@@ -1,67 +1,93 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: la-pci-scores
   name: Streets data, Pavement Condition Index (PCI) scores (dataset)
   publisher: City of Los Angeles, StreetsLA
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/streets-data-pavement-condition-index-pci-scores
-  status: listed
-  notes: 'Catalog entry; download link from the page. Kind: measured_condition.'
+  status: fetched
+  notes: 'Catalog entry; download link from the page. Kind: measured_condition. Fetch 2026-12-13: HTTP
+    200, text/html, 141041 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/e3c705bd3a1cc626f38b032d335b99b78c38614ad8d88d2f8d11a5156450f650.html
+  robots_checked: true
 - id: la-pci-historical
   name: Streets data, historical PCI scores (dataset)
   publisher: City of Los Angeles, StreetsLA
   source_type: open_data_portal
   url: https://catalog-old.data.gov/dataset/streets-data-historical-pavement-condition-index-pci-scores
   status: listed
-  notes: Older catalog host; may give a time series.
+  notes: 'Older catalog host; may give a time series. Fetch 2026-12-13: robots.txt could not be read (temporary
+    network failure); left listed to retry later (attempt 1 of 3).'
 - id: la-pci-arcgis-2020
   name: PCI October 2020 feature service
   publisher: City of Los Angeles
   source_type: open_data_portal
   url: https://services1.arcgis.com/PTh9WC0Sf2WS7AAq/ArcGIS/rest/services/PCI_Oct_2020/FeatureServer/layers
-  status: listed
-  notes: Segment-level layer; aggregate by length only.
+  status: unavailable
+  notes: 'Segment-level layer; aggregate by length only. Fetch 2026-12-13: not retrieved, robots.txt returned
+    HTTP 403.'
+  retrieved: '2026-12-13'
 - id: streetsla-current-statistics
   name: StreetsLA current statistics and data
   publisher: StreetsLA
   source_type: agency_page
   url: https://streets.lacity.gov/resources/current-statistics-and-data
-  status: listed
-  notes: 'May give citywide PCI, miles paved and potholes repaired. Kinds: measured_condition, program_output.'
+  status: fetched
+  notes: 'May give citywide PCI, miles paved and potholes repaired. Kinds: measured_condition, program_output.
+    Fetch 2026-12-13: HTTP 200, text/html, 92656 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/3c89a519f054a26afaa3eeacb28e0890eee003ee5fbbdee73386ccf7465ef3c1.html
+  robots_checked: true
 - id: streetsla-how-rated
   name: How streets are rated
   publisher: StreetsLA
   source_type: agency_page
   url: https://streetsla.lacity.org/node/33
-  status: listed
-  notes: Method page for the PCI scale and survey.
+  status: unavailable
+  notes: 'Method page for the PCI scale and survey. Fetch 2026-12-13: HTTP 404 Not Found.'
+  retrieved: '2026-12-13'
 - id: la-311-archive-2013-2014
   name: 311 call center service request data, archived 2013 to 2014
   publisher: City of Los Angeles
   source_type: open311
   url: https://catalog.data.gov/dataset/311-call-center-service-request-data-archived-2013-2014
-  status: listed
-  notes: 'Old and record-level; aggregate only. Kind: reported_demand.'
+  status: fetched
+  notes: 'Old and record-level; aggregate only. Kind: reported_demand. Fetch 2026-12-13: HTTP 200, text/html,
+    141383 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/12c665a45c421004738cf09fc0f2809fb7aad60459a8ba9bab04cb91a18e075b.html
+  robots_checked: true
 - id: myla311-faq
   name: MyLA311 frequently asked questions
   publisher: City of Los Angeles
   source_type: agency_page
   url: https://lacity.gov/myla311/myla311-frequently-asked-questions
-  status: listed
-  notes: Context on how requests are taken; no figures expected.
+  status: fetched
+  notes: 'Context on how requests are taken; no figures expected. Fetch 2026-12-13: HTTP 200, text/html,
+    45384 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/e2b680a90e8e79694f0f92f433d500eb3a823ab24519316a0b75a7dae7122822.html
+  robots_checked: true
 - id: la-mayor-pothole-surge
   name: Mayor Bass announces a surge of resources to fill potholes
   publisher: Office of the Mayor of Los Angeles
   source_type: agency_page
   url: https://mayor.lacity.gov/news/city-crews-work-mayor-bass-announces-surge-resources-fill-potholes-citywide
-  status: listed
-  notes: 'Press release, date unconfirmed. Kinds: program_output, policy.'
+  status: fetched
+  notes: 'Press release, date unconfirmed. Kinds: program_output, policy. Fetch 2026-12-13: HTTP 200,
+    text/html, 32208 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/3e563cf5d9e8681808b44b1c224ce10b6456332c8a5ef0c2e43b1372cea44ecd.html
+  robots_checked: true
 - id: crosstown-potholes-2026
   name: L.A.'s pothole problem is getting worse (Crosstown, March 2026)
   publisher: Crosstown
   source_type: other
   url: https://xtown.la/2026/03/19/l-a-s-pothole-problem-is-getting-worse-the-city-isnt-equipped-to-fill-them/
-  status: listed
-  notes: Journalism; use only to find the primary data it cites.
+  status: fetched
+  notes: 'Journalism; use only to find the primary data it cites. Fetch 2026-12-13: HTTP 200, text/html,
+    76507 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/04fe93564e9e8ff9a586a77a71b0babc81f518f43f6ca1108a60f7d978db1ce1.html
+  robots_checked: true
