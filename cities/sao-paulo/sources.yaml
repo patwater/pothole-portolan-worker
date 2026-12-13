@@ -1,88 +1,124 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: sp-ouvidoria-ago25
   name: Relatório da Ouvidoria Geral, resumo executivo, agosto 2025
   publisher: Ouvidoria Geral do Município de São Paulo
   source_type: agency_page
   url: https://prefeitura.sp.gov.br/documents/d/ouvidoria/relatorioogm_resumoexecutivo_ago25-pdf
-  status: listed
-  notes: 'May rank complaint subjects, with potholes among them. Kind: reported_demand.'
+  status: fetched
+  notes: 'May rank complaint subjects, with potholes among them. Kind: reported_demand. Fetch 2026-12-13:
+    HTTP 200, application/pdf, 2365534 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/3dd4c019f628bd0deb0194ae7ec32911d87fd83fbddf3d3ff658bafcbdd44ea7.pdf
+  robots_checked: true
 - id: sp-ouvidoria-set
   name: Relatório da Ouvidoria Geral, resumo executivo, setembro
   publisher: Ouvidoria Geral do Município de São Paulo
   source_type: agency_page
   url: https://prefeitura.sp.gov.br/documents/d/ouvidoria/relatorioogm_resumoexecutivo_setembro-pdf
-  status: listed
-  notes: Year unconfirmed.
+  status: fetched
+  notes: 'Year unconfirmed. Fetch 2026-12-13: HTTP 200, application/pdf, 1970117 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/4b39e1a405f18d329fa9fd669552ac1fd19bb0b811afab68449d2e1561aff39a.pdf
+  robots_checked: true
 - id: sp-ouvidoria-mar26
   name: Relatório da Ouvidoria Geral, resumo executivo, março 2026
   publisher: Ouvidoria Geral do Município de São Paulo
   source_type: agency_page
   url: https://www2.prefeitura.sp.gov.br/documents/d/ouvidoria/relatorioogm_resumoexecutivo_mar26-pdf
-  status: listed
-  notes: Newest edition found.
+  status: fetched
+  notes: 'Newest edition found. Fetch 2026-12-13: HTTP 200, application/pdf, 2013731 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/087a771e6cbe08558c232141e9130fc41b085986bcce1ce296c8761cd81c3bb2.pdf
+  robots_checked: true
 - id: sp-156-volume
   name: Central SP 156 atende cerca de 30 mil solicitações por dia
   publisher: Prefeitura de São Paulo
   source_type: agency_page
   url: https://prefeitura.sp.gov.br/w/noticia/central-sp-156-atende-cerca-de-30-mil-solicitacoes-por-dia
-  status: listed
-  notes: 'News item; all-subject volume, useful only as context. Kind: reported_demand.'
+  status: fetched
+  notes: 'News item; all-subject volume, useful only as context. Kind: reported_demand. Fetch 2026-12-13:
+    HTTP 200, text/html, 286215 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/48806f7e236075a73e7a99ffbbe38549f2ac9b27e7e93da86aafbf1e71e5081c.html
+  robots_checked: true
 - id: sp-mutirao-tapa-buraco
   name: Prefeitura faz mutirão de tapa-buraco com asfalto melhor e mais durável
   publisher: Prefeitura de São Paulo
   source_type: agency_page
   url: https://prefeitura.sp.gov.br/w/noticia/prefeitura-faz-mutirao-de-tapa-buraco-com-asfalto-melhor-e-mais-duravel
-  status: listed
-  notes: 'Programme release. Kind: program_output.'
+  status: fetched
+  notes: 'Programme release. Kind: program_output. Fetch 2026-12-13: HTTP 200, text/html, 285566 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/171a9ee8fec85da939b4539d96a46d4f3aefa5ff04dcb6d9e83e1ea324fbd907.html
+  robots_checked: true
 - id: sp-smsub-acesso-informacao
   name: Secretaria Municipal das Subprefeituras, acesso à informação
   publisher: Secretaria Municipal das Subprefeituras
   source_type: agency_page
   url: https://prefeitura.sp.gov.br/web/subprefeituras/w/acesso_a_informacao/178401
-  status: listed
-  notes: May link service indicators and contracts.
+  status: fetched
+  notes: 'May link service indicators and contracts. Fetch 2026-12-13: HTTP 200, text/html, 166448 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/45d770ddb8ce6a79ddf804265887bc6aaea7d614e60c297e5fc538e24964b9f5.html
+  robots_checked: true
 - id: sp-smsub-pc2025
   name: Prestação de contas 2025, SMSUB
   publisher: Secretaria Municipal das Subprefeituras
   source_type: budget
   url: https://prefeitura.sp.gov.br/documents/d/licenciamento/6-pc2025_smsub_compressed-pdf
-  status: listed
-  notes: 'Accounts that may include paving spending. Kind: spending.'
+  status: fetched
+  notes: 'Accounts that may include paving spending. Kind: spending. Fetch 2026-12-13: HTTP 200, application/pdf,
+    3916057 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/4b5558fcacc606f0326853bd99fc794275bf67459d1ae84c91186aaf4c3764b9.pdf
+  robots_checked: true
 - id: sp-cgm-nota-tecnica-2018
   name: Nota Técnica 006/2018 CGM AUDI SIURB
   publisher: Controladoria Geral do Município
   source_type: audit
   url: https://www.prefeitura.sp.gov.br/cidade/secretarias/upload/controladoria_geral/arquivos/Nota_Tecnica_006-2018-CGM_AUDI_SIURB.pdf
-  status: listed
-  notes: Internal audit note on the infrastructure secretariat; subject unconfirmed.
+  status: unavailable
+  notes: 'Internal audit note on the infrastructure secretariat; subject unconfirmed. Fetch 2026-12-13:
+    not retrieved, redirect to https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/controladoria_geral/arquivos/Nota_Tecnica_006-2018-CGM_AUDI_SIURB.pdf:
+    temporary network failure.'
+  retrieved: '2026-12-13'
 - id: sp-obras-auditorias
   name: Infraestrutura Urbana e Obras, auditorias
   publisher: Secretaria Municipal de Infraestrutura Urbana e Obras
   source_type: audit
   url: https://prefeitura.sp.gov.br/web/obras/w/auditorias-1
-  status: listed
-  notes: Index of audits of the works secretariat.
+  status: fetched
+  notes: 'Index of audits of the works secretariat. Fetch 2026-12-13: HTTP 200, text/html, 166440 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/b2b74aaaa14516a54787ebbd6deba61f12fd0bb65b4429685698f4266093f00c.html
+  robots_checked: true
 - id: sp-tcm-acordao-2024
   name: TCM acórdão TC 024573/2024
   publisher: Tribunal de Contas do Município de São Paulo
   source_type: audit
   url: https://portal.tcm.sp.gov.br/Management/AcordaoItem/Documento/TC0245732024
-  status: listed
-  notes: Subject unconfirmed; came up for resurfacing audits.
+  status: fetched
+  notes: 'Subject unconfirmed; came up for resurfacing audits. Fetch 2026-12-13: HTTP 200, application/pdf,
+    232787 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/a2eebcf1987fea8862f70029eb51c3ccde72d8c2cf31694296350ebf61142b4f.pdf
+  robots_checked: true
 - id: sp-tcm-recapeamento-press
   name: TCM aponta falhas em recapeamento na cidade de São Paulo (Jornal de Brasília)
   publisher: Jornal de Brasília
   source_type: other
   url: https://jornaldebrasilia.com.br/noticias/politica-e-poder/tcm-aponta-falhas-em-recapeamento-na-cidade-de-sao-paulo/
-  status: listed
-  notes: Journalism; lead to the TCM report.
+  status: fetched
+  notes: 'Journalism; lead to the TCM report. Fetch 2026-12-13: HTTP 200, text/html, 88669 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/5b83c76777a8f797478ec6f70afc9a7d4d7fd6f61f0f170d6bb6148373077d64.html
+  robots_checked: true
 - id: sp-tcm-asfalto-novo-press
   name: Vistoria do tribunal de contas aponta novas falhas no Asfalto Novo (Gazeta SP)
   publisher: Gazeta SP
   source_type: other
   url: https://www.gazetasp.com.br/cotidiano/41049-vistoria-do-tribunal-de-contas-aponta-novas-falhas-no-a/
-  status: listed
-  notes: Journalism; lead to the TCM inspection.
+  status: unavailable
+  notes: 'Journalism; lead to the TCM inspection. Fetch 2026-12-13: HTTP 410 Gone.'
+  retrieved: '2026-12-13'
