@@ -1,67 +1,86 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: kc-street-preservation
   name: Street Preservation Program
   publisher: Kansas City Public Works
   source_type: agency_page
   url: https://www.kcmo.gov/city-hall/departments/public-works/street-preservation-program
-  status: listed
-  notes: 'May give lane miles treated and a condition rating. Kinds: program_output, measured_condition.'
+  status: unavailable
+  notes: 'May give lane miles treated and a condition rating. Kinds: program_output, measured_condition.
+    Fetch 2026-12-13: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: kc-report-pothole
   name: Report a pothole
   publisher: City of Kansas City, Missouri
   source_type: agency_page
   url: https://kcmo.gov/i-want-to/report-a-pothole
-  status: listed
-  notes: 'May state the repair standard. Kind: policy.'
+  status: unavailable
+  notes: 'May state the repair standard. Kind: policy. Fetch 2026-12-13: not retrieved, robots.txt returned
+    HTTP 403.'
+  retrieved: '2026-12-13'
 - id: kc-311
   name: '311'
   publisher: City of Kansas City, Missouri
   source_type: agency_page
   url: https://www.kcmo.gov/city-hall/311
-  status: listed
-  notes: May link the 311 dataset and dashboards.
+  status: unavailable
+  notes: 'May link the 311 dataset and dashboards. Fetch 2026-12-13: not retrieved, robots.txt returned
+    HTTP 403.'
+  retrieved: '2026-12-13'
 - id: kc-public-works
   name: Public Works
   publisher: City of Kansas City, Missouri
   source_type: agency_page
   url: https://www.kcmo.gov/city-hall/departments/public-works
-  status: listed
-  notes: Department index.
+  status: unavailable
+  notes: 'Department index. Fetch 2026-12-13: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: kc-doc-649
   name: City document 649
   publisher: City of Kansas City, Missouri
   source_type: other
   url: https://kcmo.gov/home/showpublisheddocument/649/636953491950100000
-  status: listed
-  notes: Subject unconfirmed; came up for pothole and 311 searches.
+  status: unavailable
+  notes: 'Subject unconfirmed; came up for pothole and 311 searches. Fetch 2026-12-13: not retrieved,
+    robots.txt returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: kc-doc-3876
   name: City document 3876
   publisher: City of Kansas City, Missouri
   source_type: other
   url: https://kcmo.gov/home/showpublisheddocument/3876/637183198422370000
-  status: listed
-  notes: Subject unconfirmed; came up for pothole searches.
+  status: unavailable
+  notes: 'Subject unconfirmed; came up for pothole searches. Fetch 2026-12-13: not retrieved, robots.txt
+    returned HTTP 403.'
+  retrieved: '2026-12-13'
 - id: icma-kc-311-report
   name: Kansas City, MO 311 data report
   publisher: ICMA
   source_type: other
   url: https://icma.org/documents/kansas-city-mo-311-data-report
-  status: listed
-  notes: Third-party report on the 311 data; may name the dataset.
+  status: fetched
+  notes: 'Third-party report on the 311 data; may name the dataset. Fetch 2026-12-13: HTTP 200, text/html,
+    124851 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/8e97cf7a7e8542a39d3604bf65177a994e9996f387377b7a0d847226bf033247.html
+  robots_checked: true
 - id: kc-2022-complaints-chart
   name: 2022 Kansas City pothole complaints resolved (chart)
   publisher: Datawrapper chart, publisher unconfirmed
   source_type: other
   url: https://datawrapper.dwcdn.net/egd3V/1/
-  status: listed
-  notes: Chart only; find its underlying data.
+  status: fetched
+  notes: 'Chart only; find its underlying data. Fetch 2026-12-13: HTTP 200, text/html, 43835 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/b3bb02d57b2ad6577954086586856fe05a58a0ad08cba51056be2115e4fd5d7b.html
+  robots_checked: true
 - id: kshb-patch-first
   name: How KCMO decides where to patch first (KSHB)
   publisher: KSHB
   source_type: other
   url: https://www.kshb.com/news/local-news/got-a-pothole-this-is-how-kcmo-decides-where-to-patch-first
-  status: listed
-  notes: Journalism on triage policy; a lead only.
+  status: fetched
+  notes: 'Journalism on triage policy; a lead only. Fetch 2026-12-13: HTTP 200, text/html, 113950 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/671548fb9d9381426126d31c4f8cd1e5520b0f97056513e1ed688dc1549992ca.html
+  robots_checked: true
