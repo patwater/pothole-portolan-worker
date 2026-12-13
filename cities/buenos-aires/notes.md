@@ -39,3 +39,11 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Ten sources listed, found by web search only; no page was opened. Buenos Aires has a large open data portal and a public API, and its citizen contact system takes pothole complaints, but this run did not find the contacts dataset itself; the public administration group on the portal is the place to look. The city's pothole works page and road complaints page are repair and policy leads. The statistics office has two older reports on citizen contacts, and the city's audit office reviewed Buenos Aires Data. Two La Nación stories on potholes and complaints are leads.
 
 Open after this run: the address of the citizen contacts dataset and whether it codes potholes; whether the city publishes any road condition measure; the subject of the SGCBA report 58.
+
+## Extract result (2026-12-13)
+
+One claim written, from the statistics office's report on 2016 complaints about the public way (dated 11 August 2017): 12,098 complaints about pavement and streets, 4.5 per cent of 266,156. Complaints came through the city's single citizen service system (SUACI), by the BA 147 line, web, app and the comunas. The report marks its data provisional and says that a change in complaint counts is not necessarily tied to deterioration, so the claim is reported demand only and potholes are not separated from other pavement complaints. The 2016 total and the 2005 to 2016 series are in the same report but are not about pavement, so they stay out.
+
+Nothing else gave a figure. The 2012 statistics report has yearly totals with no pavement row. The auditor's audit of the open data portal is about portal systems. Report 58 has no figures in the pages fetched. The open data group page archived as a 247 byte shell, and the API guide says the portal's CKAN API has no datastore, so a contacts dataset would have to be found through package_search and read as a file. The two La Nación stories stay leads. The pothole works page and the road complaints page were unavailable.
+
+Next: Assess. A later Discover could search the portal for the SUACI contacts dataset; nothing was listed this run, because no dataset id was confirmed.
