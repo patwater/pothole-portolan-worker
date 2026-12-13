@@ -39,3 +39,15 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Seven sources listed, found by web search only; no page was opened. Montreal is the strongest open-data city in this batch. Demand has the 311 requests dataset in three resources (archives to 2021, and 2022 to date); repair has a dataset of mechanised pothole filling works with a summary table; condition has a dataset of pavement condition indicators for the road network. The city's page on year-round road maintenance is context.
 
 Open after this run: the index name, scale and survey year in the condition indicators dataset; whether the filling works dataset counts potholes or tonnes; how the 311 dataset codes potholes.
+
+## Extract result (2026-12-13)
+
+One claim. Script: `scripts/extract_montreal.py`. The city's road maintenance page (updated 21 February 2023) says it repairs between 120,000 and 200,000 potholes a year on the arterial network alone; written as a program_output range, provisional.
+
+What the catalog pages say, without values:
+
+- **Pavement condition surveys.** Survey campaigns with multifunction vehicles: 2024 arterial network (RAAV), 2022 local network, 2020 and 2018 arterial, 2015 and 2010 the complete network. Each year has a CSV and a GeoPackage, plus a 2020 to 2022 condition map in PDF. The index names and scales are not on the catalog page.
+- **Mechanised pothole filling works.** Since December 2016 the central road infrastructure service (SIRR) has filled potholes with all-in-one machines that log a GPS point per filling. Manual repairs and the boroughs' repairs are not included, work is concentrated on the arterial network, and the raw rows hold duplicates; a corrected summary table (bilan) exists as an XLSX.
+- **311 requests.** Resources from 2014 to date.
+
+Every download URL points to donnees.montreal.ca, which refused by robots.txt. Listed for the next fetch: schema reads (limit=0, fields and row total only) through the Données Québec datastore API for the 311 resource from 2022, the 2024 arterial and 2022 local survey CSVs and the 2020 filling CSV. Aggregate SQL queries follow once the fields are known. The XLSX summary has no datastore copy and stays out of reach. Stage set back to discovered.
