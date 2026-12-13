@@ -1,60 +1,87 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: paris-dansmarue
   name: Dans Ma Rue, anomalies signalées (dataset)
   publisher: Ville de Paris
   source_type: open_data_portal
   url: https://www.data.gouv.fr/datasets/dans-ma-rue-anomalies-signalees
-  status: listed
-  notes: 'Record-level reports; aggregate road surface categories only. Kind: reported_demand.'
+  status: fetched
+  notes: 'Record-level reports; aggregate road surface categories only. Kind: reported_demand. Fetch 2026-12-13:
+    HTTP 200, text/html, 125670 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/84d9119114a73af2d2bdad4b709a69ecf86f041802423a19eacb329e15bff14e.html
+  robots_checked: true
 - id: paris-dansmarue-info
   name: Dans Ma Rue dataset information
   publisher: Ville de Paris
   source_type: open_data_portal
   url: https://www.data.gouv.fr/datasets/dans-ma-rue-anomalies-signalees/informations
-  status: listed
-  notes: Field and update details.
+  status: fetched
+  notes: 'Field and update details. Fetch 2026-12-13: HTTP 200, text/html, 121599 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/bd82742c5ea5e19d2b4388dd83978be5a642a5d63c65dd731f15a5de2d348161.html
+  robots_checked: true
 - id: paris-plan-voirie-chaussees
   name: Plan de voirie, chaussées (dataset discussion page)
   publisher: Ville de Paris
   source_type: open_data_portal
   url: https://www.data.gouv.fr/datasets/plan-de-voirie-chaussees/discussions
-  status: listed
-  notes: Carriageway geometry, not condition; useful for network length only.
+  status: fetched
+  notes: 'Carriageway geometry, not condition; useful for network length only. Fetch 2026-12-13: HTTP
+    200, text/html, 104488 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/4c0b38fd9e5f8e30c2d92e2628fdfd9a5fd48ea6bc78262208c2219427b89eed.html
+  robots_checked: true
 - id: paris-ra2023-dansmarue
   name: Rapport d'activité 2023, DansMaRue pages
   publisher: Ville de Paris
   source_type: agency_page
   url: https://cdn.paris.fr/paris/2024/12/12/paris_ra2023-dans-ma-rue-1-page-08-10-copie-OTCQ.pdf
-  status: listed
-  notes: 'May give report totals by category. Kinds: reported_demand, response_time.'
+  status: fetched
+  notes: 'May give report totals by category. Kinds: reported_demand, response_time. Fetch 2026-12-13:
+    HTTP 200, application/pdf, 1027101 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/9300dfa12c3f8ea9d509abd6d6079c2f50c21f74302f29d14ed27a81d1e5dfe1.pdf
+  robots_checked: true
 - id: paris-ra2022-dansmarue
   name: Rapport d'activité 2022, DansMaRue pages
   publisher: Ville de Paris
   source_type: agency_page
   url: https://cdn.paris.fr/paris/2023/11/21/paris_ra2022-dans-ma-rue-1-page-14-11-copie-dWYF.pdf
-  status: listed
-  notes: Prior year for trend.
+  status: fetched
+  notes: 'Prior year for trend. Fetch 2026-12-13: HTTP 200, application/pdf, 915706 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/6b3caafb9b2277e95670c3b932169a082b7b2356c64dac8dde5c2a9c5ebf33b5.pdf
+  robots_checked: true
 - id: paris-dansmarue-page
   name: Problème de voirie, qui prévenir ?
   publisher: Ville de Paris
   source_type: agency_page
   url: https://www.paris.fr/dansmarue
-  status: listed
-  notes: Context on intake.
+  status: fetched
+  notes: 'Context on intake. Fetch 2026-12-13: HTTP 200, text/html, 353286 bytes, final URL https://www.paris.fr/pages/probleme-de-voirie-qui-prevenir-3208.'
+  retrieved: '2026-12-13'
+  archive: sources/d3c44d3554411d4a6a4e1ec114b34c1909b3a4de926a44fb5057e9820fe869db.html
+  robots_checked: true
 - id: ccomptes-politique-routiere-idf
   name: Politique routière en Ile-de-France (September 2025)
   publisher: Cour des comptes
   source_type: audit
   url: https://www.ccomptes.fr/sites/default/files/2025-09/20250926-Politique-routiere-Ile-de-France.pdf
-  status: listed
-  notes: 'May give network condition and spending. Kinds: measured_condition, spending.'
+  status: fetched
+  notes: 'May give network condition and spending. Kinds: measured_condition, spending. Fetch 2026-12-13:
+    HTTP 200, application/pdf, 1979012 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/2f6c074e02d0a1eaba09b04c722cb634fdf6e4dcc39ad945f8027f9f37869f12.pdf
+  robots_checked: true
 - id: paris-cdn-2022-11
   name: City document, November 2022
   publisher: Ville de Paris
   source_type: other
   url: https://cdn.paris.fr/paris/2022/11/15/93ef57281f2d5b81c4c224954214d740.pdf
-  status: listed
-  notes: Subject unconfirmed; came up for DansMaRue.
+  status: fetched
+  notes: 'Subject unconfirmed; came up for DansMaRue. Fetch 2026-12-13: HTTP 200, application/pdf, 1282662
+    bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/be93dc78c659b7166bfa857c7238e58c46d0c9e113a47716d64e17c3999ad71d.pdf
+  robots_checked: true
