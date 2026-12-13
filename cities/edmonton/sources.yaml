@@ -1,60 +1,85 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: edm-311-open-data
   name: 311 open data
   publisher: City of Edmonton
   source_type: open311
   url: https://www.edmonton.ca/programs_services/311-open-data
-  status: listed
-  notes: 'Record-level; aggregate pothole types only. Kinds: reported_demand, response_time.'
+  status: fetched
+  notes: 'Record-level; aggregate pothole types only. Kinds: reported_demand, response_time. Fetch 2026-12-13:
+    HTTP 200, text/html, 52037 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/50c86afee5ca710542834347b7689ec71fd5881ae8763cba942411cd06e9791c.html
+  robots_checked: true
 - id: edm-open-data-portal
   name: Open data portal
   publisher: City of Edmonton
   source_type: open_data_portal
   url: https://edmonton.ca/OpenData
-  status: listed
-  notes: Look here for pothole repair and road condition datasets.
+  status: fetched
+  notes: 'Look here for pothole repair and road condition datasets. Fetch 2026-12-13: HTTP 200, text/html,
+    48851 bytes, final URL https://www.edmonton.ca/city_government/initiatives_innovation/open-data?utm_source=virtualaddress&utm_campaign=opendata.'
+  retrieved: '2026-12-13'
+  archive: sources/3eb8b72336fe29739d1710e0e0a1434e538039818ab63fe81de27d28625d8156.html
+  robots_checked: true
 - id: edm-roadway-repair-types
   name: Roadway repair types
   publisher: City of Edmonton
   source_type: agency_page
   url: https://edmonton.ca/transportation/on_your_streets/roadway-repairs-types
-  status: listed
-  notes: 'Repair methods. Kind: policy.'
+  status: fetched
+  notes: 'Repair methods. Kind: policy. Fetch 2026-12-13: HTTP 200, text/html, 66065 bytes, final URL
+    https://www.edmonton.ca/transportation/on_your_streets/roadway-repairs-types.'
+  retrieved: '2026-12-13'
+  archive: sources/979fc8486b2804fb44bceae5291149ac80b5098707939a8ba15da1999e520b18.html
+  robots_checked: true
 - id: edm-pothole-damage-claims
   name: Pothole damage claims
   publisher: City of Edmonton
   source_type: agency_page
   url: https://edmonton.ca/transportation/report_requests/pothole-damage-claims
-  status: listed
-  notes: 'Claims process; may give counts. Kind: policy.'
+  status: fetched
+  notes: 'Claims process; may give counts. Kind: policy. Fetch 2026-12-13: HTTP 200, text/html, 46541
+    bytes, final URL https://www.edmonton.ca/transportation/report_requests/pothole-damage-claims.'
+  retrieved: '2026-12-13'
+  archive: sources/cae2b0c8cd11f8fd15d1c51474c824a8fd93f2bc5e672a271c665ef7bf4935a2.html
+  robots_checked: true
 - id: edm-new-pothole-tool
   name: The City develops new tool in the battle against Edmonton's potholes
   publisher: City of Edmonton
   source_type: agency_page
   url: https://transforming.edmonton.ca/new-tool-in-battle-against-edmontons-potholes/
-  status: listed
-  notes: 'City story; may give potholes filled. Kind: program_output.'
+  status: fetched
+  notes: 'City story; may give potholes filled. Kind: program_output. Fetch 2026-12-13: HTTP 200, text/html,
+    59871 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/81bc08ef96e3af7eff298eb70006b2420990cba0c9e5c3a8c4241e28edfa9c63.html
+  robots_checked: true
 - id: ctv-30000-potholes
   name: More than 30,000 potholes filled so far this year (CTV)
   publisher: CTV News
   source_type: other
   url: https://www.ctvnews.ca/edmonton/article/more-than-30000-potholes-in-edmonton-have-been-filled-so-far-this-year/
-  status: listed
-  notes: Journalism; find the city figure it quotes.
+  status: fetched
+  notes: 'Journalism; find the city figure it quotes. Fetch 2026-12-13: HTTP 200, text/html, 444261 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/625edb52aa7ecdd2cd299c1b8178a2ca57456314e87303c829db8ea6203c68a3.html
+  robots_checked: true
 - id: ctv-200-percent-increase
   name: Edmonton reports more than 200 per cent increase in pothole fills (CTV)
   publisher: CTV News
   source_type: other
   url: https://www.ctvnews.ca/edmonton/article/edmonton-reports-more-than-200-increase-in-pothole-fills-this-year/
-  status: listed
-  notes: Journalism; a lead only.
+  status: fetched
+  notes: 'Journalism; a lead only. Fetch 2026-12-13: HTTP 200, text/html, 438309 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/4e40ce53826edfffe3cf740a59ef97e059be45577aa708245f19ad48eb64ff2c.html
+  robots_checked: true
 - id: cbc-neighbourhood-complaints
   name: Which Edmonton neighbourhoods complain the most about potholes (CBC)
   publisher: CBC News
   source_type: other
   url: https://amp.cbc.ca/news/canada/edmonton/whomp-see-which-edmonton-neighbourhoods-complain-the-most-about-potholes-1.6224551
   status: listed
-  notes: Built on 311 data; reported demand, never condition.
+  notes: 'Built on 311 data; reported demand, never condition. Fetch 2026-12-13: robots.txt could not
+    be read (temporary network failure); left listed to retry later (attempt 1 of 3).'
