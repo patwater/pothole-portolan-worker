@@ -226,3 +226,29 @@
   retrieved: '2026-12-13'
   archive: sources/764950c41b4d100ec9e4c4097065f02e7a64806c6a6b08cead12976a62aa79c0.pdf
   robots_checked: true
+- id: dft-rdc0121-red-classified-by-region
+  name: 'RDC0121: local authority classified road categorised as red, by region in England'
+  publisher: Department for Transport
+  source_type: statistics_body
+  url: https://assets.publishing.service.gov.uk/media/6accaf04b016250bca013bbc/rdc0121.ods
+  status: listed
+  notes: 'Listed by Extract 2026-12-13 from the link in the archived RDC index page (dft-rdc-data-tables).
+    DfT''s notes say RDC0121 gives the regional red shares built from each authority''s returns, so it
+    should give a London-wide figure for borough A, B and C roads. The notes also say few London surveys
+    were made from 2020 to 2022, and London A road data for all authorities resumed in 2023. Kind: measured_condition.'
+- id: dft-rdc0123-rag-classified-by-region
+  name: 'RDC0123: red, amber and green surface condition for local authority classified roads, by region in England'
+  publisher: Department for Transport
+  source_type: statistics_body
+  url: https://assets.publishing.service.gov.uk/media/6accafafec9d3aba1e013be4/rdc0123.ods
+  status: listed
+  notes: 'Listed by Extract 2026-12-13 from the link in the archived RDC index page. The full red, amber
+    and green split by region, so the London red share can be read with its amber and green. Kind: measured_condition.'
+- id: dft-rdc0131-red-unclassified-by-region
+  name: 'RDC0131: percentage of unclassified road categorised as red, by region in England'
+  publisher: Department for Transport
+  source_type: statistics_body
+  url: https://assets.publishing.service.gov.uk/media/6accaf37b8542d3693fd42c5/rdc0131.ods
+  status: listed
+  notes: 'Listed by Extract 2026-12-13 from the link in the archived RDC index page. London-wide red share
+    for unclassified (residential) roads, most of the borough network. Kind: measured_condition.'
