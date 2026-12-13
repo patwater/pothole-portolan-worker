@@ -1,82 +1,116 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: berlin-hvs-vermessung-2020
   name: Berliner Hauptverkehrsstraßennetz wird vermessen (press release, 2020)
   publisher: Senatsverwaltung für Umwelt, Verkehr und Klimaschutz
   source_type: agency_page
   url: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2020/pressemitteilung.922673.php
-  status: listed
-  notes: 'Announces the condition survey of the main road network. Kind: measured_condition (method).'
+  status: unavailable
+  notes: 'Announces the condition survey of the main road network. Kind: measured_condition (method).
+    Fetch 2026-12-13: HTTP 404 Not Found.'
+  retrieved: '2026-12-13'
 - id: berlin-anfrage-18-17308
   name: Erhaltungsmanagement Straßeninfrastruktur (written question 18/17308)
   publisher: Abgeordnetenhaus Berlin
   source_type: council_document
   url: https://kleineanfragen.de/berlin/18/17308-erhaltungsmanagement-strasseninfrastruktur.pdf
-  status: listed
-  notes: Mirror of a written question on road maintenance management; the original on pardok is preferred
-    if found.
+  status: fetched
+  notes: 'Mirror of a written question on road maintenance management; the original on pardok is preferred
+    if found. Fetch 2026-12-13: HTTP 200, application/pdf, 171849 bytes, final URL https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-17308.pdf.'
+  retrieved: '2026-12-13'
+  archive: sources/6ce2ef0d29aeb051b347c9ac6c18dade2615f443e6706634b25ad3f91869e446.pdf
+  robots_checked: true
 - id: berlin-s19-25239
   name: Schriftliche Anfrage S19-25239
   publisher: Abgeordnetenhaus Berlin
   source_type: council_document
   url: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25239.pdf
-  status: listed
-  notes: Subject unconfirmed; top result for road condition and potholes.
+  status: fetched
+  notes: 'Subject unconfirmed; top result for road condition and potholes. Fetch 2026-12-13: HTTP 200,
+    application/pdf, 49375 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/27c85335e89f6f40ee2d5137c68208d8c80a40a38a3885bbb6c8a77d8f6b0362.pdf
+  robots_checked: true
 - id: berlin-s19-22501
   name: Schriftliche Anfrage S19-22501
   publisher: Abgeordnetenhaus Berlin
   source_type: council_document
   url: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-22501.pdf
-  status: listed
-  notes: Subject unconfirmed.
+  status: fetched
+  notes: 'Subject unconfirmed. Fetch 2026-12-13: HTTP 200, application/pdf, 269471 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/0d9ca83fcee05137e81652e74d3b0700d74e5c8d7ae62bd0731d34f80fb12604.pdf
+  robots_checked: true
 - id: berlin-s19-25423
   name: Schriftliche Anfrage S19-25423
   publisher: Abgeordnetenhaus Berlin
   source_type: council_document
   url: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25423.pdf
-  status: listed
-  notes: Subject unconfirmed.
+  status: fetched
+  notes: 'Subject unconfirmed. Fetch 2026-12-13: HTTP 200, application/pdf, 185537 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/35d78bbd398c71b18c59fc8937de0b9afb90c8845c784462b4fd95ae050bcdc8.pdf
+  robots_checked: true
 - id: berlin-s19-24436
   name: Schriftliche Anfrage S19-24436
   publisher: Abgeordnetenhaus Berlin
   source_type: council_document
   url: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24436.pdf
-  status: listed
-  notes: Subject unconfirmed.
+  status: fetched
+  notes: 'Subject unconfirmed. Fetch 2026-12-13: HTTP 200, application/pdf, 30982 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/50098a2d4e3e3950b59333d5a741c5474d99bdb9ebca6307fd09a79f3a2119d8.pdf
+  robots_checked: true
 - id: berlin-s19-26727
   name: Schriftliche Anfrage S19-26727
   publisher: Abgeordnetenhaus Berlin
   source_type: council_document
   url: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26727.pdf
-  status: listed
-  notes: Subject unconfirmed; newest number found.
+  status: fetched
+  notes: 'Subject unconfirmed; newest number found. Fetch 2026-12-13: HTTP 200, application/pdf, 25210
+    bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/760f9722b7a07b5e68a8e92c832c2e1722adf46bbdd8824578491d31cc21703e.pdf
+  robots_checked: true
 - id: berlin-s19-24691
   name: Schriftliche Anfrage S19-24691
   publisher: Abgeordnetenhaus Berlin
   source_type: council_document
   url: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24691.pdf
-  status: listed
-  notes: Subject unconfirmed.
+  status: fetched
+  notes: 'Subject unconfirmed. Fetch 2026-12-13: HTTP 200, application/pdf, 17543 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/f40c4362bed6f1642a493202a36ec820d5af97489a53108cfa5a7eb12e3a4c24.pdf
+  robots_checked: true
 - id: berlin-rechnungshof-2026
   name: Rechnungshof von Berlin, Jahresbericht 2026
   publisher: Rechnungshof von Berlin
   source_type: audit
   url: https://www.berlin.de/rechnungshof/veroeffentlichungen/archiv/jahresbericht-2026_web.pdf
-  status: listed
-  notes: Annual audit report; check for a road maintenance chapter.
+  status: fetched
+  notes: 'Annual audit report; check for a road maintenance chapter. Fetch 2026-12-13: HTTP 200, application/pdf,
+    2530146 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/734d3d1ef46af1629ffd8c2cd9d4c0fdc18041f5159068dff9d0dcd37ae42ea3.pdf
+  robots_checked: true
 - id: berlin-rechnungshof-2026-press
   name: Veröffentlichung des Jahresberichts 2026 (press release)
   publisher: Rechnungshof von Berlin
   source_type: audit
   url: https://www.berlin.de/rechnungshof/presse/pressemitteilungen/pressemitteilung.1746577.php
-  status: listed
-  notes: Summary of the 2026 findings.
+  status: fetched
+  notes: 'Summary of the 2026 findings. Fetch 2026-12-13: HTTP 200, text/html, 50712 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/2e9ba69b27091525845874140f4e72b19567fcd5ebf3fc68967a8fb9e98ccc0c.html
+  robots_checked: true
 - id: berlin-fk-strassenunterhaltung
   name: Straßenaufsicht und Straßenunterhaltung, Friedrichshain-Kreuzberg
   publisher: Bezirksamt Friedrichshain-Kreuzberg
   source_type: agency_page
   url: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/strassen/strassenaufsicht-und-unterhaltung/artikel.1184033.php
-  status: listed
-  notes: One district's road supervision; context on who repairs what.
+  status: fetched
+  notes: 'One district''s road supervision; context on who repairs what. Fetch 2026-12-13: HTTP 200, text/html,
+    121491 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/45c90a6f22ecda71a23fe5fda37762d15c4f9b3026a1c15cb38a41b948cbf843.html
+  robots_checked: true
