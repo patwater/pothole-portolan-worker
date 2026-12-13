@@ -9,7 +9,7 @@ ledger: claims.yaml
 
 ## Summary
 
-Austin grades its streets from A (excellent) to F (failed) and reports the share graded satisfactory against a goal. In fiscal year 2025 the city graded {{claim:austin-streets-satisfactory-share-fy25}}, short of the city's goal, and {{claim:austin-streets-failed-lane-miles-fy25}}. Arterials fared worst of the three road classes. No count of residents' pothole reports and no repair times could be fetched.
+Austin grades its streets from A (excellent) to F (failed) and reports the share graded satisfactory against a goal. The fiscal year 2025 grades put {{claim:austin-streets-satisfactory-share-fy25}}, short of the city's goal, with {{claim:austin-streets-failed-lane-miles-fy25}}. Arterials fared worst of the three road classes. No count of residents' pothole reports and no repair times could be fetched.
 
 Every number below carries a footnote with its source address, retrieval date, archived copy, method and caveats. What the sources do not say is listed near the end.
 
