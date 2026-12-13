@@ -12,7 +12,7 @@
   kind: policy
   method: Read from the Street Maintenance row for Pothole in the department's table of level of service goals;
     the page says the goals are in business days.
-  confidence: provisional
+  confidence: supported
   caveats: A goal, not a measured repair time. The page says the goals reflect historical average completion times
     and that actual resolution times vary with staffing, fleet, weather and request volume.
 - source_url: https://capa.memberclicks.net/assets/docs/Transportation%20Infrastructure%20Summary%202025.pdf

@@ -51,3 +51,7 @@ Not written:
 - **The 2025 audit of Denver 311** (auditor's letter dated August 21, 2025) and the auditor's annual report describe routing and oversight of requests across agencies, with no pothole figures. They are cited in the dossier's prose only.
 - **Street maintenance and streets pages.** Repair practice in words (hot asphalt in warm weather, cold patch in winter); the sidewalk figures on the streets page are off topic.
 - **Request counts.** No 311 pothole count was fetched. Denver publishes service requests in its open data catalog; Discover did not list a dataset endpoint, so this is the next source to find for Monitor.
+
+## Assess result (2026-12-13)
+
+Script: `scripts/assess_denver.py`. The level of service goal is supported, re-read from the parsed table. The PCI and the paving budget were re-read from the summary's raw line for Denver, with the budget checked against lane miles times the per-mile figure, and both stay provisional because the summary is a trade association's compilation rather than a city publication.
