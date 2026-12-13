@@ -1,74 +1,102 @@
 # Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
 # listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
-# Discover 2026-12-12: every entry below was found by web search only. No page was opened, so
-# titles, dates, coverage and contents are as the search results described them and are unconfirmed.
 - id: at-annual-report-2024
   name: Auckland Transport annual report 2024
   publisher: Auckland Transport
   source_type: pavement_report
   url: https://aucklandcouncil.govt.nz/plans-projects-policies-reports-bylaws/our-annual-reports/docsccosannualreports/at-annual-report-2024.pdf
-  status: listed
-  notes: 'May report road condition targets and renewals. Kinds: measured_condition, program_output, spending.'
+  status: unavailable
+  notes: 'May report road condition targets and renewals. Kinds: measured_condition, program_output, spending.
+    Fetch 2026-12-13: not retrieved, robots.txt returned HTTP 406.'
+  retrieved: '2026-12-13'
 - id: at-quarterly-2024-25-q2
   name: AT quarterly report 2024/25 Q2
   publisher: Auckland Transport
   source_type: council_document
   url: https://aucklandcouncil.govt.nz/plans-projects-policies-reports-bylaws/our-annual-reports/ccoatquarterlyreports20242025/at-quarterly-report-2024-2025-q2.pdf
-  status: listed
-  notes: Quarterly performance against council targets.
+  status: unavailable
+  notes: 'Quarterly performance against council targets. Fetch 2026-12-13: not retrieved, robots.txt returned
+    HTTP 406.'
+  retrieved: '2026-12-13'
 - id: at-monthly-indicators
   name: AT business report, monthly indicators (attachment 2)
   publisher: Auckland Transport
   source_type: council_document
   url: https://at.govt.nz/media/1991328/business-report-monthly-indicators-report-attachment2-auckland-transport.pdf
-  status: listed
-  notes: 'Month unconfirmed; may give pothole response within 24 hours. Kind: response_time.'
+  status: fetched
+  notes: 'Month unconfirmed; may give pothole response within 24 hours. Kind: response_time. Fetch 2026-12-13:
+    HTTP 200, application/pdf, 2184585 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/b67c7676c1b30305cfe9db3d9847457e77d6ad85d5d9596454f2832162f80a7e.pdf
+  robots_checked: true
 - id: at-pothole-promise
   name: AT pothole promise
   publisher: Auckland Transport
   source_type: agency_page
   url: https://at.govt.nz/potholepromise
-  status: listed
-  notes: The 24-hour repair promise and possibly its results.
+  status: fetched
+  notes: 'The 24-hour repair promise and possibly its results. Fetch 2026-12-13: HTTP 200, text/html,
+    230123 bytes, final URL https://at.govt.nz/about-us/street-maintenance/road-and-footpath-maintenance.'
+  retrieved: '2026-12-13'
+  archive: sources/7bb27d0e804fd9714ca7dd3c48d762a11a63ce796aa077dc68ec47f19a908281.html
+  robots_checked: true
 - id: at-pothole-promise-kept
   name: A pothole promise made is a pothole promise kept (release)
   publisher: Auckland Transport
   source_type: agency_page
   url: https://at.govt.nz/about-us/news-events/media-centre/2024-media-releases/a-pothole-promise-made-is-a-pothole-promise-kept
-  status: listed
-  notes: 'Release with repair figures. Kinds: program_output, response_time.'
+  status: fetched
+  notes: 'Release with repair figures. Kinds: program_output, response_time. Fetch 2026-12-13: HTTP 200,
+    text/html, 220278 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/6577a79cf9645e223fde1bc0d7a59a0c62868aa43635dafb0b93bd81f7059329.html
+  robots_checked: true
 - id: at-road-reno-record
   name: AT sets new road reno record (2026 release)
   publisher: Auckland Transport
   source_type: agency_page
   url: https://at.govt.nz/about-us/news-events/media-centre/2026-media-releases/at-sets-new-road-reno-record
-  status: listed
-  notes: 'Renewal kilometres. Kind: program_output.'
+  status: fetched
+  notes: 'Renewal kilometres. Kind: program_output. Fetch 2026-12-13: HTTP 200, text/html, 220689 bytes.'
+  retrieved: '2026-12-13'
+  archive: sources/e0ffa50f6000b341293a60a040dd4c0f815a7e48c5f6e3c2a26aafac30e70867.html
+  robots_checked: true
 - id: at-asset-management-plan
   name: AT asset management plan (board item 13, attachment 3)
   publisher: Auckland Transport
   source_type: pavement_report
   url: https://aucklandtransport.govt.nz/media/1986322/item-13_attachment-3-asset-management-plan.pdf
-  status: listed
-  notes: 'Date unconfirmed; may give condition and renewal backlog. Kinds: measured_condition, backlog.'
+  status: fetched
+  notes: 'Date unconfirmed; may give condition and renewal backlog. Kinds: measured_condition, backlog.
+    Fetch 2026-12-13: HTTP 200, application/pdf, 3878545 bytes, final URL https://at.govt.nz/media/1986322/item-13_attachment-3-asset-management-plan.pdf.'
+  retrieved: '2026-12-13'
+  archive: sources/588cc3d6c1446cdbb763326a5373c38777ecb7600687237afce23b216e1e9115.pdf
+  robots_checked: true
 - id: nzta-rca-at-2020-21
   name: Road Efficiency Group RCA report 2020-21, Auckland Transport
   publisher: NZ Transport Agency Waka Kotahi
   source_type: statistics_body
   url: https://nzta2.cwp.govt.nz/assets/Road-Efficiency-Group/docs/rca-reports/2020-21/2020-21-RCA-Report-Auckland-Transport.pdf
   status: listed
-  notes: 'National benchmarking with standard condition measures. Kind: measured_condition.'
+  notes: 'National benchmarking with standard condition measures. Kind: measured_condition. Fetch 2026-12-13:
+    robots.txt could not be read (temporary network failure); left listed to retry later (attempt 1 of
+    3).'
 - id: nzta-rca-at-2019-20
   name: Road Efficiency Group RCA report 2019-20, Auckland Transport
   publisher: NZ Transport Agency Waka Kotahi
   source_type: statistics_body
   url: https://nzta2.cwp.govt.nz/assets/Road-Efficiency-Group/docs/rca-reports/2019-20/2019-20-RCA-Report-Auckland-Transport.pdf
   status: listed
-  notes: Prior year for trend.
+  notes: 'Prior year for trend. Fetch 2026-12-13: robots.txt could not be read (temporary network failure);
+    left listed to retry later (attempt 1 of 3).'
 - id: oag-transport-reports
   name: Auditor-General reports on transport
   publisher: Office of the Auditor-General New Zealand
   source_type: audit
   url: https://oag.parliament.nz/reports/transport
-  status: listed
-  notes: Index; read to find any local road maintenance review.
+  status: fetched
+  notes: 'Index; read to find any local road maintenance review. Fetch 2026-12-13: HTTP 200, text/html,
+    70070 bytes, final URL https://ao.parliament.nz/resources/topics/transport.'
+  retrieved: '2026-12-13'
+  archive: sources/fec15988d3250c9a74570c548a36ae311295d614a719dda8e1dfa2a872adcacb.html
+  robots_checked: true
