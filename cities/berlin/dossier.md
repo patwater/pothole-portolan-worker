@@ -11,7 +11,7 @@ ledger: claims.yaml
 
 Berlin publishes no pothole statistics, but its state audit court has published what the city's own pavement survey found. In the 2020 to 2025 measurement survey of the main road network, {{claim:berlin-main-roads-poor-share-homogeneous-2025}} had an overall condition value in the two worst bands, showing severe to very severe damage, and {{claim:berlin-main-roads-action-share-homogeneous-2025}} had reached the threshold at which action is needed.
 
-The same audit found that the management system built to use those data is barely used. In December 2025 about {{claim:berlin-roads-not-condition-rated-2025}} had no condition rating in it at all, and {{claim:berlin-districts-not-using-condition-data-2025}} said they do not consult the condition values it holds. Repairs are counted, where they are counted at all, district by district in cost accounting that lumps potholes together with every other defect in the street.
+The same audit found that the management system built to use those data has, in the audit court's words, been elaborately prepared but not yet used. In December 2025, {{claim:berlin-roads-not-condition-rated-2025}} had no condition rating in it at all, and {{claim:berlin-districts-not-using-condition-data-2025}} said they do not consult the condition values it holds. Repairs are counted, where they are counted at all, district by district in cost accounting that lumps potholes together with every other defect in the street.
 
 Every number below carries a footnote with its source address, retrieval date, archived copy, method and caveats. What the sources do not say is listed near the end.
 
@@ -35,7 +35,7 @@ For the main road network, the classes StEP I to III that make up about a fifth 
 
 The two shares count different units, homogeneous stretches in one case and twenty-metre sections in the other, so they are not two estimates of the same thing. The audit court's own press release rounds the second figure to almost two fifths. The audit also charts the main roads district by district and finds them worst in the outer districts of Marzahn-Hellersdorf, Lichtenberg and Pankow; those figures are not repeated here because the audit warns that districts with thin data on pavement layers come out better than they are.
 
-The side roads, about three quarters of the network, were also driven, but their condition data had not been loaded into the management system by the end of the audit, which leaves about {{claim:berlin-roads-not-condition-rated-2025}} unrated. Data on pavement layers, which the system needs to plan repairs, are recorded for {{claim:berlin-roads-construction-data-share-2025}}. No condition figure for Berlin's side roads, or for the network as a whole, was found.
+The side roads, about three quarters of the network, were also driven, but their condition data had not been loaded into the management system by the end of the audit, which leaves {{claim:berlin-roads-not-condition-rated-2025}} unrated. Data on pavement layers, which the system needs to plan repairs, are recorded for {{claim:berlin-roads-construction-data-share-2025}}. No condition figure for Berlin's side roads, or for the network as a whole, was found.
 
 ## What residents reported
 
