@@ -9,7 +9,7 @@ ledger: claims.yaml
 
 ## Summary
 
-Paris publishes no measure of the condition of its streets in the sources fetched, and the national audit court says the city lacks a complete diagnosis of the condition of its ring road's roadway. What the city does publish is how many problems residents report through its Dans Ma Rue app: 62,598 requests for the road services[^1] were handled by the road services in the latest year, and 6.1 per cent of requests for the road services[^2] concerned the roadway. These are counts of reports and do not measure the streets.
+Paris publishes no measure of the condition of its streets in the sources fetched, and the national audit court says the city lacks a complete diagnosis of the condition of its ring road's roadway. What the city does publish is how many problems residents report through its Dans Ma Rue app. In the latest year the road services handled 62,598 requests[^1] from the app, and 6.1 per cent[^2] of them concerned the roadway. These are counts of reports and do not measure the streets.
 
 Every number below carries a footnote with its source address, retrieval date, archived copy, method and caveats. What the sources do not say is listed near the end.
 
@@ -25,8 +25,8 @@ No pavement condition survey or index for the city's streets was found. The Cour
 
 | Measure | Figure |
 |---|---|
-| Dans Ma Rue reports handled by the road services, latest year | 62,598 requests for the road services[^1] |
-| Share of those about the roadway, latest year | 6.1 per cent of requests for the road services[^2] |
+| Dans Ma Rue reports handled by the road services, latest year | 62,598 requests[^1] |
+| Share of those about the roadway, latest year | 6.1 per cent[^2] |
 | Roadway reports, earlier year with counts by category | 4,206 requests about the roadway[^3] |
 
 The roadway category (Chaussée) covers any defect in the carriageway, so it includes potholes but is not limited to them. The road services' total also takes in street furniture, lighting, signs, works sites and other categories. The city's own page says raw counts should be weighed against each district's area and population. Because these figures record what residents chose to report, they do not indicate the condition of the streets and are not compared with any other city.

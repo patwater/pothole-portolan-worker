@@ -61,7 +61,7 @@ def build(root):
         led.base(P23, id="paris-road-services-requests-2023",
                  statement=f"Residents of Paris filed {total23:,} requests in 2023 through the Dans Ma Rue app "
                            "that fell to the road services or their partners.",
-                 value=total23, unit="requests for the road services", period="2023", kind="reported_demand",
+                 value=total23, unit="requests", period="2023", kind="reported_demand",
                  method="Read from the trend text on the city's 2023 annual report page on Dans Ma Rue, which "
                         "matches the last bar of the road services series in the chart.",
                  confidence="provisional",
@@ -70,7 +70,7 @@ def build(root):
         led.base(P23, id="paris-roadway-share-2023",
                  statement=f"In 2023, {share23} per cent of Dans Ma Rue requests handled by the road services in "
                            "Paris were about the roadway (Chaussée).",
-                 value=share23, unit="per cent of requests for the road services", period="2023",
+                 value=share23, unit="per cent", period="2023",
                  kind="reported_demand",
                  method="Read from the category chart on the city's 2023 annual report page on Dans Ma Rue, row "
                         "'Chaussée'.",

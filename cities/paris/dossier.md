@@ -9,7 +9,7 @@ ledger: claims.yaml
 
 ## Summary
 
-Paris publishes no measure of the condition of its streets in the sources fetched, and the national audit court says the city lacks a complete diagnosis of the condition of its ring road's roadway. What the city does publish is how many problems residents report through its Dans Ma Rue app: {{claim:paris-road-services-requests-2023}} were handled by the road services in the latest year, and {{claim:paris-roadway-share-2023}} concerned the roadway. These are counts of reports and do not measure the streets.
+Paris publishes no measure of the condition of its streets in the sources fetched, and the national audit court says the city lacks a complete diagnosis of the condition of its ring road's roadway. What the city does publish is how many problems residents report through its Dans Ma Rue app. In the latest year the road services handled {{claim:paris-road-services-requests-2023}} from the app, and {{claim:paris-roadway-share-2023}} of them concerned the roadway. These are counts of reports and do not measure the streets.
 
 Every number below carries a footnote with its source address, retrieval date, archived copy, method and caveats. What the sources do not say is listed near the end.
 

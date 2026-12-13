@@ -25,7 +25,7 @@
   statement: Residents of Paris filed 62,598 requests in 2023 through the Dans Ma Rue app that fell to the road
     services or their partners.
   value: 62598
-  unit: requests for the road services
+  unit: requests
   period: '2023'
   kind: reported_demand
   method: Read from the trend text on the city's 2023 annual report page on Dans Ma Rue, which matches the last
@@ -42,7 +42,7 @@
   statement: In 2023, 6.1 per cent of Dans Ma Rue requests handled by the road services in Paris were about the
     roadway (Chaussée).
   value: 6.1
-  unit: per cent of requests for the road services
+  unit: per cent
   period: '2023'
   kind: reported_demand
   method: Read from the category chart on the city's 2023 annual report page on Dans Ma Rue, row 'Chaussée'.
