@@ -46,6 +46,10 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          # The branch tip, not github.sha. A run that waited in the concurrency group would
+          # otherwise start from the commit it was dispatched on, redo the work the run ahead of it
+          # already pushed, and fail its rebase (run 49069409777, 2026-12-13, queued behind 49069394082).
+          ref: ${{ github.ref_name }}
           fetch-depth: 0
           lfs: true                    # no effect until sources/ is migrated to Git LFS (docs/automation.md); then the hash check needs the content
           persist-credentials: false   # no token on disk while the agent runs
