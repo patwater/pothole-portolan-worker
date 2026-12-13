@@ -38,3 +38,16 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Seven sources listed, found by web search only; no page was opened. Open data is thinner here than the scouting hoped: no 311 dataset or condition dataset turned up in this run, only the city's data and maps page. The strongest leads are the Auditor's audit of Denver 311 and agency case management and DOTI's resident level of service page, which may give response times. The street maintenance page and an industry summary of Colorado pavement are context.
 
 Open after this run: whether Denver publishes 311 records or a PCI at all; the date and findings of the 311 audit; whether the level of service page reports actual times or only targets.
+
+## Extract result (2026-12-13)
+
+Three claims. Script: `scripts/extract_denver.py`.
+
+- **Pothole service goal.** The Department of Transportation and Infrastructure's resident level of service page sets a goal in business days for pothole requests. The page says the goals come from historical average completion times and are not promises.
+- **PCI and paving budget, 2025.** Read from Denver's row of the Colorado Asphalt Pavement Association's 2025 summary of local agency paving programs: paved lane miles, the annual asphalt program and the budget per lane mile (checked by division), and a PCI. This is a trade association's compilation of agency answers, so both claims stay provisional, and the summary says nothing of how or when Denver's index was surveyed.
+
+Not written:
+
+- **The 2025 audit of Denver 311** (auditor's letter dated August 21, 2025) and the auditor's annual report describe routing and oversight of requests across agencies, with no pothole figures. They are cited in the dossier's prose only.
+- **Street maintenance and streets pages.** Repair practice in words (hot asphalt in warm weather, cold patch in winter); the sidewalk figures on the streets page are off topic.
+- **Request counts.** No 311 pothole count was fetched. Denver publishes service requests in its open data catalog; Discover did not list a dataset endpoint, so this is the next source to find for Monitor.
