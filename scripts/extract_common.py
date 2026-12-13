@@ -49,6 +49,12 @@ def num(s):
     return int(s) if re.fullmatch(r"-?\d+", s) else float(s)
 
 
+def num_es(s):
+    """A number written the Spanish way: '.' groups thousands, ',' is the decimal mark (15.138,6)."""
+    s = s.strip().replace(".", "").replace(",", ".")
+    return int(s) if re.fullmatch(r"-?\d+", s) else float(s)
+
+
 class Archive:
     """Text of one archived source: `raw` keeps layout (tables), `flat` is whitespace-collapsed."""
 

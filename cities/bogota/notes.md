@@ -38,3 +38,17 @@ Behavior: Scout, 2026-11-30. Nothing here is a claim. Every statement below is a
 ## Scout result (2026-11-30)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Extract result (2026-12-13)
+
+Seventeen claims, from `scripts/extract_bogota.py`.
+
+- **Condition (IDU).** The 2025-I infographic (cut-off 30 June 2025) rates 14,846.8 of 15,138.6 km-carril on the PCI/URCI seven-class scale. Claims give the good, poor, failed and poor-or-worse shares for the whole network, and good and failed for arterial and local roads. The 2021-I technical bulletin gives the same measure four years earlier (good, failed and poor-or-worse). Both rate each carriageway from the latest field survey, then works reports, then deterioration models. The 2021-I bulletin says 58.9 percent of the rated area was surveyed in the field; the 2025-I infographic does not say. Road categories changed from Decreto 190 of 2004 to Decreto 555 of 2021 in 2025-I, so per-category comparisons across the two are not made; the network total is comparable.
+- **Bulletin arithmetic.** The 2021-I table prints a total of 14,241.94 km-carril, but its seven classes add to 14,236.50, the figure its text gives. Shares use 14,236.50.
+- **Repairs (UMV).** Potholes filled in 2024 (79,623), 2025 (105,157) and 2026 to 11 March (15,691), from a city news item. The item's text says 211,471 for the same period, while its three yearly figures add to 200,471 and its headline says "more than 200,000". Recorded as a caveat, not resolved. Also 383,367 m² intervened in 2025 to 30 November.
+- **Demand.** About 13,000 petitions to UMV "between 2025 and 2026", a rounded figure with no dates. Reported demand only.
+- **Policy.** The 2017 "Por una Bogotá sin huecos" target of 90,000 potholes, which the Comptroller's 2018 audit says was met.
+
+Nothing was taken from the SDQS reporting form, the open data portal's front page or the IDU geoportal (no figures). Spending in pesos would be held by the kind_units check (proposal 2026-12-13-001), but none was extracted: the audit's peso amounts are contract-level.
+
+**Leads, not listed.** IDU's later semester infographics (2025-II and on) would extend the series; an SDQS open dataset with a pothole category would give demand by year; the Comptroller's 2025 report on the state of the road network is still unavailable at both addresses tried.
