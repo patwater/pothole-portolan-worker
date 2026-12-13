@@ -38,6 +38,15 @@ items:
     pushed: '2026-12-11T18:07:27Z'
     revision: 2
     status: draft
+  denver:
+    content_sha256: 90be949ea8ec19e92a8037f749aec618e8eeb330f4180ed847ba2e1b3913cea9
+    dossier_version: 1
+    draft: queue/drafts/denver-v1.md
+    item_id: 2x7mbamryyzj5ds75s12nhc9cr
+    published_version: 0
+    pushed: '2026-12-13T16:59:43Z'
+    revision: 1
+    status: draft
   san-francisco:
     content_sha256: 4d3264d012793537efa0e0bd2f0f9cec5c2762ee14c6624040248acdcb14fd3e
     dossier_version: 1
