@@ -9,7 +9,7 @@ ledger: claims.yaml
 
 ## Summary
 
-Singapore publishes no pavement condition index and no count of residents' pothole reports. What is public comes from the Ministry of Transport's answers in Parliament, which describe how the Land Transport Authority finds and fixes potholes. In the exceptionally wet month of January 2021 the authority identified {{claim:sg-potholes-identified-jan-2021}}, the most it had recorded in a single month. By early 2025 the minister reported a {{claim:sg-potholes-detected-fall-2021-2024}} since then.
+Singapore publishes no pavement condition index and no count of residents' pothole reports. What is public comes from the Ministry of Transport's answers in Parliament, which describe how the Land Transport Authority finds and fixes potholes. The exceptionally wet month of January 2021 brought the most the authority had ever recorded in a single month: {{claim:sg-potholes-identified-jan-2021}}. By early 2025 the minister reported a {{claim:sg-potholes-detected-fall-2021-2024}} since then.
 
 Every number below carries a footnote with its source address, retrieval date, archived copy, method and caveats. What the sources do not say is listed near the end.
 
@@ -27,7 +27,7 @@ No count of residents' pothole reports was found. The minister did say how the p
 
 ## Spending and repair performance
 
-The authority inspects its roads on a fixed cycle: expressways {{claim:sg-road-inspection-intervals}}, major roads every fortnight and all other roads once every two months, according to the minister's February 2021 reply, which repeats the intervals given in 2018.
+The authority inspects its roads on a fixed cycle: {{claim:sg-road-inspection-intervals}}, major roads every fortnight and all other roads once every two months, according to the minister's February 2021 reply, which repeats the intervals given in 2018.
 
 When a pothole is identified, the authority typically tries to repair it within {{claim:sg-pothole-repair-practice}}. That is a stated practice, and no figure for how often it is met was found.
 
