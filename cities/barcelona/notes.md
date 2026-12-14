@@ -32,3 +32,7 @@ A Catalan open data regime. Barcelona appears to publish its IRIS citizen reques
 ## Scout result (2026-12-14)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-14)
+
+4 sources listed, found by web search only; no page was opened. Barcelona's IRIS system for incidents and complaints is published as yearly open data files, and the transparency portal holds an answer to an access request about urban pavement incidents. No pavement condition survey turned up. Open after this run: the IRIS category for the roadway, and whether the city publishes any pavement condition index.
