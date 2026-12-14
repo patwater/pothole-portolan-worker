@@ -31,3 +31,7 @@ A Canadian open data regime. Calgary appears to publish 311 service requests, po
 ## Scout result (2026-12-14)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-14)
+
+6 sources listed, found by web search only; no page was opened. Calgary has pages on pavement quality and pothole repair, mobility status reports, and a 311 dashboard with documented monthly summaries. The search did not return a 311 dataset on the city's open data portal. Open after this run: that dataset's address, and the pavement index's name and scale.

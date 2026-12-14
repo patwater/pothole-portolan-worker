@@ -1,1 +1,42 @@
-[]
+- id: cal-pavement-quality
+  name: Pavement quality
+  publisher: City of Calgary
+  source_type: agency_page
+  url: https://www.calgary.ca/roads/maintenance/pavement-quality.html
+  status: listed
+  notes: 'The city''s pavement quality page; may name the index, its scale and network results. Kinds: measured_condition. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: cal-pothole-repair
+  name: Pothole repair
+  publisher: City of Calgary
+  source_type: agency_page
+  url: https://www.calgary.ca/roads/maintenance/pothole-repair.html
+  status: listed
+  notes: 'The pothole page; may give potholes filled and the repair target. Kinds: program_output, policy. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: cal-mobility-status
+  name: Mobility status reports
+  publisher: City of Calgary
+  source_type: agency_page
+  url: https://calgary.ca/roads/mobility-status-reports.html
+  status: listed
+  notes: 'Periodic reports on roads; may give paving and pothole figures. Kinds: program_output, measured_condition. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: cal-311-sr-dashboard
+  name: 311 service request dashboard
+  publisher: City of Calgary
+  source_type: agency_page
+  url: https://www.calgary.ca/311/service-request-dashboard.html
+  status: listed
+  notes: 'The 311 dashboard; may link the open data set behind it. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: cal-311-summary-reference
+  name: Reference for 311 service request summary reports
+  publisher: City of Calgary
+  source_type: agency_page
+  url: https://calgary.ca/311/summary-reports-reference.html
+  status: listed
+  notes: 'Documents the monthly ward summary reports and their categories. Kinds: caveats for reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: cal-cbc-311-potholes
+  name: Cracked-up streets rack up more than 100 complaints a day
+  publisher: CBC News
+  source_type: other
+  url: https://amp.cbc.ca/news/canada/calgary/potholes-calgary-311-complaints-roadway-maintenance-1.7220952
+  status: listed
+  notes: 'Journalism: a lead only, toward the 311 pothole data. Listed by Discover 2026-12-14 from web search; not opened.'
