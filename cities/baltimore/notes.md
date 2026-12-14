@@ -30,3 +30,7 @@ A US open data regime. Baltimore appears to publish 311 customer service request
 ## Scout result (2026-12-14)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-14)
+
+9 sources listed, found by web search only; no page was opened. Baltimore exposes its 311 requests as a live ArcGIS layer and older pothole extracts and a repair metric through the federal catalog. The Comptroller has audited the transportation department's performance at least twice, and Repave Baltimore describes the paving plan. Open after this run: whether the paving plan publishes a condition index, and the pothole request type's name in the live layer.
