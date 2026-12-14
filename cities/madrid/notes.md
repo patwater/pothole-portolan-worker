@@ -32,3 +32,7 @@ A Spanish open data regime. Madrid appears to publish notices from its Avisos Ma
 ## Scout result (2026-12-14)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-14)
+
+6 sources listed, found by web search only; no page was opened. Madrid publishes its citizen reports (Avisa Madrid) as yearly open data files with field documentation and a category guide, and the transparency portal has an older two-year summary. No pavement condition report turned up. Open after this run: the pavement category codes and whether the city publishes a condition index.

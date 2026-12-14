@@ -1,1 +1,42 @@
-[]
+- id: mad-avisa-catalog
+  name: Avisos ciudadanos
+  publisher: Ayuntamiento de Madrid via datos.gob.es
+  source_type: open_data_portal
+  url: https://datos.gob.es/catalogo/l01280796-avisos-ciudadanos
+  status: listed
+  notes: 'The national catalog''s record of the citizen reports dataset, which covers pavements among other services. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: mad-avisa-2023
+  name: 'Avisos ciudadanos, 2023: avisos tramitados (SIC)'
+  publisher: Ayuntamiento de Madrid, datos.madrid.es
+  source_type: open_data_portal
+  url: https://datos.madrid.es/dataset/212411-0-madrid-avisa/resource/212411-22-madrid-avisa-csv
+  status: listed
+  notes: 'The 2023 file of citizen reports; record-level, so only aggregates may be taken. Kinds: reported_demand, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: mad-avisa-structure
+  name: Structure of the citizen reports dataset (SIC)
+  publisher: Ayuntamiento de Madrid, datos.madrid.es
+  source_type: open_data_portal
+  url: https://datos.madrid.es/FWProjects/egob/Catalogo/SociedadBienestar/ficheros/Estructura_DS_SIC_informacion_avisos_recibidos.pdf
+  status: listed
+  notes: 'The field documentation; needed to find the pavement category. Kinds: caveats for reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: mad-avisos-2016-2017
+  name: Avisos Ayuntamiento 2016 to 2017
+  publisher: Ayuntamiento de Madrid, Transparency portal
+  source_type: council_document
+  url: https://transparencia.madrid.es/FWProjects/transparencia/RelacionCiudadania/AvisosViaPublica/ficheros/AvisosAyuntamiento_2016-2017.pdf
+  status: listed
+  notes: 'A summary of reports on the public way for two years. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: mad-guia-avisos-2024
+  name: Guía de avisos (June 2024)
+  publisher: Ayuntamiento de Madrid
+  source_type: agency_page
+  url: https://madrid.es/UnidadWeb/Contenidos/ContactarAvisos/guiaavisosjun24.pdf
+  status: listed
+  notes: 'The guide to report categories; defines what counts as a pavement report. Kinds: caveats for reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: mad-infrastructure-tech-talk
+  name: Tecnologías avanzadas aplicadas a las infraestructuras urbanas (conference presentation)
+  publisher: Capital Digital Madrid
+  source_type: other
+  url: https://capitaldigital.madrid.es/html5Upload/server/php/files/ppt/603-josemiguelbaenarangel-tecnologiasavanzadasaplicadasalasinfraestructurasurbanas1.pdf
+  status: listed
+  notes: A conference presentation that may describe how the city surveys pavement; a lead only. Listed by Discover 2026-12-14 from web search; not opened.
