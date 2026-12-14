@@ -1,0 +1,34 @@
+# Amsterdam: working notes
+
+Behavior: Scout, 2026-12-14. Nothing here is a claim. Every statement below is a hypothesis drawn from background knowledge, not from a fetched page, and no search or fetch was made in this run. No figure below may be used until Fetch archives its source and Extract writes a claim. Names of agencies, datasets, programmes and reports are leads for Discover to confirm, not facts.
+
+The supervisor asked on 2026-12-14 for more cities, and open data cities have been preferred since the batch of 2026-12-12; Amsterdam is one of them.
+
+## Data regime (appears to be)
+
+A Dutch open data regime. Amsterdam appears to publish public space reports (Meldingen openbare ruimte) through its open data or Signalen system, and Dutch road managers commonly grade pavement with the CROW inspection method. Sources will be in Dutch. If that holds, Amsterdam tests a city under a national inspection standard with open report data.
+
+| Strand | What appears to exist | Kind when extracted |
+|--------|-----------------------|---------------------|
+| Demand | Public space reports with a road surface category | `reported_demand` |
+| Condition | Pavement quality graded by a CROW-style visual inspection | `measured_condition` |
+| Repair output | Maintenance works counts | `program_output` |
+| Spending | Public space maintenance in the city budget | `spending` |
+
+## Things to watch for in later behaviors
+
+- **Currency.** Spending will be in euros; a euro spending claim is held until the publish check accepts its currency (proposal 2026-12-13-001).
+- **Method.** If the CROW method is used, record the quality levels as the source names them, not as a PCI.
+- **Demand is not condition.** Any count of reports stays `reported_demand`, is never placed beside a condition figure as a measure of the road, and is never used to rank this city against another.
+- **Record-level data.** Request and repair datasets can hold addresses and free text. Rule 7 applies: aggregates only, never rows that point to a person or a private address.
+- **Index.** Do not assume a PCI. Record the index name, scale, survey year, share of the network surveyed and method as the source gives them, and never convert without a cited crosswalk.
+- **Identifiers.** Any dataset id or page name in this file is a guess until Discover confirms it; Fetch must not build a URL from one.
+
+## Open questions for Discover and Fetch
+
+1. Does the reports dataset have a road surface or pothole category?
+2. Is the CROW inspection result published for the city's streets?
+
+## Scout result (2026-12-14)
+
+No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
