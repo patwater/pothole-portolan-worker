@@ -31,3 +31,7 @@ A Canadian open data regime. Ottawa appears to publish 311 service requests, pot
 ## Scout result (2026-12-14)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-14)
+
+7 sources listed, found by web search only; no page was opened. Ottawa publishes transportation asset management plans for 2022 and 2025, which Ontario requires, plus road maintenance and pothole pages that may carry its maintenance standards. The 311 data should sit on the city's open data portal; a federal catalog record of a 311 dataset turned up but its publisher is not yet known. Open after this run: the condition index in the plans and the 311 dataset's address.

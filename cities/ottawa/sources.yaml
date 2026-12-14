@@ -1,1 +1,49 @@
-[]
+- id: ott-tamp-2025
+  name: Transportation Services Asset Management Plan, 2025
+  publisher: City of Ottawa
+  source_type: pavement_report
+  url: https://documents.ottawa.ca/sites/default/files/2025_transportation_amp_en.pdf
+  status: listed
+  notes: 'Ontario requires these plans; likely gives pavement condition by road class, the index used, and the funding gap. Kinds: measured_condition, backlog, spending. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: ott-tamp-2022
+  name: Transportation Services Asset Management Plan, 2022
+  publisher: City of Ottawa
+  source_type: pavement_report
+  url: https://documents.ottawa.ca/sites/default/files/2022_transportation_amp_en.pdf
+  status: listed
+  notes: 'The prior plan, for a second point in time. Kinds: measured_condition, backlog. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: ott-resurfacing-news
+  name: Ottawa's roadmap to resurfacing success
+  publisher: City of Ottawa
+  source_type: agency_page
+  url: https://ottawa.ca/en/city-hall/city-news/newsroom/ottawas-roadmap-resurfacing-success
+  status: listed
+  notes: 'A city release on the resurfacing programme. Kinds: program_output, spending. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: ott-311-road-maintenance
+  name: 3-1-1 road maintenance requests
+  publisher: City of Ottawa
+  source_type: agency_page
+  url: https://ottawa.ca/en/3-1-1/report-or-request/road-maintenance
+  status: listed
+  notes: 'The request page; may state the repair standard. Kinds: policy. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: ott-pothole-report-page
+  name: 'Report a problem: general road and sidewalk maintenance'
+  publisher: City of Ottawa
+  source_type: agency_page
+  url: https://ottawa.ca/en/parking-roads-and-travel/roads-sidewalks-and-pathways/general-road-and-sidewalk-maintenance/report-problem-general-road-and-sidewalk-maintenance
+  status: listed
+  notes: 'The pothole reporting page; may give the minimum maintenance standard for repair times. Kinds: policy, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: ott-open-data
+  name: Open Data
+  publisher: City of Ottawa
+  source_type: open_data_portal
+  url: https://www.ottawa.ca/opendata
+  status: listed
+  notes: 'The city''s open data entry point; the 311 request dataset should be found from here. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: ott-311-open-canada
+  name: Citizen Service Requests (311 Requests)
+  publisher: Unknown; listed on the federal open data portal
+  source_type: open_data_portal
+  url: https://open.canada.ca/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4
+  status: listed
+  notes: 'The search result did not show which city publishes this; Fetch or Extract must confirm it is Ottawa''s before any use. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
