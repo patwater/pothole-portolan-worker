@@ -1,1 +1,21 @@
-[]
+- id: ams-catalog
+  name: Gemeente Amsterdam datasets on data.overheid.nl
+  publisher: Gemeente Amsterdam via data.overheid.nl
+  source_type: open_data_portal
+  url: https://data.overheid.nl/community/catalogi/gemeente_amsterdam
+  status: listed
+  notes: 'The national catalog''s list of the city''s datasets; the public space reports and any pavement data should be found from here. Kinds: reported_demand, measured_condition. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: ams-signals-code
+  name: Meldingen systeem Amsterdam (Signalen)
+  publisher: Gemeente Amsterdam via code.overheid.nl
+  source_type: other
+  url: https://code.overheid.nl/GemAmsterdam/signals
+  status: listed
+  notes: 'The source code of the city''s reporting system; not data, but it may document the report categories. Kinds: caveats for reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: ams-bb-herstelopgave
+  name: Amsterdam niet klaar voor herstelopgave
+  publisher: Binnenlands Bestuur
+  source_type: other
+  url: https://www.binnenlandsbestuur.nl/ruimte-en-milieu/jong-en-ambtenaar/amsterdam-niet-klaar-voor-herstelopgave
+  status: listed
+  notes: 'Journalism: a lead only, about the city''s maintenance backlog. Listed by Discover 2026-12-14 from web search; not opened.'

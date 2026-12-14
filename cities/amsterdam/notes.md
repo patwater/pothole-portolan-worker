@@ -32,3 +32,7 @@ A Dutch open data regime. Amsterdam appears to publish public space reports (Mel
 ## Scout result (2026-12-14)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-14)
+
+3 sources listed, found by web search only; no page was opened. Amsterdam was the thinnest search of this batch: the city's own data portal did not come back, only its page on the national catalog, the code of its Signalen reporting system, and one news lead on the maintenance backlog. A further Discover pass in Dutch on the city's own portal and council papers is needed. Open after this run: whether Amsterdam publishes its public space reports or any pavement condition measure at all.
