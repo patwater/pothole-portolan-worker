@@ -34,4 +34,4 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 
 ## Discover result (2026-12-14)
 
-6 sources listed, found by web search only; no page was opened. Detroit has a request dataset from its Improve Detroit app on the city's open data portal, a 2025 transportation asset management plan that Michigan requires and that should carry PASER ratings, and department pages on pothole repair and paving. The regional council of governments publishes pavement ratings too. Open after this run: whether the plan breaks condition out for local streets as well as major roads.
+5 sources listed, found by web search only; no page was opened. Detroit has a request dataset from its Improve Detroit app on the city's open data portal, a 2025 transportation asset management plan that Michigan requires and that should carry PASER ratings, and a department page on pothole repair and a council budget response. The regional council of governments publishes pavement ratings too. Open after this run: whether the plan breaks condition out for local streets as well as major roads.

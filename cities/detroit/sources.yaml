@@ -19,13 +19,6 @@
   url: https://detroitmi.gov/departments/department-public-works/street-maintenance/pothole-repair
   status: listed
   notes: 'The pothole page; may state repair practice and a repair target. Kinds: policy, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
-- id: det-street-paving
-  name: Street paving and resurfacing
-  publisher: City of Detroit, Department of Public Works
-  source_type: agency_page
-  url: https://detroitmi.gov/departments/department-public-works/street-maintenance/street-paving-and-resurfacing
-  status: listed
-  notes: 'The paving programme page; may give miles resurfaced by year. Kinds: program_output, spending. Listed by Discover 2026-12-14 from web search; not opened.'
 - id: det-dpw-fy24-budget-response
   name: Response from DPW to a council member on the FY24 budget
   publisher: City of Detroit
