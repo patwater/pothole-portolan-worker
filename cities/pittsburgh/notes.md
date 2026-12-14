@@ -31,3 +31,7 @@ A US regional open data regime. Pittsburgh appears to publish 311 requests, with
 ## Scout result (2026-12-14)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-14)
+
+5 sources listed, found by web search only; no page was opened. Pittsburgh's request data sits with the Western Pennsylvania Regional Data Center, found here through the federal catalog. The paving programme and street maintenance pages are the city's own; the Controller audited the Department of Mobility and Infrastructure, and the audit itself should be on the Controller's list. No condition index turned up. Open after this run: the 311 resource's address on the regional data center and its pothole type; whether paving choices rest on a rating.
