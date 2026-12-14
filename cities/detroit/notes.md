@@ -31,3 +31,7 @@ A US open data regime. Detroit appears to publish requests from its Improve Detr
 ## Scout result (2026-12-14)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-14)
+
+6 sources listed, found by web search only; no page was opened. Detroit has a request dataset from its Improve Detroit app on the city's open data portal, a 2025 transportation asset management plan that Michigan requires and that should carry PASER ratings, and department pages on pothole repair and paving. The regional council of governments publishes pavement ratings too. Open after this run: whether the plan breaks condition out for local streets as well as major roads.
