@@ -1,1 +1,63 @@
-[]
+- id: sd-pmp-fy2026
+  name: Pavement Management Plan, FY 2026 update
+  publisher: City of San Diego
+  source_type: pavement_report
+  url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
+  status: listed
+  notes: 'The latest yearly update of the pavement management plan; may give the network condition score, its scale, survey year and backlog. Kinds: measured_condition, backlog, spending. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: sd-pmp-fy2025
+  name: Pavement Management Plan, FY 2025 update
+  publisher: City of San Diego
+  source_type: pavement_report
+  url: https://www.sandiego.gov/sites/default/files/2025-05/25-16-pmp-fy-2025-update-report-final.pdf
+  status: listed
+  notes: 'The prior yearly update, for a second year of the same measures. Kinds: measured_condition, spending. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: sd-pmp-report-2024
+  name: Pavement Management Plan report (January 2024)
+  publisher: City of San Diego
+  source_type: pavement_report
+  url: https://www.sandiego.gov/sites/default/files/2024-01/pavement-management-plan-report.pdf
+  status: listed
+  notes: 'The full plan; likely states the index used, the scale and the survey method. Kinds: measured_condition, policy. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: sd-auditor-street-maintenance-2024
+  name: Performance Audit of the City's Street Maintenance Program (24-07)
+  publisher: City Auditor
+  source_type: audit
+  url: https://sandiego.gov/sites/default/files/2024-02/24-07_performance_audit_citys_street_maintenance.pdf
+  status: listed
+  notes: 'The City Auditor''s audit; may give pothole repair times and findings on maintenance. Kinds: response_time, policy. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: sd-iba-pmp-review-2024
+  name: Review of the Pavement Management Plan (IBA report 24-07)
+  publisher: Independent Budget Analyst
+  source_type: council_document
+  url: https://www.sandiego.gov/sites/default/files/2024-04/24-07-review-of-the-pavement-management-plan-complete-rpt.pdf
+  status: listed
+  notes: 'The legislative budget office''s review of the plan; may cost the backlog. Kinds: spending, backlog. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: sd-oci-dataset
+  name: Pavement Condition Assessments (Streets Overall Condition Index)
+  publisher: City of San Diego open data
+  source_type: open_data_portal
+  url: https://data.sandiego.gov/datasets/streets-overall-condition-index
+  status: listed
+  notes: 'The segment-level condition dataset page; Extract should list an aggregate read once the file and its fields are known. Kinds: measured_condition. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: sd-gid-pothole-dataset
+  name: Pothole Repair Requests
+  publisher: City of San Diego open data
+  source_type: open_data_portal
+  url: https://data.sandiego.gov/datasets/gid-pothole/
+  status: listed
+  notes: 'The Get It Done pothole request dataset page; record-level, so only aggregates may be taken. Kinds: reported_demand, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: sd-gid-tips
+  name: Tips for working with Get It Done data
+  publisher: City of San Diego open data
+  source_type: open_data_portal
+  url: https://data.sandiego.gov/help/articles/tips-getitdone-311-requests/
+  status: listed
+  notes: 'Documentation of the request data''s fields and caveats, such as duplicates and closing codes. Kinds: caveats for reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: sd-potholes-news-2023
+  name: Potholes progress news release (February 2023)
+  publisher: City of San Diego
+  source_type: agency_page
+  url: https://www.sandiego.gov/sites/default/files/02_15_23_potholes_progress_news_release_web_version.pdf
+  status: listed
+  notes: 'A city release that may give potholes repaired counts. Kinds: program_output. Listed by Discover 2026-12-14 from web search; not opened.'

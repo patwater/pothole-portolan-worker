@@ -31,3 +31,7 @@ A US open data regime. San Diego appears to publish an Overall Condition Index f
 ## Scout result (2026-12-14)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-14)
+
+9 sources listed, found by web search only; no page was opened. San Diego has the fullest regime yet: a pavement management plan with yearly updates, a named condition index published segment by segment, a pothole request dataset from Get It Done with documentation, and audits by both the City Auditor and the Independent Budget Analyst. Open after this run: the index's scale and survey year, and whether the request data carries reliable close dates.
