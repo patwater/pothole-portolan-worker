@@ -31,3 +31,7 @@ A Korean open data regime. Seoul appears to publish road and pothole data throug
 ## Scout result (2026-12-14)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-14)
+
+5 sources listed, found by web search only; no page was opened. Seoul publishes on its Open Data Plaza and a city safety portal; the searches returned two dataset pages whose titles were not shown, a city release putting 30.4 per cent of road area in aged pavement, and a news lead on a fall in potholes. Open after this run: what the two datasets hold, and how the city defines aged pavement.
