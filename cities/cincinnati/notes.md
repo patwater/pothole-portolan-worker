@@ -30,3 +30,7 @@ A US performance-dashboard regime. Cincinnati appears to publish 311 requests, p
 ## Scout result (2026-12-14)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-14)
+
+9 sources listed, found by web search only; no page was opened. Cincinnati publishes a consultant's 2025 pavement condition survey and a PCI search, has an internal audit of pothole repair operations from 2023, and runs CincyInsights dashboards on top of its open data. The search did not return the 311 dataset's own address on the city portal. Open after this run: that dataset and its pothole code; the PCI's scale and share of network surveyed.

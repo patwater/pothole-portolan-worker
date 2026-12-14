@@ -1,1 +1,63 @@
-[]
+- id: cin-pci-survey-2025
+  name: 2025 Results of Pavement Condition Survey, Final Report
+  publisher: City of Cincinnati, Department of Transportation and Engineering
+  source_type: pavement_report
+  url: https://vendorselfservice.cincinnati-oh.gov/sites/dote/assets/Street%20Rehab%20Program/Cincinnati-2025-Results-of-Pavement-Condition-Survey-Final-Report.pdf
+  status: listed
+  notes: 'The consultant''s survey report; should give the network PCI, its scale, the survey method and the share surveyed. Kinds: measured_condition. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: cin-condition-rating
+  name: Condition Rating of Cincinnati Streets
+  publisher: City of Cincinnati, Department of Transportation and Engineering
+  source_type: agency_page
+  url: https://www.cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program/pci-search/condition-rating-of-cincinnati-streets/
+  status: listed
+  notes: 'The city''s explanation of its street rating and PCI search; may define the rating bands. Kinds: measured_condition, policy. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: cin-street-rehab
+  name: Street Rehabilitation Program
+  publisher: City of Cincinnati, Department of Transportation and Engineering
+  source_type: agency_page
+  url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
+  status: listed
+  notes: 'The resurfacing programme page; may give lane miles a year and the funding target. Kinds: program_output, spending. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: cin-pothole-audit-2023
+  name: Pothole Repair Operations Audit (2023)
+  publisher: City of Cincinnati, Internal Audit
+  source_type: audit
+  url: https://www.cincinnati-oh.gov/manager/internal-audit/internal-audit-reports/2023/pothole-repair-operations-audit/
+  status: listed
+  notes: 'The internal audit of pothole repair; may give repair times and request volumes. Kinds: response_time, reported_demand, policy. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: cin-311-pothole
+  name: Pothole Repair on City Street (311 request type)
+  publisher: City of Cincinnati
+  source_type: agency_page
+  url: https://www.cincinnati-oh.gov/311/requests/pthole/
+  status: listed
+  notes: 'The 311 request page; may state the repair target and the request code, which an open data query would need. Kinds: policy, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: cin-pothole-update-2023
+  name: Update on City Pothole Repair Efforts (February 2023)
+  publisher: City of Cincinnati
+  source_type: agency_page
+  url: https://www.cincinnati-oh.gov/cityofcincinnati/news/pothole-repair-efforts-feb-23
+  status: listed
+  notes: 'A city release that may give potholes filled. Kinds: program_output. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: cin-cincyinsights-news
+  name: CincyInsights dashboards put city data in your hands
+  publisher: City of Cincinnati, Office of Performance and Data Analytics
+  source_type: agency_page
+  url: https://www.cincinnati-oh.gov/manager/opda/news/cincyinsights-dashboards-put-city-data-in-your-hands/
+  status: listed
+  notes: 'Points to the city''s dashboards and the open data behind them, including potholes. Kinds: reported_demand, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
+- id: cin-datasmart-potholes
+  name: CincyInsights Potholes
+  publisher: Harvard Kennedy School, Data-Smart City Solutions
+  source_type: other
+  url: https://datasmart.hks.harvard.edu/solutions/cincyinsights-potholes
+  status: listed
+  notes: A description of the city's pothole dashboard; a lead only, toward the dataset itself. Listed by Discover 2026-12-14 from web search; not opened.
+- id: cin-wcpo-report-card
+  name: 'Funding vs rising costs: mixed report card for Cincinnati''s road conditions'
+  publisher: WCPO
+  source_type: other
+  url: https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/funding-vs-rising-costs-mixed-report-card-for-cincinnatis-road-conditions
+  status: listed
+  notes: 'Journalism: a lead only, toward the PCI report and funding figures. Listed by Discover 2026-12-14 from web search; not opened.'
