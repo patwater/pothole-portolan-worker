@@ -46,6 +46,18 @@ These five are a proposal for the supervisor to confirm. The one-line regime des
 28. buenos-aires: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests whether a Latin American city with a strong portal publishes pothole requests as data. Status 2026-12-13: queued as a draft. The hypothesis failed in the sources fetched: the only pavement figure is a statistics office count of complaints about pavement and streets, and no condition measure was found.
 29. paris: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests a European app-based reporting stream published as open data. Status 2026-12-13: queued as a draft. The hypothesis held: the city publishes yearly Dans Ma Rue totals with a roadway category, and the national audit court found the city has no complete diagnosis of its ring road's roadway.
 30. helsinki: added by the supervisor on 2026-12-12 (owner request for another dozen cities, open data first). Hypothesis: tests a city that appears to run a true Open311 endpoint.
+31. san-diego: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a city with its own named condition index beside an app-based request feed.
+32. pittsburgh: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a city whose open data is held by a regional data center rather than the city itself.
+33. detroit: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a city where an app's request data and a road funding programme are both public.
+34. cincinnati: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a city that turns its own request data into published targets.
+35. baltimore: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a city where a repair-time promise can be checked against its own request data.
+36. calgary: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a freeze-thaw prairie city whose request and asset data are both open.
+37. ottawa: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a second Ontario city beside Toronto under the same provincial asset rules.
+38. barcelona: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a European city whose complaints system is published as open data by theme.
+39. madrid: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a second Spanish city with a different complaints system.
+40. amsterdam: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a city under a national inspection standard with open report data.
+41. cape-town: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a second South African city, with the city itself rather than an agency holding the data.
+42. seoul: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a city that may count repairs directly rather than complaints.
 
 ## Research questions
 
