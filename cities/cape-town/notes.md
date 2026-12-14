@@ -32,3 +32,7 @@ A South African open data regime. Cape Town appears to publish service requests,
 ## Scout result (2026-12-14)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-14)
+
+8 sources listed, found by web search only; no page was opened. Cape Town has an open data portal, yearly Mayor's Infrastructure Reports that may carry road condition, an Auditor-General audit, and city releases with service request volumes and potholes fixed. Open after this run: whether the portal publishes service requests, and which condition index the infrastructure report uses (South African practice is often a visual condition index).
