@@ -31,3 +31,7 @@ A US open data regime. Nashville appears to publish hubNashville 311 requests on
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+7 sources listed, found by web search only; no page was opened. Nashville has a 311 system (hubNashville) with a performance data site and a paving program. The request table's address and a condition index are the open questions.

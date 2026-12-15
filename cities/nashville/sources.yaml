@@ -1,1 +1,49 @@
-[]
+- id: nash-road-paving
+  name: Road paving
+  publisher: Nashville Department of Transportation
+  source_type: agency_page
+  url: https://www.nashville.gov/departments/transportation/projects/road-paving
+  status: listed
+  notes: 'The paving program; may give condition, miles paved and budget. Kinds: program_output, spending, measured_condition. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: nash-hub-7-years
+  name: hubNashville celebrates seven years of service
+  publisher: Mayor's Office
+  source_type: agency_page
+  url: https://www.nashville.gov/departments/mayor/news/hubnashville-celebrates-seven-years-service-surpasses-16-million-requests
+  status: listed
+  notes: 'Release on the 311 system''s request totals. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: nash-hub-8-years
+  name: hubNashville marks 8 years of service
+  publisher: Department of Emergency Communications
+  source_type: agency_page
+  url: https://www.nashville.gov/departments/emergency-communications/news/hubnashville-marks-8-years-service
+  status: listed
+  notes: 'Later release on the 311 system. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: nash-ndot-potholes
+  name: NDOT working to repair potholes across the county
+  publisher: Nashville Department of Transportation
+  source_type: agency_page
+  url: https://nashville.gov/departments/transportation/news/ndot-working-repair-potholes-across-county
+  status: listed
+  notes: 'Release on pothole repair work; may give counts filled. Kinds: program_output. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: nash-nashview
+  name: nashview
+  publisher: Metro Nashville
+  source_type: agency_page
+  url: https://www.nashville.gov/departments/government/nashview
+  status: listed
+  notes: 'The city''s performance data site; may hold hubNashville request data. Kinds: reported_demand, response_time. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: nash-wpln-complaints
+  name: From trash problems to potholes, city data reveal Nashville's common complaints
+  publisher: WPLN
+  source_type: other
+  url: https://wpln.org/post/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints/
+  status: listed
+  notes: 'Journalism: a lead only. Points to the hubNashville request data. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: nash-nc5-25000-potholes
+  name: NDOT crews fill 25,000 potholes since January
+  publisher: NewsChannel 5
+  source_type: other
+  url: https://www.newschannel5.com/news/ndot-crews-fill-25-000-potholes-since-january
+  status: listed
+  notes: 'Journalism: a lead only. Points to the department''s patch count. Listed by Discover 2026-12-15 from web search; not opened.'
