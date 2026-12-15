@@ -31,3 +31,7 @@ A US open data regime. Houston appears to publish 311 service requests, pothole 
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+6 sources listed, found by web search only; no page was opened. Houston publishes its 311 requests as public map services rather than a portal table, with a heat map view and a service level directory. No pavement condition report turned up in this search; a condition index and repair budget are the open questions.

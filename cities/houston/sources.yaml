@@ -1,1 +1,42 @@
-[]
+- id: hou-311-heatmaps
+  name: Houston 311 heat maps
+  publisher: City of Houston
+  source_type: agency_page
+  url: https://www.houstontx.gov/heatmaps/
+  status: listed
+  notes: 'The city''s mapped view of 311 requests; may show pothole request counts by area. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: hou-311-archived-cases
+  name: 311 archived cases map service (layer 0)
+  publisher: City of Houston GIS
+  source_type: open311
+  url: https://mycity2.houstontx.gov/pubgis01/rest/services/311/311_ARCHIVED_CASES/MapServer/0
+  status: listed
+  notes: 'A public map service of closed 311 cases; may allow counting pothole requests and close times. Kinds: reported_demand, response_time. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: hou-311-recent
+  name: 311 recent service requests map service
+  publisher: City of Houston GIS
+  source_type: open311
+  url: https://mycity2.houstontx.gov/pubgis01/rest/services/311/Houston311_RecentServiceRequests/MapServer
+  status: listed
+  notes: 'Recent 311 requests as a map service; a second route to the same request data. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: hou-311-directory
+  name: 311 service request directory
+  publisher: City of Houston
+  source_type: agency_page
+  url: https://hfdapp.houstontx.gov/311/ServiceRequestDirectory.htm
+  status: listed
+  notes: 'Lists request types and their service level targets; may give the pothole repair target. Kinds: policy, response_time. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: hou-311-about
+  name: About Houston 311
+  publisher: City of Houston
+  source_type: agency_page
+  url: https://www.houstontx.gov/311/about.html
+  status: listed
+  notes: 'Describes the 311 system and its channels. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: hou-ktrk-pothole-data-2019
+  name: KTRK pothole data PDF (February 2019)
+  publisher: KTRK-TV
+  source_type: other
+  url: https://dig.abclocal.go.com/ktrk/PICS/FEBRUARY2019/021519-ktrk-pothole-data-pdf.pdf
+  status: listed
+  notes: 'Journalism: a lead only. A station''s release of city pothole data; points to what the city keeps. Listed by Discover 2026-12-15 from web search; not opened.'
