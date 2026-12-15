@@ -1,1 +1,35 @@
-[]
+- id: lis-dados-abertos
+  name: Lisboa open data catalog
+  publisher: Câmara Municipal de Lisboa
+  source_type: open_data_portal
+  url: https://dadosabertos.cm-lisboa.pt/en/dataset?page=1
+  status: listed
+  notes: 'The city''s open data catalog; may hold Na Minha Rua reports or road work data. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: lis-pda-2023-2027
+  name: Open data plan 2023 to 2027
+  publisher: Câmara Municipal de Lisboa
+  source_type: other
+  url: https://lisboaaberta.cm-lisboa.pt/images/Documentos/PDA_2023-2027_compressed.pdf
+  status: listed
+  notes: 'The city''s plan for which datasets it will publish; may name the reports dataset. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: lis-reclamacao
+  name: Suggestion, praise or complaint
+  publisher: Câmara Municipal de Lisboa
+  source_type: agency_page
+  url: https://informacoeseservicos.lisboa.pt/contactos/contacte-nos/sugestao-elogio-ou-reclamacao
+  status: listed
+  notes: 'How residents report problems. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: lis-nam-na-minha-rua
+  name: Urban hygiene drives most reports on Na Minha Rua
+  publisher: Notícias ao Minuto
+  source_type: other
+  url: https://www.noticiasaominuto.com/pais/2598480/higiene-urbana-em-lisboa-motiva-maioria-das-ocorrencias-na-na-minha-rua
+  status: listed
+  notes: 'Journalism: a lead only. Points to the city''s report counts by type. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: lis-iscte-thesis
+  name: Master's thesis (ISCTE) on Lisbon city reports
+  publisher: ISCTE
+  source_type: other
+  url: https://repositorio.iscte-iul.pt/bitstream/10071/33571/1/master_pedro_silva_sousa.pdf
+  status: listed
+  notes: Academic work; a lead to how the report data are structured. Listed by Discover 2026-12-15 from web search; not opened.

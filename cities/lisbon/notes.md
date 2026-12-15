@@ -32,3 +32,7 @@ A Portuguese open data regime. Lisbon appears to publish datasets on its open da
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+5 sources listed, found by web search only; no page was opened. Lisbon has an open data catalog and a reporting channel (Na Minha Rua), but no pavement condition report turned up in this search. Whether the reports are published as data is the open question.
