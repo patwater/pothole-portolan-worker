@@ -31,3 +31,7 @@ A US open data regime. Minneapolis appears to publish 311 service requests on it
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+7 sources listed, found by web search only; no page was opened. Minneapolis has a pavement condition survey with its own project page, an open data portal and yearly 311 datasets. Open questions are the survey's index and year, and the current 311 table.
