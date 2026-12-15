@@ -31,3 +31,7 @@ An Austrian open data regime. Vienna appears to publish many city datasets on it
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+7 sources listed, found by web search only; no page was opened. Vienna has a reporting app (Sag's Wien) and a roads department that publishes a performance report. No published condition index or open report dataset turned up in this search.
