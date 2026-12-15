@@ -30,3 +30,7 @@ A US open data regime. Dallas appears to publish 311 service requests on Dallas 
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+9 sources listed, found by web search only; no page was opened. Dallas has a pavement management program with a yearly infrastructure plan and a street selection manual, and three audits touching paving, potholes and 311 targets. No open 311 dataset address turned up in this search, which is the open question.

@@ -1,1 +1,63 @@
-[]
+- id: dal-pavement-management
+  name: Pavement management
+  publisher: City of Dallas Public Works
+  source_type: agency_page
+  url: https://dallascityhall.com/departments/public-works/Pages/pavement-management.aspx
+  status: listed
+  notes: 'The department''s pavement management page; may name the condition index and its scale. Kinds: measured_condition, policy. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: dal-imp-2024
+  name: Infrastructure Management Program, 2024
+  publisher: City of Dallas Public Works
+  source_type: pavement_report
+  url: https://dallas.gov/departments/public-works/DCH%20Documents/Public%20Works/pdf/2024_IMP_020224.pdf
+  status: listed
+  notes: 'The yearly program of street work; may give condition, lane miles treated and spending. Kinds: measured_condition, spending, program_output. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: dal-street-selection-2021
+  name: Street Selection Manual 2021
+  publisher: City of Dallas Public Works
+  source_type: pavement_report
+  url: https://dallascityhall.com:443/departments/public-works/DCH%20Documents/Public%20Works/pdf/Street%20Selection%20Manual%202021.pdf
+  status: listed
+  notes: 'How streets are chosen for work; likely defines the condition index and survey. Kinds: policy, measured_condition. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: dal-audit-a15-008
+  name: Audit of the Paving and Maintenance Program (A15-008, June 2015)
+  publisher: City Auditor
+  source_type: audit
+  url: https://dallascityhall.com:443/departments/auditor/DCH%20Documents/Audit%20Reports%20FY%202015%20(3-20-2015%20to%2009-30-2015)/A15-008%20-%20Audit%20of%20the%20Paving%20and%20Maintenance%20Program%20Capital%20Program%20Streets%20and%20Thoroughfares%20STS%20%2006-19-2015.pdf
+  status: listed
+  notes: 'The auditor''s review of the paving program. Kinds: spending, policy. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: dal-audit-streets-pothole
+  name: Streets pothole audit
+  publisher: City Auditor
+  source_type: audit
+  url: https://dallascityhall.com:443/departments/auditor/DCH%20Documents/pdf/Auditor/StreetsPothole.pdf
+  status: listed
+  notes: 'An audit of pothole repair; may give repair times. Kinds: response_time. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: dal-audit-311-sla
+  name: Audit of 311 service level agreements
+  publisher: City Auditor
+  source_type: audit
+  url: https://dallascityhall.com/departments/auditor/DCH%20Documents/Audit%20of%20Communications%20Customer%20Experience%20311%20Service%20Level%20Agreements.pdf
+  status: listed
+  notes: 'Tests whether 311 targets are met; may include pothole requests. Kinds: response_time. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: dal-memo-infrastructure-2019
+  name: Follow-up memo on the January 2, 2019 infrastructure management briefing
+  publisher: City Manager
+  source_type: council_document
+  url: https://dallascityhall.com:443/government/citymanager/Documents/FY18-19%20Memos/Follow-up-from-January-2-2019-City-Council-Briefing–Infrastructure-Management_Memo_011119.pdf
+  status: listed
+  notes: 'A memo to council on street condition and funding. Kinds: measured_condition, spending. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: dal-311-streets
+  name: 311 streets services
+  publisher: City of Dallas
+  source_type: agency_page
+  url: https://dallascityhall.com/services/311/Pages/streets.aspx
+  status: listed
+  notes: 'How residents report potholes and other street problems. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: dal-dmn-pothole-audit-2015
+  name: City auditor says Dallas is repairing potholes in a timely manner (June 2015)
+  publisher: Dallas Morning News
+  source_type: other
+  url: https://dallasnews.com/news/2015/06/22/the-city-auditor-says-dallas-is-repairing-potholes-in-a-timely-manner-so-stop-complaining
+  status: listed
+  notes: 'Journalism: a lead only. Points to the 2015 pothole audit. Listed by Discover 2026-12-15 from web search; not opened.'
