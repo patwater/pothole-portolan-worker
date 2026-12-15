@@ -31,3 +31,7 @@ A US open data regime. Phoenix appears to publish service requests through its o
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+6 sources listed, found by web search only; no page was opened. Phoenix has a pavement program with an older full condition report, program pages and an audit. No 311 or pothole request dataset turned up in this search.

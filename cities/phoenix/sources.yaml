@@ -1,1 +1,42 @@
-[]
+- id: phx-pavement
+  name: Pavement
+  publisher: City of Phoenix Street Transportation
+  source_type: agency_page
+  url: https://www.phoenix.gov/pavement
+  status: listed
+  notes: 'The department''s pavement page; may state the condition measure in use. Kinds: measured_condition, policy. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: phx-pavement-condition-2011
+  name: Pavement Condition Report (April 2011)
+  publisher: City of Phoenix Street Transportation
+  source_type: pavement_report
+  url: https://www.phoenix.gov:443/streetssite/Documents/Pavement%20Condition%20Report_Final-201104.pdf
+  status: listed
+  notes: 'An older full condition report; likely gives the index, scale and survey method. Kinds: measured_condition. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: phx-preservation-factsheet-2017
+  name: Pavement Preservation Program fact sheet (2017)
+  publisher: City of Phoenix Street Transportation
+  source_type: pavement_report
+  url: https://www.phoenix.gov:443/streetssite/Documents/Pavement%20Preservation%20Program%20Fact%20Sheet-2017.pdf
+  status: listed
+  notes: 'Program summary; may give miles treated and spending. Kinds: program_output, spending. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: phx-accelerated-maintenance
+  name: Accelerated pavement maintenance
+  publisher: City of Phoenix Street Transportation
+  source_type: agency_page
+  url: https://www.phoenix.gov/administration/departments/streets/initiatives/pavement-maintenance/accelerated-pavement-maintenance.html
+  status: listed
+  notes: 'The accelerated program; may give miles and dollars. Kinds: program_output, spending. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: phx-preservation-program
+  name: Pavement preservation program
+  publisher: City of Phoenix Street Transportation
+  source_type: agency_page
+  url: https://www.phoenix.gov/administration/departments/streets/initiatives/pavement-maintenance/pavement-preservation-program.html
+  status: listed
+  notes: 'Current program page. Kinds: program_output, policy. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: phx-auditor-street-maintenance
+  name: Street Maintenance audit
+  publisher: City Auditor
+  source_type: audit
+  url: https://phoenix.gov/auditorsite/Documents/Street%20Maintenance.pdf
+  status: listed
+  notes: 'An audit of street maintenance. Kinds: policy, response_time. Listed by Discover 2026-12-15 from web search; not opened.'
