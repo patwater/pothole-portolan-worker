@@ -1,1 +1,42 @@
-[]
+- id: bne-resurfacing
+  name: Road resurfacing program
+  publisher: Brisbane City Council
+  source_type: agency_page
+  url: https://brisbane.qld.gov.au/traffic-and-transport/roads-infrastructure-and-bikeways/road-and-intersection-projects/road-resurfacing-program
+  status: listed
+  notes: 'The resurfacing program; may give roads treated and spending. Kinds: program_output, spending. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: bne-open-data-api
+  name: Brisbane open data API
+  publisher: Brisbane City Council
+  source_type: open_data_portal
+  url: https://data.brisbane.qld.gov.au/api
+  status: listed
+  notes: 'The council''s open data portal; may hold contact centre request data. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: bne-requests-footpath
+  name: Contact centre requests, footpath (catalog record)
+  publisher: data.gov.au
+  source_type: open_data_portal
+  url: https://data.gov.au/data/dataset/05d4578a-b5ad-494e-ae8b-4390a8ea30ac
+  status: listed
+  notes: 'A council request series on data.gov.au; points to a related road request series if one exists. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: bne-suburban-works-2023
+  name: Suburban Works Program 2023-24
+  publisher: Brisbane City Council
+  source_type: budget
+  url: https://brisbane.qld.gov.au/sites/default/files/documents/2023-06/20230612-Budget-2023-24-Suburban-Works-Program-2023-24.DOCX
+  status: listed
+  notes: 'The budget''s list of suburban works; may give resurfacing spending. Kinds: spending. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: bne-mayor-record-potholes
+  name: Council fills record number of potholes
+  publisher: Lord Mayor Adrian Schrinner
+  source_type: other
+  url: https://www.adrianschrinner.com.au/media-announcements/council-fills-record-number-of-potholes/
+  status: listed
+  notes: 'The Lord Mayor''s release; a lead only until matched to a council source. Kinds: program_output. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: bne-ilg-record-potholes
+  name: Brisbane council fills record-breaking number of potholes
+  publisher: Inside Local Government
+  source_type: other
+  url: https://insidelocalgovernment.com.au/brisbane-council-fills-record-breaking-number-of-potholes/
+  status: listed
+  notes: 'Journalism: a lead only. Listed by Discover 2026-12-15 from web search; not opened.'

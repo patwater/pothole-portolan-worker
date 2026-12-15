@@ -31,3 +31,7 @@ An Australian regime. Brisbane City Council covers most of the city, unlike Sydn
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+6 sources listed, found by web search only; no page was opened. Brisbane has a resurfacing program, a budgeted suburban works list and an open data portal with contact centre request series. A condition index is the open question.
