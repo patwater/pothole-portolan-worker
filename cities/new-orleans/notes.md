@@ -31,3 +31,7 @@ A US open data regime. New Orleans appears to publish 311 calls on its open data
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+5 sources listed, found by web search only; no page was opened. New Orleans has a long 311 call dataset and an inspector general report on pothole repairs. No pavement condition report turned up in this search.
