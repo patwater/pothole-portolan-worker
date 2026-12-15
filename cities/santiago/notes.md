@@ -32,3 +32,7 @@ A Chilean regime. Greater Santiago is split among many comunas, and the national
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+5 sources listed, found by web search only; no page was opened. Santiago is a region of many comunas; street paving is shared between the comunas and the national ministry through SERVIU, which just launched a pothole plan. No comuna-level request dataset or condition index turned up in this search.
