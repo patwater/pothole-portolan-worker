@@ -31,3 +31,7 @@ A Canadian open data regime. Winnipeg appears to publish 311 service requests on
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+7 sources listed, found by web search only; no page was opened. Winnipeg publishes 311 performance data and a ServiceStat measures site, with a street conditions map. Open questions are whether the condition ratings are a published index and what scale they use.
