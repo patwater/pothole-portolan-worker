@@ -1,1 +1,21 @@
-[]
+- id: syd-resourcing-2024
+  name: Resourcing Strategy 2024 (council attachment B)
+  publisher: City of Sydney
+  source_type: pavement_report
+  url: https://meetings.cityofsydney.nsw.gov.au/documents/s84254/Attachment%20B%20-%20Resourcing%20Strategy%202024.pdf
+  status: listed
+  notes: 'Contains the asset management plan; may give road condition by grade, renewal spending and backlog. Kinds: measured_condition, backlog, spending. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: syd-resourcing-2026-draft
+  name: Draft Resourcing Strategy 2026 (council attachment B)
+  publisher: City of Sydney
+  source_type: pavement_report
+  url: https://meetings.cityofsydney.nsw.gov.au/documents/s105374/Attachment%20B%20Draft%20Resourcing%20Strategy%202026.pdf
+  status: listed
+  notes: 'The draft update, for a second reading of the same measures. Kinds: measured_condition, backlog. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: syd-olg-special-schedules
+  name: Code of Accounting Practice update 2024-25, special schedules
+  publisher: NSW Office of Local Government
+  source_type: other
+  url: https://www.olg.nsw.gov.au/wp-content/uploads/2025/12/Code-of-Accounting-Practice-and-Financial-Reporting-Update-2024-25-Section-4-Special-Schedules.pdf
+  status: listed
+  notes: 'Statewide rules for the asset condition schedule every NSW council reports; defines the condition grades. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'

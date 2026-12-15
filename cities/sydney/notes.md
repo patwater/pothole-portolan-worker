@@ -32,3 +32,7 @@ An Australian regime. The City of Sydney is a small local government area inside
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+3 sources listed, found by web search only; no page was opened. Sydney reports road condition through New South Wales' standard asset schedules, set out in the council's resourcing strategy. No request dataset turned up in this search.
