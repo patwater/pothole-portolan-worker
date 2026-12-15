@@ -63,3 +63,20 @@ These five are a proposal for the supervisor to confirm. The one-line regime des
 
 - Which cities publish both a condition index and a record-level demand feed, and how do the two relate?
 - How many cities publish the share of their network that was actually surveyed?
+43. houston: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a very large Sun Belt city where drainage and streets may share a budget.
+44. dallas: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a city where a pavement condition index meets bond programme reporting.
+45. phoenix: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a hot, dry city where heat rather than freeze and thaw drives pavement wear.
+46. san-jose: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a second Bay Area city under the same regional pavement index as San Francisco.
+47. minneapolis: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a hard-winter city with both request data and a condition index published.
+48. new-orleans: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a city where disaster recovery money shapes street repair.
+49. nashville: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a consolidated city and county government with an open 311 feed.
+50. sacramento: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a California capital under the statewide local streets needs assessment.
+51. winnipeg: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a prairie city where potholes are a seasonal civic topic.
+52. vienna: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a European city with strong open data but possibly little published pavement data.
+53. copenhagen: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a cycling city where cycle tracks are part of the pavement question.
+54. lisbon: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a southern European city with cobbled pavements beside asphalt.
+55. milan: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests an Italian city where road maintenance runs through large framework contracts.
+56. sydney: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a city whose council covers only a small part of the metropolis.
+57. brisbane: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a large single council that owns most of its city's road network.
+58. taipei: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests an East Asian city whose citizen hotline reports are open data.
+59. santiago: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a fragmented metropolis where the national level may hold the data.
