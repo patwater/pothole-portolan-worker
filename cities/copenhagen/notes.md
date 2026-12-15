@@ -32,3 +32,7 @@ A Danish open data regime. Copenhagen appears to publish datasets on its open da
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+7 sources listed, found by web search only; no page was opened. Copenhagen runs a reporting app (Giv et praj) and answers council questions on potholes in public papers, with a 2025 council paper on road renewal. No open report dataset or named condition index turned up in this search.

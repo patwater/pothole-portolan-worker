@@ -1,1 +1,49 @@
-[]
+- id: cph-givetpraj
+  name: Giv et praj
+  publisher: Københavns Kommune
+  source_type: open311
+  url: https://www.kk.dk/givetpraj
+  status: listed
+  notes: 'The city''s reporting app for faults, including potholes. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: cph-meld-fejl
+  name: Meld fejl på vej og fortov (report a fault on road or pavement)
+  publisher: Københavns Kommune
+  source_type: agency_page
+  url: https://www.kk.dk/borger/parkering-trafik-og-veje/meld-fejl-paa-vej-og-fortov
+  status: listed
+  notes: 'How road faults are reported and handled. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: cph-svar-huller-givetpraj-2024
+  name: Answer to a council member on holes in roads and the Giv et Praj app (February 2024)
+  publisher: Københavns Kommune
+  source_type: council_document
+  url: https://www.kk.dk/sites/default/files/2024-02/09.02.24%20-%20svar%20til%20Niels%20E.%20Bjerrum%20%28A%29%20om%20huller%20i%20vej%20og%20app-en%20Giv%20et%20Praj.pdf
+  status: listed
+  notes: 'An administration answer; may give pothole report counts and repair times. Kinds: reported_demand, response_time. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: cph-svar-udbedring-huller-2018
+  name: Answer to a council member on repairing holes (June 2018)
+  publisher: Københavns Kommune
+  source_type: council_document
+  url: https://www.kk.dk/sites/default/files/2021-09/27.%20juni%202018%20-%20svar%20til%20Finn%20Rudaizky%20%28O%29%20om%20udbedring%20af%20huller%20-%20Genopretning.pdf
+  status: listed
+  notes: 'An earlier answer on hole repair and road renewal. Kinds: policy, spending. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: cph-genopretning-2025
+  name: Genopretning, byvedligehold og tilsyn på vejområdet (December 2025)
+  publisher: Københavns Kommune, Borgerrepræsentationen
+  source_type: council_document
+  url: https://borgerrep.kk.dk/sites/default/files/2025-12/7.%20Genopretning%2C%20byvedligehold%20og%20tilsyn%20p%C3%A5%20vejomr%C3%A5det.pdf
+  status: listed
+  notes: 'A council paper on road renewal, upkeep and inspection; may give condition, backlog and spending. Kinds: measured_condition, backlog, spending. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: cph-tv2-asfalt
+  name: 'Lack of asphalt: the municipality has trouble patching holes'
+  publisher: TV2 Kosmopol
+  source_type: other
+  url: https://www.tv2kosmopol.dk/koebenhavn/mangel-paa-asfalt-koebenhavns-kommune-har-problemer-med-at-lappe-vejhuller
+  status: listed
+  notes: 'Journalism: a lead only. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: cph-fdm-kommuneveje-2025
+  name: Neglected municipal roads with holes (June 2025)
+  publisher: FDM
+  source_type: other
+  url: https://fdm.dk/nyheder/bilist/2025-06-forsoemte-kommuneveje-med-huller-op-mod-10-mia-kr
+  status: listed
+  notes: 'Journalism: a lead only. A national motoring body''s estimate of the municipal road backlog, not specific to Copenhagen. Listed by Discover 2026-12-15 from web search; not opened.'
