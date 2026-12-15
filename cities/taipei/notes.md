@@ -31,3 +31,7 @@ A Taiwanese open data regime. Taipei appears to publish many datasets on its ope
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+3 sources listed, found by web search only; no page was opened. Taipei's 1999 hotline has a published table of time limits for each request type, and a commission that runs it. No data.taipei dataset address or pavement condition report turned up in this search.
