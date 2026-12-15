@@ -1,1 +1,21 @@
-[]
+- id: sj-pavement
+  name: Pavement
+  publisher: City of San Jose Department of Transportation
+  source_type: agency_page
+  url: https://www.sanjoseca.gov/your-government/departments-offices/transportation/streets/pavement
+  status: listed
+  notes: 'The department''s pavement page; may give the network condition index and the program''s scale. Kinds: measured_condition, program_output. Listed by Discover 2026-12-15 from web search; not opened.'
+- id: sj-doc-108034
+  name: City document 108034 (title not shown in search)
+  publisher: City of San Jose
+  source_type: other
+  url: https://sanjoseca.gov/home/showpublisheddocument/108034/638384974271870000
+  status: listed
+  notes: Returned for a pavement condition search; title not shown, so its subject is unconfirmed until fetched. Listed by Discover 2026-12-15 from web search; not opened.
+- id: sj-news-6452
+  name: City news item 6452
+  publisher: City of San Jose
+  source_type: agency_page
+  url: https://www.sanjoseca.gov/Home/Components/News/News/6452/4765
+  status: listed
+  notes: 'A city news release returned for the pavement search; may state miles paved or condition. Kinds: program_output. Listed by Discover 2026-12-15 from web search; not opened.'

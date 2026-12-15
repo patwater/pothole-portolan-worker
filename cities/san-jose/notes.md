@@ -31,3 +31,7 @@ A California regime. San Jose appears to publish requests from its San Jose 311 
 ## Scout result (2026-12-15)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-15)
+
+3 sources listed, found by web search only; no page was opened. San Jose runs a large paving program and reports condition to the regional body, but this search returned the department's page and untitled city documents only. A request dataset and the regional condition report are the open questions.
