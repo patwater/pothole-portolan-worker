@@ -118,5 +118,53 @@ class RenderTest(unittest.TestCase):
         self.assertIn("no-such-claim", str(cm.exception))
 
 
+class PinnedLinksTest(RenderTest):
+    """In a Git work tree, the render links the code and archives at a pinned commit."""
+
+    def git(self, *args):
+        import subprocess
+        return subprocess.run(["git", "-C", str(self.root), "-c", "user.name=t", "-c", "user.email=t@example.org",
+                               *args], check=True, capture_output=True, text=True).stdout.strip()
+
+    def setUp(self):
+        super().setUp()
+        (self.root / "scripts").mkdir()
+        (self.root / "scripts" / "extract_testville.py").write_text("# extract\n")
+        (self.root / "scripts" / "extract_common.py").write_text("# shared\n")
+        (self.root / "sources").mkdir()
+        (self.root / REF).write_text("a,b\n")
+        self.git("init", "-q")
+        self.git("add", "-A")
+        self.git("commit", "-qm", "inputs")
+        self.pin = self.git("rev-parse", "HEAD")
+
+    def test_links_are_pinned_and_stable_after_the_draft_is_committed(self):
+        out = render_dossier.render(self.root, "testville")
+        base = f"{render_dossier.REPO_URL}/blob/{self.pin}/"
+        self.assertIn("## Reproduce these figures", out)
+        self.assertLess(out.index("## Reproduce these figures"), out.index("## Sources"))
+        for path in ("cities/testville/claims.yaml", "cities/testville/sources.yaml",
+                     "scripts/extract_testville.py", "scripts/extract_common.py", REF):
+            self.assertIn(base + path, out)
+        self.assertNotIn("assess_testville.py", out, "a script missing from the pinned commit is not linked")
+        self.assertNotIn(f"`{REF}`", out, "archive paths become links")
+        (self.root / "queue" / "drafts").mkdir(parents=True)
+        (self.root / "queue" / "drafts" / "testville-v1.md").write_text(out)
+        self.git("add", "-A")
+        self.git("commit", "-qm", "queue")
+        self.assertEqual(render_dossier.render(self.root, "testville"), out)
+
+    def test_uncommitted_inputs_get_no_pin(self):
+        with open(self.root / "cities" / "testville" / "claims.yaml", "a") as f:
+            f.write("\n")
+        out = render_dossier.render(self.root, "testville")
+        self.assertNotIn("## Reproduce these figures", out)
+        self.assertIn(f"`{REF}`", out)
+
+    def test_sources_section_lists_fetched_unavailable_and_listed(self):
+        out = render_dossier.render(self.root, "testville")
+        self.assertIn(f"archived copy [{REF}]({render_dossier.REPO_URL}/blob/{self.pin}/{REF})", out)
+
+
 if __name__ == "__main__":
     unittest.main()
