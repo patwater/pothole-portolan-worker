@@ -1,82 +1,98 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: krb-aprp-2024-25
   name: Kenya Roads Board, Annual Public Roads Programme FY 2024/25
   publisher: Kenya Roads Board
   source_type: pavement_report
   url: https://krb.go.ke/our-downloads/aprp24-25.pdf
   status: listed
-  notes: 'The national road maintenance programme; may give network condition (good,
-    fair, poor) and fuel levy allocations by agency, including the urban roads authority
-    and Nairobi City County. Kinds: measured_condition, spending, program_output.
-    Listed by Discover 2026-12-13 from web search; not opened.'
+  notes: 'The national road maintenance programme; may give network condition (good, fair, poor) and fuel
+    levy allocations by agency, including the urban roads authority and Nairobi City County. Kinds: measured_condition,
+    spending, program_output. Listed by Discover 2026-12-13 from web search; not opened. Fetch 2026-12-15:
+    robots.txt could not be read (temporary network failure); left listed to retry later (attempt 1 of
+    3).'
 - id: krb-aprp-2021-22-summary
   name: Kenya Roads Board, Annual Public Roads Programme FY 2021/22, executive summary
   publisher: Kenya Roads Board
   source_type: pavement_report
   url: https://krb.go.ke/our-downloads/KRB%20APRP%202021-2022%20EXECUTIVE%20SUMMARY%20300821(Optimized).pdf
   status: listed
-  notes: 'An earlier programme summary; a second year of condition and allocation
-    figures for comparison. Kinds: measured_condition, spending. Listed by Discover
-    2026-12-13 from web search; not opened.'
+  notes: 'An earlier programme summary; a second year of condition and allocation figures for comparison.
+    Kinds: measured_condition, spending. Listed by Discover 2026-12-13 from web search; not opened. Fetch
+    2026-12-15: robots.txt could not be read (temporary network failure); left listed to retry later (attempt
+    1 of 3).'
 - id: krb-rsip-ii
   name: Kenya Roads Board, Road Sector Investment Programme II
   publisher: Kenya Roads Board
   source_type: pavement_report
   url: https://krb.go.ke/our-downloads/Final%20RSIP%20II.pdf
   status: listed
-  notes: 'The multi-year road sector plan; may state network condition baselines and
-    targets. Kinds: measured_condition, policy. Listed by Discover 2026-12-13 from
-    web search; not opened.'
+  notes: 'The multi-year road sector plan; may state network condition baselines and targets. Kinds: measured_condition,
+    policy. Listed by Discover 2026-12-13 from web search; not opened. Fetch 2026-12-15: robots.txt could
+    not be read (temporary network failure); left listed to retry later (attempt 1 of 3).'
 - id: kura-financials-2022-23
   name: Kenya Urban Roads Authority, financial statements FY 2022/23
   publisher: National Treasury
   source_type: budget
   url: https://www.treasury.go.ke/wp-content/uploads/2024/09/Kenya-Urban-Roads-Authority-2022_2023.pdf
-  status: listed
-  notes: 'The urban roads authority''s accounts; may give maintenance spending and
-    kilometres maintained, possibly by region. Kinds: spending, program_output. Listed
-    by Discover 2026-12-13 from web search; not opened.'
+  status: unavailable
+  notes: 'The urban roads authority''s accounts; may give maintenance spending and kilometres maintained,
+    possibly by region. Kinds: spending, program_output. Listed by Discover 2026-12-13 from web search;
+    not opened. Fetch 2026-12-15: HTTP 404 Not Found.'
+  retrieved: '2026-12-15'
 - id: oag-kura-rmlf-2023
-  name: Report of the Auditor-General on the Road Maintenance Levy Fund, Kenya Urban
-    Roads Authority, year ended 30 June 2023
+  name: Report of the Auditor-General on the Road Maintenance Levy Fund, Kenya Urban Roads Authority,
+    year ended 30 June 2023
   publisher: Office of the Auditor-General (Parliament library)
   source_type: audit
   url: https://libraryir.parliament.go.ke/items/abf5e653-ee30-4b79-b9aa-a0688e5bc46a
   status: listed
-  notes: 'An item page in the Parliament library; the PDF link is on the page. May
-    describe maintenance works funded by the fuel levy and any findings on them. Kinds:
-    spending, policy. Listed by Discover 2026-12-13 from web search; not opened.'
+  notes: 'An item page in the Parliament library; the PDF link is on the page. May describe maintenance
+    works funded by the fuel levy and any findings on them. Kinds: spending, policy. Listed by Discover
+    2026-12-13 from web search; not opened. Fetch 2026-12-15: robots.txt could not be read (temporary
+    network failure); left listed to retry later (attempt 1 of 3).'
 - id: oag-kura-2024
-  name: Report of the Auditor-General on Kenya Urban Roads Authority, year ended 30
-    June 2024
+  name: Report of the Auditor-General on Kenya Urban Roads Authority, year ended 30 June 2024
   publisher: Office of the Auditor-General (Parliament library)
   source_type: audit
   url: https://libraryir.parliament.go.ke/items/97030b8b-de87-4787-bd8e-3b725e759b72/full
   status: listed
-  notes: 'An item page in the Parliament library. Kinds: spending, policy. Listed
-    by Discover 2026-12-13 from web search; not opened.'
+  notes: 'An item page in the Parliament library. Kinds: spending, policy. Listed by Discover 2026-12-13
+    from web search; not opened. Fetch 2026-12-15: robots.txt could not be read (temporary network failure);
+    left listed to retry later (attempt 1 of 3).'
 - id: nairobi-budget-2024-25
   name: Nairobi City County itemized budget estimates FY 2024/25
   publisher: Nairobi City County Assembly
   source_type: budget
   url: https://nairobiassembly.go.ke/ncca/wp-content/uploads/paperlaid/2024/NAIROBI-CITY-COUNTY-ITEMIZED-BUDGET-ESTIMATES-FOR-FY-2024-2025.pdf
-  status: listed
-  notes: 'The county budget as laid before the assembly; the roads, transport and
-    public works lines may show road maintenance allocations and targets. Kinds: spending,
-    program_output. Listed by Discover 2026-12-13 from web search; not opened.'
+  status: fetched
+  notes: 'The county budget as laid before the assembly; the roads, transport and public works lines may
+    show road maintenance allocations and targets. Kinds: spending, program_output. Listed by Discover
+    2026-12-13 from web search; not opened. Fetch 2026-12-15: HTTP 200, application/pdf, 3934094 bytes.'
+  retrieved: '2026-12-15'
+  archive: sources/ba35fa08cd6087de9fd6e527aae420cdf62843737e6b2ec12f2f6715d500d65e.pdf
+  robots_checked: true
 - id: standard-nairobi-roads-415m
   name: The Standard, Nairobi receives Sh415.8m to fix and build roads
   publisher: The Standard
   source_type: other
   url: https://www.standardmedia.co.ke/business/amp/business-news/article/2001350408/nairobi-receives-sh4158m-to-fix-and-build-roads
-  status: listed
-  notes: 'Journalism: a lead only, never a claim. May name the levy allocation behind
-    the figure. Listed by Discover 2026-12-13 from web search; not opened.'
+  status: fetched
+  notes: 'Journalism: a lead only, never a claim. May name the levy allocation behind the figure. Listed
+    by Discover 2026-12-13 from web search; not opened. Fetch 2026-12-15: HTTP 200, text/html, 252832
+    bytes, final URL https://www.standardmedia.co.ke/business/business-news/article/2001350408/nairobi-receives-sh4158m-to-fix-and-build-roads.'
+  retrieved: '2026-12-15'
+  archive: sources/7c637318f0ae48b26e4901f2942384737a407f2d33b523f83baaa4b0e8c76d40.html
+  robots_checked: true
 - id: bd-good-roads-60pc
   name: Business Daily, Proportion of good roads rises to 60pc
   publisher: Business Daily
   source_type: other
   url: https://www.businessdailyafrica.com/bd/economy/proportion-of-good-roads-rises-to-60pc-3842656
-  status: listed
-  notes: 'Journalism on the national condition figure: a lead only, pointing to the
-    Kenya Roads Board survey it reports. Listed by Discover 2026-12-13 from web search;
-    not opened.'
+  status: fetched
+  notes: 'Journalism on the national condition figure: a lead only, pointing to the Kenya Roads Board
+    survey it reports. Listed by Discover 2026-12-13 from web search; not opened. Fetch 2026-12-15: HTTP
+    200, text/html, 175230 bytes, final URL https://www.businessdailyafrica.com/bd/economy/proportion-of-good-roads-rises-to-60pc-6018496.'
+  retrieved: '2026-12-15'
+  archive: sources/caef1376d3acc17919f2c1a5626e394a359bce3b50a2517eea3249f4e6c8763a.html
+  robots_checked: true
