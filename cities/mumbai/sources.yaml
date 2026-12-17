@@ -100,8 +100,11 @@
   publisher: Indian Kanoon
   source_type: council_document
   url: https://future.indiankanoon.org/doc/105890786/
-  status: listed
+  status: unavailable
   notes: 'Court record surfaced for the pothole cases; case and date unconfirmed. Kind: policy. Fetch
     2026-12-13: robots.txt could not be read (temporary network failure); left listed to retry later (attempt
     1 of 3). Fetch 2026-12-13: robots.txt could not be read (temporary network failure); left listed to
-    retry later (attempt 2 of 3).'
+    retry later (attempt 2 of 3). Fetch 2026-12-17: robots.txt could not be read (temporary network failure).
+    Attempt 3 of 3, so recorded as unavailable because of repeated temporary failures, not because the
+    source refused.'
+  retrieved: '2026-12-17'
