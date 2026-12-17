@@ -73,20 +73,27 @@
   publisher: Local Government Victoria
   source_type: statistics_body
   url: https://discover.data.vic.gov.au/dataset/local-government-performance-reporting
-  status: listed
-  notes: 'Listed by Extract 2026-12-13 as the state directory''s copy of the dataset whose data.gov.au page
-    robots.txt disallowed (lgprf-dataset). A web search gave this address; no page was opened from this
-    session. Should give each council''s sealed local road indicators, including the City of Melbourne''s
-    share of sealed local roads maintained to its condition standard and requests per 100 km of sealed road.
-    The dataset page should link the annual files; list the file that holds the roads indicators. Kinds:
-    measured_condition, reported_demand.'
+  status: fetched
+  notes: 'Listed by Extract 2026-12-13 as the state directory''s copy of the dataset whose data.gov.au
+    page robots.txt disallowed (lgprf-dataset). A web search gave this address; no page was opened from
+    this session. Should give each council''s sealed local road indicators, including the City of Melbourne''s
+    share of sealed local roads maintained to its condition standard and requests per 100 km of sealed
+    road. The dataset page should link the annual files; list the file that holds the roads indicators.
+    Kinds: measured_condition, reported_demand. Fetch 2026-12-17: HTTP 200, text/html, 28206 bytes.'
+  retrieved: '2026-12-17'
+  archive: sources/8f5f3be1e3f880ed3c802c92e4dc56402fe7e00123820efd3a504570e6ec1b69.html
+  robots_checked: true
 - id: com-customer-service-requests
   name: Customer service requests (with digital channel information)
   publisher: unconfirmed, possibly City of Melbourne
   source_type: open_data_portal
   url: https://discover.data.vic.gov.au/en_AU/dataset/customer-service-requests-with-digital-channel-information
-  status: listed
-  notes: 'Listed by Extract 2026-12-13 from a web search; not opened. Copies on data.gov.au carry the slug
-    melbourne-customer-service-requests, so it may be the City of Melbourne''s request log, but the publisher
-    is unconfirmed. If it holds a road or pothole category, count requests by year only; rows can hold
-    addresses and free text, so Rule 7 applies (aggregates only). Kind: reported_demand.'
+  status: fetched
+  notes: 'Listed by Extract 2026-12-13 from a web search; not opened. Copies on data.gov.au carry the
+    slug melbourne-customer-service-requests, so it may be the City of Melbourne''s request log, but the
+    publisher is unconfirmed. If it holds a road or pothole category, count requests by year only; rows
+    can hold addresses and free text, so Rule 7 applies (aggregates only). Kind: reported_demand. Fetch
+    2026-12-17: HTTP 200, text/html, 37065 bytes.'
+  retrieved: '2026-12-17'
+  archive: sources/ccc70484071684e7af99521dc8978f89c1722c9928f246850ba9cf80a7f94b5a.html
+  robots_checked: true
