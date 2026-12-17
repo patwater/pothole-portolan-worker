@@ -77,20 +77,26 @@
   publisher: NZ Transport Agency Waka Kotahi
   source_type: statistics_body
   url: https://nzta2.cwp.govt.nz/assets/Road-Efficiency-Group/docs/rca-reports/2020-21/2020-21-RCA-Report-Auckland-Transport.pdf
-  status: listed
+  status: unavailable
   notes: 'National benchmarking with standard condition measures. Kind: measured_condition. Fetch 2026-12-13:
     robots.txt could not be read (temporary network failure); left listed to retry later (attempt 1 of
     3). Fetch 2026-12-13: robots.txt could not be read (temporary network failure); left listed to retry
-    later (attempt 2 of 3).'
+    later (attempt 2 of 3). Fetch 2026-12-17: robots.txt could not be read (temporary network failure).
+    Attempt 3 of 3, so recorded as unavailable because of repeated temporary failures, not because the
+    source refused.'
+  retrieved: '2026-12-17'
 - id: nzta-rca-at-2019-20
   name: Road Efficiency Group RCA report 2019-20, Auckland Transport
   publisher: NZ Transport Agency Waka Kotahi
   source_type: statistics_body
   url: https://nzta2.cwp.govt.nz/assets/Road-Efficiency-Group/docs/rca-reports/2019-20/2019-20-RCA-Report-Auckland-Transport.pdf
-  status: listed
+  status: unavailable
   notes: 'Prior year for trend. Fetch 2026-12-13: robots.txt could not be read (temporary network failure);
     left listed to retry later (attempt 1 of 3). Fetch 2026-12-13: robots.txt could not be read (temporary
-    network failure); left listed to retry later (attempt 2 of 3).'
+    network failure); left listed to retry later (attempt 2 of 3). Fetch 2026-12-17: robots.txt could
+    not be read (temporary network failure). Attempt 3 of 3, so recorded as unavailable because of repeated
+    temporary failures, not because the source refused.'
+  retrieved: '2026-12-17'
 - id: oag-transport-reports
   name: Auditor-General reports on transport
   publisher: Office of the Auditor-General New Zealand
