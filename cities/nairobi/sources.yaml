@@ -10,7 +10,8 @@
     levy allocations by agency, including the urban roads authority and Nairobi City County. Kinds: measured_condition,
     spending, program_output. Listed by Discover 2026-12-13 from web search; not opened. Fetch 2026-12-15:
     robots.txt could not be read (temporary network failure); left listed to retry later (attempt 1 of
-    3).'
+    3). Fetch 2026-12-17: robots.txt could not be read (temporary network failure); left listed to retry
+    later (attempt 2 of 3).'
 - id: krb-aprp-2021-22-summary
   name: Kenya Roads Board, Annual Public Roads Programme FY 2021/22, executive summary
   publisher: Kenya Roads Board
@@ -20,7 +21,8 @@
   notes: 'An earlier programme summary; a second year of condition and allocation figures for comparison.
     Kinds: measured_condition, spending. Listed by Discover 2026-12-13 from web search; not opened. Fetch
     2026-12-15: robots.txt could not be read (temporary network failure); left listed to retry later (attempt
-    1 of 3).'
+    1 of 3). Fetch 2026-12-17: robots.txt could not be read (temporary network failure); left listed to
+    retry later (attempt 2 of 3).'
 - id: krb-rsip-ii
   name: Kenya Roads Board, Road Sector Investment Programme II
   publisher: Kenya Roads Board
@@ -29,7 +31,9 @@
   status: listed
   notes: 'The multi-year road sector plan; may state network condition baselines and targets. Kinds: measured_condition,
     policy. Listed by Discover 2026-12-13 from web search; not opened. Fetch 2026-12-15: robots.txt could
-    not be read (temporary network failure); left listed to retry later (attempt 1 of 3).'
+    not be read (temporary network failure); left listed to retry later (attempt 1 of 3). Fetch 2026-12-17:
+    robots.txt could not be read (temporary network failure); left listed to retry later (attempt 2 of
+    3).'
 - id: kura-financials-2022-23
   name: Kenya Urban Roads Authority, financial statements FY 2022/23
   publisher: National Treasury
@@ -46,20 +50,27 @@
   publisher: Office of the Auditor-General (Parliament library)
   source_type: audit
   url: https://libraryir.parliament.go.ke/items/abf5e653-ee30-4b79-b9aa-a0688e5bc46a
-  status: listed
+  status: fetched
   notes: 'An item page in the Parliament library; the PDF link is on the page. May describe maintenance
     works funded by the fuel levy and any findings on them. Kinds: spending, policy. Listed by Discover
     2026-12-13 from web search; not opened. Fetch 2026-12-15: robots.txt could not be read (temporary
-    network failure); left listed to retry later (attempt 1 of 3).'
+    network failure); left listed to retry later (attempt 1 of 3). Fetch 2026-12-17: HTTP 200, text/html,
+    483182 bytes.'
+  retrieved: '2026-12-17'
+  archive: sources/8265e661e9a8567e1092148a30731bde9ff67d2462283720695bcb1ac3dfb1ee.html
+  robots_checked: true
 - id: oag-kura-2024
   name: Report of the Auditor-General on Kenya Urban Roads Authority, year ended 30 June 2024
   publisher: Office of the Auditor-General (Parliament library)
   source_type: audit
   url: https://libraryir.parliament.go.ke/items/97030b8b-de87-4787-bd8e-3b725e759b72/full
-  status: listed
+  status: fetched
   notes: 'An item page in the Parliament library. Kinds: spending, policy. Listed by Discover 2026-12-13
     from web search; not opened. Fetch 2026-12-15: robots.txt could not be read (temporary network failure);
-    left listed to retry later (attempt 1 of 3).'
+    left listed to retry later (attempt 1 of 3). Fetch 2026-12-17: HTTP 200, text/html, 468082 bytes.'
+  retrieved: '2026-12-17'
+  archive: sources/f19ba577ea09016b627e8f894d5a243b819c8e10b1b48231028bc89c80b99f4a.html
+  robots_checked: true
 - id: nairobi-budget-2024-25
   name: Nairobi City County itemized budget estimates FY 2024/25
   publisher: Nairobi City County Assembly
