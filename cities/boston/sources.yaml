@@ -88,19 +88,34 @@
   publisher: Boston Public Works
   source_type: open_data_portal
   url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22pci%22%2C%22outStatisticFieldName%22%3A%22pci_avg%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=inspyear&orderByFields=inspyear
-  status: listed
-  notes: 'Aggregate statistics query on the confirmed layer, no records or geometry. Purpose: survey years, network covered and mean condition per year. Kind: measured_condition. Listed by Extract 2026-12-13.'
+  status: fetched
+  notes: 'Aggregate statistics query on the confirmed layer, no records or geometry. Purpose: survey years,
+    network covered and mean condition per year. Kind: measured_condition. Listed by Extract 2026-12-13.
+    Fetch 2026-12-17: HTTP 200, application/json, 1825 bytes.'
+  retrieved: '2026-12-17'
+  archive: sources/981837d1bf534a443a09e7d61c8e41c75f354b981d9ea72ed7ed95e1c72200a1.json
+  robots_checked: true
 - id: boston-pci-length-by-value
   name: 'Pavement condition layer: segments, length and area at each PCI value'
   publisher: Boston Public Works
   source_type: open_data_portal
   url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=pci&orderByFields=pci
-  status: listed
-  notes: 'Aggregate statistics query on the confirmed layer, no records or geometry. Purpose: distribution of length and area by PCI (the layer renders bands at 100, 75, 50 and 25 or less). Kind: measured_condition. Listed by Extract 2026-12-13.'
+  status: fetched
+  notes: 'Aggregate statistics query on the confirmed layer, no records or geometry. Purpose: distribution
+    of length and area by PCI (the layer renders bands at 100, 75, 50 and 25 or less). Kind: measured_condition.
+    Listed by Extract 2026-12-13. Fetch 2026-12-17: HTTP 200, application/json, 162073 bytes.'
+  retrieved: '2026-12-17'
+  archive: sources/349b0f7f880654d11fd6cdeec9887c0684daffa61dcdf4c07045abf519557d9a.json
+  robots_checked: true
 - id: boston-pci-by-functional-class
   name: 'Pavement condition layer: segments, length, area and mean TodaysPCI by functional class'
   publisher: Boston Public Works
   source_type: open_data_portal
   url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=functional&orderByFields=functional
-  status: listed
-  notes: 'Aggregate statistics query on the confirmed layer, no records or geometry. Purpose: condition by road class. Kind: measured_condition. Listed by Extract 2026-12-13.'
+  status: fetched
+  notes: 'Aggregate statistics query on the confirmed layer, no records or geometry. Purpose: condition
+    by road class. Kind: measured_condition. Listed by Extract 2026-12-13. Fetch 2026-12-17: HTTP 200,
+    application/json, 1231 bytes.'
+  retrieved: '2026-12-17'
+  archive: sources/ae87e328d5a41594d7dc4f39f9d1cc497fde32fb7f79f1f5bcfb8da1cf7315f6.json
+  robots_checked: true
