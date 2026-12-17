@@ -16,10 +16,13 @@
   publisher: City of Los Angeles, StreetsLA
   source_type: open_data_portal
   url: https://catalog-old.data.gov/dataset/streets-data-historical-pavement-condition-index-pci-scores
-  status: listed
+  status: unavailable
   notes: 'Older catalog host; may give a time series. Fetch 2026-12-13: robots.txt could not be read (temporary
     network failure); left listed to retry later (attempt 1 of 3). Fetch 2026-12-13: robots.txt could
-    not be read (temporary network failure); left listed to retry later (attempt 2 of 3).'
+    not be read (temporary network failure); left listed to retry later (attempt 2 of 3). Fetch 2026-12-17:
+    robots.txt could not be read (temporary network failure). Attempt 3 of 3, so recorded as unavailable
+    because of repeated temporary failures, not because the source refused.'
+  retrieved: '2026-12-17'
 - id: la-pci-arcgis-2020
   name: PCI October 2020 feature service
   publisher: City of Los Angeles
