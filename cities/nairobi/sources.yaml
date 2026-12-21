@@ -5,35 +5,43 @@
   publisher: Kenya Roads Board
   source_type: pavement_report
   url: https://krb.go.ke/our-downloads/aprp24-25.pdf
-  status: listed
+  status: unavailable
   notes: 'The national road maintenance programme; may give network condition (good, fair, poor) and fuel
     levy allocations by agency, including the urban roads authority and Nairobi City County. Kinds: measured_condition,
     spending, program_output. Listed by Discover 2026-12-13 from web search; not opened. Fetch 2026-12-15:
     robots.txt could not be read (temporary network failure); left listed to retry later (attempt 1 of
     3). Fetch 2026-12-17: robots.txt could not be read (temporary network failure); left listed to retry
-    later (attempt 2 of 3).'
+    later (attempt 2 of 3). Fetch 2026-12-21: robots.txt could not be read (temporary network failure).
+    Attempt 3 of 3, so recorded as unavailable because of repeated temporary failures, not because the
+    source refused.'
+  retrieved: '2026-12-21'
 - id: krb-aprp-2021-22-summary
   name: Kenya Roads Board, Annual Public Roads Programme FY 2021/22, executive summary
   publisher: Kenya Roads Board
   source_type: pavement_report
   url: https://krb.go.ke/our-downloads/KRB%20APRP%202021-2022%20EXECUTIVE%20SUMMARY%20300821(Optimized).pdf
-  status: listed
+  status: unavailable
   notes: 'An earlier programme summary; a second year of condition and allocation figures for comparison.
     Kinds: measured_condition, spending. Listed by Discover 2026-12-13 from web search; not opened. Fetch
     2026-12-15: robots.txt could not be read (temporary network failure); left listed to retry later (attempt
     1 of 3). Fetch 2026-12-17: robots.txt could not be read (temporary network failure); left listed to
-    retry later (attempt 2 of 3).'
+    retry later (attempt 2 of 3). Fetch 2026-12-21: robots.txt could not be read (temporary network failure).
+    Attempt 3 of 3, so recorded as unavailable because of repeated temporary failures, not because the
+    source refused.'
+  retrieved: '2026-12-21'
 - id: krb-rsip-ii
   name: Kenya Roads Board, Road Sector Investment Programme II
   publisher: Kenya Roads Board
   source_type: pavement_report
   url: https://krb.go.ke/our-downloads/Final%20RSIP%20II.pdf
-  status: listed
+  status: unavailable
   notes: 'The multi-year road sector plan; may state network condition baselines and targets. Kinds: measured_condition,
     policy. Listed by Discover 2026-12-13 from web search; not opened. Fetch 2026-12-15: robots.txt could
     not be read (temporary network failure); left listed to retry later (attempt 1 of 3). Fetch 2026-12-17:
     robots.txt could not be read (temporary network failure); left listed to retry later (attempt 2 of
-    3).'
+    3). Fetch 2026-12-21: robots.txt could not be read (temporary network failure). Attempt 3 of 3, so
+    recorded as unavailable because of repeated temporary failures, not because the source refused.'
+  retrieved: '2026-12-21'
 - id: kura-financials-2022-23
   name: Kenya Urban Roads Authority, financial statements FY 2022/23
   publisher: National Treasury
