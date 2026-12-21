@@ -80,8 +80,10 @@
   publisher: CBC News
   source_type: other
   url: https://amp.cbc.ca/news/canada/edmonton/whomp-see-which-edmonton-neighbourhoods-complain-the-most-about-potholes-1.6224551
-  status: listed
+  status: unavailable
   notes: 'Built on 311 data; reported demand, never condition. Fetch 2026-12-13: robots.txt could not
     be read (temporary network failure); left listed to retry later (attempt 1 of 3). Fetch 2026-12-13:
     robots.txt could not be read (temporary network failure); left listed to retry later (attempt 2 of
-    3).'
+    3). Fetch 2026-12-21: robots.txt could not be read (temporary network failure). Attempt 3 of 3, so
+    recorded as unavailable because of repeated temporary failures, not because the source refused.'
+  retrieved: '2026-12-21'
