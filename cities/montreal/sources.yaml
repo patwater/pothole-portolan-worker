@@ -1,3 +1,5 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: mtl-311-dataset
   name: Demandes de services citoyennes (Requêtes 311)
   publisher: Ville de Montréal
@@ -71,38 +73,44 @@
   publisher: Ville de Montréal (via Données Québec)
   source_type: open_data_portal
   url: https://www.donneesquebec.ca/recherche/api/3/action/datastore_search?resource_id=2cfa0e06-9be4-49a6-b7f1-ee9f2363a872&limit=0
-  status: listed
+  status: unavailable
   notes: 'Schema read with limit=0: field names and the row total, no records. Resource id taken from
     the archived Données Québec catalog page. Purpose: how the 311 data codes potholes (field names and
     the request-type field), and the total row count. Kind: reported_demand. An aggregate SQL query follows
-    once the fields are known. Listed by Extract 2026-12-13.'
+    once the fields are known. Listed by Extract 2026-12-13. Fetch 2026-12-21: not retrieved, disallowed
+    by robots.txt for this user agent.'
+  retrieved: '2026-12-21'
 - id: mtl-pavement-2024-arterial-fields
   name: 'Données Québec datastore: 2024 pavement survey, arterial network (RAAV), field list and row total'
   publisher: Ville de Montréal (via Données Québec)
   source_type: open_data_portal
   url: https://www.donneesquebec.ca/recherche/api/3/action/datastore_search?resource_id=2aae14e0-62c0-40b3-89f6-d865cda158e2&limit=0
-  status: listed
+  status: unavailable
   notes: 'Schema read with limit=0: field names and the row total, no records. Resource id taken from
     the archived Données Québec catalog page. Purpose: the index fields and scale in the 2024 survey.
     Kind: measured_condition. An aggregate SQL query follows once the fields are known. Listed by Extract
-    2026-12-13.'
+    2026-12-13. Fetch 2026-12-21: not retrieved, disallowed by robots.txt for this user agent.'
+  retrieved: '2026-12-21'
 - id: mtl-pavement-2022-local-fields
   name: 'Données Québec datastore: 2022 pavement survey, local network, field list and row total'
   publisher: Ville de Montréal (via Données Québec)
   source_type: open_data_portal
   url: https://www.donneesquebec.ca/recherche/api/3/action/datastore_search?resource_id=832ffd3b-edc9-4354-a43e-4d696de9d3c5&limit=0
-  status: listed
+  status: unavailable
   notes: 'Schema read with limit=0: field names and the row total, no records. Resource id taken from
     the archived Données Québec catalog page. Purpose: the index fields and scale in the 2022 local survey.
     Kind: measured_condition. An aggregate SQL query follows once the fields are known. Listed by Extract
-    2026-12-13.'
+    2026-12-13. Fetch 2026-12-21: not retrieved, disallowed by robots.txt for this user agent.'
+  retrieved: '2026-12-21'
 - id: mtl-pothole-filling-2020-fields
   name: 'Données Québec datastore: 2020 mechanised pothole filling works, field list and row total'
   publisher: Ville de Montréal (via Données Québec)
   source_type: open_data_portal
   url: https://www.donneesquebec.ca/recherche/api/3/action/datastore_search?resource_id=1fd93da8-08bc-4ff3-a233-2917eaeab6c6&limit=0
-  status: listed
+  status: unavailable
   notes: 'Schema read with limit=0: field names and the row total, no records. Resource id taken from
     the archived Données Québec catalog page. Purpose: the fields of the filling records; the catalog
     says rows are raw GPS triggers with duplicates. Kind: program_output. An aggregate SQL query follows
-    once the fields are known. Listed by Extract 2026-12-13.'
+    once the fields are known. Listed by Extract 2026-12-13. Fetch 2026-12-21: not retrieved, disallowed
+    by robots.txt for this user agent.'
+  retrieved: '2026-12-21'
