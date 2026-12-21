@@ -53,10 +53,13 @@
   publisher: District Department of Transportation
   source_type: open_data_portal
   url: https://rh.dcgis.dc.gov/dcgis/rest/services/DDOT/PavementConditionIndex/FeatureServer
-  status: listed
+  status: unavailable
   notes: 'Live layer behind the dataset. Fetch 2026-12-13: robots.txt could not be read (temporary network
     failure); left listed to retry later (attempt 1 of 3). Fetch 2026-12-13: robots.txt could not be read
-    (temporary network failure); left listed to retry later (attempt 2 of 3).'
+    (temporary network failure); left listed to retry later (attempt 2 of 3). Fetch 2026-12-21: robots.txt
+    could not be read (temporary network failure). Attempt 3 of 3, so recorded as unavailable because
+    of repeated temporary failures, not because the source refused.'
+  retrieved: '2026-12-21'
 - id: dc-pavement-map-layers
   name: DDOT Pavement map service layers
   publisher: District Department of Transportation
