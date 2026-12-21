@@ -1,56 +1,91 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: cpt-open-data-portal
   name: Open Data Portal
   publisher: City of Cape Town
   source_type: open_data_portal
   url: https://www.capetown.gov.za/City-Connect/All-City-online-services/open-data-portal
-  status: listed
-  notes: 'The city''s open data entry point; service request data, if published, should be found from here. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The city''s open data entry point; service request data, if published, should be found from
+    here. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21:
+    HTTP 200, text/html, 30497 bytes, final URL https://www.capetown.gov.za/city-connect/all-city-online-services/open-data-portal/.'
+  retrieved: '2026-12-21'
+  archive: sources/19c186e1194c18b9643bec8f3faa87614337d839e305c19d54d4a15bb0f716e3.html
+  robots_checked: true
 - id: cpt-mayors-infra-report-2025
   name: Mayor's Infrastructure Report 2025
   publisher: City of Cape Town
   source_type: pavement_report
   url: https://www.capetown.gov.za/_documents/resource.capetown.gov.za/documentcentre/Documents/City%20research%20reports%20and%20review/CCT_Mayors_Infrastructure_Report_2025.pdf
-  status: listed
-  notes: 'The city''s yearly infrastructure report; may give road condition, the index used, and road spending. Kinds: measured_condition, spending, backlog. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The city''s yearly infrastructure report; may give road condition, the index used, and road
+    spending. Kinds: measured_condition, spending, backlog. Listed by Discover 2026-12-14 from web search;
+    not opened. Fetch 2026-12-21: HTTP 200, application/pdf, 8479474 bytes, final URL https://www.capetown.gov.za/media/zqrhhvty/cct_mayors_infrastructure_report_2025.pdf.'
+  retrieved: '2026-12-21'
+  archive: sources/711c38129d449f814ddb14dfcde2e50d1b7d112832ddfbb24a27d67c549e2404.pdf
+  robots_checked: true
 - id: cpt-mayors-infra-report-2023
   name: Mayor's Infrastructure Report 2023
   publisher: City of Cape Town
   source_type: pavement_report
   url: https://www.capetown.gov.za/_documents/resource.capetown.gov.za/documentcentre/Documents/City%20research%20reports%20and%20review/CCT_Mayors_Infrastructure_Report_2023.pdf
-  status: listed
-  notes: 'The earlier report, for a second point in time. Kinds: measured_condition, spending. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The earlier report, for a second point in time. Kinds: measured_condition, spending. Listed
+    by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200, application/pdf, 9838921
+    bytes, final URL https://www.capetown.gov.za/media/s3hh2amr/cct_mayors_infrastructure_report_2023.pdf.'
+  retrieved: '2026-12-21'
+  archive: sources/625e3d62aab7c22aa99792fa77ab802d330904c6dddae665d2f41d76e2036c5e.pdf
+  robots_checked: true
 - id: cpt-infra-reports-page
   name: Infrastructure reports
   publisher: City of Cape Town
   source_type: agency_page
   url: https://www.capetown.gov.za/work%20and%20business/meet-the-city/city-reports/infrastructure-reports
-  status: listed
-  notes: 'The page listing the infrastructure reports. Kinds: measured_condition. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: unavailable
+  notes: 'The page listing the infrastructure reports. Kinds: measured_condition. Listed by Discover 2026-12-14
+    from web search; not opened. Fetch 2026-12-21: HTTP 404 Not Found.'
+  retrieved: '2026-12-21'
 - id: cpt-ag-audit-2025
   name: Auditor-General's audit report on the City of Cape Town, 2025
   publisher: Auditor-General of South Africa via National Treasury
   source_type: audit
   url: https://lg.treasury.gov.za/supportingdocs/CPT/CPT_Audit%20Report_2025_Y_20260327T115231Z_yolande_zeelie.pdf
-  status: listed
-  notes: 'The statutory audit; may report on performance indicators for roads. Kinds: policy, program_output. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The statutory audit; may report on performance indicators for roads. Kinds: policy, program_output.
+    Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200, application/pdf,
+    385552 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/8a08746c84e4861706b0d84c0ca5f5e520bae2f0e4c32c0a70cb48b2808c5668.pdf
+  robots_checked: true
 - id: cpt-service-requests-news
   name: City logging nearly 115 000 service requests per month
   publisher: City of Cape Town
   source_type: agency_page
   url: https://www.capetown.gov.za/Media-and-news/City%20logging%20nearly%20115%20000%20service%20requests%20per%20month
-  status: listed
-  notes: 'A city release on service request volumes; may break out roads. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'A city release on service request volumes; may break out roads. Kinds: reported_demand. Listed
+    by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200, text/html, 31229 bytes,
+    final URL https://www.capetown.gov.za/media-and-news/city-logging-nearly-115-000-service-requests-per-month/.'
+  retrieved: '2026-12-21'
+  archive: sources/dbdea16d7ac4bb7e3f57c06690e7a6c71326eeb81c3670aa2c21e8f9b66fda6f.html
+  robots_checked: true
 - id: cpt-potholes-fixed-news
   name: Over 4 700 potholes fixed
   publisher: City of Cape Town
   source_type: agency_page
   url: https://www.capetown.gov.za/Media-and-news/Over%204%20700%20potholes%20fixed
-  status: listed
-  notes: 'A city release with a pothole repair count. Kinds: program_output. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: unavailable
+  notes: 'A city release with a pothole repair count. Kinds: program_output. Listed by Discover 2026-12-14
+    from web search; not opened. Fetch 2026-12-21: HTTP 404 Not Found.'
+  retrieved: '2026-12-21'
 - id: cpt-forgood-potholes
   name: Cape Town potholes grow from under 900 to more than 35000 in just four years
   publisher: forgood.org.za
   source_type: other
   url: https://forgood.org.za/ct-pothole/
-  status: listed
-  notes: 'Journalism or advocacy: a lead only, toward the underlying request figures. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'Journalism or advocacy: a lead only, toward the underlying request figures. Listed by Discover
+    2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200, text/html, 116185 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/5555075428b565233c097c56f52426194802bf06c3ff95acc3e28e0c96f285a5.html
+  robots_checked: true
