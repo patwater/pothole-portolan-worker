@@ -1,28 +1,48 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: pgh-311-data
   name: 311 data (Western Pennsylvania Regional Data Center, catalog record)
   publisher: Western Pennsylvania Regional Data Center via data.gov
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/311-data
-  status: listed
-  notes: 'The federal catalog''s record of the city''s 311 dataset, which names the regional data center''s resource; record-level, so only aggregates may be taken. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: unavailable
+  notes: 'The federal catalog''s record of the city''s 311 dataset, which names the regional data center''s
+    resource; record-level, so only aggregates may be taken. Kinds: reported_demand. Listed by Discover
+    2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 404 Not Found.'
+  retrieved: '2026-12-21'
 - id: pgh-paving-program
   name: Pittsburgh Paving Program
   publisher: City of Pittsburgh
   source_type: agency_page
   url: https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Paving-Schedule/Pittsburgh-Paving-Program
-  status: listed
-  notes: 'The paving programme page; may give miles paved and how streets are chosen, possibly from a condition rating. Kinds: program_output, measured_condition. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The paving programme page; may give miles paved and how streets are chosen, possibly from a
+    condition rating. Kinds: program_output, measured_condition. Listed by Discover 2026-12-14 from web
+    search; not opened. Fetch 2026-12-21: HTTP 200, text/html, 111986 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/fa97a4e44e539afb8b8a0a731f14bbbd7cf8a207bd9deed65986f0ade8ab912e.html
+  robots_checked: true
 - id: pgh-street-maintenance
   name: Street Maintenance
   publisher: City of Pittsburgh
   source_type: agency_page
   url: https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Street-Maintenance
-  status: listed
-  notes: 'The street maintenance page; may describe pothole repair practice and targets. Kinds: policy, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The street maintenance page; may describe pothole repair practice and targets. Kinds: policy,
+    response_time. Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200,
+    text/html, 110057 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/ae3d4c07fd29cff31c32aded4e1121c0aaa12bad7fe7d76a3fe53165160404a9.html
+  robots_checked: true
 - id: pgh-controller-performance-audits
   name: Performance Audits, City Controller
   publisher: City Controller
   source_type: audit
   url: https://www.pittsburghpa.gov/City-Government/City-Controllers-Office/Audits-Reports/Performance-Audits
-  status: listed
-  notes: 'The Controller''s audit list; the 2022 audit of the Department of Mobility and Infrastructure, reported in the press, should be linked from it. Kinds: policy, program_output. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The Controller''s audit list; the 2022 audit of the Department of Mobility and Infrastructure,
+    reported in the press, should be linked from it. Kinds: policy, program_output. Listed by Discover
+    2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200, text/html, 137956 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/2d533fe9f47b68ed15cb5099586ef7f0d3f6c755b3b0f0c90dc2f5b61db67b39.html
+  robots_checked: true

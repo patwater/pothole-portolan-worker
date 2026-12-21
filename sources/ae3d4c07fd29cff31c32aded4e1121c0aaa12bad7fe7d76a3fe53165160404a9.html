@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en-US">
+<!--<![endif]-->
+<head>
+	<!-- Published by OpenCities, 1.38.1.0 -->
+
+    
+        
+    
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="theme-color" content="#FFFFFF"/>
+    <title>Street Maintenance - Pittsburgh, PA</title>
+	<meta name="generator" content="OpenCities - https://granicus.com/product/opencities" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Using mobile-web-app-capable for now to enable full-screen experience on supported platforms -->
+    <!-- Note: This tag works mainly on Android Chrome. It does NOT enable full-screen mode on iOS Safari. -->
+    <!-- For iOS, the correct tag is: <meta name="apple-mobile-web-app-capable" content="yes"> -->
+    <!-- TODO: Monitor for updated meta tag standards from Apple or other browser vendors -->
+    <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="description" content="The City of Pittsburgh Street Maintenance Bureau takes care of the City&#39;s needs in street resurfacing, snow and ice removal, street sweeping, disaster response, and land records to help ensure safe and clean streets in our City." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Street-Maintenance" />
+    <meta property="og:title" content="Street Maintenance" />
+    <meta property="og:description" content="The City of Pittsburgh Street Maintenance Bureau takes care of the City&#39;s needs in street resurfacing, snow and ice removal, street sweeping, disaster response, and land records to help ensure safe and clean streets in our City." />
+    <meta property="og:image" content="https://www.pittsburghpa.gov/files/assets/city/v/2/dpw/images/brookline-boulevard.jpg?w=1200" />
+    <meta property="twitter:card" content="summary" />
+    <meta property="twitter:title" content="Street Maintenance" />
+    <meta property="twitter:description" content="The City of Pittsburgh Street Maintenance Bureau takes care of the City&#39;s needs in street resurfacing, snow and ice removal, street sweeping, disaster response, and land records to help ensure safe and clean streets in our City." />
+    <meta property="twitter:image" content="https://www.pittsburghpa.gov/files/assets/city/v/2/dpw/images/brookline-boulevard.jpg?w=1080" />
+    <meta name="google-site-verification" content="Ktabn_Tu973xsSozQnJ_qePA5xZzQAXwCbd0U03VVSA" />
+    <link rel="canonical" href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Street-Maintenance" />
+
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="/files/ocfavicon/City/apple-touch-icon.png?V=638531877669798492">
+<link rel="icon" type="image/png" sizes="32x32" href="/files/ocfavicon/City/favicon-32x32.png?V=638531877669798492">
+<link rel="icon" type="image/png" sizes="16x16" href="/files/ocfavicon/City/favicon-16x16.png?V=638531877669798492">
+<link rel="manifest" href="/files/ocfavicon/City/site.webmanifest?V=638531877669798492">
+<link rel="shortcut icon" href="/files/ocfavicon/City/favicon.ico?V=638531877669798492">
+<meta name="msapplication-TileColor" content="#000000">
+<meta name="msapplication-config" content="/files/ocfavicon/City/browserconfig.xml?V=638531877669798492">
+    <script>
+        (function () {
+            if (window.__UNLOAD_LAZY_PATCH__) return;
+            window.__UNLOAD_LAZY_PATCH__ = true;
+
+            var supportsPageHide = ("onpagehide" in window);
+            var mappedType = supportsPageHide ? "pagehide" : "beforeunload";
+            var nativeAdd = window.addEventListener;
+            var nativeRemove = window.removeEventListener;
+            var unloadMap = null;
+            var patched = false;
+
+            function ensurePatched() {
+                if (patched) return;
+                unloadMap = new WeakMap();
+
+                window.addEventListener = function (type, listener, options) {
+                    if (type === "unload") {
+                        var wrapped = function (evt) {
+                            if (supportsPageHide && evt.persisted) return;
+                            listener.call(this, evt);
+                        };
+                        unloadMap.set(listener, wrapped);
+                        return nativeAdd.call(this, mappedType, wrapped, options);
+                    }
+                    return nativeAdd.call(this, type, listener, options);
+                };
+
+                window.removeEventListener = function (type, listener, options) {
+                    if (type === "unload") {
+                        var wrapped = unloadMap.get(listener);
+                        if (wrapped) {
+                            nativeRemove.call(this, mappedType, wrapped, options);
+                            unloadMap.delete(listener);
+                        }
+                        return;
+                    }
+                    return nativeRemove.call(this, type, listener, options);
+                };
+
+                var orig = null;
+                Object.defineProperty(window, "onunload", {
+                    configurable: true, enumerable: true,
+                    get: function () { return orig; },
+                    set: function (h) {
+                        orig = h;
+                        if (typeof h === "function") window.addEventListener("unload", h);
+                    }
+                });
+                patched = true;
+            }
+
+            window.addEventListener = function (type, listener, options) {
+                if (type === "unload") {
+                    ensurePatched();
+                    return window.addEventListener(type, listener, options);
+                }
+                return nativeAdd.call(this, type, listener, options);
+            };
+
+            window.removeEventListener = function (type, listener, options) {
+                if (type === "unload" && !patched) {
+                    return;
+                }
+                return nativeRemove.call(this, type, listener, options);
+            };
+
+            function patchTelerik() {
+                ensurePatched();
+                var ns = window.RadAjaxNamespace;
+                if (!ns || !ns.EventManager || !ns.EventManager.Add || ns.EventManager.__UnloadPatched) return;
+                var origAdd = ns.EventManager.Add;
+                ns.EventManager.Add = function (el, evtName, handler, clientId) {
+                    if (el === window && evtName === "unload") {
+                        return window.addEventListener("unload", handler);
+                    }
+                    return origAdd.call(this, el, evtName, handler, clientId);
+                };
+                ns.EventManager.__UnloadPatched = true;
+            }
+
+            if (window.RadAjaxNamespace)
+                patchTelerik();
+            else (window.requestIdleCallback || function (cb)
+            {
+                setTimeout(cb, 120);
+            })(patchTelerik);
+        })();
+    </script>
+    <!-- Preconnecting to Google Fonts servers -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Defer Roboto font loading to avoid render-blocking -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const robotoLink = document.createElement('link');
+            robotoLink.rel = 'stylesheet';
+            robotoLink.href = 'https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap';
+            document.head.appendChild(robotoLink);
+        });
+    </script>
+
+    <style>
+        .gm-style, .gm-style * {
+            font-family: 'Roboto', system-ui, -apple-system, "Segoe UI", Arial, sans-serif !important;
+        }
+    </style>
+
+    <script>
+        document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, "js");
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    
+        
+            <script type="text/javascript">
+                window.__oc_flags_ImprovedBreakpointEventHandling = true;
+            </script>
+            
+        
+    
+    
+    
+        <script type="text/javascript">
+            var __metaQueryBreakpoints = {
+                'sc-size-4': '(max-width: 480px)',
+                'sc-size-3': '(min-width: 480px) and (max-width: 768px)',
+                'sc-size-2': '(min-width: 768px) and (max-width: 992px)',
+                'sc-size-1': '(min-width: 992px)'
+            }
+
+            var __ocSizePoints = [
+                { min: 0, name: 'sc-size-4' },
+                { min: 480, name: 'sc-size-3' },
+                { min: 768, name: 'sc-size-2' },
+                { min: 992, name: 'sc-size-1' }
+            ];
+
+        </script>
+    
+
+    <!-- Framework Section -->
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>window.jQuery || document.write('<script src="/files/templates/00000000-0000-0000-0000-000000000000/eb615b55-463b-4037-8bc1-de59fd389870/v/712/jquery-3.7.1.min.js?seamlessts=639328517883757728" ><\/script>')</script>
+
+    <!--Google Maps API Loader – Improved Version to avoid Warning
+    This script loads the Google Maps JavaScript API using a dynamic and async method.
+    It replaces the old static <script> tag to avoid performance warnings from Google.
+
+    Dynamically creates the <script> tag with loading = async for better performance
+    Builds the API URL with required libraries(places, geometry, marker, geocoding)
+    Uses a Promise and callback(google.maps.__ib__) to confirm when the script is ready
+
+    It Avoids Google’s warning about direct script loading
+    Improves page load speed by loading the API asynchronously-->
+
+    
+        <script>
+            (function (root) {
+                root.OpenCities = root.OpenCities || {};
+                if (!root.OpenCities.GoogleMapsLoader) {
+                    root.OpenCities.GoogleMapsLoader = {
+                        _cbs: [],
+                        _ready: false,
+                        onReady: function (cb) {
+                            if (this._ready) { try { cb(); } catch (e) { console.error(e); } }
+                            else if (typeof cb === 'function') this._cbs.push(cb);
+                        },
+                        _fire: function () {
+                            if (this._ready) return;
+                            this._ready = true;
+                            var q = this._cbs.splice(0);
+                            for (var i = 0; i < q.length; i++) {
+                                try { q[i](); } catch (e) { console.error(e); }
+                            }
+                        }
+                    };
+                }
+            })(window);
+
+            (g => {
+                var h, a, k, p = "The Google Maps JavaScript API", c = "google", l = "importLibrary", q = "__ib__",
+                    m = document, b = window;
+                b = b[c] || (b[c] = {});
+                var d = b.maps || (b.maps = {}), r = new Set, e = new URLSearchParams,
+                    u = () => h || (h = new Promise(async (resolve, reject) => {
+                        a = m.createElement("script");
+                        e.set("libraries", [...r] + "");
+                        for (k in g) e.set(k.replace(/[A-Z]/g, t => "_" + t[0].toLowerCase()), g[k]);
+                        e.set("callback", c + ".maps." + q);
+                        a.src = "https://maps." + c + "apis.com/maps/api/js?" + e.toString();
+                        a.loading = "async";
+                        a.async = true;
+                        a.defer = true;
+                        d[q] = resolve;
+                        a.onerror = () => reject(Error(p + " could not load."));
+                        a.nonce = m.querySelector("script[nonce]")?.nonce || "";
+                        m.head.append(a);
+                    }));
+                if (d[l]) {
+                    console.warn(p + " only loads once. Ignoring duplicate load.");
+                } else {
+                    d[l] = (f, ...n) => (r.add(f), u().then(() => d[l](f, ...n)));
+                }
+            })({
+                key: "AIzaSyDXYl2_OxD3-Z23x0oqNqDTfOp8cNfgaRQ",
+                v: "3.65"
+            });
+
+            (async () => {
+                try {
+                    if (!google?.maps?.importLibrary) return;
+
+                    if (!window.OpenCities.__mapsLibsPromise) {
+                        window.OpenCities.__mapsLibsPromise = Promise.all([
+                            google.maps.importLibrary('maps'),
+                            google.maps.importLibrary('places'),
+                            google.maps.importLibrary('geocoding'),
+                            google.maps.importLibrary('marker'),
+                            google.maps.importLibrary('geometry')
+                        ]);
+                    }
+                    await window.OpenCities.__mapsLibsPromise;
+
+                    if (window.OpenCities?.GoogleMapsLoader) {
+                        window.OpenCities.GoogleMapsLoader._fire();
+                    }
+                } catch (err) {
+                    console.error('Google Maps failed to initialise', err);
+                }
+            })();
+        </script>
+    
+    <script src="/files/templates/00000000-0000-0000-0000-000000000000/eb615b55-463b-4037-8bc1-de59fd389870/v/712/modernizr.custom.710f3bf.js?seamlessts=639328517883757728" defer></script>
+    
+    <!--// End Framework Section -->
+    <!-- OpenCities Section -->
+    <script>
+        var OpenCities = OpenCities || {};
+        OpenCities.Paths = {
+            SiteTemplate: '/files/templates/00000000-0000-0000-0000-000000000000/eb615b55-463b-4037-8bc1-de59fd389870/v/712/',
+            ThemePath: '/files/templates/00000000-0000-0000-0000-000000000000/eb615b55-463b-4037-8bc1-de59fd389870/v/712/'
+        };
+    </script>
+    <script src='/ocapi/ea82a6dd-81c7-46b2-aaa8-24ee3aede45f/en-US/websitesettings.js'></script>
+    <script src="/files/templates/00000000-0000-0000-0000-000000000000/eb615b55-463b-4037-8bc1-de59fd389870/v/712/oc_head.js?applied=20261214062921"></script>
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/eb615b55-463b-4037-8bc1-de59fd389870/v/712/oc_grid.css~oc_style.css~oc_wizard_style.css~oc_main.css~oc_forms.css~oc_wizard.css~oc_wizard_menu.css~oc_main_s1.css~oc_wizard_s1.css~oc_wizard_menu_s1.css~oc_grid_s1.css~OcScriptCombine_Minify0?uniqueid=20261214062921" rel="stylesheet" type="text/css">
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/eb615b55-463b-4037-8bc1-de59fd389870/v/712/client_style.css~client.css~client_menu.css~client_s1.css~client_menu_s1.css~client_forms.css~OcScriptCombine_Minify0?uniqueid=20261214062921" rel="stylesheet" type="text/css">
+    <script>
+(function (BackgroundSettings, $, undefined) {
+    BackgroundSettings.initialise = function () {
+        this.Application = {"CSSSelector":".content-outer-container","EnableFade":false,"MediaType":"image"};
+    };
+} (OpenCities.BackgroundSettings = OpenCities.BackgroundSettings || {}, jQuery));
+OpenCities.BackgroundSettings.initialise();
+</script>
+    
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/eb615b55-463b-4037-8bc1-de59fd389870/v/712/oc_print.css~client_print.css~OcScriptCombine_Minify0?uniqueid=20261214062921" rel="stylesheet" type="text/css" media="print">
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<script src="/files/oc-templates/00000000-0000-0000-0000-000000000000/eb615b55-463b-4037-8bc1-de59fd389870/v/712/external_plugins.js~oc_form_helper.js~oc_main.js~plugins.js~oc_main_init.js~OcScriptCombine_Minify0?uniqueid=20261214062921" defer="true"></script>
+    <!-- Google Tag Manager --> 
+
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': 
+
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], 
+
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 
+
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); 
+
+})(window,document,'script','dataLayer','GTM-PFQX7GL');</script> 
+
+<!-- End Google Tag Manager -->
+    
+
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="DYTCK-JM9C8-ED4EP-C3GGK-Z575H",function(){function e(){if(!r){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.appendChild(e),r=!0}}function t(e){r=!0;var n,t,a,i,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",i=(a.frameElement||a).style,i.width=0,i.height=0,i.border=0,i.display="none",o.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void 0;",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=14,window.BOOMR.url=n+"DYTCK-JM9C8-ED4EP-C3GGK-Z575H";var i=document.currentScript||document.getElementsByTagName("script")[0],o=i.parentNode,r=!1,d=document.createElement("link");if(d.relList&&"function"==typeof d.relList.supports&&d.relList.supports("preload")&&"as"in d)window.BOOMR.snippetMethod="p",d.href=window.BOOMR.url,d.rel="preload",d.as="script",d.addEventListener("load",e),d.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!r)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.appendChild(d);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="cq555hdio662c2zjqpoq-f-a5606dbf4-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,o={"ak.v":"41","ak.cp":"1713076","ak.ai":parseInt("1075935",10),"ak.ol":"0","ak.cr":2,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"23bb30e9","ak.r":35417,"ak.a2":n,"ak.m":"dscb","ak.n":"essl","ak.cport":10281,"ak.gh":"104.119.189.189","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1797882845","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==9V7A5XR0+p55f3x4iEdPKfrdoIwf6Vtub1pgt5VgUvDnHk5RhBw7Fxrz4EONvWyuJShufB1woEx+iTA+Sr9AdHhO7gjhPVNd84sf7YqVnHpdHkVZq82wR7tgEm2qcisPo2E66N/OR31TmdjMS7AVFJCHyNT0qYzu+oxvieW37xXQy9PRcvM3wvb/mA4d+mjP3gNGsgHhCcU2eIa0OmEm08E3VvCY/TREg89We3GpH4aTudeCAyjUK6Bj3GVCLeK1K9ig8ufA1O2xduFYd83yKT+EzdTwCAWZw7t3vcz486ae/B8MzH872RH6m7PwzplxRfWj0pYcV1TKv5izWRqQQzD4+oh5XqzhGE7FSQcSdV0f1z/dpy0wa8VxPfGZOB/ayxZI7/SWRDft+2fA3p9I0aYmGsJVFvFKyXylhhFpjkQ=","ak.pv":"390","ak.dpoabenc":"","ak.tf":i};if(""!==t)o["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))o["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(o)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:o,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body class="body layout-modern  site-search-always-visble  content-type-oc-general content-template-n2-column-without-image---use group-template-oc-2-column-with-default-header page-name-street-maintenance page-sequence-2 page-depth-3 page-section-2 website-type-primary device-desktop " id="body-top">
+    <div id="skip-to-content-container">
+        <a href="#main-content" class="visuallyhidden focusable" id="skip-to-content-link">Skip to main content</a>
+    </div>
+    <script>
+        // OCNOW-11988 (Cursor): Proactively focus skip link when returning from browser chrome.
+        // Must run inline (not deferred oc_main.js) so focus is intercepted before NVDA speaks footer.
+        (function () {
+            var awaitingReentry = false;
+            var inertSupported = 'inert' in HTMLElement.prototype;
+
+            function isExplicitlyOutsideDocument(node) {
+                return node != null && !document.documentElement.contains(node);
+            }
+
+            function getSkipContainer() {
+                return document.getElementById('skip-to-content-container');
+            }
+
+            function getSkipLink() {
+                return document.getElementById('skip-to-content-link');
+            }
+
+            function applyGuard() {
+                awaitingReentry = true;
+                if (!inertSupported) {
+                    return;
+                }
+                var skipContainer = getSkipContainer();
+                var children = document.body.children;
+                for (var i = 0; i < children.length; i++) {
+                    if (children[i] !== skipContainer) {
+                        children[i].setAttribute('inert', '');
+                    }
+                }
+            }
+
+            function clearGuard() {
+                awaitingReentry = false;
+                if (!inertSupported) {
+                    return;
+                }
+                var children = document.body.children;
+                for (var i = 0; i < children.length; i++) {
+                    children[i].removeAttribute('inert');
+                }
+            }
+
+            function isSkipLinkElement(target) {
+                if (!target) {
+                    return false;
+                }
+                var skipContainer = getSkipContainer();
+                return target.id === 'skip-to-content-link' ||
+                    (skipContainer && skipContainer.contains(target));
+            }
+
+            function focusSkipLink() {
+                var skipLink = getSkipLink();
+                if (!skipLink) {
+                    return;
+                }
+                if (window.scrollY > 0) {
+                    window.scrollTo(0, 0);
+                }
+                skipLink.focus({ preventScroll: true });
+            }
+
+            function scheduleGuardIfDocumentLostFocus() {
+                window.setTimeout(function () {
+                    if (!document.hasFocus()) {
+                        applyGuard();
+                    }
+                }, 0);
+            }
+
+            document.addEventListener('focusout', function (e) {
+                if (isExplicitlyOutsideDocument(e.relatedTarget)) {
+                    applyGuard();
+                }
+            }, true);
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Tab') {
+                    scheduleGuardIfDocumentLostFocus();
+                } else if (e.key === 'F6' || (e.key === 'l' && e.ctrlKey)) {
+                    scheduleGuardIfDocumentLostFocus();
+                }
+            }, true);
+
+            window.addEventListener('focus', function () {
+                if (!awaitingReentry) {
+                    return;
+                }
+                applyGuard();
+                focusSkipLink();
+            }, true);
+
+            document.addEventListener('focusin', function (e) {
+                var reentryFromChrome = awaitingReentry || isExplicitlyOutsideDocument(e.relatedTarget);
+                if (!reentryFromChrome) {
+                    return;
+                }
+                if (isSkipLinkElement(e.target)) {
+                    clearGuard();
+                    return;
+                }
+                applyGuard();
+                focusSkipLink();
+                clearGuard();
+            }, true);
+        })();
+    </script>
+    <form name="mainForm" method="post" action="/Resident-Services/Road-Maintenance/Street-Maintenance" id="mainForm">
+<input type="hidden" name="ctl04_seamless_script_manager_TSM" id="ctl04_seamless_script_manager_TSM" value="" />
+<input type="hidden" name="__SEAMLESSVIEWSTATE" id="__SEAMLESSVIEWSTATE" value="H4sIAAAAAAAEAAGgCF/3Sk174TqnUyWcDS+Ctzt0Zh+ch8fDzANc5utmP4qRxB3taSWqBMWDS+xYSxLmEYuodNPwtRSrsBju9a/1b0etTUYuzRK1o3N9YYziGA6zGO/7PK9UONKosF6UMO9B2hNQDONHSlsNGhR/vass2pNKFyV6PaYIJkh7o73u6TqIlzDcRCiapMUAY6/XgeofMCoVY+go8lIJlrAKiW3W0DXBW29aHhegVUre7Bh64GWlQl2gmZ3hX4p7FK9ffORVo5k5R2zdIBOjenF9RX4622iw3vls/Ll8C0Ow+OmzxAUlLHEE108n767a8fHkCRNi6xkbuTsheNfuCLtLMtivigbqyZQZfNHLglpjEPgDUsquVqIE3K/feLhWEkVmYtq9/lXvzFCTZ0NeWppGTv+PX5wwaUP84ax1s8rM+pScaB8giNJDS7Iz4wiG6eA4FA8B59z1aZ2EhdZJeHQv1/8px0EvalmYt/2W3Owdy9CVWVD2zIe6qomPlgdL6sg9d6ZKL6OU6A1D6P0Mbn0Asnb5aSjaGJ4wm/PgYe2//HHqnHVhhNZlYqPVsn+czPNLELS+7Wmbo4Ok3JeWPbezuI1jwUYB7DN0/pVhgo7dwASNFv4e93mhz7bVwpMwpi77TJk2nEtm0nh8tQU7gDvsXeafhCthOBMwCJfAAU80OWFRHSXMIbjInuMGSXA3PRnZNjkg01Ku2b0V3AZCB7H4E5uuDwtlyRhT99rfW2wF0iFEhSNgS/+69LPx+bjqxyOFb/F7HnAPtPjFOjqE/+ej3hdvIKKaGoOeAlffUhy1HeWittXaV/TeLKD6OKp1Tj4pjHZBgOKIdEpMIiJQpI117rOz13mYbJYGcZpqmz4MS1rioQC+jwsPld92+QvnVunTK9Ss6FfdRrN5V1ninNVCtPuV+dMJFezwMnnD6UEY6yJpvOBPmxGWNz5qPl6PD/qnIpLS6E/ZCvtPLDourEMDntXhOjGNAFn1qbH8CNDKbuFd+CZB5yjme63dbbTpkBqk62kB90UP2CMh4BbG6tdXsH6mP8TFkqPLRQ8K/Qnkmdgk8C/FOcTGzswi8cZn57VapOsf0+hPIOwg2dHevxYeUS0DOJjuXx6gKhVbYEm/FE7pGjzG5PXnds/O4ad9AIzBl2D0GNOpogLkHWlcIOMyG+BLW0LOyYHDehZowO3dvx2B8wllCBRv0M5jAMfpmo1XwYWw+y6JjHee+MpmISJohTeMMToi8DgK2NHn3QS9TMiM2KsInSgRueRGl3b9ZWeqgRtEAfEAFKxSUSgww+19KNpRj1Xbzr7sZ4/m6wjIvX9PWmMRkH4uXCKmc7pK24jW4h8IAkmAuvWPAM2BU45/IsH5H5cRyNMQFn4aYdradFGbAskkKhgxttyAuAfuyfugGw4E9ZA2IpucGwzjlZhrnebFYf8BNc1lRkbHDokpjen9f4v0q/G0bWcsTJYuA0G42NQkYtXWGm/bqwqs1KszvItSVbKTM0EifpS0lbglaNuOC3c7DdnzBwIQ1PKM1tkmAxykXueUIqjC1oZgYhOPIUypNwCQ5e6kTXOpiADWcTNpSBvOmKiDN3DovCUvep2GpnhPoHGsl4PTlc+mBbWd/7ftJI/KDa68ALEsUBCMsVSWXaYfzGT4cGoFvGA+kMUQ/5HHKMtqbJNZQhvvoTyPbxWO1ImR7ld1WwmnbMLZTmxgMKoADW91GBTKDkCp9aiN458hSh5ukX6+OlQ1IquKQh1H50MbVTPrfCjFDAnuXglmDH8bIlEP2EPbdMBUU53KVv3hecYxrmjVgzVixjyCrJOhGBA21reNwtO2lzeKgD97ej6ru/L9NYfqEYYpIFbkdCEPySINDqVMCn4AAGdUAZmhrHRNjG3vjpnnJZT1ScKlxk2Umvk2QQ6RnzYTHCG5uZjqysuBS+qq4s/xg+JINbmoQuNxTcIQz1Q/2jqjYestn24g8zzDP3VD/R+sJfaNX/XeF1T1jnSnw1DtPJEPNYhpOzWMBicfVpWqvHUlc6Z/YJ+SQV7t1IC1c/aLFEhd9/a9tzOsSrzKiiBczqtYDGSrIjjGGtgyJvE2uiEeJb2EOrzXDog8A8UVcnZuxzPt8JwlaPVY0tnjzNsM4Z4Odr6jazX5LwIFTgftw6EW3fVwPCqiPK0SsWlwAnKcfsbZ+it3RjbjnT0Sv881cEAYctMh546LHf6Y+IbEvm3c0Dn/Rjcqz4YIuf/uvohEuR68utoLIk84BAWgWqbB5hCrBQFxn9M/pZDw772HT84msH/hB/RdJc03aaWi2ikRnZZoybpIMSu+PbhLkm73z9CBId/na3L6p3OKSmixK0lKpgIdR+FkdUUHuvr43Bi13/jE/EIwchqsOSWqNdsLtSOBFycCYouaMtK9k9raMObJ/5aqeoAgBIxawzXHI5eHXM5UTwDuVOMfsU4blgLnmwZe1PhniCJMXCl0YGRWWrMwH78YAVJ6BuOAqTBslRLIBCisxJkib95DAy3rbT0WuT4qqWGBcga9yc0QrgOYMEPqR3sIf/TDGb4KO9HUQ2hHNU4vxoz3rLz3UYgoP4nfR9xi/VlKXRx56npe4R8oNSGgsPSiQ+mYI1TEH1p2xmYHGkwlja9EvRPHMcaN+sredFP/QcKpIN7EbN7SG1pnCNldz6LJnzKiGjIFSOkIppqBG5JjxqqN2+SBOdsJiMVbMZVqLolTNnEWCFUYWikY3lfLHjLlRPLptPWsvbUrBjTQosMEx60lfe56yed7S7SZKxcoWPCMZWrlxQsMaz/4f4EHgvAj7DybhyfoHuiLwKqmklyqqAV2GPZPk8Hq64Zsad936tPlOJ8TPMpT8zjfbioIPHpPlhzhfnsCMx86/5twewDM3F74e18kyIxtVAeUdo9l+vOa37nDIab/R1T38WGnV45+hjrZV61yIlfkVFFV7gbtwUg3E1DRJWbOTKAIAAA=" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="" />
+
+
+<script src="/Telerik.Web.UI.WebResource.axd?_TSM_HiddenField_=ctl04_seamless_script_manager_TSM&amp;compress=1&amp;_TSM_CombinedScripts_=%3b%3bSystem.Web.Extensions%2c+Version%3d4.0.0.0%2c+Culture%3dneutral%2c+PublicKeyToken%3d31bf3856ad364e35%3aen-GB%3a5be0f87d-5de1-47e7-ad47-5024518166a0%3aea597d4b%3bOpenCities.CustomControls%3aen-GB%3af97714c8-19f6-43a7-aa7b-897791a075ff%3a8e1d32bf" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=aR3HkSWfqBgdpbeizQT4l4zutKfjED9cdqBEksXAehj3o76rqWXXNZphyjto5Rx2m2hX_UOTFYRgss0y-V7fuF57ZgJJBncBEshCXqtjRvNnF6reG8G_q8HZIN9-S076CxQnqMbvFmOUB6O7Obb0ZPIWjNpx05v7tNux1-MZ7RlvA69aLIOKjogsa_56JojupztYV09J7eHMTA0olF1-naytudS2JT5up33oyfHh3m7ftt7yA0FuJp1OIhy6V6g7CD2MYVSI1VXUHhYmv3G9vMZBeUXwPDAd3jYOSuD_XmgKc09AkTnoQKch1Jts21XRpKh1_wW3y2BNa7oCxp_8wf-TgKAy0LE_Bm4uPaarNrKQveSD-1nauAADpZsqvujwgk0AGvuoy1_BQo0kZeLjw-GUQ_U8IHnjD2t1P9HRCsK9Wo6AjzA11fZuV0_xs6qV0" type="text/javascript"></script>
+    
+<script type="text/javascript">
+    try{
+        function SeamlessEndRequestHandler(sender, args) {
+            try {
+                var dataItems = args.get_dataItems();
+                if(dataItems.ctl04_seamless_script_manager)
+                    document.getElementById('__SEAMLESSVIEWSTATE').value = dataItems.ctl04_seamless_script_manager;
+            }
+            catch (e) { }
+        }
+
+        Sys.WebForms.PageRequestManager.getInstance().add_endRequest(SeamlessEndRequestHandler);
+    }
+    catch (e) { }
+</script>
+
+    <div class="unsupported-browser-warning js-element"></div>
+    
+    <div hidden>
+        <span id="new-window-0">opens in new tab or window </span>
+    </div>
+    <div class="overlay-container"></div>
+    
+    <div class="background-container">
+        <div class="page-container">
+            <!-- OC Layout Element GROUP TEMPLATE -->
+            <!--groupTemplateStart--><header>
+            <div class="toolbar-outer-container">
+  <div class="toolbar-inner-container clearfix">
+    <div class="toolbar-item toolbar-quicklinks toolbar-display-dropdown">
+	<button type="button" aria-controls="toolbar-quicklinks-drop-down" aria-expanded="false" class="toolbar-button toolbar-button-quicklinks js-element"><span>Quick Links</span><i aria-hidden="true"></i></button>	
+	<div id="toolbar-quicklinks-drop-down" class="toolbar-drop-down toolbar-quicklinks-drop-down clearfix">
+		<ul>
+		  <li><a href="https://www.pittsburghpa.gov/Resident-Services/Snow-Removal/Snow-Response-Updates" class="oc-icon-b oc-i--none link-type-internal"><span>Weather Response</span></a></li><li><a href="https://www.pittsburghpa.gov/Resident-Services/311" class="oc-icon-b oc-i--none link-type-internal"><span>311</span></a></li><li><a href="https://www.pittsburghpa.gov/Site-Footer/Footer-Widgets/Contact-Us" class="oc-icon-b oc-i--none link-type-internal"><span>Contact</span></a></li><li><a href="https://www.facebook.com/city.of.pittsburgh/" class="oc-icon-b oc-i-facebook link-type-external link-hide-text" target="_blank"><span>Facebook</span></a></li><li><a href="https://twitter.com/Pittsburgh?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" class="oc-icon-b oc-i-x link-type-external link-hide-text" target="_blank"><span>Twitter</span></a></li><li><a href="https://www.youtube.com/c/CityChannelPittsburgh" class="oc-icon-b oc-i-youtube link-type-external link-hide-text" target="_blank"><span>Youtube</span></a></li>
+		</ul>
+	</div>
+</div><div class="toolbar-item toolbar-language notranslate toolbar-display-dropdown"><div class="no-js-element">
+		  <ul>
+		    <li id="toolbar-language-option-en-us-noscript"><a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Street-Maintenance?oc_lang=en-US" class="lang-item lang-en-us" data-translate-to="en-us" lang="en-US">English<span class="visuallyhidden"> Select this as your preferred language</span></a></li>
+          </ul>
+		</div>
+	<button type="button" role="combobox" aria-controls="toolbar-language-drop-down" aria-expanded="false" aria-haspopup="listbox" aria-autocomplete="none" aria-labelledby="toolbar-language-label" class="toolbar-button toolbar-button-language js-element">  
+        <span class="toolbar-language-globe-icon" aria-hidden="true"></span>
+        <span id="toolbar-language-label" class="current-language">
+            Select a language to translate to
+		</span>
+		<i aria-hidden="true"></i>
+	</button>
+	<div id="toolbar-language-drop-down" role="listbox" aria-label="Available languages" class="toolbar-drop-down toolbar-language-drop-down js-element clearfix">
+		<ul role="group">
+		    <li role="presentation"><a id="toolbar-language-option-en-us" role="option" aria-selected="true" href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Street-Maintenance?oc_lang=en-US" class="lang-item lang-en-us" data-translate-to="en-us" lang="en-US">English<span class="visuallyhidden"> Select this as your preferred language</span></a></li>
+        </ul>
+	</div></div>
+  </div>
+</div>
+            <div class="header-outer-container">
+    <div class="header-container header-layout-4  clearfix">
+			<div class="header-site-logo">
+				<a href="https://www.pittsburghpa.gov/Home" lang="en-US" aria-label="City of Pittsburgh, PA - Home - Logo">
+				</a>
+			</div>
+      
+		    <div class="mobile-search-btn js-element">
+		        <button><i aria-hidden="true"></i><span class="mobile-search-btn-text"><span class="visuallyhidden">Open </span>Search</span></button>
+		    </div>
+		    <div class="header-website-settings">
+                <button id="btn-mob-nav" type="button" aria-expanded="false" aria-controls="nav">
+                    <i aria-hidden="true"></i><span class="side-menu-btn-text">Menu</span>
+                </button>
+        	</div>
+          <div class="navigation-outer-container">
+	<div id="nav" role="navigation" class="navigation-container  navigation-container-option-8" data-menu-type="horizontal" aria-label="primary">
+        <div class="grid">
+            <div class="col-xs-12">              
+                <ul class="sf-menu mega-menu" id="sc-main-menu"><li class="nav-section-quarters-1 nav-active-path  first-item nav-item-seq-1">
+<a href="https://www.pittsburghpa.gov/Resident-Services" class="nav-level-1 nav-has-children"  target="">
+	<i class="item-icon" aria-hidden="true"></i><span class="item-text">Resident Services</span>
+</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-1" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-1" class="second-level-container ch-11">
+
+          
+            <li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling" class="nav-has-children"  target="">Trash & Recycling</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-1" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-1" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Collection-Schedule-and-Newsletter"  target="">Collection Schedule and Newsletter</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Curbside-Pick-Up"  target="">Curbside Pick Up</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Commercial-Recycling"  target="">Commercial Recycling</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Special-Event-Recycling"  target="">Special Event Recycling</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources"  target="">Drop-Off Info & Additional Resources</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Environmental-Enforcement"  target="">Environmental Enforcement</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/311" class="nav-has-children"  target="">311</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-2" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-2" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311"  target="">Contacting 311</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/A-Z-Frequently-Visited" class=""  target="">A - Z: Frequently Visited</a></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Americans-with-Disabilities-Act-ADA-Disability-Rights" class="nav-has-children"  target="">Americans with Disabilities Act (ADA) & Disability Rights</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-4" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-4" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Americans-with-Disabilities-Act-ADA-Disability-Rights/Disability-Resources-Center"  target="">Disability Resources Center</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Americans-with-Disabilities-Act-ADA-Disability-Rights/City-County-Task-Force-on-DisabilitIes"  target="">City County Task Force on Disabilities</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Americans-with-Disabilities-Act-ADA-Disability-Rights/Make-an-Accommodations-Request"  target="">Make an Accommodations Request</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Americans-with-Disabilities-Act-ADA-Disability-Rights/City-County-Building-Website-Accessibility"  target="">City County Building & Website Accessibility</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Americans-with-Disabilities-Act-ADA-Disability-Rights/File-a-Grievance"  target="">File a Grievance</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Americans-with-Disabilities-Act-ADA-Disability-Rights/OEP-News"  target="_self">OEP News</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Americans-with-Disabilities-Act-ADA-Disability-Rights/A.D.A.-Frequently-Asked-Questions"  target="">A.D.A. Frequently Asked Questions</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Snow-Removal" class="nav-has-children"  target="">Snow Removal</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-5" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-5" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Snow-Removal/Snow-Response-Updates"  target="">Snow Response Updates</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Snow-Removal/Snow-Ice"  target="">Snow & Ice</a></li></ul></li><li class="second-level-item nav-active-path "><a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance" class="nav-has-children"  target="">Road Maintenance</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-6" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-6" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Traffic-Calming"  target="_self">Traffic Calming</a></li><li  class="third-level-item nav-active-path nav-active-page"><a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Street-Maintenance"  target="">Street Maintenance</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Paving-Schedule"  target="">Paving Schedule</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Potholes"  target="">Potholes</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Road-Safety"  target="">Road Safety</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Snow-Removal"  target="_self">Snow Removal</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Food-Programs" class="nav-has-children"  target="">Food Programs</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-7" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-7" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Food-Programs/After-School-Feeding-Program"  target="">After School Feeding Program</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Food-Programs/Summer-Food-Program"  target="">Summer Food Program</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Food-Programs/BigBurgh"  target="">BigBurgh</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Pets-Animals" class="nav-has-children"  target="_self">Pets & Animals</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-8" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-8" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Pets-Animals/Dog-License"  target="_self">Dog License</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Pets-Animals/Animal-Control"  target="_self">Animal Control</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Community-Programming" class="nav-has-children"  target="">Community Programming</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-9" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-9" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Community-Programming/Civic-Leadership-Academy"  target="">Civic Leadership Academy</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Community-Programming/Love-Your-Block"  target="">Love Your Block</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Community-Programming/City-Cuts"  target="">City Cuts</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Community-Programming/Snow-Angels"  target="">Snow Angels</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Immigrant-and-Refugee-Affairs" class=""  target="_self">Immigrant and Refugee Affairs</a></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Tree-Resources" class="nav-has-children"  target="_self">Tree Resources</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-11" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-11" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Tree-Resources/Tree-Planting"  target="_self">Tree Planting</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Tree-Resources/Request-Tree-Work"  target="_self">Request Tree Work</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Resident-Services/Tree-Resources/Forestry-Division"  target="_self">Forestry Division</a></li></ul></li></ul></li>
+          
+            <li class="nav-section-quarters-1   nav-item-seq-2">
+<a href="https://www.pittsburghpa.gov/Recreation-Events" class="nav-level-1 nav-has-children"  target="">Recreation & Events</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-2" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-2" class="second-level-container ch-6">
+
+          
+            <li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks" class="nav-has-children"  target="">CitiParks - Department of Parks & Recreation</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-1" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-1" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks"  target="">Our Parks</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers"  target="">Recreation Centers</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Kids"  target="">For Kids</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors"  target="">For Seniors</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Tennis"  target="">Tennis</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Aquatics"  target="">Aquatics</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Outdoor-Activities"  target="">Outdoor Activities</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports"  target="">CitiSports</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink"  target="">Schenley Skating Rink</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Greenways"  target="_self">Our Greenways</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits"  target="">Park Permits</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Special-Events"  target="_self">Special Events</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/City-Farms-Garden-Program"  target="_self">City Farms Garden Program</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Park-Facilities" class="nav-has-children"  target="">Park Facilities</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-2" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-2" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Park-Facilities/The-Neill-Log-House"  target="">The Neill Log House</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Stewardship-Gardening" class="nav-has-children"  target="">Stewardship & Gardening</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-3" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-3" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Stewardship-Gardening/Adopt-A-Lot-Program"  target="_self">Adopt-A-Lot Program</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Stewardship-Gardening/City-Farms-Garden-Program"  target="_self">City Farms Garden Program</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Stewardship-Gardening/Community-Garden-Plots"  target="">Community Garden Plots</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Stewardship-Gardening/Greenways-Stewardship-Program"  target="_self">Greenways Stewardship Program</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Stewardship-Gardening/Help-A-Lot-Program"  target="_self">Help-A-Lot Program</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events" class="nav-has-children"  target="">Special Events</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-4" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-4" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Art-on-Braddock"  target="">Art on Braddock</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Black-History-Month"  target="">Black History Month</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Cinema-in-the-Park"  target="">Dollar Bank Cinema in the Park</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Community-Festival-Program-Grant"  target="">Community Festival Program Grant</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Concerts"  target="">Summer Concert Series</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Farmers-Markets"  target="">Farmers Markets</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Footraces"  target="">Community Footraces</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Independence-Day-Celebration"  target="">Independence Day Celebration</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Gingerbread-House-Competition"  target="_blank">Annual Gingerbread House Competition</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Holidays-At-City-County-Building"  target="">Holidays At The City-County Building</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Juneteenth-Celebrations"  target="">Juneteenth Celebrations</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Pistons-in-the-Park"  target="">Pistons in the Park Car Cruise-In</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Line-Dancing"  target="">Summer Soul Line Dancing</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Summer-Guide"  target="">Summer Guide</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Contact-Special-Events"  target="">Contact Special Events</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Events" class="nav-has-children"  target="">Events</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-5" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-5" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Events/Pittsburgh-Cultural-Activities"  target="">Pittsburgh Cultural Activities</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Film-Event-Management" class="nav-has-children"  target="">Film & Event Management</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-6" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-6" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Film-Event-Management/Important-Documents"  target="">Important Documents</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Film-Event-Management/Special-Event-Block-Party-Permitting"  target="">Special Event & Block Party Permitting</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Film-Event-Management/Film-Permits"  target="">Film Permits</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Film-Event-Management/Public-Demonstration-Permits"  target="">Public Demonstration Permits</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Film-Event-Management/Special-Events-Committee"  target="">Special Events Committee</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Recreation-Events/Film-Event-Management/Public-Event-Calendar"  target="_blank">Public Event Calendar</a></li></ul></li></ul></li>
+          
+            <li class="nav-section-quarters-2   nav-item-seq-3">
+<a href="https://www.pittsburghpa.gov/City-Government" class="nav-level-1 nav-has-children"  target="">City Government</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-3" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-3" class="second-level-container ch-8">
+
+          
+            <li class="second-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-Mayor" class="nav-has-children"  target="">The Mayor</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-1" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-1" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-Mayor/Biography"  target="">Biography</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-Mayor/The-Mayors-Cabinet"  target="">The Mayor's Cabinet</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-Mayor/Press-Releases"  target="">Press Releases</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-Mayor/Contact-Mayor-OConnor"  target="">Contact Mayor O'Connor</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-Mayor/Letters-of-Support-Requests"  target="">Letters of Support Requests</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-Mayor/Executive-Orders"  target="">Executive Orders</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-Mayor/Office-of-Immigrant-and-Refugee-Affairs"  target="">Office of Immigrant and Refugee Affairs</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-Mayor/City-County-Building"  target="">City-County Building</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-Mayor/Mayors-of-Pittsburgh"  target="">Mayors of Pittsburgh</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-Mayor/Proclamation-Requests"  target="">Proclamation Requests</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-Mayor/Pittsburgh-America-250-City-Art-Poster-Project"  target="">Pittsburgh America 250 City Art Poster Project</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/City-Controllers-Office" class="nav-has-children"  target="">City Controller</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-2" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-2" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/City-Controllers-Office/About-the-Controller"  target="">About the Controller</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/City-Controllers-Office/Fiscal-Focus-PGH"  target="_blank">Fiscal Focus PGH</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/City-Controllers-Office/Audits-Reports"  target="">Audits & Reports</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/City-Controllers-Office/Unclaimed-Property"  target="">Unclaimed Property</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/City-Controllers-Office/Campaign-Finances"  target="_self">Campaign Finances</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/City-Controllers-Office/Disclosure-of-Interest-Reports"  target="_self">Disclosure of Interest Reports</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/City-Controllers-Office/Prevailing-Wage-for-Public-Work-Projects"  target="">Prevailing Wage for Public Work Projects</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-City-Council" class="nav-has-children"  target="">The City Council</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-3" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-3" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts"  target="">Districts</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office"  target="">Clerk's Office</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-City-Council/Neighborhoods-Wards"  target="">Neighborhoods & Wards</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-City-Council/Legislative-Information"  target="">Legislative Information</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-City-Council/Council-Budget-Office"  target="">Council Budget Office</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/The-City-Council/Council-Contacts"  target="">City Council Contacts</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Finance-Budget" class="nav-has-children"  target="">Finance & Budget</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-4" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-4" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Finance-Budget/Announcements"  target="">Announcements</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Finance-Budget/Campaign-Finances"  target="">Campaign Finances</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Finance-Budget/Dog-Licenses"  target="_self">Dog Licenses</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Finance-Budget/Finance-Fee-Schedule"  target="">Fee Schedule</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget"  target="">Management & Budget</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Finance-Budget/New-Business-Registration"  target="">New Business Registration</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Finance-Budget/Real-Estate"  target="">Real Estate</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Finance-Budget/Real-Estate-Tax-Certification-Letter"  target="">Real Estate Tax Certification Letter</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Finance-Budget/Taxes"  target="">Taxes</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Boards-Authorities-Commissions" class="nav-has-children"  target="">Boards, Authorities, Commissions</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-5" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-5" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Boards-Authorities-Commissions/Member-Rosters"  target="_blank">Member Rosters</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Boards-Authorities-Commissions/Agendas-Minutes"  target="_blank">Agendas & Minutes</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Boards-Authorities-Commissions/List-of-Boards-Authorities-Commissions"  target="">List of Boards, Authorities, Commissions</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Legal-Services" class="nav-has-children"  target="">Legal Services</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-6" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-6" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Legal-Services/Department-of-Law"  target="">Department of Law</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Legal-Services/Office-of-Equal-Protection"  target="">Office of Equal Protection</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Legal-Services/Commission-on-Human-Relations"  target="_self">Commission on Human Relations</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Legal-Services/Ethics-Hearing-Board"  target="_self">Ethics Hearing Board</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Legal-Services/Office-of-Municipal-Investigations"  target="">Office of Municipal Investigations</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Legal-Services/City-Ordinances"  target="_blank">City Ordinances</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Legal-Services/File-a-Claim-with-Law"  target="_self">File a Claim with Law</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Legal-Services/Right-to-Know"  target="_self">Right to Know</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Jobs" class="nav-has-children"  target="">Jobs</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-7" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-7" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Jobs/Careers"  target="_blank">Careers</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Jobs/Human-Resources-and-Civil-Service"  target="">Human Resources and Civil Service</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/Jobs/Internships"  target="_blank">Internships</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/City-Information" class="nav-has-children"  target="">City Information</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-8" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-8" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/City-Information/City-Directory"  target="">Number Directory</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/City-Information/City-Press-Release-Archive"  target="">City Press Release Archive</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/City-Information/City-Channel-Pittsburgh"  target="">City Channel Pittsburgh</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/City-Government/City-Information/Pittsburghs-Flag-Great-Seal"  target="">Pittsburgh's Flag & Great Seal</a></li></ul></li></ul></li>
+          
+            <li class="nav-section-quarters-2   nav-item-seq-4">
+<a href="https://www.pittsburghpa.gov/Safety" class="nav-level-1 nav-has-children"  target="">Safety</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-4" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-4" class="second-level-container ch-7">
+
+          
+            <li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Police" class="nav-has-children"  target="">Police</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-1" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-1" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Police/Police-Zones"  target="">Police Zones</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Police/Police-Officer-Recruitment"  target="">Police Officer Recruitment</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Police/File-a-Police-Report"  target="">File a Police Report</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Police/Submit-a-Tip"  target="">Submit a Tip</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Police/Submit-a-Silent-Complaint"  target="">Submit a Silent Complaint</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Police/Compliment-an-Officer"  target="">Compliment an Officer</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Police/Police-Data-Portal"  target="">Police Data Portal</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Police/Branches"  target="">Branches</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Police/About-Police"  target="">About Police</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Fire" class="nav-has-children"  target="">Fire</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-2" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-2" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Fire/Districts-Zones"  target="">Fire Station Location Map</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Fire/About-Fire"  target="">About Bureau of Fire</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Fire/Firefighter-Recruitment"  target="">Firefighter Recruitment</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Fire/Girls-Firefighter-Camp"  target="">Girls Firefighter Camp</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Fire/Citizens-Fire-Academy"  target="">Citizens Fire Academy</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Fire/Fire-Safety-Programs"  target="">Fire Safety Programs</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Fire/Fire-Permit-Information"  target="">Fire Permit Information</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Fire/Annual-Reports"  target="">Annual Reports</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Fire/Bureau-of-Fire-Contacts"  target="">Bureau of Fire Contacts</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Animal-Care-Control" class="nav-has-children"  target="">Animal Care & Control</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-3" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-3" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Animal-Care-Control/For-Pet-Owners"  target="">For Pet Owners</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Dog-Licenses"  target="">Dog Licenses</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Animal-Care-Control/SpayNeuter-Program"  target="">Spay/Neuter Program</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Stray-Animals"  target="">Stray Animals</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Rodent-Baiting-Program"  target="">Rodent Baiting Program</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Beekeeping-and-Farm-Animal-Permits"  target="">Beekeeping and Farm Animal Permits</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Living-with-Wildlife"  target="">Living with Wildlife</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Animal-Control-FAQs"  target="">Animal Control FAQs</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Contact-Animal-Control"  target="">Contact Animal Control</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Emergency-Medical-Services" class="nav-has-children"  target="">Emergency Medical Services</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-4" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-4" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Emergency-Medical-Services/Ambulance-Division"  target="">Ambulance Division</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Emergency-Medical-Services/Rescue-Division"  target="">Rescue Division</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Emergency-Medical-Services/Special-Programs"  target="">Special Programs</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Emergency-Medical-Services/Special-Event-Operations"  target="">Special Event Operations</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Emergency-Medical-Services/Training-Division"  target="">Training Division</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Emergency-Medical-Services/Annual-Reports"  target="">Annual Reports</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Emergency-Medical-Services/EMS-Contacts"  target="">EMS Contacts</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Emergency-Medical-Services/Privacy-Practices"  target="">Privacy Practices</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Emergency-Medical-Services/Become-a-Paramedic"  target="">Become a Paramedic</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Emergency-Medical-Services/Freedom-House-EMT-Training"  target="">Freedom House EMT Training</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety" class="nav-has-children"  target="">Office of Community Health and Safety</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-5" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-5" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety/Health-and-Safety-Resources"  target="">Health and Safety Resources</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety/Meet-the-Staff"  target="">Meet the Staff</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety/Community-Office-Hours"  target="">Community Office Hours</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety/Join-Our-Team"  target="">Join Our Team</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety/Community-Engagement"  target="">Community Engagement</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety/Announcements-Press-Releases"  target="">Announcements & Press Releases</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety/Newsletter"  target="">Newsletter</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety/Contact-Form"  target="">Contact Form</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Public-Safety" class="nav-has-children"  target="">Public Safety</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-6" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-6" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Public-Safety/Emergency-Management-and-Homeland-Security"  target="">Emergency Management and Homeland Security</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Public-Safety/Office-of-Film-Event-Management"  target="_self">Office of Film & Event Management</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Public-Safety/Park-Rangers"  target="_self">Park Rangers</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Public-Safety/Nighttime-Economy"  target="">Nighttime Economy</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Public-Safety/Office-of-Community-Services-Violence-Prevention"  target="">Office of Community Services & Violence Prevention</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Public-Safety/Public-Safety-Contacts"  target="">Public Safety Contacts</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Alerts" class="nav-has-children"  target="">Alerts</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-7" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-7" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Alerts/Public-Safety-Blotter"  target="">Public Safety Blotter</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Alerts/Public-Safety-Press-Releases"  target="">Public Safety Press Releases</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Alerts/Emergency-Updates"  target="">Emergency Updates</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Safety/Alerts/Public-Safety-Press-Release-Archive"  target="_self">Public Safety Press Release Archive</a></li></ul></li></ul></li>
+          
+            <li class="nav-section-quarters-3   nav-item-seq-5">
+<a href="https://www.pittsburghpa.gov/Business-Development" class="nav-level-1 nav-has-children"  target="">Business & Development</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-5" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-5" class="second-level-container ch-9">
+
+          
+            <li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning" class="nav-has-children"  target="">City Planning</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-5-nav-item-seq-1" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-5-nav-item-seq-1" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/About-City-Planning"  target="">About City Planning</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar"  target="">City Planning Meeting Calendar</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/Public-Notices"  target="">City Planning Public Notices</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/Commissions-Boards"  target="">Commissions & Boards</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Programs"  target="">City Planning Programs</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Projects"  target="">City Planning Projects</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/Development-Review"  target="">Development Review</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/Historic-Preservation-Program"  target="">Historic Preservation</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/Housing"  target="">Housing</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/Neighborhood-Planning"  target="">Neighborhood Planning</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/Master-Neighborhood-Plans"  target="">Master & Neighborhood Plans</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/Public-Art"  target="">Public Art Program</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/Sustainability"  target="">Sustainability</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/City-Planning/Letters-of-Support"  target="">Letters of Support</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure" class="nav-has-children"  target="">Mobility and Infrastructure</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-5-nav-item-seq-2" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-5-nav-item-seq-2" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/About-Mobility-and-Infrastructure"  target="">About Mobility and Infrastructure</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Maps"  target="">Maps</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Plans"  target="">Plans</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Transportation-Development-Review"  target="">Transportation Development Review</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Right-of-Way-Management"  target="">Right-of-Way Management</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections" class="nav-has-children"  target="">Permits, Licenses, and Inspections</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-5-nav-item-seq-3" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-5-nav-item-seq-3" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Permitting"  target="">Permitting</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Licensing"  target="">Licensing</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Enforcement"  target="">Enforcement</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/OneStopPGH-Permit-Center"  target="">OneStopPGH Permit Center</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/References-Resources-and-Forms"  target="">References, Resources, and Forms</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Appeals"  target="">Appeals</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/About-PLI"  target="">About PLI</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Contacts"  target="">PLI Contacts</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Fees"  target="">PLI Fees</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/PLI-Training-and-Development"  target="">PLI Training and Development</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Digital-Equity-In-Pittsburgh" class="nav-has-children"  target="">Digital Equity In Pittsburgh</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-5-nav-item-seq-4" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-5-nav-item-seq-4" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Digital-Equity-In-Pittsburgh/Community-Collaborations"  target="">Community Collaborations</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Digital-Equity-In-Pittsburgh/Media-and-Information-Resources"  target="">Media and Information Resources</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/PGH-Lab" class="nav-has-children"  target="">PGH Lab</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-5-nav-item-seq-5" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-5-nav-item-seq-5" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/PGH-Lab/Home"  target="_self">Home</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/PGH-Lab/Benefits"  target="">Benefits</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/PGH-Lab/Alumni"  target="">Alumni</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/PGH-Lab/PGH-Lab-FAQ"  target="">PGH Lab FAQ</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/PGH-Lab/Contact-PGH-Lab"  target="">Contact PGH Lab</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/PGH-Lab/Program-Rules-Regulations"  target="">Program Rules & Regulations</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/PGH-Lab/Publications"  target="">Publications</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Public-Works" class="nav-has-children"  target="">Public Works</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-5-nav-item-seq-6" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-5-nav-item-seq-6" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Public-Works/About-Public-Works"  target="">About Public Works</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Public-Works/Contact-Public-Works"  target="">Contact Public Works</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Public-Works/Environmental-Services"  target="_self">Environmental Services</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Public-Works/Architecture-Division"  target="">Architecture Division</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Public-Works/Street-Maintenance-Bureau"  target="_self">Street Maintenance Bureau</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Public-Works/Forestry-Division"  target="">Forestry Division</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Geographic-Information-Systems-Mapping-Open-Data" class="nav-has-children"  target="">Geographic Information Systems, Mapping & Open Data</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-5-nav-item-seq-7" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-5-nav-item-seq-7" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Geographic-Information-Systems-Mapping-Open-Data/Geographic-Information-System-GIS-Mapping"  target="">Geographic Information System (GIS) & Mapping</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Geographic-Information-Systems-Mapping-Open-Data/PGH-Open-Data"  target="_self">PGH Open Data</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Geographic-Information-Systems-Mapping-Open-Data/Related-Links-Resources"  target="">Related Links & Resources</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Procurement" class="nav-has-children"  target="">Procurement</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-5-nav-item-seq-8" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-5-nav-item-seq-8" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Procurement/Beacon"  target="">Welcome to Beacon</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Procurement/Beacon-FAQs"  target="">Beacon FAQs</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Procurement/Bid-Opportunities"  target="">Bid Opportunities</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Procurement/Current-Contracts"  target="_blank">Current Contracts</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Procurement/Procurement-Resources"  target="">Procurement Resources</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Procurement/City-Buying-Plan"  target="">City Buying Plan</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Procurement/Certified-Vendor-List"  target="_blank">Certified Vendor List</a></li></ul></li><li class="second-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Small-Business-Resources" class="nav-has-children"  target="">Small Business Resources</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-5-nav-item-seq-9" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-5-nav-item-seq-9" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Small-Business-Resources/OneStopPGH-Tips-for-Small-Businesses"  target="">OneStopPGH Tips for Small Businesses</a></li><li  class="third-level-item  "><a href="https://www.pittsburghpa.gov/Business-Development/Small-Business-Resources/Startup-Resources"  target="">Startup Resources</a></li></ul></li></ul></li>
+          
+            </ul>
+            </div>
+        </div>
+    </div>
+</div>
+			
+			<div class="header-search-control-container" id="header-search">
+				<div class="search-inner-container">
+					<div class="sc-search-panel">
+	<label for="ctl08_txtSearch" id="ctl08_lblSearch" class="sc-search-label">Search</label><input name="ctl08$txtSearch" type="text" id="ctl08_txtSearch" class="sc-search-text" placeholder="Search for a service or a page" /><input type="submit" name="ctl08$btnSearch" value="Search" id="ctl08_btnSearch" class="sc-search-button" />
+</div>
+					<div role="status" id="predictiveResults"></div>
+				</div>
+			</div>
+    </div>
+</div>
+
+            
+            </header>
+            <div class="content-outer-container">
+                <div id="main" role="main" class="main-outer-container clearfix">
+                        
+                        <div class="content-main-container">
+                            <div class="grid">
+					            <div class="col-xs-12">
+						            <nav id="breadcrumbs-container" aria-label="You Are Here :">
+							            <span role="list">
+<span role="listitem">
+	<a href="https://www.pittsburghpa.gov/Home"  lang="en-US">Home</a>
+	<span class="nav-separator" aria-hidden="true" role="presentation">/</span>
+</span>
+          <span role="listitem"><a href="https://www.pittsburghpa.gov/Resident-Services" >Resident Services</a><span class='nav-separator' aria-hidden="true" role="presentation">/</span></span><span role="listitem">
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance" >
+		Road Maintenance
+	</a>
+	<span class='nav-separator' aria-hidden="true" role="presentation">/</span>
+</span>
+<span class="current-page" role="listitem" aria-current="page" >Street Maintenance</span>
+          </span>
+						            </nav>
+					            </div>
+                      
+					            <div class="col-xs-12">
+						            <div class="main-inner-container">
+                                        <div class="grid">							
+								            <div class="col-lg-4">								
+									            <div id="sub-navigation-outter-container" role="navigation" aria-label="Section Navigation">
+									            &nbsp;
+									            <div id="sub-navigation-container">
+                                <p class="sub-nav-header" role="heading" aria-level="2" id="in-this-section" >
+	In This Section
+</p>
+<ul><li class='nav-level-1   nav-has-children'>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling"  target="">Trash & Recycling</a>
+	
+</li><li class='nav-level-1   nav-has-children'>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/311"  target="">311</a>
+	
+</li><li class='nav-level-1   '>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/A-Z-Frequently-Visited"  target="">A - Z: Frequently Visited</a>
+	
+</li><li class='nav-level-1   nav-has-children'>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Americans-with-Disabilities-Act-ADA-Disability-Rights"  target="">Americans with Disabilities Act (ADA) & Disability Rights</a>
+	
+</li><li class='nav-level-1   nav-has-children'>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Snow-Removal"  target="">Snow Removal</a>
+	
+</li><li class='nav-level-1 nav-active-path  nav-has-children'>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance"  target="">Road Maintenance</a>
+	<ul><li class='nav-level-2   '>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Traffic-Calming"  target="_self">Traffic Calming</a>
+	
+</li><li class='nav-level-2 nav-active-path nav-active-page nav-has-children'>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Street-Maintenance"  target="">Street Maintenance</a>
+	<ul><li class='nav-level-3   '>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Street-Maintenance/Street-Sweeping"  target="">Street Sweeping</a>
+	
+</li><li class='nav-level-3   '>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Street-Maintenance/Disaster-Response"  target="">Disaster Response</a>
+	
+</li></ul>
+</li><li class='nav-level-2   nav-has-children'>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Paving-Schedule"  target="">Paving Schedule</a>
+	
+</li><li class='nav-level-2   '>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Potholes"  target="">Potholes</a>
+	
+</li><li class='nav-level-2   nav-has-children'>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Road-Safety"  target="">Road Safety</a>
+	
+</li><li class='nav-level-2   '>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Snow-Removal"  target="_self">Snow Removal</a>
+	
+</li></ul>
+</li><li class='nav-level-1   nav-has-children'>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Food-Programs"  target="">Food Programs</a>
+	
+</li><li class='nav-level-1   nav-has-children'>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Pets-Animals"  target="_self">Pets & Animals</a>
+	
+</li><li class='nav-level-1   nav-has-children'>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Community-Programming"  target="">Community Programming</a>
+	
+</li><li class='nav-level-1   '>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Immigrant-and-Refugee-Affairs"  target="_self">Immigrant and Refugee Affairs</a>
+	
+</li><li class='nav-level-1   nav-has-children'>
+	<a href="https://www.pittsburghpa.gov/Resident-Services/Tree-Resources"  target="_self">Tree Resources</a>
+	
+</li></ul>
+									            </div>
+									            </div>
+								            </div>
+								            <div class="col-xs-12 col-lg-8">
+							                <div id="main-content" class="main-container clearfix">
+							                  
+                                <!-- OC Layout Element Conent Template -->
+							                  <!--normalTemplateStart--><h1 class='oc-page-title '>Street Maintenance</h1>
+
+<p><img alt="" src="/files/assets/city/v/2/dpw/images/brookline-boulevard.jpg" style="width: 100%;" /></p>
+<h2>Our Mission</h2>
+<p>The City of Pittsburgh Street Maintenance Bureau takes care of the City's needs in street resurfacing, snow and ice removal, street sweeping, disaster response, and land records to help ensure safe and clean streets in our City.</p>
+<p>&nbsp;</p>
+<h2>Divisions Maps</h2>
+<ul>
+<li><a href="/files/assets/city/v/1/dpw/documents/11433_dpwdivision1_36x48.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>DPW Division 1 with DPW Facilities<span class="file-info">(PDF,&nbsp;5MB)</span></a></li>
+<li><a href="/files/assets/city/v/1/dpw/documents/11434_dpwdivision2_36x48.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>DPW Division 2 with DPW Facilities<span class="file-info">(PDF,&nbsp;4MB)</span></a></li>
+<li><a href="/files/assets/city/v/1/dpw/documents/11435_dpwdivision3_36x48.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>DPW Division 3 with DPW Facilities<span class="file-info">(PDF,&nbsp;5MB)</span></a></li>
+<li><a href="/files/assets/city/v/1/dpw/documents/11436_dpwdivision4_36x48.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>DPW Division 4 with DPW Facilities<span class="file-info">(PDF,&nbsp;5MB)</span></a></li>
+<li><a href="/files/assets/city/v/1/dpw/documents/11437_dpwdivision5_36x48.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>DPW Division 5 with DPW Facilities<span class="file-info">(PDF,&nbsp;4MB)</span></a></li>
+<li><a href="/files/assets/city/v/1/dpw/documents/11438_dpwdivisionscouncil_36x48.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>DPW Districts &amp; Facilities with Council Districts<span class="file-info">(PDF,&nbsp;9MB)</span></a></li>
+<li><a href="/files/assets/city/v/1/dpw/documents/11439_dpwfaciltiesneigborhoodcouncil_36x48.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Neighborhood &amp; Council Districts with DPW Facilities<span class="file-info">(PDF,&nbsp;10MB)</span></a></li>
+</ul>
+
+
+      
+
+
+<p style="font-size: 13px; text-align: right;">last updated: 07/23/2025</p>
+
+<!--normalTemplateEnd-->
+                                
+                                
+                                
+							                </div>
+							                </div>
+							             </div>
+						            </div>
+						            </div>
+                        
+					                  </div>
+                        </div>
+                        <div class="back-to-top-container text-center">
+                            <a href="#body-top" id="back-to-top"><i aria-hidden="true"></i><span class="js-visuallyhidden">Back to top</span></a>
+                        </div>
+                </div>
+            </div><!--groupTemplateEnd-->
+            <footer>
+                
+                    <div class="footer-outer-container footer-first-row">
+                        <div class="footer-container clearfix">
+                            <div class="grid grid-pad">
+                                <div class="col-xs-12 col-s-12 col-m-4 col-lg-4 footer-contact" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Contact Us</h3>
+			
+	<p><strong>The City of Pittsburgh</strong><br />
+The City-County Building<br />
+414 Grant Street<br />
+Pittsburgh, PA 15219<br />
+ADA Entrance - Ross Street<br />
+<a href="https://maps.app.goo.gl/q25Dk5FxsHRe3FQe7" target="_blank" title="Opens In new window">View On Map</a><br />
+<a href="tel:412-255-2621" target="_blank">412-255-2621</a></p>
+<p><a href="https://www.pittsburghpa.gov/City-Government/City-Information/City-Directory">Frequently Requested Numbers</a></p>
+
+
+	
+	
+</div><div class="col-xs-12 col-s-12 col-m-4 col-lg-4 footer-social" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Share &amp; Connect</h3>
+			
+	
+	<ul class="footer-links with-icons social-media-links">  <li class="footer-link-facebook">
+	<a href="https://www.facebook.com/city.of.pittsburgh/" target="_blank"  >
+<i aria-hidden="true"></i>Like us on Facebook
+</a>
+</li>
+          <li class="footer-link-x">
+	<a href="https://twitter.com/Pittsburgh?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" target="_blank"  >
+<i aria-hidden="true"></i>Follow us on X
+</a>
+</li>
+          <li class="footer-link-youtube">
+	<a href="https://www.youtube.com/c/CityChannelPittsburgh" target="_blank"  >
+<i aria-hidden="true"></i>Watch us on YouTube
+</a>
+</li>
+           </ul>
+	
+</div><div class="col-xs-12 col-s-12 col-m-4 col-lg-4 footer-links" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Get Involved</h3>
+			
+	
+	<ul class="footer-links without-icons ">  <li>
+<a href="https://www.pittsburghpa.gov/City-Government/Jobs/Careers" target="_blank"  >Careers</a>
+</li>
+          <li>
+<a href="https://www.pittsburghpa.gov/City-Government/Jobs/Internships" target="_blank"  >Internships</a>
+</li>
+          <li>
+<a href="https://engage.pittsburghpa.gov/" target="_blank"  >EngagePGH</a>
+</li>
+          <li>
+<a href="https://www.visitpittsburgh.com/" target="_blank"  >Explore Pittsburgh</a>
+</li>
+           </ul>
+	
+</div>
+                            </div>
+                        </div>
+                    </div>
+                
+                <div class="footer-outer-container footer-second-row">
+                    <div class="footer-container clearfix">
+                        <div class="grid grid-pad footer-secondary-links">
+                            <div class="col-xs-12 col-m-7">
+                                
+                                    <div><a href="https://www.pittsburghpa.gov/City-Government/City-Information/Web-Disclaimers" target="_self"  >Website Disclaimers</a>&nbsp;| <a href="https://www.pittsburghpa.gov/Resident-Services/Americans-with-Disabilities-Act-ADA-Disability-Rights/City-County-Building-Website-Accessibility/Website-Accessibility" target="_self"  >Accessibility</a>&nbsp;| <a href="https://www.pittsburghpa.gov/Sitemap" target="_self"  >Sitemap</a></div>
+                                
+                            </div>
+                            <div class="col-xs-12 col-m-5 powered-by">
+                                <div class="right">
+                                    &copy; 2026 City of Pittsburgh, PA&nbsp;|&nbsp;<span class="powered-by">Powered by <a href="https://granicus.com/solution/govaccess/opencities/" target="_blank">Granicus</a></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="/files/oc-resources/b9015858-988c-48a4-9473-7c193df083e4/JsTextSnippets.js?ocsvclang=en-US" type="text/javascript"></script><script></script>
+    
+    <!-- Google Tag Manager (noscript) --> 
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PFQX7GL" 
+
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript> 
+
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- CitiBot - Ask Rivers -->
+<script src="https://bot.citibot.io/widget.js" defer></script>
+<citibot-chat uuid="c13efbe4-9942-465d-af72-c99338a7952a" env="production"></citibot-chat>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6YKGFYBQNH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6YKGFYBQNH');
+</script>
+    
+    
+
+<script type="text/javascript">
+//<![CDATA[
+window.__TsmHiddenField = $get('ctl04_seamless_script_manager_TSM');//]]>
+</script>
+</form>
+</body>
+</html>
