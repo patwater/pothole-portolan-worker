@@ -1,28 +1,49 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: bcn-iris-catalog
-  name: Incidències, queixes, suggeriments, consultes i agraïments gestionats per l'Ajuntament de Barcelona (IRIS)
+  name: Incidències, queixes, suggeriments, consultes i agraïments gestionats per l'Ajuntament de Barcelona
+    (IRIS)
   publisher: Ajuntament de Barcelona via datos.gob.es
   source_type: open_data_portal
   url: https://datos.gob.es/ca/catalogo/l01080193-incidencias-quejas-sugerencias-consultas-y-agradecimientos-gestionados-por-el-ayuntamiento-de-barcelona
-  status: listed
-  notes: 'The national catalog''s record of the city''s IRIS request dataset; should list the yearly files and their categories. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The national catalog''s record of the city''s IRIS request dataset; should list the yearly files
+    and their categories. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.
+    Fetch 2026-12-21: HTTP 200, text/html, 485197 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/ab79b2e656f2bd76f1926cceaf07a009bec26f7db210b457101e42e542f981b6.html
+  robots_checked: true
 - id: bcn-iris-resource
   name: IRIS dataset, one resource on Open Data BCN
   publisher: Ajuntament de Barcelona, Open Data BCN
   source_type: open_data_portal
   url: https://opendata-ajuntament.barcelona.cat/data/dataset/iris/resource/1ff71f84-20dc-4fc0-9f83-01eecabea330
-  status: listed
-  notes: 'One yearly file of the IRIS dataset; the year is not shown in the search result. Record-level, so only aggregates may be taken. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: unavailable
+  notes: 'One yearly file of the IRIS dataset; the year is not shown in the search result. Record-level,
+    so only aggregates may be taken. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search;
+    not opened. Fetch 2026-12-21: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-21'
 - id: bcn-transparency-pavement-incidents
   name: 'Access request: data on urban pavement incidents (file 2024 EXP 2931065)'
   publisher: Ajuntament de Barcelona, Transparency portal
   source_type: council_document
   url: https://ajuntament.barcelona.cat/transparencia/sites/default/files/2025-12/2024_EXP_2931065_Acc%C3%A9s%20a%20dades%20relatives%20a%20incid%C3%A8ncies%20paviment%20urb%C3%A0%20%281%29.pdf
-  status: listed
-  notes: 'A published answer to a freedom of information request about pavement incidents; may give counts and repair times. Kinds: reported_demand, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'A published answer to a freedom of information request about pavement incidents; may give counts
+    and repair times. Kinds: reported_demand, response_time. Listed by Discover 2026-12-14 from web search;
+    not opened. Fetch 2026-12-21: HTTP 200, application/pdf, 1916480 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/8eb1d5e521b99a870967e6cbe903988f810c5e26acf1d9adf869547b53a1989f.pdf
+  robots_checked: true
 - id: bcn-gami-service-charter
   name: Carta de Serveis (2023)
   publisher: Ajuntament de Barcelona
   source_type: council_document
   url: https://ajuntament.barcelona.cat/transparencia/sites/default/files/2024-12/GAMI%2020230606-Carta%20de%20Serveis.pdf
-  status: listed
-  notes: 'A service charter that may set response commitments for incidents; which unit it covers is to be checked. Kinds: policy, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'A service charter that may set response commitments for incidents; which unit it covers is to
+    be checked. Kinds: policy, response_time. Listed by Discover 2026-12-14 from web search; not opened.
+    Fetch 2026-12-21: HTTP 200, application/pdf, 379407 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/8115566e1ce2354d79496f16bd604901c7d53d3a7aa705d386cb7fca7c2de389.pdf
+  robots_checked: true
