@@ -1,49 +1,75 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: ott-tamp-2025
   name: Transportation Services Asset Management Plan, 2025
   publisher: City of Ottawa
   source_type: pavement_report
   url: https://documents.ottawa.ca/sites/default/files/2025_transportation_amp_en.pdf
-  status: listed
-  notes: 'Ontario requires these plans; likely gives pavement condition by road class, the index used, and the funding gap. Kinds: measured_condition, backlog, spending. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'Ontario requires these plans; likely gives pavement condition by road class, the index used,
+    and the funding gap. Kinds: measured_condition, backlog, spending. Listed by Discover 2026-12-14 from
+    web search; not opened. Fetch 2026-12-21: HTTP 200, application/pdf, 13611160 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/8daee509789748205ac79d45b22dd2987cef401e6d29b491d8514f3dd8332137.pdf
+  robots_checked: true
 - id: ott-tamp-2022
   name: Transportation Services Asset Management Plan, 2022
   publisher: City of Ottawa
   source_type: pavement_report
   url: https://documents.ottawa.ca/sites/default/files/2022_transportation_amp_en.pdf
-  status: listed
-  notes: 'The prior plan, for a second point in time. Kinds: measured_condition, backlog. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The prior plan, for a second point in time. Kinds: measured_condition, backlog. Listed by Discover
+    2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200, application/pdf, 3947633 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/7029547279bfaa1755168adf80548aca210fd0d13e74d32d29b09694907dff5f.pdf
+  robots_checked: true
 - id: ott-resurfacing-news
   name: Ottawa's roadmap to resurfacing success
   publisher: City of Ottawa
   source_type: agency_page
   url: https://ottawa.ca/en/city-hall/city-news/newsroom/ottawas-roadmap-resurfacing-success
-  status: listed
-  notes: 'A city release on the resurfacing programme. Kinds: program_output, spending. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: unavailable
+  notes: 'A city release on the resurfacing programme. Kinds: program_output, spending. Listed by Discover
+    2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 403 Forbidden.'
+  retrieved: '2026-12-21'
 - id: ott-311-road-maintenance
   name: 3-1-1 road maintenance requests
   publisher: City of Ottawa
   source_type: agency_page
   url: https://ottawa.ca/en/3-1-1/report-or-request/road-maintenance
-  status: listed
-  notes: 'The request page; may state the repair standard. Kinds: policy. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: unavailable
+  notes: 'The request page; may state the repair standard. Kinds: policy. Listed by Discover 2026-12-14
+    from web search; not opened. Fetch 2026-12-21: HTTP 403 Forbidden.'
+  retrieved: '2026-12-21'
 - id: ott-pothole-report-page
   name: 'Report a problem: general road and sidewalk maintenance'
   publisher: City of Ottawa
   source_type: agency_page
   url: https://ottawa.ca/en/parking-roads-and-travel/roads-sidewalks-and-pathways/general-road-and-sidewalk-maintenance/report-problem-general-road-and-sidewalk-maintenance
-  status: listed
-  notes: 'The pothole reporting page; may give the minimum maintenance standard for repair times. Kinds: policy, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: unavailable
+  notes: 'The pothole reporting page; may give the minimum maintenance standard for repair times. Kinds:
+    policy, response_time. Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21:
+    HTTP 403 Forbidden.'
+  retrieved: '2026-12-21'
 - id: ott-open-data
   name: Open Data
   publisher: City of Ottawa
   source_type: open_data_portal
   url: https://www.ottawa.ca/opendata
-  status: listed
-  notes: 'The city''s open data entry point; the 311 request dataset should be found from here. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: unavailable
+  notes: 'The city''s open data entry point; the 311 request dataset should be found from here. Kinds:
+    reported_demand. Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP
+    403 Forbidden.'
+  retrieved: '2026-12-21'
 - id: ott-311-open-canada
   name: Citizen Service Requests (311 Requests)
   publisher: Unknown; listed on the federal open data portal
   source_type: open_data_portal
   url: https://open.canada.ca/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4
-  status: listed
-  notes: 'The search result did not show which city publishes this; Fetch or Extract must confirm it is Ottawa''s before any use. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The search result did not show which city publishes this; Fetch or Extract must confirm it is
+    Ottawa''s before any use. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not
+    opened. Fetch 2026-12-21: HTTP 200, text/html, 65203 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/4ff932730c2d6b67915151f4a055f87a9f7b29a5d71412a4210da67088040fac.html
+  robots_checked: true

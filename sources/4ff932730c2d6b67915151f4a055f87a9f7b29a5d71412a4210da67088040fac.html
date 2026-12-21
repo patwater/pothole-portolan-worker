@@ -1,0 +1,2820 @@
+<!DOCTYPE html><!--[if lt IE 9]>
+  <html class="no-js lt-ie9" lang="en" dir="ltr"><![endif]--> <!--[if gt IE 8]><!-->
+  <html class="no-js" lang="en" dir="ltr"> <!--<![endif]-->
+  <head>
+    
+  <meta charset="utf-8" />
+      <meta name="csrf_field_name" content="_csrf_token" />
+      <meta name="_csrf_token" content="Ijc3Yjg0ODJlYzJlN2E4MjNmMTA3MTZmOTAyOTgxMjU0OGJmZjE2ZGYi.aymEzA.V6g2JI7VIavHFhyFoj3tln5G6PU" />
+
+      <meta name="generator" content="ckan 2.10.8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+    <meta property="og:title" content="Citizen Service Requests (311 Requests) - Open Government Portal">
+  
+  
+    
+      
+        <meta property="dcterms:title" content="Citizen Service Requests (311 Requests) - Open Government Portal" />
+      
+      <meta property="dcterms:language" content="eng" />
+      
+  <meta property="dcterms:creator" content="Government and Municipalities of Québec" data-gc-analytics-owner="Government and Municipalities of Québec|N/A|N/A|N/A"/>
+
+      <meta property="dcterms:service" content="OG-GO" />
+      <meta property="dcterms:accessRights" content="2" />
+    
+  
+
+    <title>Citizen Service Requests (311 Requests) - Open Government Portal</title>
+
+    
+    
+  
+    
+  <script src="/data/static/js/alert_exit.js" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+  <link rel="shortcut icon" href="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_5/wet-boew/assets/favicon.ico" />
+    
+  
+    
+    
+    
+      <!-- Google tag (gtag.js) -->
+      
+      <script src="https://www.googletagmanager.com/gtag/js?id=G-S9JG8CZVYZ" crossorigin="anonymous" nonce="vaFbND4KBu5xrgv4ofB1Ps" async></script>
+      <script nonce="vaFbND4KBu5xrgv4ofB1Ps" async>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-S9JG8CZVYZ');
+      </script>
+    
+  
+  
+  
+
+    
+        <link rel="alternate" type="text/n3" href="https://open.canada.ca/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4.n3"/>
+        <link rel="alternate" type="text/ttl" href="https://open.canada.ca/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4.ttl"/>
+        <link rel="alternate" type="application/rdf+xml" href="https://open.canada.ca/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4.xml"/>
+        <link rel="alternate" type="application/ld+json" href="https://open.canada.ca/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4.jsonld"/>
+    
+
+  
+    <script nonce="vaFbND4KBu5xrgv4ofB1Ps">
+    window.imConfigPath = "/invitation-manager/";
+    </script>
+  
+
+  
+  
+      
+      
+      
+    
+  
+
+  
+
+
+    
+      
+      
+    
+  
+  <meta property="og:title" content="Citizen Service Requests (311 Requests) - Open Government Portal">
+  <meta property="og:description" content="This data set contains information requests and service requests submitted to the City of Montreal via the 311 call system, by email and at the Accès Montréal Offices (BAM). It should be noted that...">
+
+
+    
+    <link href="/data/webassets/base/b44cc5bc_main.css" rel="stylesheet" nonce="vaFbND4KBu5xrgv4ofB1Ps"/>
+<link href="/data/webassets/ckanext-scheming/073d7cfa_scheming_css.css" rel="stylesheet" nonce="vaFbND4KBu5xrgv4ofB1Ps"/>
+<link href="/data/webassets/ckanext-activity/5ee4e4a8_activity.css" rel="stylesheet" nonce="vaFbND4KBu5xrgv4ofB1Ps"/>
+  
+  
+  <script src="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_5/cdts/compiled/soyutils.js" integrity="sha384-hfwnpowMIP7hDqCMoNULlqSq7k2nu8R7zl+zHfYpNc5iokyd+Gbk5NO5ZdJFCv0o" crossorigin="anonymous" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+<script src="https://www.canada.ca/etc/designs/canada/cdts/gcweb/v5_0_5/cdts/compiled/wet-en.js" integrity="sha384-XbAqbWNWbJWYx+IQnyjPh+/kbGbXlHn05z831ogYTb+w7WP5omwATQjrLFHc2OHe" crossorigin="anonymous" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+
+
+<script nonce="vaFbND4KBu5xrgv4ofB1Ps">
+  const wetHeaderString = wet.builder.refTop({
+    
+      "isApplication": false,
+      
+        "webAnalytics": [
+          {
+            "custom": "be5dfd287373/0127575cd23a/launch-f7c3e6060667.min.js",
+          }
+        ],
+      
+    
+  });
+  let newWetHeaderString = '';
+  const wetHeaderParser = new DOMParser();
+  const wetHeaderDOC = wetHeaderParser.parseFromString(wetHeaderString, 'text/html');
+  const wetHeaderScripts = wetHeaderDOC.querySelectorAll('script');
+  wetHeaderScripts.forEach(function(_script){
+    _script.setAttribute('nonce', 'vaFbND4KBu5xrgv4ofB1Ps');
+    if( _script.id == 'cdts_AnalyticsId' ){
+      _script.async = true;
+      _script.setAttribute('data-nonce', 'vaFbND4KBu5xrgv4ofB1Ps');
+    }
+    newWetHeaderString += _script.outerHTML;
+  });
+  const wetHeaderStyles = wetHeaderDOC.querySelectorAll('style');
+  wetHeaderStyles.forEach(function(_style){
+    _style.setAttribute('nonce', 'vaFbND4KBu5xrgv4ofB1Ps');
+    newWetHeaderString += _style.outerHTML;
+  });
+  const wetHeaderObjLinks = wetHeaderDOC.querySelectorAll('link');
+  wetHeaderObjLinks.forEach(function(_link){
+    _link.setAttribute('nonce', 'vaFbND4KBu5xrgv4ofB1Ps');
+    newWetHeaderString += _link.outerHTML;
+  });
+  const wetHeaderMetaTags = wetHeaderDOC.querySelectorAll('meta');
+  wetHeaderMetaTags.forEach(function(_meta){
+    newWetHeaderString += _meta.outerHTML;
+  });
+  document.write(newWetHeaderString);
+</script>
+
+<style nonce="vaFbND4KBu5xrgv4ofB1Ps">
+  body .app-bar-mb nav#info-pnl{
+    display: none !important;
+  }
+  body .app-bar .row > section{
+    width: 0 !important;
+    display: none !important;
+  }
+  body .app-bar nav{
+    width: 100% !important;
+  }
+  body .app-bar nav ul.app-list-account{
+    margin-top: 9px !important;
+  }
+  body .app-bar nav ul.app-list-account > li:first-of-type{
+    margin-right: 4.15px !important;
+  }
+  body div[class^="app-bar"] nav .btn.btn-warning{
+    color: #000000;
+    background-color: #f2d40d;
+    border-color: #917f08;
+  }
+  body div[class^="app-bar"] nav .btn.btn-warning:hover,
+  body div[class^="app-bar"] nav .btn.btn-warning:active,
+  body div[class^="app-bar"] nav .btn.btn-warning:focus{
+    background-color: #c2aa0a;
+  }
+  body #cdts-signout-btn,
+  body #cdts-signout-btn-mobile,
+  body div[class^="app-bar"] nav .btn.btn-danger{
+    color: #ffffff;
+    background-color: #bc3331;
+    border-color: #6b1d1c;
+  }
+  body #cdts-signout-btn:hover,
+  body #cdts-signout-btn:active,
+  body #cdts-signout-btn:focus,
+  body #cdts-signout-btn-mobile:hover,
+  body #cdts-signout-btn-mobile:active,
+  body #cdts-signout-btn-mobile:focus,
+  body div[class^="app-bar"] nav .btn.btn-danger:hover,
+  body div[class^="app-bar"] nav .btn.btn-danger:active,
+  body div[class^="app-bar"] nav .btn.btn-danger:focus{
+    background-color: #942826;
+  }
+  .canada-sign-in-context{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    text-align: right;
+    background-color: #E1E4E7;
+  }
+</style>
+  
+  <style nonce="vaFbND4KBu5xrgv4ofB1Ps">
+    body .d-none{
+      display: none;
+    }
+  </style>
+  
+  
+  
+    
+  
+
+  </head>
+
+  
+  <body data-site-root="https://open.canada.ca/data/" data-locale-root="https://open.canada.ca/data/en/"  vocab="https://schema.org/" typeof="WebPage">
+
+    
+    
+    
+
+
+  <div id="app-top"></div>
+  
+
+
+
+
+
+
+
+<script nonce="vaFbND4KBu5xrgv4ofB1Ps">
+  let appTop = document.getElementById("app-top");
+  if( appTop ){
+    
+      appTop.outerHTML = wet.builder.top({
+        "search": true,
+        "lngLinks": [
+          {
+            "lang": "fr",
+            "href": "/data/fr/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4",
+            "text": "Français",
+          }
+        ],
+        "breadcrumbs": [{"href": "/en", "title": "Open Government"}, {"href": "https://search.open.canada.ca", "title": "Search"}],
+      });
+    
+  }
+</script>
+
+  
+  
+  
+    
+    <div class="container" id="canada-main-container">
+      <div class="row">
+        
+          <div class="col-md-12 canada-flash-messages">
+            <div class="flash-messages">
+              
+            </div>
+          </div>
+        
+        <main role="main" property="mainContentOfPage" class="container">
+          
+  <span>
+    
+
+
+<span class="lb-page-display">
+  
+    <span class="label label-default lb-open-data">Open Data</span>
+  
+</span>
+    <h1>Citizen Service Requests (311 Requests)
+      
+      
+        <i class="fa fa-language text-muted mrgn-lft-sm" title="This third party metadata element has been translated using an automated translation tool.  To report any discrepancies please contact &#080;&#111;&#114;&#116;&#097;&#108;&#083;&#117;&#112;&#112;&#111;&#114;&#116;&#045;&#083;&#111;&#117;&#116;&#105;&#101;&#110;&#112;&#111;&#114;&#116;&#097;&#105;&#108;&#064;&#116;&#098;&#115;&#045;&#115;&#099;&#116;&#046;&#103;&#099;&#046;&#099;&#097;"></i>
+      
+    </h1>
+  </span>
+
+          
+            <div class="row">
+              <div class="col-md-12">
+                
+                
+                
+                  <div data-ajax-replace="/data/static/_site_messaging/header_od_ckan.en"></div>
+                
+              </div>
+            </div>
+          
+          <div class="row  wb-eqht ">
+            
+              
+            
+            
+              <div class=" col-md-9 col-md-push-3 ">
+                
+                  <article class="module">
+                    <div class="module-content mrgn-tp-lg canada-page-main-wrapper">
+                      
+                      
+  <div vocab="http://schema.org/" typeof="Dataset" class="canada-display-none">
+  <div property="includedInDataCatalog" typeof="DataCatalog">
+    <span property="name" value="Government of Canada Open Government Portal"></span>
+    <span property="description" value="This catalog contains metadata records describing open datasets available from the Government of Canada"></span>
+    <span property="datePublished" value="2013-06-19"></span>
+    <span property="dateModified" value=""></span>
+    <span property="inLanguage" value="en-CA"></span>
+    <span property="sameAs" value="http://open.canada.ca"></span>
+    <span property="publisher" typeof="Organization">
+      <span property="name" value="Government of Canada, Treasury Board of Canada Secretariat"></span>
+      <span property="email" value="&#080;&#111;&#114;&#116;&#097;&#108;&#083;&#117;&#112;&#112;&#111;&#114;&#116;&#045;&#083;&#111;&#117;&#116;&#105;&#101;&#110;&#112;&#111;&#114;&#116;&#097;&#105;&#108;&#064;&#116;&#098;&#115;&#045;&#115;&#099;&#116;&#046;&#103;&#099;&#046;&#099;&#097;"></span>
+    </span>
+    <span property="genre" value="Information and Communications Government and Politics"></span>
+    <span property="license" typeof="CreativeWork">
+      <span property="name" value="Creative Commons 4.0 Attribution (CC-BY) licence – Quebec"></span>
+      <span property="sameAs" value="https://www.donneesquebec.ca/fr/licence/"></span>
+      <span property="text" value="Rights under which the catalog can be reused are outlined in the Open Government Licence - Canada"></span>
+    </span>
+  </div>
+  <span property="name">Citizen Service Requests (311 Requests)</span>
+  <span property="description">This data set contains information requests and service requests submitted to the City of Montreal via the 311 call system, by email and at the Accès Montréal Offices (BAM). It should be noted that service requests fall into three categories: requests, complaints and comments.
+
+WARNING: The data in this set represents all requests submitted regardless of whether they resulted in an intervention by the City of Montreal or not. In addition, it is important to be aware of the methodology since it contains information on the collection and management of the data necessary for any analysis or interpretation of the data.</span>
+  
+  <span property="dateModified">2026-05-27</span>
+  <span property="publisher" typeof="Organization">
+    <span property="name">Government and Municipalities of Québec</span>
+    <span property="email">donneesouvertes@montreal.ca</span>
+  </span><span property="temporalCoverage" value="2014-01-01/"></span><span property="genre">Government and Politics</span>
+  <span property="sameAs" value="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4"></span>
+      <span property="distribution" typeof="DataDownload">
+        <span property="inLanguage" content="fr"> </span>
+        <span property="name" lang="en">Data visualization</span><span property="fileFormat">HTML</span>
+        <span property="url">https://app.powerbi.com/view?r=eyJrIjoiYzVlZjI0NjQtYWI3NS00ZDM0LWJiYmItOGFiZWUzN2VhNWIxIiwidCI6IjlmMTVkMmRjLTg3NTMtNGY4My1hYWMyLWE1ODI4OGQzYTRiYyJ9</span>
+      </span>
+      <span property="distribution" typeof="DataDownload">
+        <span property="inLanguage" content="fr"> </span>
+        <span property="name" lang="en">3-1-1 requests (2022 to date)</span><span property="fileFormat">CSV</span>
+        <span property="url">https://donnees.montreal.ca/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/2cfa0e06-9be4-49a6-b7f1-ee9f2363a872/download/requetes311.csv</span>
+      </span>
+      <span property="distribution" typeof="DataDownload">
+        <span property="inLanguage" content="fr"> </span>
+        <span property="name" lang="en">3-1-1 queries (archives 2019 to 2021)</span><span property="fileFormat">CSV</span>
+        <span property="url">https://donnees.montreal.ca/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/dbfc05f8-b939-4639-ae52-2e77f738e43f/download/requetes311_2019-2021.csv</span>
+      </span>
+      <span property="distribution" typeof="DataDownload">
+        <span property="inLanguage" content="fr"> </span>
+        <span property="name" lang="en">3-1-1 queries (archives 2017 to 2018)</span><span property="fileFormat">CSV</span>
+        <span property="url">https://donnees.montreal.ca/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/f180b33d-7525-48de-b0d1-1b8d15a958bb/download/requetes311_2017-2018.csv</span>
+      </span>
+      <span property="distribution" typeof="DataDownload">
+        <span property="inLanguage" content="fr"> </span>
+        <span property="name" lang="en">3-1-1 queries (archives 2014 to 2016)</span><span property="fileFormat">CSV</span>
+        <span property="url">https://donnees.montreal.ca/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/f62595b0-b26a-4e7b-ba67-05b84521ab64/download/requetes311_2014-2016.csv</span>
+      </span>
+      <span property="distribution" typeof="DataDownload">
+        <span property="inLanguage" content="fr"> </span>
+        <span property="name" lang="en">3-1-1 requests (archives 2016 to 2018)</span><span property="fileFormat">CSV</span>
+        <span property="url">https://donnees.montreal.ca/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/dbc02208-907c-46ff-a052-e4c42042d327/download/requetes311_2016-2018.csv</span>
+      </span>
+      <span property="distribution" typeof="DataDownload">
+        <span property="inLanguage" content="fr"> </span>
+        <span property="name" lang="en">Original metadata (https://www.donneesquebec.ca)</span><span property="fileFormat">HTML</span>
+        <span property="url">https://www.donneesquebec.ca/recherche/fr/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4</span>
+      </span></div>
+  <div class="module">
+    
+      
+    
+    
+    
+      <section class="module-content indent-large">
+        <div id="resource-desc">
+          
+          
+            <i class="fa fa-language text-muted mrgn-bttm-md float-right" title="This third party metadata element has been translated using an automated translation tool.  To report any discrepancies please contact &#080;&#111;&#114;&#116;&#097;&#108;&#083;&#117;&#112;&#112;&#111;&#114;&#116;&#045;&#083;&#111;&#117;&#116;&#105;&#101;&#110;&#112;&#111;&#114;&#116;&#097;&#105;&#108;&#064;&#116;&#098;&#115;&#045;&#115;&#099;&#116;&#046;&#103;&#099;&#046;&#099;&#097;"></i>
+          
+          <p>This data set contains information requests and service requests submitted to the City of Montreal via the 311 call system, by email and at the Accès Montréal Offices (BAM). It should be noted that service requests fall into three categories: requests, complaints and comments.</p>
+<p>WARNING: The data in this set represents all requests submitted regardless of whether they resulted in an intervention by the City of Montreal or not. In addition, it is important to be aware of the methodology since it contains information on the collection and management of the data necessary for any analysis or interpretation of the data.</p>
+        </div>
+      </section>
+      
+      <section>
+        <details class="alert alert-info" id="alberta-content" open="open">
+          <summary class="h4">
+            <h4>Made available by the Government and Municipalities of Québec</h4>
+          </summary>
+          <p>These resources are not under the control of the Government of Canada and the link is provided solely for the convenience of our website visitors. We are not responsible for the accuracy, currency or reliability of the content of this website. The Government of Canada does not offer any guarantee in that regard and is not responsible for the information found through this link.</p> <p>Visitors should also be aware that information offered by this non-Government of Canada site is not subject to the <a href="http://laws-lois.justice.gc.ca/eng/acts/P-21/index.html">Privacy Act</a> or the <a href="http://laws-lois.justice.gc.ca/eng/acts/O-3.01/">Official Languages Act</a> and may not be accessible to persons with disabilities. The information offered may be available only in the language used by the site. With respect to privacy, visitors should research the privacy policies of this non-government website before providing personal information.</p>
+        </details>
+      </section>
+    
+    
+    <section>
+      <ul class="list-group dataset-inline-details">
+        
+          
+          
+          
+          <li class="list-group-item">
+            <strong>Publisher - Current Organization Name:</strong>
+            Government and Municipalities of Québec
+          </li>
+        
+        
+        
+        
+          
+          
+            
+            
+              
+            
+            
+              
+            
+          
+        
+          
+          
+            
+            
+              
+            
+            
+          
+        
+          
+          
+            
+            
+              
+            
+            
+          
+        
+          
+          
+            
+            
+            
+              
+                
+                <li class="list-group-item"><strong>Licence:</strong>
+                  
+
+  <a href="https://www.donneesquebec.ca/fr/licence/">Creative Commons 4.0 Attribution (CC-BY) licence – Quebec</a>
+
+                </li>
+              
+            
+          
+        
+      </ul>
+    </section>
+    
+      
+        
+        
+        
+        
+        
+        
+        
+        
+
+        
+
+<section id="dataset-resources" class="resources">
+  
+  <h2 id="resources">Data and Resources
+    
+    
+    
+  </h2>
+  <div class="canada-resource-search-wrapper">
+    <form id="dataset-resource-search" class="dataset-resource-search mrgn-bttm-md mrgn-tp-md" method="get" action="#resources" data-module="select-switch" role="search">
+      <input type="text" class="field form-control" id="resource_query" autocomplete="off" name="resource_query" value="" placeholder="Search resources...">
+      <span class="input-group-btn">
+        <button class="btn btn-primary btn-small" type="submit">
+          <i class="fa fa-search" aria-hidden="true"></i><span class="wb-inv">Search</span>
+        </button>
+      </span>
+    </form>
+  </div>
+
+  
+    
+      <ul class="resource-list">
+        
+  
+    
+    
+
+
+
+<li class="resource-item" data-id="38d7cd55-3548-46ac-9031-817ebcbd694d">
+  
+  <div id="resource_title">
+    
+    <a class="heading resource-heading" href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/38d7cd55-3548-46ac-9031-817ebcbd694d" title="Data visualization">
+      <span class="resource-heading-text">Data visualization</span><span class="format-label" property="dc:format" data-format="html">HTML</span><i class="fa fa-language text-muted canada-margin-left-10" title="This third party metadata element has been translated using an automated translation tool. To report any discrepancies please contact &#080;&#111;&#114;&#116;&#097;&#108;&#083;&#117;&#112;&#112;&#111;&#114;&#116;&#045;&#083;&#111;&#117;&#116;&#105;&#101;&#110;&#112;&#111;&#114;&#116;&#097;&#105;&#108;&#064;&#116;&#098;&#115;&#045;&#115;&#099;&#116;&#046;&#103;&#099;&#046;&#099;&#097;"></i>
+        
+
+      
+    </a>
+    
+    <div>
+    
+      
+        
+          
+        
+          
+        
+          
+            <span class="badge res-tag res-tag-lang">
+              French
+            </span>
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+    
+    
+    
+      <span class="badge res-tag">
+        Website
+      </span>
+    
+    
+      <span class="badge res-tag">
+        HTML
+      </span>
+    
+    </div>
+  </div>
+
+  
+  
+
+  
+  
+    <div class="dropdown btn-group resource-action-links">
+      <a href="javascript:void(0);" class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown" type="button" id="dropdownExplorer" data-bs-toggle="dropdown" aria-expanded="false">
+        <i class="fa fa-share" aria-hidden="true"></i>&nbsp;Explore
+      </a>
+      <ul class="dropdown-menu canada-resource-dropdown-explore">
+        
+          <li>
+            <a href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/38d7cd55-3548-46ac-9031-817ebcbd694d">
+              
+                <i class="fa fa-info-circle" aria-hidden="true"></i>&nbsp;More information
+              
+            </a>
+          </li>
+          
+            <li>
+              <a href="https://app.powerbi.com/view?r=eyJrIjoiYzVlZjI0NjQtYWI3NS00ZDM0LWJiYmItOGFiZWUzN2VhNWIxIiwidCI6IjlmMTVkMmRjLTg3NTMtNGY4My1hYWMyLWE1ODI4OGQzYTRiYyJ9" class="resource-url-analytics" target="_blank" rel='noopener noreferrer' data-pkg-id="5866f832-676d-4b07-be6a-e99c21eb17e4" data-res-id="38d7cd55-3548-46ac-9031-817ebcbd694d" data-org-id="a20ae82f-4e76-4b64-a340-3d825b3293aa">
+                
+                  <i class="fa fa-external-link" aria-hidden="true"></i>&nbsp;Go to resource
+                
+              </a>
+            </li>
+          
+          
+          
+          
+        
+      </ul>
+    </div>
+  
+  
+
+</li>
+  
+    
+    
+
+
+
+<li class="resource-item" data-id="da3578ec-d757-4189-8604-e1d3c3df5105">
+  
+  <div id="resource_title">
+    
+    <a class="heading resource-heading" href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/da3578ec-d757-4189-8604-e1d3c3df5105" title="3-1-1 requests (2022 to date)">
+      <span class="resource-heading-text">3-1-1 requests (2022 to date)</span><span class="format-label" property="dc:format" data-format="csv">CSV</span><i class="fa fa-language text-muted canada-margin-left-10" title="This third party metadata element has been translated using an automated translation tool. To report any discrepancies please contact &#080;&#111;&#114;&#116;&#097;&#108;&#083;&#117;&#112;&#112;&#111;&#114;&#116;&#045;&#083;&#111;&#117;&#116;&#105;&#101;&#110;&#112;&#111;&#114;&#116;&#097;&#105;&#108;&#064;&#116;&#098;&#115;&#045;&#115;&#099;&#116;&#046;&#103;&#099;&#046;&#099;&#097;"></i>
+        
+
+      
+    </a>
+    
+    <div>
+    
+      
+        
+          
+        
+          
+        
+          
+            <span class="badge res-tag res-tag-lang">
+              French
+            </span>
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+    
+    
+    
+      <span class="badge res-tag">
+        Dataset
+      </span>
+    
+    
+      <span class="badge res-tag">
+        CSV
+      </span>
+    
+    </div>
+  </div>
+
+  
+  
+
+  
+  
+    <div class="dropdown btn-group resource-action-links">
+      <a href="javascript:void(0);" class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown" type="button" id="dropdownExplorer" data-bs-toggle="dropdown" aria-expanded="false">
+        <i class="fa fa-share" aria-hidden="true"></i>&nbsp;Explore
+      </a>
+      <ul class="dropdown-menu canada-resource-dropdown-explore">
+        
+          <li>
+            <a href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/da3578ec-d757-4189-8604-e1d3c3df5105">
+              
+                <i class="fa fa-info-circle" aria-hidden="true"></i>&nbsp;More information
+              
+            </a>
+          </li>
+          
+            <li>
+              <a href="https://donnees.montreal.ca/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/2cfa0e06-9be4-49a6-b7f1-ee9f2363a872/download/requetes311.csv" class="resource-url-analytics" target="_blank" rel='noopener noreferrer' data-pkg-id="5866f832-676d-4b07-be6a-e99c21eb17e4" data-res-id="da3578ec-d757-4189-8604-e1d3c3df5105" data-org-id="a20ae82f-4e76-4b64-a340-3d825b3293aa">
+                
+                  <i class="fa fa-external-link" aria-hidden="true"></i>&nbsp;Go to resource
+                
+              </a>
+            </li>
+          
+          
+          
+          
+        
+      </ul>
+    </div>
+  
+  
+
+</li>
+  
+    
+    
+
+
+
+<li class="resource-item" data-id="96600737-f19f-462a-a7d5-f1ccfbbfe993">
+  
+  <div id="resource_title">
+    
+    <a class="heading resource-heading" href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/96600737-f19f-462a-a7d5-f1ccfbbfe993" title="3-1-1 queries (archives 2019 to 2021)">
+      <span class="resource-heading-text">3-1-1 queries (archives 2019 to 2021)</span><span class="format-label" property="dc:format" data-format="csv">CSV</span><i class="fa fa-language text-muted canada-margin-left-10" title="This third party metadata element has been translated using an automated translation tool. To report any discrepancies please contact &#080;&#111;&#114;&#116;&#097;&#108;&#083;&#117;&#112;&#112;&#111;&#114;&#116;&#045;&#083;&#111;&#117;&#116;&#105;&#101;&#110;&#112;&#111;&#114;&#116;&#097;&#105;&#108;&#064;&#116;&#098;&#115;&#045;&#115;&#099;&#116;&#046;&#103;&#099;&#046;&#099;&#097;"></i>
+        
+
+      
+    </a>
+    
+    <div>
+    
+      
+        
+          
+        
+          
+        
+          
+            <span class="badge res-tag res-tag-lang">
+              French
+            </span>
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+    
+    
+    
+      <span class="badge res-tag">
+        Dataset
+      </span>
+    
+    
+      <span class="badge res-tag">
+        CSV
+      </span>
+    
+    </div>
+  </div>
+
+  
+  
+
+  
+  
+    <div class="dropdown btn-group resource-action-links">
+      <a href="javascript:void(0);" class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown" type="button" id="dropdownExplorer" data-bs-toggle="dropdown" aria-expanded="false">
+        <i class="fa fa-share" aria-hidden="true"></i>&nbsp;Explore
+      </a>
+      <ul class="dropdown-menu canada-resource-dropdown-explore">
+        
+          <li>
+            <a href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/96600737-f19f-462a-a7d5-f1ccfbbfe993">
+              
+                <i class="fa fa-info-circle" aria-hidden="true"></i>&nbsp;More information
+              
+            </a>
+          </li>
+          
+            <li>
+              <a href="https://donnees.montreal.ca/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/dbfc05f8-b939-4639-ae52-2e77f738e43f/download/requetes311_2019-2021.csv" class="resource-url-analytics" target="_blank" rel='noopener noreferrer' data-pkg-id="5866f832-676d-4b07-be6a-e99c21eb17e4" data-res-id="96600737-f19f-462a-a7d5-f1ccfbbfe993" data-org-id="a20ae82f-4e76-4b64-a340-3d825b3293aa">
+                
+                  <i class="fa fa-external-link" aria-hidden="true"></i>&nbsp;Go to resource
+                
+              </a>
+            </li>
+          
+          
+          
+          
+        
+      </ul>
+    </div>
+  
+  
+
+</li>
+  
+    
+    
+
+
+
+<li class="resource-item" data-id="71f924d9-ec16-472a-b81f-a4c8b6dfd8aa">
+  
+  <div id="resource_title">
+    
+    <a class="heading resource-heading" href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/71f924d9-ec16-472a-b81f-a4c8b6dfd8aa" title="3-1-1 queries (archives 2017 to 2018)">
+      <span class="resource-heading-text">3-1-1 queries (archives 2017 to 2018)</span><span class="format-label" property="dc:format" data-format="csv">CSV</span><i class="fa fa-language text-muted canada-margin-left-10" title="This third party metadata element has been translated using an automated translation tool. To report any discrepancies please contact &#080;&#111;&#114;&#116;&#097;&#108;&#083;&#117;&#112;&#112;&#111;&#114;&#116;&#045;&#083;&#111;&#117;&#116;&#105;&#101;&#110;&#112;&#111;&#114;&#116;&#097;&#105;&#108;&#064;&#116;&#098;&#115;&#045;&#115;&#099;&#116;&#046;&#103;&#099;&#046;&#099;&#097;"></i>
+        
+
+      
+    </a>
+    
+    <div>
+    
+      
+        
+          
+        
+          
+        
+          
+            <span class="badge res-tag res-tag-lang">
+              French
+            </span>
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+    
+    
+    
+      <span class="badge res-tag">
+        Dataset
+      </span>
+    
+    
+      <span class="badge res-tag">
+        CSV
+      </span>
+    
+    </div>
+  </div>
+
+  
+  
+
+  
+  
+    <div class="dropdown btn-group resource-action-links">
+      <a href="javascript:void(0);" class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown" type="button" id="dropdownExplorer" data-bs-toggle="dropdown" aria-expanded="false">
+        <i class="fa fa-share" aria-hidden="true"></i>&nbsp;Explore
+      </a>
+      <ul class="dropdown-menu canada-resource-dropdown-explore">
+        
+          <li>
+            <a href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/71f924d9-ec16-472a-b81f-a4c8b6dfd8aa">
+              
+                <i class="fa fa-info-circle" aria-hidden="true"></i>&nbsp;More information
+              
+            </a>
+          </li>
+          
+            <li>
+              <a href="https://donnees.montreal.ca/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/f180b33d-7525-48de-b0d1-1b8d15a958bb/download/requetes311_2017-2018.csv" class="resource-url-analytics" target="_blank" rel='noopener noreferrer' data-pkg-id="5866f832-676d-4b07-be6a-e99c21eb17e4" data-res-id="71f924d9-ec16-472a-b81f-a4c8b6dfd8aa" data-org-id="a20ae82f-4e76-4b64-a340-3d825b3293aa">
+                
+                  <i class="fa fa-external-link" aria-hidden="true"></i>&nbsp;Go to resource
+                
+              </a>
+            </li>
+          
+          
+          
+          
+        
+      </ul>
+    </div>
+  
+  
+
+</li>
+  
+    
+    
+
+
+
+<li class="resource-item" data-id="e8a2aef0-37ce-4a26-9c10-a3670f37a7a0">
+  
+  <div id="resource_title">
+    
+    <a class="heading resource-heading" href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/e8a2aef0-37ce-4a26-9c10-a3670f37a7a0" title="3-1-1 queries (archives 2014 to 2016)">
+      <span class="resource-heading-text">3-1-1 queries (archives 2014 to 2016)</span><span class="format-label" property="dc:format" data-format="csv">CSV</span><i class="fa fa-language text-muted canada-margin-left-10" title="This third party metadata element has been translated using an automated translation tool. To report any discrepancies please contact &#080;&#111;&#114;&#116;&#097;&#108;&#083;&#117;&#112;&#112;&#111;&#114;&#116;&#045;&#083;&#111;&#117;&#116;&#105;&#101;&#110;&#112;&#111;&#114;&#116;&#097;&#105;&#108;&#064;&#116;&#098;&#115;&#045;&#115;&#099;&#116;&#046;&#103;&#099;&#046;&#099;&#097;"></i>
+        
+
+      
+    </a>
+    
+    <div>
+    
+      
+        
+          
+        
+          
+        
+          
+            <span class="badge res-tag res-tag-lang">
+              French
+            </span>
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+    
+    
+    
+      <span class="badge res-tag">
+        Dataset
+      </span>
+    
+    
+      <span class="badge res-tag">
+        CSV
+      </span>
+    
+    </div>
+  </div>
+
+  
+  
+
+  
+  
+    <div class="dropdown btn-group resource-action-links">
+      <a href="javascript:void(0);" class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown" type="button" id="dropdownExplorer" data-bs-toggle="dropdown" aria-expanded="false">
+        <i class="fa fa-share" aria-hidden="true"></i>&nbsp;Explore
+      </a>
+      <ul class="dropdown-menu canada-resource-dropdown-explore">
+        
+          <li>
+            <a href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/e8a2aef0-37ce-4a26-9c10-a3670f37a7a0">
+              
+                <i class="fa fa-info-circle" aria-hidden="true"></i>&nbsp;More information
+              
+            </a>
+          </li>
+          
+            <li>
+              <a href="https://donnees.montreal.ca/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/f62595b0-b26a-4e7b-ba67-05b84521ab64/download/requetes311_2014-2016.csv" class="resource-url-analytics" target="_blank" rel='noopener noreferrer' data-pkg-id="5866f832-676d-4b07-be6a-e99c21eb17e4" data-res-id="e8a2aef0-37ce-4a26-9c10-a3670f37a7a0" data-org-id="a20ae82f-4e76-4b64-a340-3d825b3293aa">
+                
+                  <i class="fa fa-external-link" aria-hidden="true"></i>&nbsp;Go to resource
+                
+              </a>
+            </li>
+          
+          
+          
+          
+        
+      </ul>
+    </div>
+  
+  
+
+</li>
+  
+    
+    
+
+
+
+<li class="resource-item" data-id="b7ec9aa1-98b2-4eca-b020-7fe0ea22c986">
+  
+  <div id="resource_title">
+    
+    <a class="heading resource-heading" href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/b7ec9aa1-98b2-4eca-b020-7fe0ea22c986" title="3-1-1 requests (archives 2016 to 2018)">
+      <span class="resource-heading-text">3-1-1 requests (archives 2016 to 2018)</span><span class="format-label" property="dc:format" data-format="csv">CSV</span><i class="fa fa-language text-muted canada-margin-left-10" title="This third party metadata element has been translated using an automated translation tool. To report any discrepancies please contact &#080;&#111;&#114;&#116;&#097;&#108;&#083;&#117;&#112;&#112;&#111;&#114;&#116;&#045;&#083;&#111;&#117;&#116;&#105;&#101;&#110;&#112;&#111;&#114;&#116;&#097;&#105;&#108;&#064;&#116;&#098;&#115;&#045;&#115;&#099;&#116;&#046;&#103;&#099;&#046;&#099;&#097;"></i>
+        
+
+      
+    </a>
+    
+    <div>
+    
+      
+        
+          
+        
+          
+        
+          
+            <span class="badge res-tag res-tag-lang">
+              French
+            </span>
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+    
+    
+    
+      <span class="badge res-tag">
+        Dataset
+      </span>
+    
+    
+      <span class="badge res-tag">
+        CSV
+      </span>
+    
+    </div>
+  </div>
+
+  
+  
+
+  
+  
+    <div class="dropdown btn-group resource-action-links">
+      <a href="javascript:void(0);" class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown" type="button" id="dropdownExplorer" data-bs-toggle="dropdown" aria-expanded="false">
+        <i class="fa fa-share" aria-hidden="true"></i>&nbsp;Explore
+      </a>
+      <ul class="dropdown-menu canada-resource-dropdown-explore">
+        
+          <li>
+            <a href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/b7ec9aa1-98b2-4eca-b020-7fe0ea22c986">
+              
+                <i class="fa fa-info-circle" aria-hidden="true"></i>&nbsp;More information
+              
+            </a>
+          </li>
+          
+            <li>
+              <a href="https://donnees.montreal.ca/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/dbc02208-907c-46ff-a052-e4c42042d327/download/requetes311_2016-2018.csv" class="resource-url-analytics" target="_blank" rel='noopener noreferrer' data-pkg-id="5866f832-676d-4b07-be6a-e99c21eb17e4" data-res-id="b7ec9aa1-98b2-4eca-b020-7fe0ea22c986" data-org-id="a20ae82f-4e76-4b64-a340-3d825b3293aa">
+                
+                  <i class="fa fa-external-link" aria-hidden="true"></i>&nbsp;Go to resource
+                
+              </a>
+            </li>
+          
+          
+          
+          
+        
+      </ul>
+    </div>
+  
+  
+
+</li>
+  
+    
+    
+
+
+
+<li class="resource-item" data-id="370daae1-4240-4c8b-8b2a-a47b881982c4">
+  
+  <div id="resource_title">
+    
+    <a class="heading resource-heading" href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/370daae1-4240-4c8b-8b2a-a47b881982c4" title="Original metadata (https://www.donneesquebec.ca)">
+      <span class="resource-heading-text">Original metadata (https://www.donneesquebec.ca)</span><span class="format-label" property="dc:format" data-format="html">HTML</span><i class="fa fa-language text-muted canada-margin-left-10" title="This third party metadata element has been translated using an automated translation tool. To report any discrepancies please contact &#080;&#111;&#114;&#116;&#097;&#108;&#083;&#117;&#112;&#112;&#111;&#114;&#116;&#045;&#083;&#111;&#117;&#116;&#105;&#101;&#110;&#112;&#111;&#114;&#116;&#097;&#105;&#108;&#064;&#116;&#098;&#115;&#045;&#115;&#099;&#116;&#046;&#103;&#099;&#046;&#099;&#097;"></i>
+        
+
+      
+    </a>
+    
+    <div>
+    
+      
+        
+          
+        
+          
+        
+          
+            <span class="badge res-tag res-tag-lang">
+              French
+            </span>
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+    
+    
+    
+      <span class="badge res-tag">
+        Website
+      </span>
+    
+    
+      <span class="badge res-tag">
+        HTML
+      </span>
+    
+    </div>
+  </div>
+
+  
+  
+
+  
+  
+    <div class="dropdown btn-group resource-action-links">
+      <a href="javascript:void(0);" class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown" type="button" id="dropdownExplorer" data-bs-toggle="dropdown" aria-expanded="false">
+        <i class="fa fa-share" aria-hidden="true"></i>&nbsp;Explore
+      </a>
+      <ul class="dropdown-menu canada-resource-dropdown-explore">
+        
+          <li>
+            <a href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/370daae1-4240-4c8b-8b2a-a47b881982c4">
+              
+                <i class="fa fa-info-circle" aria-hidden="true"></i>&nbsp;More information
+              
+            </a>
+          </li>
+          
+            <li>
+              <a href="https://www.donneesquebec.ca/recherche/fr/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4" class="resource-url-analytics" target="_blank" rel='noopener noreferrer' data-pkg-id="5866f832-676d-4b07-be6a-e99c21eb17e4" data-res-id="370daae1-4240-4c8b-8b2a-a47b881982c4" data-org-id="a20ae82f-4e76-4b64-a340-3d825b3293aa">
+                
+                  <i class="fa fa-external-link" aria-hidden="true"></i>&nbsp;Go to resource
+                
+              </a>
+            </li>
+          
+          
+          
+          
+        
+      </ul>
+    </div>
+  
+  
+
+</li>
+  
+
+      </ul>
+    
+  
+</section>
+
+        
+      
+    
+    
+      
+    
+    
+      
+      
+        <div class="span-6 margin-top-medium clear-both">
+          <h4>Contact Information</h4>
+          
+          
+          
+          
+          
+          
+            <p>Electronic Mail Address:
+              <a href="mailto:donneesouvertes@montreal.ca">donneesouvertes@montreal.ca</a>
+            </p>
+          
+        </div>
+      
+    
+    
+      
+      
+    
+    
+      
+        
+          <section class="panel panel-primary">
+            <header class="panel-heading">
+              <div class="panel-title">Similar records</div>
+            </header>
+            <div data-ajax-replace="https://search.open.canada.ca/opendata/similar/5866f832-676d-4b07-be6a-e99c21eb17e4" class="panel-body" id="related_pkgs"></div>
+          </section>
+        
+      
+    
+    
+      
+        <a id="rate"></a>
+        <div id="voting-wrapper" data-ajax-replace="/en/vote?uuid=5866f832-676d-4b07-be6a-e99c21eb17e4"></div>
+      
+    
+    
+      
+        <a id="feedback"></a>
+        <section class="indent-large">
+          <div id="feedback-wrapper" data-ajax-replace="/en/feedback?uuid=5866f832-676d-4b07-be6a-e99c21eb17e4"></div>
+        </section>
+      
+    
+  </div>
+
+                    </div>
+                  </article>
+                
+              </div>
+            
+            
+              
+                <aside class="col-md-3 col-md-pull-9 mrgn-tp-lg canada-page-side-wrapper">
+                  
+  
+    
+  
+    <div class="panel panel-primary">
+      
+      <div class="panel-heading canada-panel-heading">Have your say</div>
+      <div class="panel-body">
+        <ul class="list-unstyled">
+          <div data-ajax-replace="/en/vote-result/vote/5866f832-676d-4b07-be6a-e99c21eb17e4"></div>
+          <li><a href="#rate">Rate this dataset</a></li>
+          
+            <li><a href="#feedback">Provide feedback</a></li>
+          
+        </ul>
+      </div>
+    </div>
+  
+
+  
+  
+    <div class="panel panel-primary">
+      <div class="panel-heading canada-panel-heading">Additional Information</div>
+      <ul class="list-group">
+        
+        
+          
+          
+          
+            
+            
+            
+          
+        
+          
+          
+          
+            
+            
+            
+          
+        
+          
+          
+          
+            
+            
+              
+            
+            
+          
+        
+          
+          
+          
+            
+            
+            
+          
+        
+          
+          
+          
+            
+            
+              
+            
+            
+              <li class="list-group-item resource-tags">
+                <strong>Keywords:</strong>
+                <ul class='list-inline'><li class="label label-default mrgn-rght-sm resource-tags">311</li><li class="label label-default mrgn-rght-sm resource-tags">311 Montreal</li><li class="label label-default mrgn-rght-sm resource-tags">SCAEC</li><li class="label label-default mrgn-rght-sm resource-tags">citizen</li><li class="label label-default mrgn-rght-sm resource-tags">query</li><li class="label label-default mrgn-rght-sm resource-tags">service</li><li class="label label-default mrgn-rght-sm resource-tags">public works</li><li><i class="fa fa-language text-muted" title="This third party metadata element has been translated using an automated translation tool.  To report any discrepancies please contact &#080;&#111;&#114;&#116;&#097;&#108;&#083;&#117;&#112;&#112;&#111;&#114;&#116;&#045;&#083;&#111;&#117;&#116;&#105;&#101;&#110;&#112;&#111;&#114;&#116;&#097;&#105;&#108;&#064;&#116;&#098;&#115;&#045;&#115;&#099;&#116;&#046;&#103;&#099;&#046;&#099;&#097;"></i></li></ul>
+              </li>
+            
+          
+        
+          
+          
+          
+            
+            
+            
+              <li class="list-group-item resource-tags">
+                <strong>Subject:</strong>
+                <ul class='list-inline'><li class="label label-default mrgn-rght-sm resource-tags"> Government and Politics</li></ul>
+              </li>
+            
+          
+        
+          
+          
+          
+            
+            
+            
+              <li class="list-group-item resource-tags">
+                <strong>Topic category:</strong>
+                <ul class='list-inline'><li class="label label-default mrgn-rght-sm resource-tags"> Society</li></ul>
+              </li>
+            
+          
+        
+          
+          
+          
+            
+            
+            
+          
+        
+          
+          
+          
+            
+            
+            
+          
+        
+          
+          
+          
+        
+          
+          
+          
+        
+          
+          
+          
+        
+          
+          
+          
+            
+            
+              
+            
+            
+          
+        
+          
+          
+          
+            
+            
+              
+            
+            
+          
+        
+          
+          
+          
+            
+            
+              
+            
+            
+          
+        
+          
+          
+          
+        
+          
+          
+          
+        
+          
+          
+          
+            
+            
+            
+          
+        
+          
+          
+          
+        
+          
+          
+          
+        
+          
+          
+          
+        
+          
+          
+          
+            
+            
+            
+              <li class="list-group-item resource-tags">
+                <strong>Maintenance and Update Frequency:</strong>
+                Daily
+              </li>
+            
+          
+        
+          
+          
+          
+        
+          
+          
+          
+        
+          
+          
+          
+            
+            
+            
+          
+        
+          
+          
+          
+            
+            
+            
+          
+        
+          
+          
+          
+            
+            
+            
+              <li class="list-group-item resource-tags">
+                <strong>Date Published:</strong>
+                
+  2017-05-02
+
+              </li>
+            
+          
+        
+          
+          
+          
+        
+          
+          
+          
+        
+          
+          
+          
+            
+            
+            
+          
+        
+          <li class="list-group-item"><b>Temporal Coverage:</b>
+            <small>
+              
+                2014-01-01 to undefined
+              
+            </small>
+          </li>
+        
+        
+          
+            <li class="list-group-item"><a
+              href="https://open.canada.ca/en/openness-rating"><b>Openness Rating</b></a>:&nbsp;<img src="/data/static/img/stars/star3.png" alt="three stars"
+                    class="image-actual margin-bottom-none openness-rating-stars" />
+            </li>
+          
+        
+      </ul>
+    </div>
+  
+  <div class="panel panel-primary">
+    <div class="panel-heading canada-panel-heading">About this Record</div>
+    <ul class="list-group">
+      <li class="list-group-item">
+        <strong>Record Released:</strong>
+        2020-09-11
+      </li>
+      <li class="list-group-item">
+        <strong>Record Modified:</strong>
+        2026-05-27
+      </li>
+      <li class="list-group-item">
+        <strong>Record ID:</strong>
+        5866f832-676d-4b07-be6a-e99c21eb17e4
+      </li>
+      <li class="list-group-item">
+        <strong>Metadata:</strong>
+        <ul class="list-group canada-margin-bottom-0">
+          <li class="list-group-item">
+            <a href="https://open.canada.ca/data/api/action/package_show?id=5866f832-676d-4b07-be6a-e99c21eb17e4" rel="nofollow">
+              Link to JSON format
+            </a>
+          </li><li class="list-group-item canada-border-none">
+              <a href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4.jsonld" rel="nofollow">DCAT (JSON-LD)</a>
+            </li><li class="list-group-item canada-border-none">
+              <a href="/data/en/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4.xml" rel="nofollow">DCAT (XML)</a>
+            </li></ul>
+      </li>
+      
+      
+      <li class="list-group-item">
+        <a href="/data/en/feeds/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4.atom" title="RSS">
+          <span class="fa fa-rss-square" aria-hidden="true"></span>&nbsp;Atom Feed
+        </a>
+      </li>
+      
+    </ul>
+  </div>
+
+  
+  
+    
+      
+      <div class="panel panel-primary">
+        <div class="panel-heading canada-panel-heading">Data Contact</div>
+        <ul class="list-group">
+          
+          
+          
+            
+              <li class="list-group-item"><b>Organization Name:</b><br />
+                Ville de Montréal
+              </li>
+            
+          
+            
+          
+            
+              <li class="list-group-item"><b>Email:</b><br />
+                <a href=mailto:&#100;&#111;&#110;&#110;&#101;&#101;&#115;&#111;&#117;&#118;&#101;&#114;&#116;&#101;&#115;&#064;&#109;&#111;&#110;&#116;&#114;&#101;&#097;&#108;&#046;&#099;&#097;>&#100;&#111;&#110;&#110;&#101;&#101;&#115;&#111;&#117;&#118;&#101;&#114;&#116;&#101;&#115;&#064;&#109;&#111;&#110;&#116;&#114;&#101;&#097;&#108;&#046;&#099;&#097;</a>
+              </li>
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+        </ul>
+      </div>
+    
+  
+    
+  
+
+                </aside>
+              
+            
+          </div>
+        </main>
+      </div>
+    </div>
+  
+    
+    <div id="ref-footer"></div>
+<script nonce="vaFbND4KBu5xrgv4ofB1Ps">
+  let refFooter = document.getElementById("ref-footer");
+  if( refFooter ){
+    refFooter.outerHTML = wet.builder.footer({});
+  }
+</script>
+
+
+  
+  
+  
+  
+  
+    
+  
+  
+  
+  <style nonce="vaFbND4KBu5xrgv4ofB1Ps">
+    .canada-display-none{display: none;}
+  </style>
+  
+
+<script nonce="vaFbND4KBu5xrgv4ofB1Ps">
+  const wetFooterString = wet.builder.refFooter({
+    
+      "isApplication": false,
+    
+  });
+  let newWetFooterString = '';
+  const wetFooterParser = new DOMParser();
+  const wetFooterDOC = wetFooterParser.parseFromString(wetFooterString, 'text/html');
+  const wetFooterScripts = wetFooterDOC.querySelectorAll('script');
+  wetFooterScripts.forEach(function(_script){
+    _script.setAttribute('nonce', 'vaFbND4KBu5xrgv4ofB1Ps');
+    newWetFooterString += _script.outerHTML;
+  });
+  const wetFooterStyles = wetFooterDOC.querySelectorAll('style');
+  wetFooterStyles.forEach(function(_style){
+    _style.setAttribute('nonce', 'vaFbND4KBu5xrgv4ofB1Ps');
+    newWetFooterString += _style.outerHTML;
+  });
+  const wetFooterObjLinks = wetFooterDOC.querySelectorAll('link');
+  wetFooterObjLinks.forEach(function(_link){
+    _link.setAttribute('nonce', 'vaFbND4KBu5xrgv4ofB1Ps');
+    newWetFooterString += _link.outerHTML;
+  });
+  document.write(newWetFooterString);
+  
+    function canada_set_adobe_bottom(){
+      const maxTries = 20;
+      let currentTry = 0;
+      let interval = false;
+
+      function _set_adobe_bottom(){
+        if( currentTry > maxTries ){
+          clearInterval(interval);
+          interval = false;
+          return;
+        }
+
+        currentTry++;
+
+        if( typeof _satellite == 'undefined' || typeof _satellite.pageBottom == 'undefined' ){
+          return;
+        }
+
+        clearInterval(interval);
+        interval = false;
+        _satellite.pageBottom();
+      }
+
+      interval = setInterval(_set_adobe_bottom, 100);
+
+    }
+    canada_set_adobe_bottom();
+  
+</script>
+  
+  
+    
+  
+    
+  
+  
+  
+  
+    
+
+    
+        
+        
+        
+    
+
+
+  
+
+  
+
+  <script nonce="vaFbND4KBu5xrgv4ofB1Ps">
+    window.addEventListener('load', function(){
+      $(document).ready(function(){
+        const resourceQuery =null;
+        if( resourceQuery != null && resourceQuery.length > 0 ){
+          const regexMatch = new RegExp('(' + resourceQuery + ')', 'gi');
+          let resourceTitles = $('ul.resource-list').find('a.resource-heading').find('.resource-heading-text');
+          if( resourceTitles.length > 0 ){
+            $(resourceTitles).each(function(_index, _resourceTitle){
+              $(_resourceTitle).html($(_resourceTitle).text().trim().replace(regexMatch, '<mark class="highlight">$1</mark>'));
+            });
+          }
+        }
+      });
+    });
+  </script>
+
+  
+      
+  
+    
+
+      
+  
+
+
+    
+    
+    <link href="/data/webassets/canada_public/d772122f_canada_public.css" rel="stylesheet" nonce="vaFbND4KBu5xrgv4ofB1Ps"/>
+<link href="/data/webassets/invitation_manager/b0dc356d_invitation_manager.css" rel="stylesheet" nonce="vaFbND4KBu5xrgv4ofB1Ps"/>
+<link href="/data/webassets/vendor/f3b8236b_select2.css" rel="stylesheet" nonce="vaFbND4KBu5xrgv4ofB1Ps"/>
+<link href="/data/webassets/vendor/d05bf0e7_fontawesome.css" rel="stylesheet" nonce="vaFbND4KBu5xrgv4ofB1Ps"/>
+    <script src="/data/webassets/canada_public/1e1601b9_more_like_this.js" type="text/javascript" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+<script src="/data/webassets/canada_public/8c2d9323_voting_fix.js" type="text/javascript" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+<script src="/data/webassets/invitation_manager/ecf68db1_invitation_manager.js" type="text/javascript" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+<script src="/data/webassets/canada_public/562e1564_canada_public_analytics.js" type="text/javascript" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+<script src="/data/webassets/canada_public/32a7c986_adobe_analytics_fix.js" type="text/javascript" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+<script src="/data/webassets/vendor/8c3c143a_jquery.js" type="text/javascript" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+<script src="/data/webassets/vendor/9cf42cfd_vendor.js" type="text/javascript" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+<script src="/data/webassets/vendor/6d1ad7e6_bootstrap.js" type="text/javascript" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+<script src="/data/webassets/base/6fddaa3f_main.js" type="text/javascript" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+<script src="/data/webassets/base/7435ee13_ckan.js" type="text/javascript" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+<script src="/data/webassets/vendor/9c4cfd9c_fileupload.js" type="text/javascript" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+<script src="/data/webassets/ckanext-cloudstorage/06b9ac90_main.js" type="text/javascript" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+<script src="/data/webassets/activity/0fdb5ee0_activity.js" type="text/javascript" nonce="vaFbND4KBu5xrgv4ofB1Ps"></script>
+  </body>
+</html>
