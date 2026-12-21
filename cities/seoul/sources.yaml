@@ -1,35 +1,61 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: seoul-data-oa-15385
   name: Seoul Open Data Plaza dataset OA-15385
   publisher: Seoul Metropolitan Government, Seoul Open Data Plaza
   source_type: open_data_portal
   url: https://data.seoul.go.kr/dataList/OA-15385/S/1/datasetView.do
-  status: listed
-  notes: 'Returned by searches for Seoul pothole statistics; its title was not shown, so Fetch must confirm it covers potholes. Kinds: program_output, reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'Returned by searches for Seoul pothole statistics; its title was not shown, so Fetch must confirm
+    it covers potholes. Kinds: program_output, reported_demand. Listed by Discover 2026-12-14 from web
+    search; not opened. Fetch 2026-12-21: HTTP 200, text/html, 80282 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/fe46545819dee7013a3236ab4aec09b144435cf9a3004d7e7d376800c1f96ce8.html
+  robots_checked: true
 - id: seoul-data-oa-22398
   name: Seoul Open Data Plaza dataset OA-22398
   publisher: Seoul Metropolitan Government, Seoul Open Data Plaza
   source_type: open_data_portal
   url: https://data.seoul.go.kr/dataList/OA-22398/F/1/datasetView.do
-  status: listed
-  notes: 'Returned by a search for Seoul pothole data; its title was not shown, so Fetch must confirm what it is. Kinds: to be determined. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'Returned by a search for Seoul pothole data; its title was not shown, so Fetch must confirm
+    what it is. Kinds: to be determined. Listed by Discover 2026-12-14 from web search; not opened. Fetch
+    2026-12-21: HTTP 200, text/html, 78549 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/5d42b44e621acec81f8993e1959cd94cdd1f3d60b8d5105758900438e3091074.html
+  robots_checked: true
 - id: seoul-safety-517228
   name: Seoul safety portal article 517228
   publisher: Seoul Metropolitan Government, safety portal
   source_type: agency_page
   url: https://news.seoul.go.kr/safe/archives/517228
-  status: listed
-  notes: 'A city safety portal article returned for pothole statistics; may give pothole counts and repairs. Kinds: program_output. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'A city safety portal article returned for pothole statistics; may give pothole counts and repairs.
+    Kinds: program_output. Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21:
+    HTTP 200, text/html, 116459 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/5eb729061ba7474f4f34ef46da88d69b2b18954b93ef6abe2c5fc0813af42544.html
+  robots_checked: true
 - id: seoul-aged-pavement-502636
   name: 30.4% of Seoul's road area is aged pavement, aiming for zero by 2028
   publisher: Seoul Metropolitan Government, safety portal
   source_type: agency_page
   url: https://news.seoul.go.kr/safe/archives/502636
-  status: listed
-  notes: 'A city release on the share of road area with aged pavement and a renewal target; likely a condition measure, whose method must be recorded. Kinds: measured_condition, policy. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'A city release on the share of road area with aged pavement and a renewal target; likely a condition
+    measure, whose method must be recorded. Kinds: measured_condition, policy. Listed by Discover 2026-12-14
+    from web search; not opened. Fetch 2026-12-21: HTTP 200, text/html, 108814 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/6c02f42f6954b8dac22f2f691046b56414bad53a1dab9e2f1da999687a289927.html
+  robots_checked: true
 - id: seoul-etoday-pothole-27pc
   name: Seoul road potholes down 27% after the Seoul standard pavement model
   publisher: Etoday
   source_type: other
   url: https://www.etoday.co.kr/news/view/2541282
-  status: listed
-  notes: 'Journalism: a lead only, toward the city''s pothole counts. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'Journalism: a lead only, toward the city''s pothole counts. Listed by Discover 2026-12-14 from
+    web search; not opened. Fetch 2026-12-21: HTTP 200, text/html, 138162 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/f4117c58447e85f18b01814656de4238d4cbe0ec632bfd9ab3f6c5bd8bb40ad4.html
+  robots_checked: true
