@@ -1,21 +1,37 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: ams-catalog
   name: Gemeente Amsterdam datasets on data.overheid.nl
   publisher: Gemeente Amsterdam via data.overheid.nl
   source_type: open_data_portal
   url: https://data.overheid.nl/community/catalogi/gemeente_amsterdam
-  status: listed
-  notes: 'The national catalog''s list of the city''s datasets; the public space reports and any pavement data should be found from here. Kinds: reported_demand, measured_condition. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The national catalog''s list of the city''s datasets; the public space reports and any pavement
+    data should be found from here. Kinds: reported_demand, measured_condition. Listed by Discover 2026-12-14
+    from web search; not opened. Fetch 2026-12-21: HTTP 200, text/html, 72627 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/a78126ce8d9e70e9134f6ab046e654432a17950d9a86e11e28cc62828e4407d7.html
+  robots_checked: true
 - id: ams-signals-code
   name: Meldingen systeem Amsterdam (Signalen)
   publisher: Gemeente Amsterdam via code.overheid.nl
   source_type: other
   url: https://code.overheid.nl/GemAmsterdam/signals
-  status: listed
-  notes: 'The source code of the city''s reporting system; not data, but it may document the report categories. Kinds: caveats for reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The source code of the city''s reporting system; not data, but it may document the report categories.
+    Kinds: caveats for reported_demand. Listed by Discover 2026-12-14 from web search; not opened. Fetch
+    2026-12-21: HTTP 200, text/html, 62018 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/e617215d0e3172fb8109c1e7ecdd58b7da5808e4a2490ad658b831f3351b0c99.html
+  robots_checked: true
 - id: ams-bb-herstelopgave
   name: Amsterdam niet klaar voor herstelopgave
   publisher: Binnenlands Bestuur
   source_type: other
   url: https://www.binnenlandsbestuur.nl/ruimte-en-milieu/jong-en-ambtenaar/amsterdam-niet-klaar-voor-herstelopgave
-  status: listed
-  notes: 'Journalism: a lead only, about the city''s maintenance backlog. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'Journalism: a lead only, about the city''s maintenance backlog. Listed by Discover 2026-12-14
+    from web search; not opened. Fetch 2026-12-21: HTTP 200, text/html, 92322 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/f73d73798f950ec56c6626864246b900f0088c0231bcc3e7359ad8203e3b19c2.html
+  robots_checked: true
