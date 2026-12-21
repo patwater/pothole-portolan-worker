@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en" prefix="dct: http://purl.org/dc/terms/
+              rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#
+              dcat: http://www.w3.org/ns/dcat#
+              foaf: http://xmlns.com/foaf/0.1/">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>City of San Diego Open Data Portal</title>
+	
+	
+	
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-KDXK7NN');</script>
+	
+	
+	
+	
+	<link rel="stylesheet" href="https://data.sandiego.gov/scss/style.8d70ef564a51004706785b8d6691c3159150b85ddbf743374936a1e704dcc6c4.css">
+	<link rel="stylesheet" href="/assets/fontawesome/css/fontawesome.css">
+	<link rel="stylesheet" href="/assets/fontawesome/css/regular.css">
+	<link rel="stylesheet" href="/assets/fontawesome/css/solid.css">
+	<link rel="stylesheet" href="/assets/fontawesome/css/brands.css">
+	<link href="/assets/DataTables/datatables.min.css" rel="stylesheet">
+	
+	<link rel="icon" type="image/png" href="/favicon.png">
+
+	<script>
+    (function () {
+      const KEY = "sw-cleanup-v1";
+    
+      if (localStorage.getItem(KEY)) return;
+      localStorage.setItem(KEY, "1");
+    
+      if (!('serviceWorker' in navigator)) return;
+    
+      navigator.serviceWorker.getRegistrations().then(function (regs) {
+        for (let reg of regs) {
+          reg.unregister();
+        }
+      });
+    
+      if (window.caches) {
+        caches.keys().then(function (keys) {
+          return Promise.all(keys.map(k => caches.delete(k)));
+        });
+      }
+    })();
+    </script>
+
+</head>
+<body>
+	
+	
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KDXK7NN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+
+
+
+
+	
+	<a href="#main-content" class="skip-link">Skip to main content</a>
+	<main id="main-content">
+		
+	<nav id="sd-top-nav" class="sd-navbar-top navbar navbar-expand-lg fixed-top" role="navigation">
+	<div class="container">
+		
+		<a class="navbar-brand" href="/">
+			<img class="datasd-logo" src="https://data.sandiego.gov/assets/img/datasd_logo-01.svg" alt="San Diego Open Data">
+		</a>
+
+		
+		<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-icon"></span>
+		</button>
+
+		
+		<div class="collapse navbar-collapse" id="navbarMain">
+			<ul class="navbar-nav ms-auto">
+				<li class="nav-item">
+					<a class="nav-link active" href="/datasets/">
+						<i class="fas fa-database" aria-hidden="true"></i> Datasets
+					</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						<i class="fas fa-filter" aria-hidden="true"></i> Browse
+					</a>
+					<ul class="dropdown-menu dropdown-menu-end">
+						<li><a class="dropdown-item" href="/departments/"><i class="fas fa-building" aria-hidden="true"></i> Departments</a></li>
+						<li><a class="dropdown-item" href="/tags/"><i class="fas fa-tags" aria-hidden="true"></i> Tags</a></li>
+					</ul>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/help/">
+						<i class="fas fa-question-circle" aria-hidden="true"></i> Help
+					</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="https://www.sandiego.gov" target="_blank" rel="noopener">
+						<i class="fas fa-external-link-alt" aria-hidden="true"></i> City Website
+					</a>
+				</li>
+			</ul>
+
+			
+			<div class="navbar-search">
+				<button class="btn-navbar-search" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search datasets">
+					<i class="fas fa-search" aria-hidden="true"></i>
+				</button>
+			</div>
+		</div>
+	</div>
+</nav>
+
+
+<div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+	<div class="modal-dialog modal-dialog-centered modal-lg">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title" id="searchModalLabel">Search the portal</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body">
+				<div class="input-group input-group-lg">
+					<input type="search" class="form-control" id="searchQuery" placeholder="Search..." aria-label="Find datasets, articles, tutorials, and guides" autofocus>
+					<button class="btn btn-search" id="searchSubmit">
+						<i class="fas fa-search" aria-hidden="true"></i> Search
+					</button>
+				</div>
+				<div id="searchResults">
+					<ul class="list-group list-group-flush" id="searchResultsList">
+						<li class="list-group-item">No search results</li>
+					</ul>
+				</div>
+				<div class="search-suggestions">
+					<p class="suggestions-label">Suggested searches:</p>
+					<div class="suggestion-tags">
+						<a href="/tags/get-it-done/" class="suggestion-tag">Get It Done/311</a>
+						<a href="/tags/taxes-and-fees/" class="suggestion-tag">Short-term rentals</a>
+						<a href="/departments/police/" class="suggestion-tag">Police</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<script id="searchResultTemplate" type="text/x-js-template">
+    <li class="list-group-item">
+      <span class="search-result-section text-muted text-uppercase">${section}:</span> <a id="summary-${key}" href="${link}">${title}</a>
+    </li>
+</script>
+<section>
+	<div class="pages-hero py-5 px-0 text-body" data-bs-theme="dark">
+		<div class="container bg-transparent">
+			<nav aria-label="breadcrumb" class="mb-4">
+				<ol class="breadcrumb p-0 mb-0">
+					<li class="breadcrumb-item"><a href="/" aria-label="Home" class="text-secondary"><i class="fas fa-home" aria-hidden="true"></i></a></li>
+					<li class="breadcrumb-item"><a href="/datasets/" class="text-secondary">Datasets</a></li>
+					<li class="breadcrumb-item active" aria-current="page" class="text-secondary">Pothole Repair Requests</li>
+				</ol>
+			</nav>
+			<div>
+				<h1 class="mb-2 fw-bold lh-sm">Pothole Repair Requests</h1>
+				<div class="d-flex flex-wrap gap-3">
+					<a href="/departments/performance--analytics/" class="text-muted">
+						<i class="fas fa-building" aria-hidden="true"></i>
+						Performance &amp; Analytics
+					</a>
+					<span class="d-flex align-items-center gap-1 text-muted">
+						<i class="fas fa-clock" aria-hidden="true"></i>
+						Updated Dec 21, 2026
+					</span>
+					<span class="d-flex align-items-center gap-1 text-muted">
+						<i class="fas fa-sync-alt" aria-hidden="true"></i>
+						Daily
+					</span>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	
+<div class="pages-filter-bar sticky-top bg-body border-bottom border-light border-1 p-3 shadow-sm z-3">
+	<nav class="navbar navbar-expand-sm">
+		<div class="container">
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDatasetAnchor" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="navbarTogglerDatasetAnchor">
+				<p class="mb-0">Go to: </p>
+				<ul class="navbar-nav me-auto mb-2 mb-sm-0">
+					<li class="nav-item"><a href="#aboutDataset" class="nav-link">About</a></li>
+					<li class="nav-item"><a href="#getData" class="nav-link">Data downloads</a></li>
+					<li class="nav-item"><a href="#dataSample" class="nav-link">Data sample</a></li>
+					<li class="nav-item"><a href="#dataDictionary" class="nav-link">Data dictionary</a></li>
+				</ul>
+								
+				<a class="btn btn-brand-outline rounded-pill me-2" href="/datasets/">
+					Browse all datasets <i class="fas fa-arrow-right"></i>
+				</a>
+			</div>
+		</div>
+	</nav>
+</div>
+
+	
+	<section>
+		<div class="bg-light">
+			<div class="container">
+				<div class="row py-5">
+					<div class="col-md-8 pe-md-5">
+						<section id="aboutDataset">
+							<h2 class="mb-4">About this dataset</h2>
+							<div class="card rounded-4">
+								<div class="card-body">
+									<p class="lh-lg">Requests for pothole repair received by the Get It Done program.</p></div>
+							</div>
+						</section>
+						<section id="getData">
+							<h2 class="mt-5 mb-2">Get the data</h2>
+							<p class="text-muted mt-2 mb-4">
+								<i class="fas fa-info-circle" aria-hidden="true"></i> 
+								Browse the table below for all files available for this dataset
+							</p>
+								<div class="card rounded-4">
+									<div class="card-body">
+										<p class="card-title">
+											<i class="fas fa-download" aria-hidden="true"></i> Data Downloads
+										</p>
+										<div class="data-table-container"><table id="downloadsTable" class="table table-striped table-hover"  >
+												<thead>
+													<tr>
+													<th scope="col">File name</th>
+													<th scope="col">Download actions</th>
+													<th scope="col">File Format</th>
+													<th scope="col">File size</th>
+													</tr>
+												</thead>
+												<tbody><tr>
+														<td>Pothole Repair Requests</td>
+														<td><a href="https://seshat.datasd.org/get_it_done_potholes/get_it_done_pothole_requests_datasd.csv" class="btn btn-sm btn-primary me-3 d-inline-block">
+																<i class="fas fa-download" aria-hidden="true"></i> Download
+															</a>
+															<p class="data-access-options d-inline-block" data-url="https://seshat.datasd.org/get_it_done_potholes/get_it_done_pothole_requests_datasd.csv" title="Copy URL" aria-label="Copy download URL">
+																<i class="fas fa-link" aria-hidden="true"></i> Copy URL
+															</p></td>
+														<td>
+															<p class="format-badge d-inline-flex align-items-center gap-1 py-1 px-2 rounded-2 text-uppercase fw-semibold text-white csv">
+																<i class="fas fa-file-csv" aria-hidden="true"></i>CSV
+															</p>
+														</td>
+														<td><p class="d-inline-flex align-items-center gap-1 text-muted"> 61.05 MB</p></td>
+													</tr></tbody>
+											</table>
+										</div>
+									</div>
+								</div>
+						</section>
+
+						<section id="dataSample">
+
+							<h2 class="mt-5 mb-2">View a data sample</h2>
+							<p class="text-muted mt-2 mb-4">
+								<i class="fas fa-info-circle" aria-hidden="true"></i> 
+								Showing 1 transposed sample row. Download the full dataset or a view to get the data.
+							</p>
+							<div class="card rounded-4">
+								<div class="card-body">
+									<p class="card-title">
+										<i class="fas fa-table" aria-hidden="true"></i> Data Sample
+									</p><div class="data-table-container">
+										<div class="table-responsive">
+											<table class="table table-striped table-hover table-responsive">
+												<caption class="sr-only">Data preview - first row of dataset transposed</caption>
+												<thead>
+													<tr>
+													
+													<th scope="col">Field</th>
+													<th scope="col">Sample Value</th>
+													
+													</tr>
+												</thead>
+												<tbody><tr><tr><td class="ds-preview-truncate">service_request_id</td><td class="ds-preview-truncate">2937063</td></tr><tr><td class="ds-preview-truncate">service_request_parent_id</td><td class="ds-preview-truncate"></td></tr><tr><td class="ds-preview-truncate">sap_notification_number</td><td class="ds-preview-truncate">040300265600</td></tr><tr><td class="ds-preview-truncate">date_requested</td><td class="ds-preview-truncate">2020-04-21 11:01:00.000</td></tr><tr><td class="ds-preview-truncate">case_age_days</td><td class="ds-preview-truncate">366</td></tr><tr><td class="ds-preview-truncate">case_record_type</td><td class="ds-preview-truncate">TSW</td></tr><tr><td class="ds-preview-truncate">service_name</td><td class="ds-preview-truncate">Pothole</td></tr><tr><td class="ds-preview-truncate">service_name_detail</td><td class="ds-preview-truncate"></td></tr><tr><td class="ds-preview-truncate">date_closed</td><td class="ds-preview-truncate">2021-04-22</td></tr><tr><td class="ds-preview-truncate">status</td><td class="ds-preview-truncate">Closed</td></tr><tr><td class="ds-preview-truncate">lat</td><td class="ds-preview-truncate">32.79793360</td></tr><tr><td class="ds-preview-truncate">lng</td><td class="ds-preview-truncate">-117.21493390</td></tr><tr><td class="ds-preview-truncate">street_address</td><td class="ds-preview-truncate">2720 DE ANZA RD</td></tr><tr><td class="ds-preview-truncate">zipcode</td><td class="ds-preview-truncate">92109</td></tr><tr><td class="ds-preview-truncate">council_district</td><td class="ds-preview-truncate">2</td></tr><tr><td class="ds-preview-truncate">comm_plan_code</td><td class="ds-preview-truncate">17</td></tr><tr><td class="ds-preview-truncate">comm_plan_name</td><td class="ds-preview-truncate">MISSION BAY PARK</td></tr><tr><td class="ds-preview-truncate">park_name</td><td class="ds-preview-truncate">MISSION BAY PARK</td></tr><tr><td class="ds-preview-truncate">case_origin</td><td class="ds-preview-truncate">Mobile</td></tr><tr><td class="ds-preview-truncate">referred</td><td class="ds-preview-truncate">This report has been referred to Park and Recreation at askparks@sandiego.gov</td></tr><tr><td class="ds-preview-truncate">iamfloc</td><td class="ds-preview-truncate">SS-020089-PV1</td></tr><tr><td class="ds-preview-truncate">floc</td><td class="ds-preview-truncate">SS-020089-PV1</td></tr><tr><td class="ds-preview-truncate">public_description</td><td class="ds-preview-truncate">Please provide personnel and equipment to repair large pothole in the north deanza parking lot. 3 of 4</td></tr></tbody>
+											</table>
+										</div>
+									</div>
+									
+								</div>
+							</div>
+						</section>
+
+						<section id="dataDictionary">
+
+							<h2 class="mt-5 mb-2">Understand the data</h2>
+							<p class="text-muted mt-2 mb-4">
+								<i class="fas fa-info-circle" aria-hidden="true"></i> 
+								Each field in the data is defined in the table below. Use this information to inform usage of the data.
+							</p><a href="https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_dictionary_datasd.csv" class="d-block mb-4 text-muted"><i class="fas fa-download" aria-hidden="true"></i> Download dictionary</a>
+							<div class="card rounded-4">
+								<div class="card-body">
+									<p class="card-title">
+										<i class="fas fa-book" aria-hidden="true"></i> Data Dictionary
+									</p>
+									<div class="data-table-container">
+										<div class="table-responsive">
+											<table class="table table-striped table-sm table-hover table-responsive">
+												<caption class="sr-only">Data dictionary - field definitions for this dataset</caption>
+												<thead>
+													<tr><th scope="col">Field</th><th scope="col">Data_type</th><th scope="col">Description</th><th scope="col">Possible_values</th></tr>
+												</thead>
+												<tbody><tr><td>service_request_id</td><td>String</td><td>A unique identifier for each request that also serves as a customer&#39;s report number for tracking purposes</td><td></td></tr><tr><td>service_request_parent_id</td><td>String</td><td>If the request has been determined to be a duplicate of an existing, open request, the original request is the parent and subsequent requests are children. All children will have the service_request_id of the parent in this field.</td><td></td></tr><tr><td>sap_notification_number</td><td>String</td><td>If the request is managed in the City&#39;s SAP system, this field will contain a unique identifier for the request used within SAP.</td><td></td></tr><tr><td>date_requested</td><td>Datetime</td><td>The date and time when the service request was made</td><td></td></tr><tr><td>case_age_days</td><td>Integer</td><td>The number of days, rounded to the nearest whole day, between request submission and request closure</td><td></td></tr><tr><td>case_record_type</td><td>String</td><td>A higher-level grouping of service names that corresponds to the City staff group responsible for responding to the request</td><td></td></tr><tr><td>service_name</td><td>String</td><td>A classification of the type of service to be performed</td><td></td></tr><tr><td>service_name_detail</td><td>String</td><td>Further detail on the type of service to be performed</td><td></td></tr><tr><td>date_closed</td><td>Date</td><td>The date and time when the service request was last modified. For requests with a status of closed or referred, this will be the date the request was closed or referred.</td><td></td></tr><tr><td>status</td><td>String</td><td>The current state of the service request</td><td></td></tr><tr><td>lat</td><td>Float</td><td>Latitude for request location</td><td></td></tr><tr><td>lng</td><td>Float</td><td>Longitude for request location</td><td></td></tr><tr><td>street_address</td><td>String</td><td>Street address for request location</td><td></td></tr><tr><td>zipcode</td><td>String</td><td>ZIP code for request location</td><td></td></tr><tr><td>council_district</td><td>String</td><td>If available, the council district where the service was requested</td><td></td></tr><tr><td>comm_plan_code</td><td>String</td><td>If available, a numeric code corresponding to the community where the service was requested</td><td></td></tr><tr><td>comm_plan_name</td><td>String</td><td>If available, the community name where the service was requested</td><td></td></tr><tr><td>park_name</td><td>String</td><td>If applicable, the park or open space area where the service was requested</td><td></td></tr><tr><td>case_origin</td><td>String</td><td>Method by which the requestor submitted the request</td><td></td></tr><tr><td>referred</td><td>String</td><td>When a case has a status of referred, this field indicates to where the case was referred</td><td></td></tr><tr><td>iamfloc</td><td>String</td><td>City asset functional location in current asset management system</td><td></td></tr><tr><td>floc</td><td>String</td><td>City asset functional location in legacy asset management system</td><td></td></tr><tr><td>public_description</td><td>String</td><td>The description submitted by the reporting party</td><td></td></tr></tbody>
+											</table>
+										</div>
+									</div>
+								</div>
+							</div></section>
+					</div>
+					<div class="col-md-4">
+						
+						<div class="card rounded-4 mb-4">
+							<div class="card-body">
+								<p class="sidebar-title fw-semibold mb-3 pb-1">Dataset Details</p>
+									<ul class="detail-list">
+										<li>
+											<span class="detail-label text-muted text-uppercase">Publisher</span><a href="/departments/performance--analytics" class="detail-value">Performance &amp; Analytics</a></li>
+										<li>
+											<span class="detail-label text-muted text-uppercase">Last Updated</span>
+											<span class="detail-value">Dec 21, 2026</span>
+										</li>
+										<li>
+											<span class="detail-label text-muted text-uppercase">Update Frequency</span>
+											<span class="detail-value">
+											Daily
+											</span>
+										</li>
+										<li>
+											<span class="detail-label text-muted text-uppercase">Date Issued</span>
+											<span class="detail-value">
+											Jun 13, 2017
+											</span>
+										</li>
+										<li>
+											<span class="detail-label text-muted text-uppercase">Available Formats</span>
+											<span class="detail-value">
+											.CSV
+											</span>
+										</li><li>
+											<span class="detail-label text-muted text-uppercase">License</span>
+											<span class="detail-value">
+												<a href="https://opendefinition.org/licenses/odc-pddl/" target="_blank" rel="noopener">View License <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>
+											</span>
+										</li></ul>
+							</div>
+						</div>
+
+						<div class="card rounded-4 mb-4">
+							<div class="card-body">
+								<p class="sidebar-title fw-semibold mb-3 pb-1">Tags</p>
+								<div><a href="/tags/311" class="tag-badge d-inline-flex align-items-center gap-1 py-1 ps-2 pe-3 me-2 mb-2 mt-1 mt-sm-0 rounded-pill bg-light">
+										<i class="fas fa-tag" aria-hidden="true"></i> 311
+									</a><a href="/tags/services" class="tag-badge d-inline-flex align-items-center gap-1 py-1 ps-2 pe-3 me-2 mb-2 mt-1 mt-sm-0 rounded-pill bg-light">
+										<i class="fas fa-tag" aria-hidden="true"></i> Services
+									</a><a href="/tags/surveys" class="tag-badge d-inline-flex align-items-center gap-1 py-1 ps-2 pe-3 me-2 mb-2 mt-1 mt-sm-0 rounded-pill bg-light">
+										<i class="fas fa-tag" aria-hidden="true"></i> Surveys
+									</a><a href="/tags/get-it-done" class="tag-badge d-inline-flex align-items-center gap-1 py-1 ps-2 pe-3 me-2 mb-2 mt-1 mt-sm-0 rounded-pill bg-light">
+										<i class="fas fa-tag" aria-hidden="true"></i> Get It Done
+									</a></div>
+							</div>
+						</div>
+
+						<div class="card rounded-4 mb-4">
+							<div class="card-body">
+								<p class="sidebar-title fw-semibold mb-3 pb-1">Contact</p><p class="mb-1 fw-semibold">Data &amp; Analytics</p><a href="mailto:data@sandiego.gov" class="contact-email d-inline-flex align-items-center gap-2 text-decoration-none">
+										<i class="fas fa-envelope" aria-hidden="true"></i>
+										data@sandiego.gov
+									</a></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+<script>
+	(function() {
+		'use strict';
+
+		document.addEventListener('DOMContentLoaded', function() {
+
+			
+			const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+			const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+
+			const dataDownloadsTable = document.getElementById('downloadsTable');
+			
+			
+			document.querySelectorAll('.data-access-options').forEach(function(btn) {
+				btn.addEventListener('click', function(e) {
+					e.preventDefault();
+					var url = this.getAttribute('data-url');
+					if (navigator.clipboard) {
+						navigator.clipboard.writeText(url).then(function() {
+							showCopyToast('URL copied to clipboard!');
+						});
+					}
+				});
+			});
+
+			
+
+			const customColumnDefs = []
+
+			if (dataDownloadsTable.hasAttribute('data-sortable')) {
+				customColumnDefs.push({orderable: false, targets: [1]});
+			} else {
+				customColumnDefs.push({orderable: false, targets: '_all'});
+			}
+
+			let dataDownloadsTableOptions = {
+				columnDefs: customColumnDefs,
+				order: [[0, 'desc']]
+			};
+
+			if (dataDownloadsTable.hasAttribute('data-pagination')) {
+
+				dataDownloadsTableOptions.pageLength = 5
+				dataDownloadsTableOptions.lengthMenu = [5,10]
+				
+			} else {
+				
+				const customLayout = {
+						topStart: 'search',
+						topEnd: null,
+						bottomStart: null,
+						bottomEnd: null
+					}
+
+				dataDownloadsTableOptions.layout = customLayout
+
+			};
+
+			console.log(dataDownloadsTableOptions);
+
+			new DataTable('#downloadsTable',dataDownloadsTableOptions);
+
+			const contentCollapsible = document.getElementById('contentCollapse');
+			const contentCollapsibleButton = document.getElementById('contentCollapseButton');
+			if (contentCollapsible && contentCollapsibleButton) {
+				contentCollapsible.addEventListener('hide.bs.collapse', () => {
+					contentCollapsibleButton.innerText = 'Show More';
+				});
+				contentCollapsible.addEventListener('show.bs.collapse', () => {
+					contentCollapsibleButton.innerText = 'Show Less';
+				});
+			}
+
+
+			
+		});
+
+		function showCopyToast(message) {
+			var toast = document.createElement('div');
+			toast.className = 'copy-toast';
+			toast.textContent = message;
+			document.body.appendChild(toast);
+			setTimeout(function() {
+				toast.classList.add('show');
+			}, 10);
+			setTimeout(function() {
+				toast.classList.remove('show');
+				setTimeout(function() {
+					document.body.removeChild(toast);
+				}, 300);
+			}, 2000);
+		}
+	})();
+</script>
+
+	</main>
+	
+<footer class="site-footer" role="contentinfo">
+	<div class="footer-main">
+		<div class="container">
+			<div class="row">
+				
+				<div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+					<div class="footer-brand">
+						<img src="/assets/img/city-logo.webp" alt="City of San Diego" class="footer-logo">
+						<p class="footer-tagline">Empowering residents, businesses, and researchers with open access to City of San Diego data.</p>
+						<p class="footer-mayor">Mayor Todd Gloria</p>
+					</div>
+				</div>
+
+				
+				<div class="col-lg-2 col-md-6 col-6 mb-4 mb-lg-0">
+					<p class="footer-heading">Explore</p>
+					<ul class="footer-links">
+						<li><a href="/datasets/">All Datasets</a></li>
+						<li><a href="/departments/">Departments</a></li>
+						<li><a href="/tags/">Tags</a></li>
+						<li><a href="https://raw.githubusercontent.com/COSD-PANDA/data-inventory/refs/heads/master/data.json">DCAT Dataset Catalog (JSON)</a></li>
+					</ul>
+				</div>
+
+				
+				<div class="col-lg-2 col-md-6 col-6 mb-4 mb-lg-0">
+					<p class="footer-heading">About</p>
+					<ul class="footer-links">
+						<li><a href="/help/">Help & FAQ</a></li>
+						<li><a href="/help/guides/terms/">Terms of Use</a></li>
+						<li><a href="https://www.sandiego.gov/sites/default/files/open-data-policy.pdf" target="_blank" rel="noopener">Open Data Policy</a></li>
+					</ul>
+				</div>
+
+				
+				<div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+					<p class="footer-heading">Contact</p>
+					<ul class="footer-contact">
+						<li>
+							<i class="fas fa-envelope" aria-hidden="true"></i>
+							<a href="mailto:data@sandiego.gov">data@sandiego.gov</a>
+						</li>
+						<li>
+							<i class="fas fa-globe" aria-hidden="true"></i>
+							<a href="https://www.sandiego.gov" target="_blank" rel="noopener">sandiego.gov</a>
+						</li>
+						<li>
+							<i class="fas fa-building" aria-hidden="true"></i>
+							<a href="https://www.sandiego.gov/panda" target="_blank" rel="noopener">Performance & Analytics Dept.</a>
+						</li>
+					</ul>
+					<div class="footer-social">
+						<a href="https://x.com/CityofSanDiego" target="_blank" rel="noopener" aria-label="X">
+							<svg class="x-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+						</a>
+						<a href="https://www.facebook.com/CityofSanDiego/" target="_blank" rel="noopener" aria-label="Facebook">
+							<i class="fab fa-facebook-f" aria-hidden="true"></i>
+						</a>
+						<a href="https://www.instagram.com/cityofsandiego/" target="_blank" rel="noopener" aria-label="Instagram">
+							<i class="fab fa-instagram" aria-hidden="true"></i>
+						</a>
+						<a href="https://github.com/COSD-PANDA" target="_blank" rel="noopener" aria-label="GitHub">
+							<i class="fab fa-github" aria-hidden="true"></i>
+						</a>
+					</div>
+				</div>
+			</div>
+
+			
+			<div class="footer-copyright-bar">
+				<p class="footer-copyright">
+					&copy; 2002&ndash;2026 City of San Diego. All rights reserved.
+				</p>
+			</div>
+		</div>
+	</div>
+</footer>
+
+
+<script defer src="/assets/bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+<script defer src="/assets/DataTables/datatables.min.js"></script>
+
+
+
+<script defer src="/assets/scripts/dist/vendor/mark.min.js"></script>
+<script type="module" src="/assets/search.js"></script>
+
+</body>
+</html>

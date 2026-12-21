@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en" prefix="dct: http://purl.org/dc/terms/
+              rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#
+              dcat: http://www.w3.org/ns/dcat#
+              foaf: http://xmlns.com/foaf/0.1/">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>City of San Diego Open Data Portal</title>
+	
+	
+	
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-KDXK7NN');</script>
+	
+	
+	
+	
+	<link rel="stylesheet" href="https://data.sandiego.gov/scss/style.8d70ef564a51004706785b8d6691c3159150b85ddbf743374936a1e704dcc6c4.css">
+	<link rel="stylesheet" href="/assets/fontawesome/css/fontawesome.css">
+	<link rel="stylesheet" href="/assets/fontawesome/css/regular.css">
+	<link rel="stylesheet" href="/assets/fontawesome/css/solid.css">
+	<link rel="stylesheet" href="/assets/fontawesome/css/brands.css">
+	<link href="/assets/DataTables/datatables.min.css" rel="stylesheet">
+	
+	<link rel="icon" type="image/png" href="/favicon.png">
+
+	<script>
+    (function () {
+      const KEY = "sw-cleanup-v1";
+    
+      if (localStorage.getItem(KEY)) return;
+      localStorage.setItem(KEY, "1");
+    
+      if (!('serviceWorker' in navigator)) return;
+    
+      navigator.serviceWorker.getRegistrations().then(function (regs) {
+        for (let reg of regs) {
+          reg.unregister();
+        }
+      });
+    
+      if (window.caches) {
+        caches.keys().then(function (keys) {
+          return Promise.all(keys.map(k => caches.delete(k)));
+        });
+      }
+    })();
+    </script>
+
+</head>
+<body>
+	
+	
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KDXK7NN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+
+
+
+
+	
+	<a href="#main-content" class="skip-link">Skip to main content</a>
+	<main id="main-content">
+		
+	<nav id="sd-top-nav" class="sd-navbar-top navbar navbar-expand-lg fixed-top" role="navigation">
+	<div class="container">
+		
+		<a class="navbar-brand" href="/">
+			<img class="datasd-logo" src="https://data.sandiego.gov/assets/img/datasd_logo-01.svg" alt="San Diego Open Data">
+		</a>
+
+		
+		<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-icon"></span>
+		</button>
+
+		
+		<div class="collapse navbar-collapse" id="navbarMain">
+			<ul class="navbar-nav ms-auto">
+				<li class="nav-item">
+					<a class="nav-link active" href="/datasets/">
+						<i class="fas fa-database" aria-hidden="true"></i> Datasets
+					</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						<i class="fas fa-filter" aria-hidden="true"></i> Browse
+					</a>
+					<ul class="dropdown-menu dropdown-menu-end">
+						<li><a class="dropdown-item" href="/departments/"><i class="fas fa-building" aria-hidden="true"></i> Departments</a></li>
+						<li><a class="dropdown-item" href="/tags/"><i class="fas fa-tags" aria-hidden="true"></i> Tags</a></li>
+					</ul>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/help/">
+						<i class="fas fa-question-circle" aria-hidden="true"></i> Help
+					</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="https://www.sandiego.gov" target="_blank" rel="noopener">
+						<i class="fas fa-external-link-alt" aria-hidden="true"></i> City Website
+					</a>
+				</li>
+			</ul>
+
+			
+			<div class="navbar-search">
+				<button class="btn-navbar-search" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search datasets">
+					<i class="fas fa-search" aria-hidden="true"></i>
+				</button>
+			</div>
+		</div>
+	</div>
+</nav>
+
+
+<div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+	<div class="modal-dialog modal-dialog-centered modal-lg">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title" id="searchModalLabel">Search the portal</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body">
+				<div class="input-group input-group-lg">
+					<input type="search" class="form-control" id="searchQuery" placeholder="Search..." aria-label="Find datasets, articles, tutorials, and guides" autofocus>
+					<button class="btn btn-search" id="searchSubmit">
+						<i class="fas fa-search" aria-hidden="true"></i> Search
+					</button>
+				</div>
+				<div id="searchResults">
+					<ul class="list-group list-group-flush" id="searchResultsList">
+						<li class="list-group-item">No search results</li>
+					</ul>
+				</div>
+				<div class="search-suggestions">
+					<p class="suggestions-label">Suggested searches:</p>
+					<div class="suggestion-tags">
+						<a href="/tags/get-it-done/" class="suggestion-tag">Get It Done/311</a>
+						<a href="/tags/taxes-and-fees/" class="suggestion-tag">Short-term rentals</a>
+						<a href="/departments/police/" class="suggestion-tag">Police</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<script id="searchResultTemplate" type="text/x-js-template">
+    <li class="list-group-item">
+      <span class="search-result-section text-muted text-uppercase">${section}:</span> <a id="summary-${key}" href="${link}">${title}</a>
+    </li>
+</script>
+<section>
+	<div class="pages-hero py-5 px-0 text-body" data-bs-theme="dark">
+		<div class="container bg-transparent">
+			<nav aria-label="breadcrumb" class="mb-4">
+				<ol class="breadcrumb p-0 mb-0">
+					<li class="breadcrumb-item"><a href="/" aria-label="Home" class="text-secondary"><i class="fas fa-home" aria-hidden="true"></i></a></li>
+					<li class="breadcrumb-item"><a href="/datasets/" class="text-secondary">Datasets</a></li>
+					<li class="breadcrumb-item active" aria-current="page" class="text-secondary">Pavement Condition Assessments</li>
+				</ol>
+			</nav>
+			<div>
+				<h1 class="mb-2 fw-bold lh-sm">Pavement Condition Assessments</h1>
+				<div class="d-flex flex-wrap gap-3">
+					<a href="/departments/transportation-department/" class="text-muted">
+						<i class="fas fa-building" aria-hidden="true"></i>
+						Transportation Department
+					</a>
+					<span class="d-flex align-items-center gap-1 text-muted">
+						<i class="fas fa-clock" aria-hidden="true"></i>
+						Updated Feb 9, 2024
+					</span>
+					<span class="d-flex align-items-center gap-1 text-muted">
+						<i class="fas fa-sync-alt" aria-hidden="true"></i>
+						Quarterly
+					</span>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	
+<div class="pages-filter-bar sticky-top bg-body border-bottom border-light border-1 p-3 shadow-sm z-3">
+	<nav class="navbar navbar-expand-sm">
+		<div class="container">
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDatasetAnchor" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="navbarTogglerDatasetAnchor">
+				<p class="mb-0">Go to: </p>
+				<ul class="navbar-nav me-auto mb-2 mb-sm-0">
+					<li class="nav-item"><a href="#aboutDataset" class="nav-link">About</a></li>
+					<li class="nav-item"><a href="#getData" class="nav-link">Data downloads</a></li>
+					<li class="nav-item"><a href="#dataSample" class="nav-link">Data sample</a></li>
+					<li class="nav-item"><a href="#dataDictionary" class="nav-link">Data dictionary</a></li>
+				</ul>
+								
+				<a class="btn btn-brand-outline rounded-pill me-2" href="/datasets/">
+					Browse all datasets <i class="fas fa-arrow-right"></i>
+				</a>
+			</div>
+		</div>
+	</nav>
+</div>
+
+	
+	<section>
+		<div class="bg-light">
+			<div class="container">
+				<div class="row py-5">
+					<div class="col-md-8 pe-md-5">
+						<section id="aboutDataset">
+							<h2 class="mb-4">About this dataset</h2>
+							<div class="card rounded-4">
+								<div class="card-body">
+									<p class="lh-lg">Pavement condition scores for City-maintained streets</p><div class="collapse" id="contentCollapse">
+											<p>The Pavement Condition Index (PCI) is the most widely used method for assessing and reporting street pavement conditions. The PCI scoring scale ranges from zero (worst) to 100 (best) and provides a common language for pavement practitioners to describe and communicate pavement conditions. PCI scores are used to help the City choose the appropriate maintenance and repair treatment types for each street.</p>
+<p>Pavement condition data was not collected for unpaved streets and alleys, streets and alleys under construction at the time of the assessment, or streets and alleys that had obstructions at the time of the assessment. To see condition visualized on an interactive map, please visit the <a href="https://streets.sandiego.gov/">City of San Diego Street Paving map</a></p>
+
+									</div>
+									<button 
+										class="btn btn-primary btn-sm"
+										id="contentCollapseButton"
+										type="button" 
+										data-bs-toggle="collapse" 
+										data-bs-target="#contentCollapse" 
+										aria-expanded="false" 
+										aria-controls="contentCollapse"
+										>
+										Show More
+									</button></div>
+							</div>
+						</section>
+						<section id="getData">
+							<h2 class="mt-5 mb-2">Get the data</h2>
+							<p class="text-muted mt-2 mb-4">
+								<i class="fas fa-info-circle" aria-hidden="true"></i> 
+								Browse the table below for all files available for this dataset
+							</p>
+								<div class="card rounded-4">
+									<div class="card-body">
+										<p class="card-title">
+											<i class="fas fa-download" aria-hidden="true"></i> Data Downloads
+										</p>
+										<div class="data-table-container"><table id="downloadsTable" class="table table-striped table-hover"  >
+												<thead>
+													<tr>
+													<th scope="col">File name</th>
+													<th scope="col">Download actions</th>
+													<th scope="col">File Format</th>
+													<th scope="col">File size</th>
+													</tr>
+												</thead>
+												<tbody><tr>
+														<td>Pavement Condition Assessment (2023)</td>
+														<td><a href="https://seshat.datasd.org/pavement_condition_assessment/pavement_condition_assessment_2023_datasd.csv" class="btn btn-sm btn-primary me-3 d-inline-block">
+																<i class="fas fa-download" aria-hidden="true"></i> Download
+															</a>
+															<p class="data-access-options d-inline-block" data-url="https://seshat.datasd.org/pavement_condition_assessment/pavement_condition_assessment_2023_datasd.csv" title="Copy URL" aria-label="Copy download URL">
+																<i class="fas fa-link" aria-hidden="true"></i> Copy URL
+															</p></td>
+														<td>
+															<p class="format-badge d-inline-flex align-items-center gap-1 py-1 px-2 rounded-2 text-uppercase fw-semibold text-white csv">
+																<i class="fas fa-file-csv" aria-hidden="true"></i>CSV
+															</p>
+														</td>
+														<td><p class="d-inline-flex align-items-center gap-1 text-muted"> 901.82 KB</p></td>
+													</tr><tr>
+														<td>Pavement Condition Assessment (2016)</td>
+														<td><a href="https://seshat.datasd.org/pavement_condition_assessment/pavement_condition_assessment_2016_datasd.csv" class="btn btn-sm btn-primary me-3 d-inline-block">
+																<i class="fas fa-download" aria-hidden="true"></i> Download
+															</a>
+															<p class="data-access-options d-inline-block" data-url="https://seshat.datasd.org/pavement_condition_assessment/pavement_condition_assessment_2016_datasd.csv" title="Copy URL" aria-label="Copy download URL">
+																<i class="fas fa-link" aria-hidden="true"></i> Copy URL
+															</p></td>
+														<td>
+															<p class="format-badge d-inline-flex align-items-center gap-1 py-1 px-2 rounded-2 text-uppercase fw-semibold text-white csv">
+																<i class="fas fa-file-csv" aria-hidden="true"></i>CSV
+															</p>
+														</td>
+														<td><p class="d-inline-flex align-items-center gap-1 text-muted"> 840.37 KB</p></td>
+													</tr></tbody>
+											</table>
+										</div>
+									</div>
+								</div>
+						</section>
+
+						<section id="dataSample">
+
+							<h2 class="mt-5 mb-2">View a data sample</h2>
+							<p class="text-muted mt-2 mb-4">
+								<i class="fas fa-info-circle" aria-hidden="true"></i> 
+								Showing 1 transposed sample row. Download the full dataset or a view to get the data.
+							</p>
+							<div class="card rounded-4">
+								<div class="card-body">
+									<p class="card-title">
+										<i class="fas fa-table" aria-hidden="true"></i> Data Sample
+									</p><div class="data-table-container">
+										<div class="table-responsive">
+											<table class="table table-striped table-hover table-responsive">
+												<caption class="sr-only">Data preview - first row of dataset transposed</caption>
+												<thead>
+													<tr>
+													
+													<th scope="col">Field</th>
+													<th scope="col">Sample Value</th>
+													
+													</tr>
+												</thead>
+												<tbody><tr><tr><td class="ds-preview-truncate">seg_id</td><td class="ds-preview-truncate">SS-038530-PV1</td></tr><tr><td class="ds-preview-truncate">pci</td><td class="ds-preview-truncate">36.68</td></tr><tr><td class="ds-preview-truncate">pci_desc</td><td class="ds-preview-truncate">Very Poor</td></tr></tbody>
+											</table>
+										</div>
+									</div>
+									
+								</div>
+							</div>
+						</section>
+
+						<section id="dataDictionary">
+
+							<h2 class="mt-5 mb-2">Understand the data</h2>
+							<p class="text-muted mt-2 mb-4">
+								<i class="fas fa-info-circle" aria-hidden="true"></i> 
+								Each field in the data is defined in the table below. Use this information to inform usage of the data.
+							</p><a href="https://seshat.datasd.org/pavement_condition_assessment/pavement_condition_assessment_dictionary_datasd.csv" class="d-block mb-4 text-muted"><i class="fas fa-download" aria-hidden="true"></i> Download dictionary</a>
+							<div class="card rounded-4">
+								<div class="card-body">
+									<p class="card-title">
+										<i class="fas fa-book" aria-hidden="true"></i> Data Dictionary
+									</p>
+									<div class="data-table-container">
+										<div class="table-responsive">
+											<table class="table table-striped table-sm table-hover table-responsive">
+												<caption class="sr-only">Data dictionary - field definitions for this dataset</caption>
+												<thead>
+													<tr><th scope="col">Field</th><th scope="col">Data_type</th><th scope="col">Description</th><th scope="col">Possible_values</th></tr>
+												</thead>
+												<tbody><tr><td>seg_id</td><td></td><td>Unique identifier for a street segment in the City&#39;s pavement management program</td><td></td></tr><tr><td>pci</td><td></td><td>The street segment&#39;s Pavement Condition Index score</td><td>0-100, or blank</td></tr><tr><td>pci_desc</td><td></td><td>Description of the pavement condition rating associated with the Pavement Condition Index score.</td><td></td></tr></tbody>
+											</table>
+										</div>
+									</div>
+								</div>
+							</div></section>
+					</div>
+					<div class="col-md-4">
+						
+						<div class="card rounded-4 mb-4">
+							<div class="card-body">
+								<p class="sidebar-title fw-semibold mb-3 pb-1">Dataset Details</p>
+									<ul class="detail-list">
+										<li>
+											<span class="detail-label text-muted text-uppercase">Publisher</span><a href="/departments/transportation-department" class="detail-value">Transportation Department</a></li>
+										<li>
+											<span class="detail-label text-muted text-uppercase">Last Updated</span>
+											<span class="detail-value">Feb 9, 2024</span>
+										</li>
+										<li>
+											<span class="detail-label text-muted text-uppercase">Update Frequency</span>
+											<span class="detail-value">
+											Quarterly
+											</span>
+										</li>
+										<li>
+											<span class="detail-label text-muted text-uppercase">Date Issued</span>
+											<span class="detail-value">
+											Apr 16, 2019
+											</span>
+										</li>
+										<li>
+											<span class="detail-label text-muted text-uppercase">Available Formats</span>
+											<span class="detail-value">
+											.CSV
+											</span>
+										</li><li>
+											<span class="detail-label text-muted text-uppercase">License</span>
+											<span class="detail-value">
+												<a href="https://opendefinition.org/licenses/odc-pddl/" target="_blank" rel="noopener">View License <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>
+											</span>
+										</li></ul>
+							</div>
+						</div>
+
+						<div class="card rounded-4 mb-4">
+							<div class="card-body">
+								<p class="sidebar-title fw-semibold mb-3 pb-1">Tags</p>
+								<div><a href="/tags/assets" class="tag-badge d-inline-flex align-items-center gap-1 py-1 ps-2 pe-3 me-2 mb-2 mt-1 mt-sm-0 rounded-pill bg-light">
+										<i class="fas fa-tag" aria-hidden="true"></i> Assets
+									</a><a href="/tags/transit" class="tag-badge d-inline-flex align-items-center gap-1 py-1 ps-2 pe-3 me-2 mb-2 mt-1 mt-sm-0 rounded-pill bg-light">
+										<i class="fas fa-tag" aria-hidden="true"></i> Transit
+									</a></div>
+							</div>
+						</div>
+
+						<div class="card rounded-4 mb-4">
+							<div class="card-body">
+								<p class="sidebar-title fw-semibold mb-3 pb-1">Contact</p><p class="mb-1 fw-semibold">Data &amp; Analytics</p><a href="mailto:data@sandiego.gov" class="contact-email d-inline-flex align-items-center gap-2 text-decoration-none">
+										<i class="fas fa-envelope" aria-hidden="true"></i>
+										data@sandiego.gov
+									</a></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+<script>
+	(function() {
+		'use strict';
+
+		document.addEventListener('DOMContentLoaded', function() {
+
+			
+			const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+			const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+
+			const dataDownloadsTable = document.getElementById('downloadsTable');
+			
+			
+			document.querySelectorAll('.data-access-options').forEach(function(btn) {
+				btn.addEventListener('click', function(e) {
+					e.preventDefault();
+					var url = this.getAttribute('data-url');
+					if (navigator.clipboard) {
+						navigator.clipboard.writeText(url).then(function() {
+							showCopyToast('URL copied to clipboard!');
+						});
+					}
+				});
+			});
+
+			
+
+			const customColumnDefs = []
+
+			if (dataDownloadsTable.hasAttribute('data-sortable')) {
+				customColumnDefs.push({orderable: false, targets: [1]});
+			} else {
+				customColumnDefs.push({orderable: false, targets: '_all'});
+			}
+
+			let dataDownloadsTableOptions = {
+				columnDefs: customColumnDefs,
+				order: [[0, 'desc']]
+			};
+
+			if (dataDownloadsTable.hasAttribute('data-pagination')) {
+
+				dataDownloadsTableOptions.pageLength = 5
+				dataDownloadsTableOptions.lengthMenu = [5,10]
+				
+			} else {
+				
+				const customLayout = {
+						topStart: 'search',
+						topEnd: null,
+						bottomStart: null,
+						bottomEnd: null
+					}
+
+				dataDownloadsTableOptions.layout = customLayout
+
+			};
+
+			console.log(dataDownloadsTableOptions);
+
+			new DataTable('#downloadsTable',dataDownloadsTableOptions);
+
+			const contentCollapsible = document.getElementById('contentCollapse');
+			const contentCollapsibleButton = document.getElementById('contentCollapseButton');
+			if (contentCollapsible && contentCollapsibleButton) {
+				contentCollapsible.addEventListener('hide.bs.collapse', () => {
+					contentCollapsibleButton.innerText = 'Show More';
+				});
+				contentCollapsible.addEventListener('show.bs.collapse', () => {
+					contentCollapsibleButton.innerText = 'Show Less';
+				});
+			}
+
+
+			
+		});
+
+		function showCopyToast(message) {
+			var toast = document.createElement('div');
+			toast.className = 'copy-toast';
+			toast.textContent = message;
+			document.body.appendChild(toast);
+			setTimeout(function() {
+				toast.classList.add('show');
+			}, 10);
+			setTimeout(function() {
+				toast.classList.remove('show');
+				setTimeout(function() {
+					document.body.removeChild(toast);
+				}, 300);
+			}, 2000);
+		}
+	})();
+</script>
+
+	</main>
+	
+<footer class="site-footer" role="contentinfo">
+	<div class="footer-main">
+		<div class="container">
+			<div class="row">
+				
+				<div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+					<div class="footer-brand">
+						<img src="/assets/img/city-logo.webp" alt="City of San Diego" class="footer-logo">
+						<p class="footer-tagline">Empowering residents, businesses, and researchers with open access to City of San Diego data.</p>
+						<p class="footer-mayor">Mayor Todd Gloria</p>
+					</div>
+				</div>
+
+				
+				<div class="col-lg-2 col-md-6 col-6 mb-4 mb-lg-0">
+					<p class="footer-heading">Explore</p>
+					<ul class="footer-links">
+						<li><a href="/datasets/">All Datasets</a></li>
+						<li><a href="/departments/">Departments</a></li>
+						<li><a href="/tags/">Tags</a></li>
+						<li><a href="https://raw.githubusercontent.com/COSD-PANDA/data-inventory/refs/heads/master/data.json">DCAT Dataset Catalog (JSON)</a></li>
+					</ul>
+				</div>
+
+				
+				<div class="col-lg-2 col-md-6 col-6 mb-4 mb-lg-0">
+					<p class="footer-heading">About</p>
+					<ul class="footer-links">
+						<li><a href="/help/">Help & FAQ</a></li>
+						<li><a href="/help/guides/terms/">Terms of Use</a></li>
+						<li><a href="https://www.sandiego.gov/sites/default/files/open-data-policy.pdf" target="_blank" rel="noopener">Open Data Policy</a></li>
+					</ul>
+				</div>
+
+				
+				<div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+					<p class="footer-heading">Contact</p>
+					<ul class="footer-contact">
+						<li>
+							<i class="fas fa-envelope" aria-hidden="true"></i>
+							<a href="mailto:data@sandiego.gov">data@sandiego.gov</a>
+						</li>
+						<li>
+							<i class="fas fa-globe" aria-hidden="true"></i>
+							<a href="https://www.sandiego.gov" target="_blank" rel="noopener">sandiego.gov</a>
+						</li>
+						<li>
+							<i class="fas fa-building" aria-hidden="true"></i>
+							<a href="https://www.sandiego.gov/panda" target="_blank" rel="noopener">Performance & Analytics Dept.</a>
+						</li>
+					</ul>
+					<div class="footer-social">
+						<a href="https://x.com/CityofSanDiego" target="_blank" rel="noopener" aria-label="X">
+							<svg class="x-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+						</a>
+						<a href="https://www.facebook.com/CityofSanDiego/" target="_blank" rel="noopener" aria-label="Facebook">
+							<i class="fab fa-facebook-f" aria-hidden="true"></i>
+						</a>
+						<a href="https://www.instagram.com/cityofsandiego/" target="_blank" rel="noopener" aria-label="Instagram">
+							<i class="fab fa-instagram" aria-hidden="true"></i>
+						</a>
+						<a href="https://github.com/COSD-PANDA" target="_blank" rel="noopener" aria-label="GitHub">
+							<i class="fab fa-github" aria-hidden="true"></i>
+						</a>
+					</div>
+				</div>
+			</div>
+
+			
+			<div class="footer-copyright-bar">
+				<p class="footer-copyright">
+					&copy; 2002&ndash;2026 City of San Diego. All rights reserved.
+				</p>
+			</div>
+		</div>
+	</div>
+</footer>
+
+
+<script defer src="/assets/bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+<script defer src="/assets/DataTables/datatables.min.js"></script>
+
+
+
+<script defer src="/assets/scripts/dist/vendor/mark.min.js"></script>
+<script type="module" src="/assets/search.js"></script>
+
+</body>
+</html>

@@ -1,56 +1,98 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: sd-pmp-fy2026
   name: Pavement Management Plan, FY 2026 update
   publisher: City of San Diego
   source_type: pavement_report
   url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
-  status: listed
-  notes: 'The latest yearly update of the pavement management plan; may give the network condition score, its scale, survey year and backlog. Kinds: measured_condition, backlog, spending. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The latest yearly update of the pavement management plan; may give the network condition score,
+    its scale, survey year and backlog. Kinds: measured_condition, backlog, spending. Listed by Discover
+    2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200, application/pdf, 6406564 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
+  robots_checked: true
 - id: sd-iba-pmp-fy2025-review
   name: Review of the FY 2025 Pavement Management Plan update (IBA report 25-16)
   publisher: Independent Budget Analyst
   source_type: council_document
   url: https://www.sandiego.gov/sites/default/files/2025-05/25-16-pmp-fy-2025-update-report-final.pdf
-  status: listed
-  notes: 'The legislative budget office''s review of the FY 2025 plan update; may cost the backlog and restate the condition score. Kinds: spending, backlog, measured_condition. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The legislative budget office''s review of the FY 2025 plan update; may cost the backlog and
+    restate the condition score. Kinds: spending, backlog, measured_condition. Listed by Discover 2026-12-14
+    from web search; not opened. Fetch 2026-12-21: HTTP 200, application/pdf, 288225 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/827d871c9bec48e4d101b2b9d276411c4a34dee98cbf77c467b8ca5c383911a1.pdf
+  robots_checked: true
 - id: sd-pmp-report-2024
   name: Pavement Management Plan report (January 2024)
   publisher: City of San Diego
   source_type: pavement_report
   url: https://www.sandiego.gov/sites/default/files/2024-01/pavement-management-plan-report.pdf
-  status: listed
-  notes: 'The full plan; likely states the index used, the scale and the survey method. Kinds: measured_condition, policy. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The full plan; likely states the index used, the scale and the survey method. Kinds: measured_condition,
+    policy. Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200, application/pdf,
+    26142901 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/1ea6ee3bdb1acc9a9715d5eab1af1709e10bb34c7fb3003191e0599c3972be3d.pdf
+  robots_checked: true
 - id: sd-auditor-street-maintenance-2024
   name: Performance Audit of the City's Street Maintenance Program (24-07)
   publisher: City Auditor
   source_type: audit
   url: https://sandiego.gov/sites/default/files/2024-02/24-07_performance_audit_citys_street_maintenance.pdf
-  status: listed
-  notes: 'The City Auditor''s audit; may give pothole repair times and findings on maintenance. Kinds: response_time, policy. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The City Auditor''s audit; may give pothole repair times and findings on maintenance. Kinds:
+    response_time, policy. Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21:
+    HTTP 200, application/pdf, 7666803 bytes, final URL https://www.sandiego.gov/sites/default/files/2024-02/24-07_performance_audit_citys_street_maintenance.pdf.'
+  retrieved: '2026-12-21'
+  archive: sources/2139ea02f28bbe503a93b0f4ba479553f0b3ade914f4d790cc98c8f265f4803f.pdf
+  robots_checked: true
 - id: sd-oci-dataset
   name: Pavement Condition Assessments (Streets Overall Condition Index)
   publisher: City of San Diego open data
   source_type: open_data_portal
   url: https://data.sandiego.gov/datasets/streets-overall-condition-index
-  status: listed
-  notes: 'The segment-level condition dataset page; Extract should list an aggregate read once the file and its fields are known. Kinds: measured_condition. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The segment-level condition dataset page; Extract should list an aggregate read once the file
+    and its fields are known. Kinds: measured_condition. Listed by Discover 2026-12-14 from web search;
+    not opened. Fetch 2026-12-21: HTTP 200, text/html, 24442 bytes, final URL https://data.sandiego.gov/datasets/pavement-condition-assessment/.'
+  retrieved: '2026-12-21'
+  archive: sources/670e2202a526c7523a8a3aaf20fb50039cca9b5aeecafcb29be34187a7e9b6d7.html
+  robots_checked: true
 - id: sd-gid-pothole-dataset
   name: Pothole Repair Requests
   publisher: City of San Diego open data
   source_type: open_data_portal
   url: https://data.sandiego.gov/datasets/gid-pothole/
-  status: listed
-  notes: 'The Get It Done pothole request dataset page; record-level, so only aggregates may be taken. Kinds: reported_demand, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The Get It Done pothole request dataset page; record-level, so only aggregates may be taken.
+    Kinds: reported_demand, response_time. Listed by Discover 2026-12-14 from web search; not opened.
+    Fetch 2026-12-21: HTTP 200, text/html, 27688 bytes, final URL https://data.sandiego.gov/datasets/get-it-done-potholes/.'
+  retrieved: '2026-12-21'
+  archive: sources/49168354e78a28845bf8b4d56ba74aadca4fd80cb8f9148960bcde7e3beabc1b.html
+  robots_checked: true
 - id: sd-gid-tips
   name: Tips for working with Get It Done data
   publisher: City of San Diego open data
   source_type: open_data_portal
   url: https://data.sandiego.gov/help/articles/tips-getitdone-311-requests/
-  status: listed
-  notes: 'Documentation of the request data''s fields and caveats, such as duplicates and closing codes. Kinds: caveats for reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'Documentation of the request data''s fields and caveats, such as duplicates and closing codes.
+    Kinds: caveats for reported_demand. Listed by Discover 2026-12-14 from web search; not opened. Fetch
+    2026-12-21: HTTP 200, text/html, 22779 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/5ce3fa7753fe8ea1db224fb44f4a5f406c3fde84d66c730d46e4b92af58015b1.html
+  robots_checked: true
 - id: sd-auditor-pothole-rereview-2024
   name: '2024 High Risk Re-Review: Performance Audit of the City''s Pothole Repair Operations (24-11)'
   publisher: City Auditor
   source_type: audit
   url: https://www.sandiego.gov/sites/default/files/2024-04/24-11-2024-high-risk-re-review-performance-audit-of-the-citys-pothole-repair-operations.pdf
-  status: listed
-  notes: 'The City Auditor''s follow-up on pothole repair; may give repair times against target. Kinds: response_time, policy. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The City Auditor''s follow-up on pothole repair; may give repair times against target. Kinds:
+    response_time, policy. Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21:
+    HTTP 200, application/pdf, 2586830 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/1457bb8cd42625f65902eeab9ea45a99d65c4e52b4473968cf7546edca445f1c.pdf
+  robots_checked: true

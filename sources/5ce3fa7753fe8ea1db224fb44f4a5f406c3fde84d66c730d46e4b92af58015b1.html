@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en" prefix="dct: http://purl.org/dc/terms/
+              rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#
+              dcat: http://www.w3.org/ns/dcat#
+              foaf: http://xmlns.com/foaf/0.1/">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Tips for working with Get It Done data | City of San Diego Open Data Portal</title>
+	
+	
+	
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-KDXK7NN');</script>
+	
+	
+	
+	
+	<link rel="stylesheet" href="https://data.sandiego.gov/scss/style.8d70ef564a51004706785b8d6691c3159150b85ddbf743374936a1e704dcc6c4.css">
+	<link rel="stylesheet" href="/assets/fontawesome/css/fontawesome.css">
+	<link rel="stylesheet" href="/assets/fontawesome/css/regular.css">
+	<link rel="stylesheet" href="/assets/fontawesome/css/solid.css">
+	<link rel="stylesheet" href="/assets/fontawesome/css/brands.css">
+	<link href="/assets/DataTables/datatables.min.css" rel="stylesheet">
+	
+	<link rel="icon" type="image/png" href="/favicon.png">
+
+	<script>
+    (function () {
+      const KEY = "sw-cleanup-v1";
+    
+      if (localStorage.getItem(KEY)) return;
+      localStorage.setItem(KEY, "1");
+    
+      if (!('serviceWorker' in navigator)) return;
+    
+      navigator.serviceWorker.getRegistrations().then(function (regs) {
+        for (let reg of regs) {
+          reg.unregister();
+        }
+      });
+    
+      if (window.caches) {
+        caches.keys().then(function (keys) {
+          return Promise.all(keys.map(k => caches.delete(k)));
+        });
+      }
+    })();
+    </script>
+
+</head>
+<body>
+	
+	
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KDXK7NN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+
+
+
+
+	
+	<a href="#main-content" class="skip-link">Skip to main content</a>
+	<main id="main-content">
+		
+	<nav id="sd-top-nav" class="sd-navbar-top navbar navbar-expand-lg fixed-top" role="navigation">
+	<div class="container">
+		
+		<a class="navbar-brand" href="/">
+			<img class="datasd-logo" src="https://data.sandiego.gov/assets/img/datasd_logo-01.svg" alt="San Diego Open Data">
+		</a>
+
+		
+		<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-icon"></span>
+		</button>
+
+		
+		<div class="collapse navbar-collapse" id="navbarMain">
+			<ul class="navbar-nav ms-auto">
+				<li class="nav-item">
+					<a class="nav-link" href="/datasets/">
+						<i class="fas fa-database" aria-hidden="true"></i> Datasets
+					</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						<i class="fas fa-filter" aria-hidden="true"></i> Browse
+					</a>
+					<ul class="dropdown-menu dropdown-menu-end">
+						<li><a class="dropdown-item" href="/departments/"><i class="fas fa-building" aria-hidden="true"></i> Departments</a></li>
+						<li><a class="dropdown-item" href="/tags/"><i class="fas fa-tags" aria-hidden="true"></i> Tags</a></li>
+					</ul>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link active" href="/help/">
+						<i class="fas fa-question-circle" aria-hidden="true"></i> Help
+					</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="https://www.sandiego.gov" target="_blank" rel="noopener">
+						<i class="fas fa-external-link-alt" aria-hidden="true"></i> City Website
+					</a>
+				</li>
+			</ul>
+
+			
+			<div class="navbar-search">
+				<button class="btn-navbar-search" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search datasets">
+					<i class="fas fa-search" aria-hidden="true"></i>
+				</button>
+			</div>
+		</div>
+	</div>
+</nav>
+
+
+<div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+	<div class="modal-dialog modal-dialog-centered modal-lg">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title" id="searchModalLabel">Search the portal</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body">
+				<div class="input-group input-group-lg">
+					<input type="search" class="form-control" id="searchQuery" placeholder="Search..." aria-label="Find datasets, articles, tutorials, and guides" autofocus>
+					<button class="btn btn-search" id="searchSubmit">
+						<i class="fas fa-search" aria-hidden="true"></i> Search
+					</button>
+				</div>
+				<div id="searchResults">
+					<ul class="list-group list-group-flush" id="searchResultsList">
+						<li class="list-group-item">No search results</li>
+					</ul>
+				</div>
+				<div class="search-suggestions">
+					<p class="suggestions-label">Suggested searches:</p>
+					<div class="suggestion-tags">
+						<a href="/tags/get-it-done/" class="suggestion-tag">Get It Done/311</a>
+						<a href="/tags/taxes-and-fees/" class="suggestion-tag">Short-term rentals</a>
+						<a href="/departments/police/" class="suggestion-tag">Police</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<script id="searchResultTemplate" type="text/x-js-template">
+    <li class="list-group-item">
+      <span class="search-result-section text-muted text-uppercase">${section}:</span> <a id="summary-${key}" href="${link}">${title}</a>
+    </li>
+</script>
+	
+<section>
+	<div class="pages-hero py-5 px-0 text-body" data-bs-theme="dark">
+		<div class="container bg-transparent">
+			<nav aria-label="breadcrumb" class="mb-4">
+				<ol class="breadcrumb p-0 mb-0">
+					<li class="breadcrumb-item"><a href="/" aria-label="Home" class="text-secondary"><i class="fas fa-home" aria-hidden="true"></i></a></li>
+					
+						
+					
+						
+							<li class="breadcrumb-item"><a href="https://data.sandiego.gov/help/" class="text-secondary">Help &amp; Resources</a></li>
+						
+					
+						
+							<li class="breadcrumb-item"><a href="https://data.sandiego.gov/help/articles/" class="text-secondary">Articles</a></li>
+						
+					
+					<li class="breadcrumb-item active" aria-current="page" class="text-secondary">Tips for working with Get It Done data</li>
+				</ol>
+			</nav>
+			<div><h1 class="mb-2 fw-bold lh-sm">Tips for working with Get It Done data</h1>
+				<p class="fs-5 mb-4">Use these tips to perform a more accurate and efficient analysis of Get It Done data.</p>
+				<div class="d-flex flex-wrap gap-3"><a href="/help/articles/"><span class="help-type-badge articles d-inline-block px-2 py-1 rounded-3 fs-6 fw-semibold text-capitalize">articles</span></a><span class="d-flex align-items-center gap-1">
+						<i class="fas fa-signal"></i> Beginner
+					</span><span class="d-flex align-items-center gap-1">
+						<i class="fas fa-clock"></i> 7 min read
+					</span>
+				</div></div>
+		</div>
+	</div>
+</section>
+	<div class="bg-light">
+		<div class="container">
+			<article>
+			<div class="row py-5"><div class="col-md-3 mb-5 mb-md-0">
+					<div class="article-toc sticky-md-top">
+						<div class="card rounded-4 mb-4">
+							<div class="card-body px-4">
+								<p class="sidebar-title fw-semibold mb-3 pb-1">Table of Contents</p>
+								<nav id="TableOfContents">
+  <ul>
+    <li><a href="#tip-1-answer-the-right-questions">Tip 1: Answer the right questions</a></li>
+    <li><a href="#tip-2-download-the-correct-data">Tip 2: Download the correct data</a>
+      <ul>
+        <li><a href="#filtered-by-status-and-year">Filtered by status and year</a></li>
+        <li><a href="#filtered-by-type">Filtered by type</a></li>
+        <li><a href="#filtered-by-council-district">Filtered by Council District</a></li>
+      </ul>
+    </li>
+    <li><a href="#tip-3-learn-what-the-columns-mean">Tip 3: Learn what the columns mean</a>
+      <ul>
+        <li><a href="#request-ids">Request IDs</a></li>
+        <li><a href="#city-departments">City Departments</a></li>
+        <li><a href="#status">Status</a></li>
+        <li><a href="#type-of-report">Type of report</a></li>
+      </ul>
+    </li>
+    <li><a href="#tip-4-skip-the-analysis-and-check-out-one-of-our-dashboards">Tip 4: Skip the analysis and check out one of our dashboards</a></li>
+  </ul>
+</nav>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-9 px-md-5">
+					<div class="article-content lh-base">
+						<p>Get It Done is the City program that intakes reports of non-emergency problems from the public and notifies City departments and external agencies responsible for fixing the problem. People can submit a report through the <a href="https://www.sandiego.gov/get-it-done">mobile app or the website</a>. The program has received and processed more than 3 million reports since it launched in 2016.</p>
+<h2 id="tip-1-answer-the-right-questions">Tip 1: Answer the right questions</h2>
+<p>So many reports can give some insight into the problems that exist across the City, but this dataset shouldn&rsquo;t be treated as a comprehensive list of problems. Some areas of the City may experience under or overreporting, and the factors that contribute to that have not been studied. For example, there could be a surge of reports about broken streetlights in a particular area. This could be because there was an increase in broken streetlights OR it could be because people in the area decided to send in more reports, possibly because they recently learned about the Get It Done program or a news story brought attention to the issue and influenced people to report.</p>
+<p>Closed reports also do not represent a comprehensive list of work City departments performed. City departments plan work in other ways, for example by creating holistic asset management plans that rely on available funding. While many reports do result in work being completed by City departments, that&rsquo;s not always the case. Sometimes, the problem has already been reported, the problem is the responsibility of another government agency or private business, or the problem cannot be found or verified. A status of &ldquo;closed&rdquo; does not necessarily mean work was performed (more on that below).</p>
+<p>Get It Done is meant to make it easier for people to connect with the City; it&rsquo;s a customer service program, so the data are best used to for analyses related to customer service. Some questions you could answer with this data include:</p>
+<ul>
+<li>How many reports did the City receive?</li>
+<li>Are there any geographic trends in the reports?</li>
+<li>What types of reports were most popular?</li>
+<li>How long does it take for the City to respond to reports, on average? Does that change depending on the report type? (&ldquo;Respond&rdquo; here means communicate back to a customer inquiry, not necessarily fix something)</li>
+</ul>
+<h2 id="tip-2-download-the-correct-data">Tip 2: Download the correct data</h2>
+<p>All reports are published here on this portal in the <a href="/datasets/get-it-done/">Reports of non-emergency problems submitted to Get It Done</a> dataset. All 3 million+ reports are available in one downloadable file, but that is too large to be analyzed with Excel. Instead, choose from among pre-filtered views of the data to make analysis easier! Below is an overview of the available views.</p>
+<h3 id="filtered-by-status-and-year">Filtered by status and year</h3>
+<p>Status refers to whether a report is open or closed. There are two status files, one for each status overall, and the closed reports are further divided by year closed.</p>
+<h3 id="filtered-by-type">Filtered by type</h3>
+<p>There are more than 1,000 distinct types of reports in the data, but a few of them have emerged as some of the most popular problems to report. These are published in their own files.</p>
+<ul>
+<li>Graffiti</li>
+<li>Illegal Dumping</li>
+<li>Potholes</li>
+<li>72-hour parking violations</li>
+</ul>
+<h3 id="filtered-by-council-district">Filtered by Council District</h3>
+<p>Because reports are geolocated, they can be sorted into one of the City&rsquo;s <a href="https://sandiego.maps.arcgis.com/apps/instant/nearby/index.html?appid=0c54f0bab6b448e4aa8ec942fdb89b82&amp;sliderDistance=1">9 Council Districts</a>. This is the only variation with a geographic filter available, although reports do include latitude/longitude coordinate pairs that can be mapped and further analyzed.</p>
+<h2 id="tip-3-learn-what-the-columns-mean">Tip 3: Learn what the columns mean</h2>
+<p>Each dataset on this portal comes with a data dictionary that describes the columns in the data. This should help clarify how to use each column in an analysis. Below are some of the columns to pay particular attention to for the most accurate analysis possible.</p>
+<h3 id="request-ids">Request IDs</h3>
+<p>The unique identifier for a single report is the <code>service_request_id</code>. Some reports are determined to be duplicates. That giant pothole on a major thoroughfare was probably noticed by lots of people, and there&rsquo;s a chance more than one of them reported it to the City. In cases like that, one of the reports is considered the &ldquo;parent&rdquo;. All other duplicate reports will have the <code>service_request_parent_id</code> field populated with the <code>service_request_id</code> of the parent. For a question like, &ldquo;how many times were potholes reported&rdquo;, count all reports. For questions like, &ldquo;how many potholes were reported&rdquo;, it might be important to count only those reports that aren&rsquo;t duplicates. In that case, filter the data for reports with a blank or null <code>service_request_parent_id</code>.</p>
+<h3 id="city-departments">City Departments</h3>
+<p><code>case_record_type</code> in the data contains values that indicate the City group responsible for a problem. These don&rsquo;t always map with a city department 1:1, but they offer an idea of which department might be responsible. It&rsquo;s helpful to review the <a href="https://www.sandiego.gov/city-hall/org-chart">current organizational chart</a> and <a href="https://www.sandiego.gov/finance/annual/vol2">mission/vision/values</a> for each department. Keep in mind that the City reorganizes from time-to-time, but the data values for historic records won&rsquo;t change. For example, TSW refers to a former department that combined Stormwater and Transportation Departments. These departments are now split. Another caveat is that some reports are handled by multiple departments. Encampment reports are routed both to Environmental Services Department for cleanup and to Neighborhood Policing for outreach and other services for those experiencing homelessness. And finally, some reports are referred to external agencies. Those gain a &ldquo;Referred&rdquo; status and a value of the referred agency in the <code>referred</code> column.</p>
+<h3 id="status">Status</h3>
+<p>Reports will have one of four statuses: Closed, Referred, In Process, and New. New and In Process are both statuses that are considered active and/or open; these reports are still being reviewed, routed, and worked on. Closed and Referred are statuses that are assigned to inactive and/or finished reports. At this point, the City has concluded its review and routing; however, it does not necessarily mean work to fix the problem was performed.</p>
+<p>A referred case will go to one of two places: an external agency, such as San Diego Gas &amp; Electric or the Metropolitan Transit System, or a City department that reviews and routes its reports in a different software application than the one that powers Get It Done. Either way, the Get It Done program no longer has visibility into what is happening with the report and unfortunately cannot give any more updates back to the customer who reported the problem. For this reason, the report is deactivated in the Get It Done software application with a &ldquo;Referred&rdquo; status. The team continually enhances the software with the eventual goal of adding every City department that provides public-facing services. To whom a report is referred is contained in the <code>referred</code> column.</p>
+<p>A closed case was fully routed within the Get It Done software application. The customer who made the report will receive some details about what happened when the City assessed the problem they reported. These details are outside of the scope of the current dataset and are not included, but in most cases, the City department closes a report after completing work to fix the problem. Sometimes the City closes a report for other reasons, for example, staff could not find the reported problem or the problem will be addressed in the future as part of a holistic asset management plan.</p>
+<h3 id="type-of-report">Type of report</h3>
+<p>For analytics regarding the types of problems that get reported, the <code>service_name</code> and <code>service_name_detail</code> columns will be helpful. The <code>service_name</code> column is a top-level category, with <code>service_name_detail</code> giving, well, more details. The dataset does contain more than 1,000 combinations of the two columns. This is because departments vary in the number and makeup of their work groups and need different levels of detail to properly route reports to their groups. Unless the analysis is looking at a very specific problem, it should be sufficient to group reports by the top-level <code>service_name</code>.</p>
+<p>Speaking of specific problems, another way to understand the type of problem is to hunt for keywords in the <code>public_description</code> field. A member of the public may have a hard time knowing which top-level category to choose when submitting a report, so some categories may go undetected in the &ldquo;Other&rdquo; group or be mis-categorized.</p>
+<h2 id="tip-4-skip-the-analysis-and-check-out-one-of-our-dashboards">Tip 4: Skip the analysis and check out one of our dashboards</h2>
+<p>These tips should make any analysis easier, but another option is to check out exising City dashboards. Check out the year-over-year count of reports coming in, grouped by current status <a href="/help/dashboards/getitdone-311-reports-by-year/">here</a>.</p>
+
+					</div>
+				</div></div>
+			</article>
+			<div class="row">
+				<div class="col">
+					
+					<div class="article-footer my-5 pt-4 d-flex justify-content-between align-items-center border-top gap-3 flex-wrap">
+						
+						<div class="d-flex gap-3">
+						
+							<a href="/tags/get-it-done" class="btn btn-brand-outline rounded-pill me-2">
+								<i class="fas fa-tag"></i> Get It Done
+							</a>
+						
+							<a href="/tags/311" class="btn btn-brand-outline rounded-pill me-2">
+								<i class="fas fa-tag"></i> 311
+							</a>
+						
+						</div>
+						
+						<a href="/help/" class="btn btn-brand-outline rounded-pill me-2">
+							<i class="fas fa-arrow-left"></i> Back to Help & Resources
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+<section>
+	<div class="bg-light">
+		<div class="container">
+			
+		</div>
+	</div>
+</section>
+
+	</main>
+	
+<footer class="site-footer" role="contentinfo">
+	<div class="footer-main">
+		<div class="container">
+			<div class="row">
+				
+				<div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+					<div class="footer-brand">
+						<img src="/assets/img/city-logo.webp" alt="City of San Diego" class="footer-logo">
+						<p class="footer-tagline">Empowering residents, businesses, and researchers with open access to City of San Diego data.</p>
+						<p class="footer-mayor">Mayor Todd Gloria</p>
+					</div>
+				</div>
+
+				
+				<div class="col-lg-2 col-md-6 col-6 mb-4 mb-lg-0">
+					<p class="footer-heading">Explore</p>
+					<ul class="footer-links">
+						<li><a href="/datasets/">All Datasets</a></li>
+						<li><a href="/departments/">Departments</a></li>
+						<li><a href="/tags/">Tags</a></li>
+						<li><a href="https://raw.githubusercontent.com/COSD-PANDA/data-inventory/refs/heads/master/data.json">DCAT Dataset Catalog (JSON)</a></li>
+					</ul>
+				</div>
+
+				
+				<div class="col-lg-2 col-md-6 col-6 mb-4 mb-lg-0">
+					<p class="footer-heading">About</p>
+					<ul class="footer-links">
+						<li><a href="/help/">Help & FAQ</a></li>
+						<li><a href="/help/guides/terms/">Terms of Use</a></li>
+						<li><a href="https://www.sandiego.gov/sites/default/files/open-data-policy.pdf" target="_blank" rel="noopener">Open Data Policy</a></li>
+					</ul>
+				</div>
+
+				
+				<div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+					<p class="footer-heading">Contact</p>
+					<ul class="footer-contact">
+						<li>
+							<i class="fas fa-envelope" aria-hidden="true"></i>
+							<a href="mailto:data@sandiego.gov">data@sandiego.gov</a>
+						</li>
+						<li>
+							<i class="fas fa-globe" aria-hidden="true"></i>
+							<a href="https://www.sandiego.gov" target="_blank" rel="noopener">sandiego.gov</a>
+						</li>
+						<li>
+							<i class="fas fa-building" aria-hidden="true"></i>
+							<a href="https://www.sandiego.gov/panda" target="_blank" rel="noopener">Performance & Analytics Dept.</a>
+						</li>
+					</ul>
+					<div class="footer-social">
+						<a href="https://x.com/CityofSanDiego" target="_blank" rel="noopener" aria-label="X">
+							<svg class="x-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+						</a>
+						<a href="https://www.facebook.com/CityofSanDiego/" target="_blank" rel="noopener" aria-label="Facebook">
+							<i class="fab fa-facebook-f" aria-hidden="true"></i>
+						</a>
+						<a href="https://www.instagram.com/cityofsandiego/" target="_blank" rel="noopener" aria-label="Instagram">
+							<i class="fab fa-instagram" aria-hidden="true"></i>
+						</a>
+						<a href="https://github.com/COSD-PANDA" target="_blank" rel="noopener" aria-label="GitHub">
+							<i class="fab fa-github" aria-hidden="true"></i>
+						</a>
+					</div>
+				</div>
+			</div>
+
+			
+			<div class="footer-copyright-bar">
+				<p class="footer-copyright">
+					&copy; 2002&ndash;2026 City of San Diego. All rights reserved.
+				</p>
+			</div>
+		</div>
+	</div>
+</footer>
+
+
+<script defer src="/assets/bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+
+
+<script defer src="/assets/scripts/dist/vendor/mark.min.js"></script>
+<script type="module" src="/assets/search.js"></script>
+
+</body>
+</html>
