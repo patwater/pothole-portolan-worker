@@ -1,35 +1,57 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: det-improve-detroit-issues
   name: Improve Detroit Issues
   publisher: City of Detroit open data
   source_type: open_data_portal
   url: https://detroitdata.org/dataset/improve-detroit-issues1
-  status: listed
-  notes: 'The request dataset from the Improve Detroit app, with potholes among the issue types; record-level, so only aggregates may be taken. A second, deprecated copy exists; use this one. Kinds: reported_demand, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The request dataset from the Improve Detroit app, with potholes among the issue types; record-level,
+    so only aggregates may be taken. A second, deprecated copy exists; use this one. Kinds: reported_demand,
+    response_time. Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200,
+    text/html, 52882 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/9f728891283e236d397bbcb350b02ca0f589c50b6f0b3590bcadf0285dde3147.html
+  robots_checked: true
 - id: det-tamp-2025
   name: City of Detroit Transportation Asset Management Plan, 2025
   publisher: City of Detroit
   source_type: pavement_report
   url: https://detroitmi.gov/sites/detroitmi.localhost/files/2025-06/2025%20COD%20TAMP%20Final.pdf
-  status: listed
-  notes: 'Michigan requires a transportation asset management plan; likely gives PASER condition by road class and the share rated. Kinds: measured_condition, spending. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: unavailable
+  notes: 'Michigan requires a transportation asset management plan; likely gives PASER condition by road
+    class and the share rated. Kinds: measured_condition, spending. Listed by Discover 2026-12-14 from
+    web search; not opened. Fetch 2026-12-21: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-21'
 - id: det-pothole-repair
   name: Pothole Repair
   publisher: City of Detroit, Department of Public Works
   source_type: agency_page
   url: https://detroitmi.gov/departments/department-public-works/street-maintenance/pothole-repair
-  status: listed
-  notes: 'The pothole page; may state repair practice and a repair target. Kinds: policy, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: unavailable
+  notes: 'The pothole page; may state repair practice and a repair target. Kinds: policy, response_time.
+    Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: not retrieved, robots.txt
+    returned HTTP 403.'
+  retrieved: '2026-12-21'
 - id: det-dpw-fy24-budget-response
   name: Response from DPW to a council member on the FY24 budget
   publisher: City of Detroit
   source_type: council_document
   url: https://detroitmi.gov/sites/detroitmi.localhost/files/2023-05/Response%20from%20DPW%20-%20CM%20Young%20-%20FY24%20Budget.pdf
-  status: listed
-  notes: 'A department''s answers to council budget questions; may give pothole and paving figures. Kinds: program_output, spending. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: unavailable
+  notes: 'A department''s answers to council budget questions; may give pothole and paving figures. Kinds:
+    program_output, spending. Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21:
+    not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-21'
 - id: det-semcog-pavement
   name: Pavement condition (SEMCOG regional data)
   publisher: Southeast Michigan Council of Governments
   source_type: other
   url: https://www.semcog.org/regional-planning-and-projects/transportation-mobility/infrastructure-borders/pavement/
-  status: listed
-  notes: 'The regional planning body''s pavement page; may give PASER results for federal-aid roads in Detroit. Kinds: measured_condition. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The regional planning body''s pavement page; may give PASER results for federal-aid roads in
+    Detroit. Kinds: measured_condition. Listed by Discover 2026-12-14 from web search; not opened. Fetch
+    2026-12-21: HTTP 200, text/html, 223994 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/2e77eb9570311ebdb4c29a5abfdf385275f25f2e00d26608722bb9aa014c9609.html
+  robots_checked: true
