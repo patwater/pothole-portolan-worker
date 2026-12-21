@@ -1,42 +1,70 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: cal-pavement-quality
   name: Pavement quality
   publisher: City of Calgary
   source_type: agency_page
   url: https://www.calgary.ca/roads/maintenance/pavement-quality.html
-  status: listed
-  notes: 'The city''s pavement quality page; may name the index, its scale and network results. Kinds: measured_condition. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The city''s pavement quality page; may name the index, its scale and network results. Kinds:
+    measured_condition. Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP
+    200, text/html, 117350 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/59dc5bc87472a0e630d000a924482cd375d355f505342b735ed17be6a146b71d.html
+  robots_checked: true
 - id: cal-pothole-repair
   name: Pothole repair
   publisher: City of Calgary
   source_type: agency_page
   url: https://www.calgary.ca/roads/maintenance/pothole-repair.html
-  status: listed
-  notes: 'The pothole page; may give potholes filled and the repair target. Kinds: program_output, policy. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The pothole page; may give potholes filled and the repair target. Kinds: program_output, policy.
+    Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200, text/html,
+    127489 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/797e8e032127e6115c0a2e6a00aafcc11535d681110eb62b1fbf40e27eab0511.html
+  robots_checked: true
 - id: cal-mobility-status
   name: Mobility status reports
   publisher: City of Calgary
   source_type: agency_page
   url: https://calgary.ca/roads/mobility-status-reports.html
-  status: listed
-  notes: 'Periodic reports on roads; may give paving and pothole figures. Kinds: program_output, measured_condition. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'Periodic reports on roads; may give paving and pothole figures. Kinds: program_output, measured_condition.
+    Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200, text/html,
+    119815 bytes, final URL https://www.calgary.ca/roads/mobility-status-reports.html.'
+  retrieved: '2026-12-21'
+  archive: sources/7fe24aa7881615403b1b23bdebec7853522ca240e6b061947cc77a783be7216d.html
+  robots_checked: true
 - id: cal-311-sr-dashboard
   name: 311 service request dashboard
   publisher: City of Calgary
   source_type: agency_page
   url: https://www.calgary.ca/311/service-request-dashboard.html
-  status: listed
-  notes: 'The 311 dashboard; may link the open data set behind it. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The 311 dashboard; may link the open data set behind it. Kinds: reported_demand. Listed by Discover
+    2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200, text/html, 104094 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/2d51755f7c95a8dee7ebc27ea808270659be2c4606a470b0dd38f840b47ade9c.html
+  robots_checked: true
 - id: cal-311-summary-reference
   name: Reference for 311 service request summary reports
   publisher: City of Calgary
   source_type: agency_page
   url: https://calgary.ca/311/summary-reports-reference.html
-  status: listed
-  notes: 'Documents the monthly ward summary reports and their categories. Kinds: caveats for reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'Documents the monthly ward summary reports and their categories. Kinds: caveats for reported_demand.
+    Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200, text/html,
+    106831 bytes, final URL https://www.calgary.ca/311/summary-reports-reference.html.'
+  retrieved: '2026-12-21'
+  archive: sources/b6fc2af5e844a621748f5afc7897b6162832a9d70c4f3288739ffdc5cb91fdca.html
+  robots_checked: true
 - id: cal-cbc-311-potholes
   name: Cracked-up streets rack up more than 100 complaints a day
   publisher: CBC News
   source_type: other
   url: https://amp.cbc.ca/news/canada/calgary/potholes-calgary-311-complaints-roadway-maintenance-1.7220952
   status: listed
-  notes: 'Journalism: a lead only, toward the 311 pothole data. Listed by Discover 2026-12-14 from web search; not opened.'
+  notes: 'Journalism: a lead only, toward the 311 pothole data. Listed by Discover 2026-12-14 from web
+    search; not opened. Fetch 2026-12-21: robots.txt could not be read (temporary network failure); left
+    listed to retry later (attempt 1 of 3).'
