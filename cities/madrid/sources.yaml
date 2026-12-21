@@ -1,42 +1,65 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: mad-avisa-catalog
   name: Avisos ciudadanos
   publisher: Ayuntamiento de Madrid via datos.gob.es
   source_type: open_data_portal
   url: https://datos.gob.es/catalogo/l01280796-avisos-ciudadanos
-  status: listed
-  notes: 'The national catalog''s record of the citizen reports dataset, which covers pavements among other services. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The national catalog''s record of the citizen reports dataset, which covers pavements among
+    other services. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.
+    Fetch 2026-12-21: HTTP 200, text/html, 698884 bytes, final URL https://datos.gob.es/es/catalogo/l01280796-avisos-ciudadanos.'
+  retrieved: '2026-12-21'
+  archive: sources/38031007784454b6ff7dce8e5c6d6b42700e475b7b59118680c03922a3607b24.html
+  robots_checked: true
 - id: mad-avisa-2023
   name: 'Avisos ciudadanos, 2023: avisos tramitados (SIC)'
   publisher: Ayuntamiento de Madrid, datos.madrid.es
   source_type: open_data_portal
   url: https://datos.madrid.es/dataset/212411-0-madrid-avisa/resource/212411-22-madrid-avisa-csv
-  status: listed
-  notes: 'The 2023 file of citizen reports; record-level, so only aggregates may be taken. Kinds: reported_demand, response_time. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'The 2023 file of citizen reports; record-level, so only aggregates may be taken. Kinds: reported_demand,
+    response_time. Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200,
+    text/html, 280308 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/a11ac86c55427a9d5213eec477fa59b2fdb4a3392d8e08036c9efd5d0ce9bddb.html
+  robots_checked: true
 - id: mad-avisa-structure
   name: Structure of the citizen reports dataset (SIC)
   publisher: Ayuntamiento de Madrid, datos.madrid.es
   source_type: open_data_portal
   url: https://datos.madrid.es/FWProjects/egob/Catalogo/SociedadBienestar/ficheros/Estructura_DS_SIC_informacion_avisos_recibidos.pdf
-  status: listed
-  notes: 'The field documentation; needed to find the pavement category. Kinds: caveats for reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: unavailable
+  notes: 'The field documentation; needed to find the pavement category. Kinds: caveats for reported_demand.
+    Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 404 Not Found.'
+  retrieved: '2026-12-21'
 - id: mad-avisos-2016-2017
   name: Avisos Ayuntamiento 2016 to 2017
   publisher: Ayuntamiento de Madrid, Transparency portal
   source_type: council_document
   url: https://transparencia.madrid.es/FWProjects/transparencia/RelacionCiudadania/AvisosViaPublica/ficheros/AvisosAyuntamiento_2016-2017.pdf
-  status: listed
-  notes: 'A summary of reports on the public way for two years. Kinds: reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: fetched
+  notes: 'A summary of reports on the public way for two years. Kinds: reported_demand. Listed by Discover
+    2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 200, application/pdf, 1015119 bytes.'
+  retrieved: '2026-12-21'
+  archive: sources/f140f1331ed82f1178681c8642311590ca8840d6d5a17e90ff3e7b3686ead38e.pdf
+  robots_checked: true
 - id: mad-guia-avisos-2024
   name: Guía de avisos (June 2024)
   publisher: Ayuntamiento de Madrid
   source_type: agency_page
   url: https://madrid.es/UnidadWeb/Contenidos/ContactarAvisos/guiaavisosjun24.pdf
-  status: listed
-  notes: 'The guide to report categories; defines what counts as a pavement report. Kinds: caveats for reported_demand. Listed by Discover 2026-12-14 from web search; not opened.'
+  status: unavailable
+  notes: 'The guide to report categories; defines what counts as a pavement report. Kinds: caveats for
+    reported_demand. Listed by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: not
+    retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-21'
 - id: mad-infrastructure-tech-talk
   name: Tecnologías avanzadas aplicadas a las infraestructuras urbanas (conference presentation)
   publisher: Capital Digital Madrid
   source_type: other
   url: https://capitaldigital.madrid.es/html5Upload/server/php/files/ppt/603-josemiguelbaenarangel-tecnologiasavanzadasaplicadasalasinfraestructurasurbanas1.pdf
-  status: listed
-  notes: A conference presentation that may describe how the city surveys pavement; a lead only. Listed by Discover 2026-12-14 from web search; not opened.
+  status: unavailable
+  notes: 'A conference presentation that may describe how the city surveys pavement; a lead only. Listed
+    by Discover 2026-12-14 from web search; not opened. Fetch 2026-12-21: HTTP 404 Not Found.'
+  retrieved: '2026-12-21'
