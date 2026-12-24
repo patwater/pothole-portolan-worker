@@ -49,3 +49,11 @@ No claims. Every city source failed at fetch (kcmo.gov answered 403 under robots
 - **KSHB article on how the city decides where to patch first (2019).** Journalism. It reports a year-to-date count of pothole requests, a winter count of potholes filled and its own reading of two days of cases; these stay leads, as with news reports elsewhere, and are not claims. It links Open Data KC's 2019 Pothole Requests dataset (`suq8-xyy7`).
 
 Listed for the next fetch: a total row count from each of the two Open Data KC datasets, as aggregate queries with no records. The data.kcmo.org host has not been tried, so robots.txt may refuse it as it did kcmo.gov. Column names are unknown, so breakdowns by status and close date wait until a schema can be read without pulling rows. Stage set back to discovered.
+
+## Extract result, second pass (2026-12-24)
+
+One claim, provisional, by `scripts/extract_kansas_city.py`: the Open Data KC Pothole Tracker 2022 dataset (`frqd-pm5w`) held 41,139 rows when the aggregate count query was fetched on 2026-12-21. The archive is a single count with no records. The dataset's name and scope come from the archived 2022 chart, which the script checks still names Kansas City, its 311 center and Open Data KC and still links that dataset. It is reported demand only.
+
+The 2019 Pothole Requests count (`suq8-xyy7`) answered 404 and is unavailable. The KSHB story stays a lead (journalism): it gives a year-to-date count of requests, a December-to-March count of potholes filled, a two-day reading of case closures, and the Public Works spokesperson's account that crews prioritize busy streets and stretches with many holes rather than first come, first filled. None of it is a claim.
+
+Not sent back to discovered; the draft goes forward on what is archived. **Sources wished for:** a schema read of `frqd-pm5w` (column names only) so request counts by status and close date can be grouped; the current Open Data KC 311 dataset for the years since 2022; the Street Preservation Program's condition rating and lane miles, and the report-a-pothole page's repair standard, both on kcmo.gov, which refuses this fetcher under robots.txt; the citizen satisfaction survey's street maintenance results; the city budget's street resurfacing and pothole repair lines.
