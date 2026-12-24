@@ -52,3 +52,7 @@ Sixteen claims written, all provisional, by `scripts/extract_seoul.py`; one held
 ## Assess result (2026-12-24)
 
 `scripts/assess_seoul.py` re-derived all 16 claims from html.parser text nodes, taking the other statement of a figure where the release gives two (the 2026 bullet summary for the pothole counts and maintenance cycle, the 2019 subtitle for the aged share): 5 supported (the 2025 pothole count and its fall, the plan's pavement-life target, the bus-stop count, the maintenance-cycle target), 11 kept provisional (undefined aged pavement, SPI range and earlier survey year, unnamed averaging years, unstated pothole counting method for the 2019 figures, complaint channels, and the open data page's contradictory description). None speculative.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all 16 claims. SPI and the aged-pavement share sit under the survey section with their limits stated (index range, survey technique and the earlier survey's date not given; aged pavement undefined); complaints under What residents reported with the demand disclaimer; pothole counts under Spending and repair performance as potholes found and repaired, not as condition or demand. The dossier follows the city's March 2025 start date for the standard pavement model and notes Etoday's March 2024. Remaining check warnings are years followed by commas, the "30-year" plan name and the two dataset identifiers; the personal-data warnings are site contact emails on three pages, none reproduced.
