@@ -50,3 +50,7 @@ Two claims written, both provisional and `policy`, by `scripts/extract_baltimore
 ## Assess result (2026-12-24)
 
 `scripts/assess_baltimore.py` re-derived both claims by a second path: it parses the story map's `__NEXT_DATA__` script as JSON, walks the tree for text members and reads each target from its own node. Both re-derive; both are kept provisional, because they are targets with no archived result, and the overview and the resurfacing section word the resurfacing unit differently.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from both claims. It says plainly that the dossier carries only the 2023 sprint's targets, explains that two catalog records in the source list are Chicago's and were not used, and lists the gaps: request counts and repair times, any condition index, the Comptroller audits, paving output and spending, and sprint results.
