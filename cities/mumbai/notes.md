@@ -53,3 +53,7 @@ Twenty-two claims written, all provisional, by `scripts/extract_mumbai.py`. No B
 - **Not extracted.** Ward-level complaint counts, which the articles present as a league table; an official's remark that potholes fell from 92,000 to 32,000 over six years, which does not say what was counted or when; the "64% redressal rate" headline, which is the app's resolved share and adds nothing to the two counts.
 
 **Wanted for a later version:** the BMC's live pothole dashboard (named in the July 2025 article; address not found), any BMC roads department annual or monsoon report, the BMC budget book for roads, the Indian Kanoon judgment text and the BMC's High Court affidavits, and any road condition survey.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_mumbai.py` re-derived all 22 claims by a second path (each article through html.parser, one text node per line, with short patterns of its own) and re-checked the article sums from that reading: valid complaints as the total less exclusions, resolved plus pending as the total on 19 August, and the concretisation project's roads. None failed. All 22 are kept provisional: every figure is the press reporting BMC data or officials, with no BMC document archived. The 2024 app count is attributed only to "reports", the 2024 same-period count is rounded, and the 19 July total is seven short of its parts.
