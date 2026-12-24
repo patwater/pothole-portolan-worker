@@ -57,3 +57,7 @@ Fifteen claims written, all provisional, by `scripts/extract_mexico_city.py`. Ev
 ## Assess result (2026-12-24)
 
 `scripts/assess_mexico_city.py` re-derived all 15 claims by a second path (each article through html.parser, one text node per line, with its own reading of Spanish numbers such as "257 mil 214"): none failed, none speculative. All 15 are kept provisional because every figure is the press reporting government statements, with no primary government document archived. The night-shift count was checked again as fronts times nights. The two Mega Bachetón goals (183,000 in the September article, 186,432 in the July article) both re-derive from their own articles; the difference is the sources', and the dossier should state both.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all 16 claims, every one provisional. Before drafting, the extract script dropped "(goal)" from goal units so the rendered markers read cleanly, and added the 94 percent figure Sobse gave at the end of June as its own claim (`mx-mega-bacheton-progress-june-2025`) rather than typing it in prose; assess was re-run and re-derived it. The condition and demand sections say plainly that nothing was found. The four peso amounts are named in "What could not be found" as held back.

@@ -7,7 +7,7 @@
   statement: Mexico City's first Bachetón, launched on 16 October 2024, set a goal of attending 42,000 potholes
     in 56 neighbourhoods (colonias) and on primary roads, in 2024.
   value: 42000
-  unit: potholes (goal)
+  unit: potholes
   period: '2024'
   kind: policy
   method: Read from an Expansión Política article of 28 January 2025 ('la meta de atender 42,000 baches en 56 colonias');
@@ -73,7 +73,7 @@
   statement: Mexico City's Mega Bachetón, launched in March 2025, aimed to repair 183,000 potholes on 217 primary
     roads in under 120 days in 2025.
   value: 183000
-  unit: potholes (goal)
+  unit: potholes
   period: '2025'
   kind: policy
   method: Read from an Expansión Política article of 4 September 2025 ('con la meta de reparar 183 mil baches en
@@ -102,7 +102,7 @@
   statement: Mexico City's night pothole campaign on primary roads, announced on 20 August 2025, aimed at 1,000
     kilometres of patching in 100 days in 2025.
   value: 1000
-  unit: kilometres of patching (goal)
+  unit: kilometres of patching
   period: '2025'
   kind: policy
   method: Read from an Expansión Política article of 4 September 2025 ('La meta es alcanzar 1,000 kilómetros de
@@ -117,7 +117,7 @@
   statement: Mexico City's head of government said in September 2025 that 250 kilometres of primary roads would
     be resurfaced in 2025 and 2026.
   value: 250
-  unit: kilometres of primary road (goal)
+  unit: kilometres of primary road
   period: 2025-2026
   kind: policy
   method: Read from an Expansión Política article of 4 September 2025 ('entre 2025 y 2026 se repavimentarán 250
@@ -145,11 +145,26 @@
 - source_url: https://politica.expansion.mx/cdmx/2025/07/01/autoridades-de-cdmx-reportan-94-de-avance-en-bacheton-en-vias-primarias
   retrieved: '2026-12-13'
   archive: sources/07a9d95316b16e83d9530e96bccd1a75d2fcc906b91f64cb72d705e60971f1fa.html
+  id: mx-mega-bacheton-progress-june-2025
+  statement: Mexico City's works secretariat called the Mega Bachetón 94 percent complete at the end of June 2025.
+  value: 94
+  unit: percent of the programme
+  period: 2025-06
+  kind: program_output
+  method: Read from an Expansión Política article of 1 July 2025 reporting Sobse's figures ('lo que representa un
+    avance del 94% del programa').
+  confidence: provisional
+  caveats: Reported by the press from government statements; the primary government document was not archived. The
+    article does not say what the percentage is measured against; more than 170,000 of the 186,432 planned would
+    be about 91 percent.
+- source_url: https://politica.expansion.mx/cdmx/2025/07/01/autoridades-de-cdmx-reportan-94-de-avance-en-bacheton-en-vias-primarias
+  retrieved: '2026-12-13'
+  archive: sources/07a9d95316b16e83d9530e96bccd1a75d2fcc906b91f64cb72d705e60971f1fa.html
   id: mx-mega-bacheton-planned-2025
   statement: Mexico City's works secretariat planned 186,432 potholes on primary roads at the start of the Mega
     Bachetón in March 2025.
   value: 186432
-  unit: potholes (goal)
+  unit: potholes
   period: '2025'
   kind: policy
   method: Read from an Expansión Política article of 1 July 2025 reporting Sobse's figures ('de los 186,432 planteados
@@ -194,7 +209,7 @@
   statement: Mexico City's Cualli Ohtli programme aims to resurface 3.5 million square metres of primary roads,
     250 linear kilometres, by the end of May 2026.
   value: 3.5
-  unit: million square metres (goal)
+  unit: million square metres
   period: 2025-10 to 2026-05
   kind: policy
   method: Read from a Xataka México article of 22 April 2026 ('La meta total contempla 250 kilómetros lineales y

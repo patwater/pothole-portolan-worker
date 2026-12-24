@@ -67,7 +67,7 @@ def build(root):
         JAN, id="mx-bacheton-goal-2024",
         statement=f"Mexico City's first Bachetón, launched on 16 October 2024, set a goal of attending {goal1:,} potholes in "
                   f"{colonias} neighbourhoods (colonias) and on primary roads, in 2024.",
-        value=goal1, unit="potholes (goal)", period="2024", kind="policy",
+        value=goal1, unit="potholes", period="2024", kind="policy",
         method=f"Read from {JAN_DOC} ('la meta de atender 42,000 baches en 56 colonias'); the 4 September 2025 article "
                "gives the same goal and adds 169 primary or controlled-access roads.",
         confidence="provisional",
@@ -126,7 +126,7 @@ def build(root):
         SEP, id="mx-mega-bacheton-goal-2025",
         statement=f"Mexico City's Mega Bachetón, launched in March 2025, aimed to repair {mega_goal:,} potholes on {mega_roads} "
                   f"primary roads in under {mega_days} days in 2025.",
-        value=mega_goal, unit="potholes (goal)", period="2025", kind="policy",
+        value=mega_goal, unit="potholes", period="2025", kind="policy",
         method=f"Read from {SEP_DOC} ('con la meta de reparar 183 mil baches en 217 vías primarias en menos de 120 días').",
         confidence="provisional",
         caveats=PRESS + "A goal, not a result. The 1 July 2025 article gives the goal as 186,432 potholes planned at the start "
@@ -146,7 +146,7 @@ def build(root):
         SEP, id="mx-night-bacheo-goal-2025",
         statement=f"Mexico City's night pothole campaign on primary roads, announced on 20 August 2025, aimed at {night_km:,} "
                   f"kilometres of patching in {night_days} days in 2025.",
-        value=night_km, unit="kilometres of patching (goal)", period="2025", kind="policy",
+        value=night_km, unit="kilometres of patching", period="2025", kind="policy",
         method=f"Read from {SEP_DOC} ('La meta es alcanzar 1,000 kilómetros de bacheo en 100 días').",
         confidence="provisional",
         caveats=PRESS + "A goal, not a result; crews were to work from 10 PM to 5 AM, ending in November 2025. No result was "
@@ -156,7 +156,7 @@ def build(root):
         SEP, id="mx-repaving-goal-2025-2026",
         statement=f"Mexico City's head of government said in September 2025 that {repave} kilometres of primary roads would be "
                   "resurfaced in 2025 and 2026.",
-        value=repave, unit="kilometres of primary road (goal)", period="2025-2026", kind="policy",
+        value=repave, unit="kilometres of primary road", period="2025-2026", kind="policy",
         method=f"Read from {SEP_DOC} ('entre 2025 y 2026 se repavimentarán 250 kilómetros').",
         confidence="provisional",
         caveats=PRESS + "A goal. The head of government called patching a temporary solution and resurfacing the remedy."))
@@ -180,10 +180,18 @@ def build(root):
         caveats=PRESS + ATTENDED + f"A lower bound. Sobse called it {pct} percent of the programme; 170,000 of 186,432 is "
                 "about 91 percent, so the stated share is not simply this ratio."))
     claims.append(led.base(
+        JUL, id="mx-mega-bacheton-progress-june-2025",
+        statement=f"Mexico City's works secretariat called the Mega Bachetón {pct} percent complete at the end of June 2025.",
+        value=pct, unit="percent of the programme", period="2025-06", kind="program_output",
+        method=f"Read from {JUL_DOC} ('lo que representa un avance del 94% del programa').",
+        confidence="provisional",
+        caveats=PRESS + "The article does not say what the percentage is measured against; more than 170,000 of the 186,432 "
+                "planned would be about 91 percent."))
+    claims.append(led.base(
         JUL, id="mx-mega-bacheton-planned-2025",
         statement=f"Mexico City's works secretariat planned {planned:,} potholes on primary roads at the start of the Mega "
                   "Bachetón in March 2025.",
-        value=planned, unit="potholes (goal)", period="2025", kind="policy",
+        value=planned, unit="potholes", period="2025", kind="policy",
         method=f"Read from {JUL_DOC} ('de los 186,432 planteados en el inicio del programa en marzo').",
         confidence="provisional",
         caveats=PRESS + "The 4 September 2025 article gives the goal as 183,000; the two differ."))
@@ -224,7 +232,7 @@ def build(root):
         APR, id="mx-cualli-ohtli-goal-area",
         statement=f"Mexico City's Cualli Ohtli programme aims to resurface {goal_m2} million square metres of primary roads, "
                   f"{goal_km} linear kilometres, by the end of May 2026.",
-        value=goal_m2, unit="million square metres (goal)", period="2025-10 to 2026-05", kind="policy",
+        value=goal_m2, unit="million square metres", period="2025-10 to 2026-05", kind="policy",
         method=f"Read from {APR_DOC} ('La meta total contempla 250 kilómetros lineales y 3.5 millones de metros cuadrados').",
         confidence="provisional",
         caveats="Reported by the press. The article says the goal covers about a quarter of the primary road network, and "

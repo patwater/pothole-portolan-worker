@@ -27,7 +27,7 @@ PRESS = "a figure reported by the press from government statements, with no prim
 IDS = ["mx-bacheton-goal-2024", "mx-bacheton-attended-jan-2025", "mx-potholes-attended-2024-2025",
        "mx-pothole-area-2024-2025", "mx-mega-bacheton-goal-2025", "mx-mega-bacheton-progress-may-2025",
        "mx-night-bacheo-goal-2025", "mx-repaving-goal-2025-2026", "mx-mega-bacheton-attended-june-2025",
-       "mx-mega-bacheton-planned-2025", "mx-mega-bacheton-roads-2025", "mx-cualli-ohtli-area-renewed-2026",
+       "mx-mega-bacheton-planned-2025", "mx-mega-bacheton-progress-june-2025", "mx-mega-bacheton-roads-2025", "mx-cualli-ohtli-area-renewed-2026",
        "mx-cualli-ohtli-goal-area", "mx-cualli-ohtli-km-2026", "mx-cualli-ohtli-night-shifts-2026"]
 JUDGMENT = {cid: PRESS for cid in IDS}
 JUDGMENT["mx-bacheton-attended-jan-2025"] = PRESS + ", and the article misprints the year as 2024"
@@ -77,6 +77,9 @@ def derive(t, cid):
         ln = t.line_with(JUL, "al cierre de junio")
         m = re.search(r"más de ([\d,]+) baches de los ([\d,]+) planteados", ln)
         return n(m.group(1 if cid.endswith("june-2025") else 2)), "html.parser line: más de N baches de los M planteados"
+    if cid == "mx-mega-bacheton-progress-june-2025":
+        ln = t.line_with(JUL, "lo que representa un avance")
+        return n(re.search(r"avance del (\d+)%", ln).group(1)), "html.parser line: lo que representa un avance del N%"
     if cid == "mx-mega-bacheton-roads-2025":
         ln = t.line_with(JUL, "fueron intervenidas")
         return n(re.search(r"intervenidas (\d+) vialidades", ln).group(1)), "html.parser line: intervenidas N vialidades"
