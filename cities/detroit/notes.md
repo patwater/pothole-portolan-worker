@@ -49,3 +49,7 @@ One claim written, provisional and `policy`, by `scripts/extract_detroit.py`. De
 ## Assess result (2026-12-24)
 
 `scripts/assess_detroit.py` re-derived the one claim from the page's JSON-LD dataset description, a separate copy of the text: ten departments, supported.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from the one claim. Each strand (condition, demand, repair, spending) states that nothing was archived and why; SEMCOG's PASER system is described as the regional rating system with no figures carried over.
