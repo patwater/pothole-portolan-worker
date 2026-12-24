@@ -1,21 +1,38 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: tpe-1999-time-limits
   name: Table of 1999 hotline dispatch items and processing time limits
   publisher: Taipei City Government
   source_type: other
   url: https://laws.gov.taipei/Law/File/0000172469
-  status: listed
-  notes: 'The rules that set how fast each 1999 request type must be handled, likely including road potholes. Kinds: policy, response_time. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The rules that set how fast each 1999 request type must be handled, likely including road potholes.
+    Kinds: policy, response_time. Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24:
+    HTTP 200, application/vnd.oasis.opendocument.text, 12294 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/3a77df7ff842c0f6d2eac4dcc8a63401073894f8e307aeffff54d7f3ca78bba8.bin
+  robots_checked: true
 - id: tpe-1999-time-limits-old
   name: Earlier version of the 1999 dispatch table
   publisher: Taipei City Government
   source_type: other
   url: https://laws.gov.taipei/Law/File/0000162625
-  status: listed
-  notes: 'An earlier version, for how the target changed. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'An earlier version, for how the target changed. Kinds: policy. Listed by Discover 2026-12-15
+    from web search; not opened. Fetch 2026-12-24: HTTP 200, application/vnd.oasis.opendocument.text,
+    13041 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/9988372716d8f86d47bd941888f3f6b37e06738e05257a5426419b4304677f4f.bin
+  robots_checked: true
 - id: tpe-rdec
   name: Research, Development and Evaluation Commission
   publisher: Taipei City Government
   source_type: agency_page
   url: https://rdec.gov.taipei/
-  status: listed
-  notes: 'The commission that runs the 1999 hotline and publishes its statistics. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The commission that runs the 1999 hotline and publishes its statistics. Kinds: reported_demand.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html,
+    98064 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/c4eb6e447d3a171f182ea14171b88ca853a4874bbdf16811811d3211b9f1870e.html
+  robots_checked: true
