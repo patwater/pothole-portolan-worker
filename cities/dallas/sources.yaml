@@ -1,63 +1,101 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: dal-pavement-management
   name: Pavement management
   publisher: City of Dallas Public Works
   source_type: agency_page
   url: https://dallascityhall.com/departments/public-works/Pages/pavement-management.aspx
-  status: listed
-  notes: 'The department''s pavement management page; may name the condition index and its scale. Kinds: measured_condition, policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The department''s pavement management page; may name the condition index and its scale. Kinds:
+    measured_condition, policy. Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24:
+    HTTP 200, text/html, 56646 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/7be255212288b3f0608c79d03463ddf75eed9fb6e1172989ef7af2a5823dd243.html
+  robots_checked: true
 - id: dal-imp-2024
   name: Infrastructure Management Program, 2024
   publisher: City of Dallas Public Works
   source_type: pavement_report
   url: https://dallas.gov/departments/public-works/DCH%20Documents/Public%20Works/pdf/2024_IMP_020224.pdf
   status: listed
-  notes: 'The yearly program of street work; may give condition, lane miles treated and spending. Kinds: measured_condition, spending, program_output. Listed by Discover 2026-12-15 from web search; not opened.'
+  notes: 'The yearly program of street work; may give condition, lane miles treated and spending. Kinds:
+    measured_condition, spending, program_output. Listed by Discover 2026-12-15 from web search; not opened.
+    Fetch 2026-12-24: robots.txt could not be read (temporary network failure); left listed to retry later
+    (attempt 1 of 3).'
 - id: dal-street-selection-2021
   name: Street Selection Manual 2021
   publisher: City of Dallas Public Works
   source_type: pavement_report
   url: https://dallascityhall.com:443/departments/public-works/DCH%20Documents/Public%20Works/pdf/Street%20Selection%20Manual%202021.pdf
-  status: listed
-  notes: 'How streets are chosen for work; likely defines the condition index and survey. Kinds: policy, measured_condition. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'How streets are chosen for work; likely defines the condition index and survey. Kinds: policy,
+    measured_condition. Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP
+    200, application/pdf, 8120093 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/41e241f18b95e298b9ec31d78c63a5b4e8e9f7facd700a901b36d1f4617b969d.pdf
+  robots_checked: true
 - id: dal-audit-a15-008
   name: Audit of the Paving and Maintenance Program (A15-008, June 2015)
   publisher: City Auditor
   source_type: audit
   url: https://dallascityhall.com:443/departments/auditor/DCH%20Documents/Audit%20Reports%20FY%202015%20(3-20-2015%20to%2009-30-2015)/A15-008%20-%20Audit%20of%20the%20Paving%20and%20Maintenance%20Program%20Capital%20Program%20Streets%20and%20Thoroughfares%20STS%20%2006-19-2015.pdf
-  status: listed
-  notes: 'The auditor''s review of the paving program. Kinds: spending, policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The auditor''s review of the paving program. Kinds: spending, policy. Listed by Discover 2026-12-15
+    from web search; not opened. Fetch 2026-12-24: HTTP 200, application/pdf, 785543 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/27f987be63c7a6147f64094ded93f3e973037a7427ce0951bd3a480c67423fd5.pdf
+  robots_checked: true
 - id: dal-audit-streets-pothole
   name: Streets pothole audit
   publisher: City Auditor
   source_type: audit
   url: https://dallascityhall.com:443/departments/auditor/DCH%20Documents/pdf/Auditor/StreetsPothole.pdf
-  status: listed
-  notes: 'An audit of pothole repair; may give repair times. Kinds: response_time. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'An audit of pothole repair; may give repair times. Kinds: response_time. Listed by Discover
+    2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, application/pdf, 888329 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/99ccaca0402b8614f8034b301bb23f1afd567a4114464b646b198757e25e978c.pdf
+  robots_checked: true
 - id: dal-audit-311-sla
   name: Audit of 311 service level agreements
   publisher: City Auditor
   source_type: audit
   url: https://dallascityhall.com/departments/auditor/DCH%20Documents/Audit%20of%20Communications%20Customer%20Experience%20311%20Service%20Level%20Agreements.pdf
-  status: listed
-  notes: 'Tests whether 311 targets are met; may include pothole requests. Kinds: response_time. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'Tests whether 311 targets are met; may include pothole requests. Kinds: response_time. Listed
+    by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, application/pdf, 682358
+    bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/1a44b3b0e2d03a522e3040f59d07780cb816c2435f82b8cee33fb3fa18173d3c.pdf
+  robots_checked: true
 - id: dal-memo-infrastructure-2019
   name: Follow-up memo on the January 2, 2019 infrastructure management briefing
   publisher: City Manager
   source_type: council_document
   url: https://dallascityhall.com:443/government/citymanager/Documents/FY18-19%20Memos/Follow-up-from-January-2-2019-City-Council-Briefing–Infrastructure-Management_Memo_011119.pdf
   status: listed
-  notes: 'A memo to council on street condition and funding. Kinds: measured_condition, spending. Listed by Discover 2026-12-15 from web search; not opened.'
+  notes: 'A memo to council on street condition and funding. Kinds: measured_condition, spending. Listed
+    by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: UnicodeEncodeError, a temporary
+    network failure; left listed to retry later (attempt 1 of 3).'
 - id: dal-311-streets
   name: 311 streets services
   publisher: City of Dallas
   source_type: agency_page
   url: https://dallascityhall.com/services/311/Pages/streets.aspx
-  status: listed
-  notes: 'How residents report potholes and other street problems. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'How residents report potholes and other street problems. Kinds: policy. Listed by Discover 2026-12-15
+    from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html, 55651 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/f0c5cad956bb9d50b03d1d5460b81d0afd427bd49206a1b5efb0f647bc3fee6b.html
+  robots_checked: true
 - id: dal-dmn-pothole-audit-2015
   name: City auditor says Dallas is repairing potholes in a timely manner (June 2015)
   publisher: Dallas Morning News
   source_type: other
   url: https://dallasnews.com/news/2015/06/22/the-city-auditor-says-dallas-is-repairing-potholes-in-a-timely-manner-so-stop-complaining
-  status: listed
-  notes: 'Journalism: a lead only. Points to the 2015 pothole audit. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'Journalism: a lead only. Points to the 2015 pothole audit. Listed by Discover 2026-12-15 from
+    web search; not opened. Fetch 2026-12-24: HTTP 200, text/html, 3038 bytes, final URL https://www.dallasnews.com/news/2015/06/22/the-city-auditor-says-dallas-is-repairing-potholes-in-a-timely-manner-so-stop-complaining.'
+  retrieved: '2026-12-24'
+  archive: sources/32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea.html
+  robots_checked: true
