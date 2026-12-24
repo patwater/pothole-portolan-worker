@@ -23,7 +23,7 @@
   id: mum-quickfix-resolved-2025
   statement: The BMC resolved 2,059 complaints registered on the Pothole QuickFix app from mid-June to 16 July 2025.
   value: 2059
-  unit: complaints resolved
+  unit: complaints
   period: 2025-06 to 2025-07-16
   kind: program_output
   method: Read from a Free Press Journal article of 17 July 2025 citing BMC roads department data ('with 2,059 complaints
@@ -86,7 +86,7 @@
   id: mum-engineer-potholes-jun-jul-2025
   statement: BMC road engineers identified 3,297 potholes on their own inspections from 11 June to 18 July 2025.
   value: 3297
-  unit: potholes identified by engineers
+  unit: potholes
   period: 2025-06-11 to 2025-07-18
   kind: program_output
   method: Read from a Free Press Journal article of 19 July 2025 citing the BMC's live pothole dashboard and civic
@@ -102,7 +102,7 @@
   id: mum-citizen-complaints-resolved-jun-jul-2025
   statement: The BMC resolved 3,258 citizen pothole complaints from 11 June to 18 July 2025.
   value: 3258
-  unit: complaints resolved
+  unit: complaints
   period: 2025-06-11 to 2025-07-18
   kind: program_output
   method: Read from a Free Press Journal article of 19 July 2025 citing the BMC's live pothole dashboard and civic
@@ -116,7 +116,7 @@
   id: mum-engineer-potholes-resolved-jun-jul-2025
   statement: The BMC resolved 2,961 engineer-detected potholes from 11 June to 18 July 2025.
   value: 2961
-  unit: potholes resolved
+  unit: potholes
   period: 2025-06-11 to 2025-07-18
   kind: program_output
   method: Read from a Free Press Journal article of 19 July 2025 citing the BMC's live pothole dashboard and civic
@@ -178,7 +178,7 @@
   id: mum-mastic-cookers-peak-2024
   statement: The BMC deployed at most 33 mastic cookers for pothole repairs in a day in 2024, an official said.
   value: 33
-  unit: mastic cookers a day (peak)
+  unit: mastic cookers
   period: '2024'
   kind: program_output
   method: Read from a Free Press Journal article of 2 August 2025 citing civic data ('with a daily peak of 33 in
@@ -192,7 +192,7 @@
   statement: The BMC deployed at most 24 mastic cookers for pothole repairs in a day in 2025 (to early August),
     an official said.
   value: 24
-  unit: mastic cookers a day (peak)
+  unit: mastic cookers
   period: '2025'
   kind: program_output
   method: Read from a Free Press Journal article of 2 August 2025 citing civic data ('with a daily peak of 33 in
@@ -237,7 +237,7 @@
   id: mum-complaints-resolved-jun-aug19-2025
   statement: The BMC had resolved 8,983 pothole complaints from 1 June to 19 August 2025.
   value: 8983
-  unit: complaints resolved
+  unit: complaints
   period: 2025-06-01 to 2025-08-19
   kind: program_output
   method: Read from a Free Press Journal article of 20 August 2025 citing civic data ('So far, the BMC has resolved
@@ -251,7 +251,7 @@
   id: mum-complaints-pending-aug19-2025
   statement: 1,378 pothole complaints were pending with the BMC on 19 August 2025.
   value: 1378
-  unit: complaints pending
+  unit: complaints
   period: '2025-08-19'
   kind: backlog
   method: Read from a Free Press Journal article of 20 August 2025 citing civic data ('while 1,378 remain pending').

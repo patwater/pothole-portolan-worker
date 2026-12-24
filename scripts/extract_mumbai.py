@@ -75,7 +75,7 @@ def build(root):
         "reported_demand", "a total of 3,193 pothole-related complaints have been registered",
         PRESS + COMPLAINTS + f"The BMC deemed {invalid} of them invalid.")
     add(JUL17, "mum-quickfix-resolved-2025", f"The BMC resolved {solved:,} complaints registered on the Pothole QuickFix app "
-        "from mid-June to 16 July 2025.", solved, "complaints resolved", "2025-06 to 2025-07-16", "program_output",
+        "from mid-June to 16 July 2025.", solved, "complaints", "2025-06 to 2025-07-16", "program_output",
         "with 2,059 complaints resolved as of July 16",
         PRESS + "Resolved is the BMC's status; the article does not say whether a repair is temporary. Potholes are filled "
         "with mastic asphalt.")
@@ -110,15 +110,15 @@ def build(root):
         "pothole complaints", "2025-06-11 to 2025-07-18", "reported_demand",
         "the BMC has recorded 6,758 potholes, with 3,468 complaints raised by citizens", PRESS + COMPLAINTS + split)
     add(JUL19, "mum-engineer-potholes-jun-jul-2025", f"BMC road engineers identified {eng:,} potholes on their own "
-        "inspections from 11 June to 18 July 2025.", eng, "potholes identified by engineers", "2025-06-11 to 2025-07-18",
+        "inspections from 11 June to 18 July 2025.", eng, "potholes", "2025-06-11 to 2025-07-18",
         "program_output", "3,297 identified by road engineers",
         PRESS + split + "A count of what inspections found, which depends on how much was inspected; it is not a survey of "
         "the network.")
     add(JUL19, "mum-citizen-complaints-resolved-jun-jul-2025", f"The BMC resolved {cit_fix:,} citizen pothole complaints "
-        "from 11 June to 18 July 2025.", cit_fix, "complaints resolved", "2025-06-11 to 2025-07-18", "program_output",
+        "from 11 June to 18 July 2025.", cit_fix, "complaints", "2025-06-11 to 2025-07-18", "program_output",
         "3,258 citizen complaints have been resolved", PRESS + "Resolved is the BMC's status.")
     add(JUL19, "mum-engineer-potholes-resolved-jun-jul-2025", f"The BMC resolved {eng_fix:,} engineer-detected potholes from "
-        "11 June to 18 July 2025.", eng_fix, "potholes resolved", "2025-06-11 to 2025-07-18", "program_output",
+        "11 June to 18 July 2025.", eng_fix, "potholes", "2025-06-11 to 2025-07-18", "program_output",
         "2,961 engineer-detected potholes ... have been resolved", PRESS + "Resolved is the BMC's status.")
 
     # ---- FPJ, 2 August 2025 -----------------------------------------------------------------------------
@@ -147,7 +147,7 @@ def build(root):
         r"with a daily peak of (\d+) in 2024 compared to just (\d+) this year", "mastic cookers"))
     for yr, v in (("2024", peak24), ("2025", peak25)):
         add(AUG2, f"mum-mastic-cookers-peak-{yr}", f"The BMC deployed at most {v} mastic cookers for pothole repairs in a day in "
-            f"{yr}{' (to early August)' if yr == '2025' else ''}, an official said.", v, "mastic cookers a day (peak)", yr,
+            f"{yr}{' (to early August)' if yr == '2025' else ''}, an official said.", v, "mastic cookers", yr,
             "program_output", "with a daily peak of 33 in 2024 compared to just 24 this year", PRESS + "An official's figure.")
 
     # ---- FPJ, 20 August 2025 ----------------------------------------------------------------------------
@@ -174,11 +174,11 @@ def build(root):
         PRESS + f"Equal to the total less {inv:,} invalid, {unrel:,} unrelated to potholes and {other} under other agencies. "
         "Still a count of complaints, not of potholes, and not a measure of the roads.")
     add(AUG20, "mum-complaints-resolved-jun-aug19-2025", f"The BMC had resolved {resolved:,} pothole complaints from 1 June to "
-        "19 August 2025.", resolved, "complaints resolved", "2025-06-01 to 2025-08-19", "program_output",
+        "19 August 2025.", resolved, "complaints", "2025-06-01 to 2025-08-19", "program_output",
         "So far, the BMC has resolved 8,983 complaints", PRESS + "Resolved includes complaints closed as invalid or unrelated, "
         "which number more than the pending ones; it is not a count of potholes filled.")
     add(AUG20, "mum-complaints-pending-aug19-2025", f"{pending:,} pothole complaints were pending with the BMC on 19 August "
-        "2025.", pending, "complaints pending", "2025-08-19", "backlog", "while 1,378 remain pending",
+        "2025.", pending, "complaints", "2025-08-19", "backlog", "while 1,378 remain pending",
         PRESS + "A backlog of complaints at one date, not of road work.")
     net, done_km = (num(x) for x in d.groups(r"Of Mumbai's ([\d,]+) km road network, ([\d,]+) km have already been concretised",
                                              "network"))

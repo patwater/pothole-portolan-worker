@@ -57,3 +57,7 @@ Twenty-two claims written, all provisional, by `scripts/extract_mumbai.py`. No B
 ## Assess result (2026-12-24)
 
 `scripts/assess_mumbai.py` re-derived all 22 claims by a second path (each article through html.parser, one text node per line, with short patterns of its own) and re-checked the article sums from that reading: valid complaints as the total less exclusions, resolved plus pending as the total on 19 August, and the concretisation project's roads. None failed. All 22 are kept provisional: every figure is the press reporting BMC data or officials, with no BMC document archived. The 2024 app count is attributed only to "reports", the 2024 same-period count is rounded, and the 19 July total is seven short of its parts.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all 22 provisional claims. Before drafting, units of the resolved, pending, engineer-found and mastic-cooker claims were shortened ("complaints", "potholes", "mastic cookers") so the rendered markers read cleanly; extract and assess were re-run, values unchanged. Complaint counts are in a table under "What residents reported" with the disclaimer, and resolved counts, engineer-found potholes, mastic and concretisation under repair performance. Ward counts are left out on purpose and the held rupee figures named.
