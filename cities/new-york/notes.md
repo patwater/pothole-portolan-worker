@@ -65,3 +65,7 @@ Sixteen claims, from `scripts/extract_new_york.py`: the fourteen from the two Co
 ## Assess result (2026-12-24)
 
 `scripts/assess_new_york.py` re-derived all 16 claims through html.parser, sentence by sentence, taking each figure by its position among the sentence's numbers: 7 supported, 9 kept provisional, none speculative. The FY2015 citywide count equals its local and arterial parts, and the FY2001 sample leaves the 14 open orders the audit names. Kept provisional: the MMR repair counts and averages (the audit found duplicates and questioned the records behind them), the bridge count DOT gave the auditors, the approximate arterial and bridge share, the FY2002 count and the FY2001 sample.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all 16 claims: the pavement rating scale, the FY2015 and FY2002 repair counts with the audits' doubts about them, the FY2014 and FY2015 average repair times and the FY2015 tail past the 15-day liability window, the 2002 standard and sample, and the 2012 audit's limited assurance on the MMR pothole indicator (in words; no figure). It says plainly that nothing describes the city after FY2015 and that pavement shares, complaint counts and spending were not archived.
