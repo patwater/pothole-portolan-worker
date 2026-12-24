@@ -60,3 +60,7 @@ The three catalog API reads listed on 2026-12-13 were refused under robots.txt o
 ## Assess result (2026-12-24)
 
 `scripts/assess_vancouver.py` re-derived the one claim from the page's og:description meta tag, a separate copy of the description from the JSON-LD record Extract read: it matches and stays provisional (a stated range, low end, with 2020 the only survey year named).
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from the one claim. The survey method and its limits are described in words from the dataset records; no measured condition is reported. Demand, repair and spending say plainly that nothing could be read.
