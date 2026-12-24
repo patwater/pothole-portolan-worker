@@ -45,3 +45,14 @@ Open after this run: the rating scale and survey year in the pavement condition 
 No claims. The three fetched portal pages are script-rendered shells: the archived HTML holds the dataset title and nothing else, so no field, scale or value can be read. The pavement dataset's title reads "Pavement condition rating 2020", which suggests a single survey year. The case volume dataset answered 404, and vancouver.ca (the data and maps page and both records releases) refused by robots.txt.
 
 Listed for the next fetch: dataset metadata from the portal's Explore API for the pavement condition rating, the 3-1-1 service requests and the 2009 to 2021 archive (fields, description and record count, no records). Aggregate group_by queries follow once the field names are known. Stage set back to discovered.
+
+## Extract result, second pass (2026-12-24)
+
+One claim, provisional, by `scripts/extract_vancouver.py`. The first pass read only the pages' visible text, which is empty; each archived portal page also carries a schema.org Dataset record (JSON-LD) in its head with the dataset's full description, and this pass reads that, after checking the record's creator is the City of Vancouver.
+
+- **Pavement condition rating 2020.** Written: the city's stated survey cycle, every 3 to 4 years (policy, low end of the range). Used in prose and checked by the script: data collected in 2020 by an external contractor with a semi-automated process; PCI under ASTM D6433 from surface and structural distresses; one lane on local roads and one in each direction on arterials, averaged over the segment and extrapolated to the network; the Major Road Network left out because TransLink surveys it (a separate "Pavement Condition Rating - Major Road Network" dataset exists, not listed); five rating classes from Very Good to Very Poor, defined in words only, with no PCI cut-offs.
+- **3-1-1 service requests (2022 on) and 2009 to 2021.** Scope and system dates only: the case management system began on June 1, 2009 and was upgraded on August 17, 2022; some request types' addresses are withheld for privacy. No record counts in the archive.
+
+The three catalog API reads listed on 2026-12-13 were refused under robots.txt on 2026-12-21, so no values exist; not sent back to discovered.
+
+**Sources wished for:** the pavement condition rating's distribution by rating class and its mean PCI, length-weighted; the Major Road Network rating dataset; 3-1-1 pothole call types counted by year and their close times; the city's capital plan and budget lines for street rehabilitation and pothole repair; the two records releases on vancouver.ca (2024-313, 2023-464), refused under robots.txt; any City auditor report on street maintenance.
