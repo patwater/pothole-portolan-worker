@@ -12,7 +12,7 @@
   kind: policy
   method: Read from the Pothole Repair On-Time % entry on the CityScore page; Boston About Results carries the same
     sentence.
-  confidence: provisional
+  confidence: supported
   caveats: A target, not a result. The page does not show the share actually achieved, and the 311 data that would
     show it could not be fetched. A closed 311 case is not always a repaired pothole.
 - source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22pci%22%2C%22outStatisticFieldName%22%3A%22pci_avg%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=inspyear&orderByFields=inspyear
@@ -66,7 +66,7 @@
   method: The pci_avg field for inspection year 2020 in an aggregate statistics query on the Boston Public Works
     pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3), rounded to one decimal; the
     network share is that year's segment length over the layer's total length (a ratio, so the unit of length cancels).
-  confidence: provisional
+  confidence: supported
   caveats: An unweighted mean over 736 segments, not weighted by length or area. Each segment carries one inspection
     year in the layer, so this is the condition recorded for the streets inspected in 2020, not a citywide figure
     for that year, and years with few segments may not be representative.
@@ -89,7 +89,7 @@
   method: The pci_avg field for inspection year 2021 in an aggregate statistics query on the Boston Public Works
     pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3), rounded to one decimal; the
     network share is that year's segment length over the layer's total length (a ratio, so the unit of length cancels).
-  confidence: provisional
+  confidence: supported
   caveats: An unweighted mean over 912 segments, not weighted by length or area. Each segment carries one inspection
     year in the layer, so this is the condition recorded for the streets inspected in 2021, not a citywide figure
     for that year, and years with few segments may not be representative.
@@ -113,7 +113,7 @@
   method: The pci_avg field for inspection year 2022 in an aggregate statistics query on the Boston Public Works
     pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3), rounded to one decimal; the
     network share is that year's segment length over the layer's total length (a ratio, so the unit of length cancels).
-  confidence: provisional
+  confidence: supported
   caveats: An unweighted mean over 1,622 segments, not weighted by length or area. Each segment carries one inspection
     year in the layer, so this is the condition recorded for the streets inspected in 2022, not a citywide figure
     for that year, and years with few segments may not be representative.
@@ -137,7 +137,7 @@
   method: The pci_avg field for inspection year 2023 in an aggregate statistics query on the Boston Public Works
     pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3), rounded to one decimal; the
     network share is that year's segment length over the layer's total length (a ratio, so the unit of length cancels).
-  confidence: provisional
+  confidence: supported
   caveats: An unweighted mean over 1,532 segments, not weighted by length or area. Each segment carries one inspection
     year in the layer, so this is the condition recorded for the streets inspected in 2023, not a citywide figure
     for that year, and years with few segments may not be representative.
