@@ -62,3 +62,14 @@ Nothing was taken from the DfT index, notes, ratings or methodology pages (no Lo
 **Sent back to discovered.** London-wide condition of borough roads is in DfT's regional tables, which the archived index links to. RDC0121, RDC0123 and RDC0131 are listed from those links for the next Fetch. When they are archived, Extract runs again and adds the London region rows; the claims above stay. The tables are ODS files, so the next Extract will need a converter (LibreOffice is installed here; odfpy is not).
 
 **Held spending figures.** Five spending claims are built by the script but not written, because the publish check accepts only US-dollar units (proposal 2026-12-13-001): City of London highway maintenance spending for 2024-25 and 2025-26, Lambeth's total highway maintenance and reactive repair spending for 2025-26, and TfL's proposed carriageway renewals of £10 million a year. They are written on the next Extract once the check accepts pounds. TfL's £25 million a year steady-state need is a backlog claim and is written now.
+
+## Extract result (2026-12-24)
+
+Thirteen claims added from DfT's three regional tables, archived on 2026-12-15, for 41 in all. The ODS workbooks are read in `scripts/extract_london.py` with the standard library (zipfile and ElementTree on `content.xml`); no spreadsheet program is used.
+
+- **RDC0121, red share of classified roads, London region.** A roads and motorways: 4 percent in 2018-19, then 7, 6, 8 and 8 percent from 2022-23 to 2025-26. B and C roads: 11 percent in 2024-25 and 13 percent in 2025-26. London figures for 2019-20 to 2021-22 are suppressed ([y]) because TfL stopped funding borough SCANNER surveys; A road surveys restarted in 2023. The London B and C figure rests on 22 of 33 authorities in 2024 and 2025 and 26 of 33 in 2026, and the London cell is flagged for non-SCANNER methods. 2018-19 is kept as the last pre-gap year, with a caveat that coverage may differ.
+- **RDC0123, red, amber and green, 2025-26.** A roads 60 green, 32 amber, 8 red; B and C roads 56 green, 31 amber, 13 red. Amber and green are voluntary returns.
+- **RDC0131, red share of unclassified roads.** 13, 15, 17 and 19 percent from 2022-23 to 2025-26. No mandated survey method; not comparable with the classified tables.
+- DfT says FYE 2026 is the last year of these tables: the PAS 2161 standard from April 2026 has five categories not backward compatible with red, amber and green.
+
+The five pound-denominated spending claims stay held (proposal 2026-12-13-001 is still open). Sources wished for: London Councils' State of the City report 2022 (cited by the 2024 Assembly motion), a current LoTAG condition report, the other 31 boroughs' transparency reports, and any aggregate pothole report count.

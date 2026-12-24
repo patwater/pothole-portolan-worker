@@ -573,3 +573,331 @@
   caveats: An estimate reported by authorities to a trade-body survey (79 percent response across England and Wales,
     extrapolated). An average per borough, not a London total; multiplying it by the number of boroughs is not a
     figure the report gives.
+- source_url: https://assets.publishing.service.gov.uk/media/6accaf04b016250bca013bbc/rdc0121.ods
+  retrieved: '2026-12-15'
+  archive: sources/18d7cf00fe2c808c1bf7bed1a20aaa54d4d1650c2594582c04fb371561303cb8.ods
+  id: lon-dft-a-road-red-2018-19
+  statement: DfT's road condition statistics put 4 percent of London's local authority A road and motorway length
+    in the red category, where maintenance should have been considered, in 2018-19.
+  value: 4
+  unit: percent of road length
+  period: 2018-19 (financial year)
+  kind: measured_condition
+  method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0121 (A roads
+    and motorways), column 'FYE 2019', in the archived ODS workbook (last updated 14 October 2026).
+  confidence: provisional
+  caveats: 'A regional figure for the local authorities that supplied valid data that year, not for every London
+    authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL''s own
+    network (the TLRN) is not a local authority road and is reported separately. Until 2020 TfL funded SCANNER surveys
+    for all London boroughs; after a gap from 2020 to 2022, when London figures are suppressed, the surveys restarted
+    for A roads only in 2023, so this year and the years from 2022-23 on may not cover the same roads. '
+  condition_index:
+    name: Road Condition Indicator (RCI) from SCANNER surveys, share of road length in the red category
+    scale: 'three categories: green, good with no treatment needed; amber, may need maintenance soon; red, poor
+      and should be considered for maintenance; the red share is DfT''s main indicator'
+    survey_year: 2018-19
+    network_share_surveyed: not stated
+    survey_method: SCANNER machine survey of 10-metre sections, as the authorities' returns require
+- source_url: https://assets.publishing.service.gov.uk/media/6accaf04b016250bca013bbc/rdc0121.ods
+  retrieved: '2026-12-15'
+  archive: sources/18d7cf00fe2c808c1bf7bed1a20aaa54d4d1650c2594582c04fb371561303cb8.ods
+  id: lon-dft-a-road-red-2022-23
+  statement: DfT's road condition statistics put 7 percent of London's local authority A road and motorway length
+    in the red category, where maintenance should have been considered, in 2022-23.
+  value: 7
+  unit: percent of road length
+  period: 2022-23 (financial year)
+  kind: measured_condition
+  method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0121 (A roads
+    and motorways), column 'FYE 2023', in the archived ODS workbook (last updated 14 October 2026).
+  confidence: provisional
+  caveats: 'A regional figure for the local authorities that supplied valid data that year, not for every London
+    authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL''s own
+    network (the TLRN) is not a local authority road and is reported separately. Surveys restarted for A roads in
+    2023 after a gap from 2020 to 2022, when London figures are suppressed. '
+  condition_index:
+    name: Road Condition Indicator (RCI) from SCANNER surveys, share of road length in the red category
+    scale: 'three categories: green, good with no treatment needed; amber, may need maintenance soon; red, poor
+      and should be considered for maintenance; the red share is DfT''s main indicator'
+    survey_year: 2022-23
+    network_share_surveyed: not stated
+    survey_method: SCANNER machine survey of 10-metre sections, as the authorities' returns require
+- source_url: https://assets.publishing.service.gov.uk/media/6accaf04b016250bca013bbc/rdc0121.ods
+  retrieved: '2026-12-15'
+  archive: sources/18d7cf00fe2c808c1bf7bed1a20aaa54d4d1650c2594582c04fb371561303cb8.ods
+  id: lon-dft-a-road-red-2023-24
+  statement: DfT's road condition statistics put 6 percent of London's local authority A road and motorway length
+    in the red category, where maintenance should have been considered, in 2023-24.
+  value: 6
+  unit: percent of road length
+  period: 2023-24 (financial year)
+  kind: measured_condition
+  method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0121 (A roads
+    and motorways), column 'FYE 2024', in the archived ODS workbook (last updated 14 October 2026).
+  confidence: provisional
+  caveats: 'A regional figure for the local authorities that supplied valid data that year, not for every London
+    authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL''s own
+    network (the TLRN) is not a local authority road and is reported separately. Surveys restarted for A roads in
+    2023 after a gap from 2020 to 2022, when London figures are suppressed. '
+  condition_index:
+    name: Road Condition Indicator (RCI) from SCANNER surveys, share of road length in the red category
+    scale: 'three categories: green, good with no treatment needed; amber, may need maintenance soon; red, poor
+      and should be considered for maintenance; the red share is DfT''s main indicator'
+    survey_year: 2023-24
+    network_share_surveyed: not stated
+    survey_method: SCANNER machine survey of 10-metre sections, as the authorities' returns require
+- source_url: https://assets.publishing.service.gov.uk/media/6accaf04b016250bca013bbc/rdc0121.ods
+  retrieved: '2026-12-15'
+  archive: sources/18d7cf00fe2c808c1bf7bed1a20aaa54d4d1650c2594582c04fb371561303cb8.ods
+  id: lon-dft-a-road-red-2024-25
+  statement: DfT's road condition statistics put 8 percent of London's local authority A road and motorway length
+    in the red category, where maintenance should have been considered, in 2024-25.
+  value: 8
+  unit: percent of road length
+  period: 2024-25 (financial year)
+  kind: measured_condition
+  method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0121 (A roads
+    and motorways), column 'FYE 2025', in the archived ODS workbook (last updated 14 October 2026).
+  confidence: provisional
+  caveats: 'A regional figure for the local authorities that supplied valid data that year, not for every London
+    authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL''s own
+    network (the TLRN) is not a local authority road and is reported separately. Surveys restarted for A roads in
+    2023 after a gap from 2020 to 2022, when London figures are suppressed. '
+  condition_index:
+    name: Road Condition Indicator (RCI) from SCANNER surveys, share of road length in the red category
+    scale: 'three categories: green, good with no treatment needed; amber, may need maintenance soon; red, poor
+      and should be considered for maintenance; the red share is DfT''s main indicator'
+    survey_year: 2024-25
+    network_share_surveyed: not stated
+    survey_method: SCANNER machine survey of 10-metre sections, as the authorities' returns require
+- source_url: https://assets.publishing.service.gov.uk/media/6accaf04b016250bca013bbc/rdc0121.ods
+  retrieved: '2026-12-15'
+  archive: sources/18d7cf00fe2c808c1bf7bed1a20aaa54d4d1650c2594582c04fb371561303cb8.ods
+  id: lon-dft-a-road-red-2025-26
+  statement: DfT's road condition statistics put 8 percent of London's local authority A road and motorway length
+    in the red category, where maintenance should have been considered, in 2025-26.
+  value: 8
+  unit: percent of road length
+  period: 2025-26 (financial year)
+  kind: measured_condition
+  method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0121 (A roads
+    and motorways), column 'FYE 2026', in the archived ODS workbook (last updated 14 October 2026).
+  confidence: provisional
+  caveats: A regional figure for the local authorities that supplied valid data that year, not for every London
+    authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL's own
+    network (the TLRN) is not a local authority road and is reported separately. Surveys restarted for A roads in
+    2023 after a gap from 2020 to 2022, when London figures are suppressed. DfT says FYE 2026 is the last year this
+    table will be updated, because the new PAS 2161 standard from April 2026 has five condition categories that
+    are not backward compatible with red, amber and green.
+  condition_index:
+    name: Road Condition Indicator (RCI) from SCANNER surveys, share of road length in the red category
+    scale: 'three categories: green, good with no treatment needed; amber, may need maintenance soon; red, poor
+      and should be considered for maintenance; the red share is DfT''s main indicator'
+    survey_year: 2025-26
+    network_share_surveyed: not stated
+    survey_method: SCANNER machine survey of 10-metre sections, as the authorities' returns require
+- source_url: https://assets.publishing.service.gov.uk/media/6accaf04b016250bca013bbc/rdc0121.ods
+  retrieved: '2026-12-15'
+  archive: sources/18d7cf00fe2c808c1bf7bed1a20aaa54d4d1650c2594582c04fb371561303cb8.ods
+  id: lon-dft-bc-road-red-2024-25
+  statement: DfT's road condition statistics put 11 percent of London's local authority B and C road length in the
+    red category, where maintenance should have been considered, in 2024-25.
+  value: 11
+  unit: percent of road length
+  period: 2024-25 (financial year)
+  kind: measured_condition
+  method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0121 (B and
+    C roads), column 'FYE 2025', in the archived ODS workbook (last updated 14 October 2026).
+  confidence: provisional
+  caveats: 'A regional figure for the local authorities that supplied valid data that year, not for every London
+    authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL''s own
+    network (the TLRN) is not a local authority road and is reported separately. DfT bases the London B and C figure
+    on 22 of 33 London authorities in 2024 and 2025 and on 26 of 33 in 2026. The London cell is flagged as including
+    figures from authorities that used methods other than SCANNER, which DfT says are not directly comparable. '
+  condition_index:
+    name: Road Condition Indicator (RCI) from SCANNER surveys, share of road length in the red category
+    scale: 'three categories: green, good with no treatment needed; amber, may need maintenance soon; red, poor
+      and should be considered for maintenance; the red share is DfT''s main indicator'
+    survey_year: 2024-25
+    network_share_surveyed: not stated
+    survey_method: SCANNER machine survey of 10-metre sections, as the authorities' returns require
+- source_url: https://assets.publishing.service.gov.uk/media/6accaf04b016250bca013bbc/rdc0121.ods
+  retrieved: '2026-12-15'
+  archive: sources/18d7cf00fe2c808c1bf7bed1a20aaa54d4d1650c2594582c04fb371561303cb8.ods
+  id: lon-dft-bc-road-red-2025-26
+  statement: DfT's road condition statistics put 13 percent of London's local authority B and C road length in the
+    red category, where maintenance should have been considered, in 2025-26.
+  value: 13
+  unit: percent of road length
+  period: 2025-26 (financial year)
+  kind: measured_condition
+  method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0121 (B and
+    C roads), column 'FYE 2026', in the archived ODS workbook (last updated 14 October 2026).
+  confidence: provisional
+  caveats: A regional figure for the local authorities that supplied valid data that year, not for every London
+    authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL's own
+    network (the TLRN) is not a local authority road and is reported separately. DfT bases the London B and C figure
+    on 22 of 33 London authorities in 2024 and 2025 and on 26 of 33 in 2026. The London cell is flagged as including
+    figures from authorities that used methods other than SCANNER, which DfT says are not directly comparable. DfT
+    says FYE 2026 is the last year this table will be updated, because the new PAS 2161 standard from April 2026
+    has five condition categories that are not backward compatible with red, amber and green.
+  condition_index:
+    name: Road Condition Indicator (RCI) from SCANNER surveys, share of road length in the red category
+    scale: 'three categories: green, good with no treatment needed; amber, may need maintenance soon; red, poor
+      and should be considered for maintenance; the red share is DfT''s main indicator'
+    survey_year: 2025-26
+    network_share_surveyed: not stated
+    survey_method: SCANNER machine survey of 10-metre sections, as the authorities' returns require
+- source_url: https://assets.publishing.service.gov.uk/media/6accafafec9d3aba1e013be4/rdc0123.ods
+  retrieved: '2026-12-15'
+  archive: sources/0c87726363a8d412cecce59c477900e2351df326121d83f0b0ee1a68029965c8.ods
+  id: lon-dft-a-road-green-2025-26
+  statement: DfT's road condition statistics put 60 percent of London's local authority A road and motorway length
+    in the green category, needing no further investigation or work, in 2025-26, with 32 percent amber and 8 percent
+    red.
+  value: 60
+  unit: percent of road length
+  period: 2025-26 (financial year)
+  kind: measured_condition
+  method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0123 (A road
+    and motorways), column 'FYE 2026 Green', in the archived ODS workbook (last updated 14 October 2026). The Amber
+    and Red columns read 32 and 8.
+  confidence: provisional
+  caveats: A regional figure for the local authorities that supplied valid data that year, not for every London
+    authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL's own
+    network (the TLRN) is not a local authority road and is reported separately. Amber and green are reported voluntarily,
+    so this table covers only the authorities that reported all three categories, and its red share can differ from
+    RDC0121's (8 percent for the same roads and year). DfT says FYE 2026 is the last year this table will be updated,
+    because the new PAS 2161 standard from April 2026 has five condition categories that are not backward compatible
+    with red, amber and green.
+  condition_index:
+    name: Road Condition Indicator (RCI) from SCANNER surveys, red, amber and green shares of road length
+    scale: 'three categories: green, good with no treatment needed; amber, may need maintenance soon; red, poor
+      and should be considered for maintenance'
+    survey_year: 2025-26
+    network_share_surveyed: not stated
+    survey_method: SCANNER machine survey of 10-metre sections, as the authorities' returns require
+- source_url: https://assets.publishing.service.gov.uk/media/6accafafec9d3aba1e013be4/rdc0123.ods
+  retrieved: '2026-12-15'
+  archive: sources/0c87726363a8d412cecce59c477900e2351df326121d83f0b0ee1a68029965c8.ods
+  id: lon-dft-bc-road-green-2025-26
+  statement: DfT's road condition statistics put 56 percent of London's local authority B and C road length in the
+    green category, needing no further investigation or work, in 2025-26, with 31 percent amber and 13 percent red.
+  value: 56
+  unit: percent of road length
+  period: 2025-26 (financial year)
+  kind: measured_condition
+  method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0123 (B and
+    C roads), column 'FYE 2026 Green', in the archived ODS workbook (last updated 14 October 2026). The Amber and
+    Red columns read 31 and 13.
+  confidence: provisional
+  caveats: A regional figure for the local authorities that supplied valid data that year, not for every London
+    authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL's own
+    network (the TLRN) is not a local authority road and is reported separately. Amber and green are reported voluntarily,
+    so this table covers only the authorities that reported all three categories, and its red share can differ from
+    RDC0121's (13 percent for the same roads and year). DfT says FYE 2026 is the last year this table will be updated,
+    because the new PAS 2161 standard from April 2026 has five condition categories that are not backward compatible
+    with red, amber and green.
+  condition_index:
+    name: Road Condition Indicator (RCI) from SCANNER surveys, red, amber and green shares of road length
+    scale: 'three categories: green, good with no treatment needed; amber, may need maintenance soon; red, poor
+      and should be considered for maintenance'
+    survey_year: 2025-26
+    network_share_surveyed: not stated
+    survey_method: SCANNER machine survey of 10-metre sections, as the authorities' returns require
+- source_url: https://assets.publishing.service.gov.uk/media/6accaf37b8542d3693fd42c5/rdc0131.ods
+  retrieved: '2026-12-15'
+  archive: sources/fffd2a6afee1b4912a399bc59f7c49f5df90366eb59a2fa0295f2221ced08274.ods
+  id: lon-dft-u-road-red-2022-23
+  statement: DfT's road condition statistics put 13 percent of London's unclassified local road length in the red
+    category, where maintenance should have been considered, in 2022-23.
+  value: 13
+  unit: percent of road length
+  period: 2022-23 (financial year)
+  kind: measured_condition
+  method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0131 (unclassified
+    roads), column 'FYE 2023', in the archived ODS workbook (last updated 14 October 2026).
+  confidence: provisional
+  caveats: A regional figure for the local authorities that supplied valid data that year, not for every London
+    authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL's own
+    network (the TLRN) is not a local authority road and is reported separately. There is no mandated survey method
+    for unclassified roads, and DfT says this table is not directly comparable with the classified road tables.
+    DfT says 27 of 33 London authorities supplied data in 2024 and more since; from 2020 to 2022 only 12 to 15 did.
+  condition_index:
+    name: Share of unclassified road length where maintenance should have been considered (red)
+    scale: share of 10-metre sections whose condition data indicated poor condition
+    survey_year: 2022-23
+    network_share_surveyed: not stated
+    survey_method: no mandated method; DfT says CVI and DVI visual surveys have been the most common
+- source_url: https://assets.publishing.service.gov.uk/media/6accaf37b8542d3693fd42c5/rdc0131.ods
+  retrieved: '2026-12-15'
+  archive: sources/fffd2a6afee1b4912a399bc59f7c49f5df90366eb59a2fa0295f2221ced08274.ods
+  id: lon-dft-u-road-red-2023-24
+  statement: DfT's road condition statistics put 15 percent of London's unclassified local road length in the red
+    category, where maintenance should have been considered, in 2023-24.
+  value: 15
+  unit: percent of road length
+  period: 2023-24 (financial year)
+  kind: measured_condition
+  method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0131 (unclassified
+    roads), column 'FYE 2024', in the archived ODS workbook (last updated 14 October 2026).
+  confidence: provisional
+  caveats: A regional figure for the local authorities that supplied valid data that year, not for every London
+    authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL's own
+    network (the TLRN) is not a local authority road and is reported separately. There is no mandated survey method
+    for unclassified roads, and DfT says this table is not directly comparable with the classified road tables.
+    DfT says 27 of 33 London authorities supplied data in 2024 and more since; from 2020 to 2022 only 12 to 15 did.
+  condition_index:
+    name: Share of unclassified road length where maintenance should have been considered (red)
+    scale: share of 10-metre sections whose condition data indicated poor condition
+    survey_year: 2023-24
+    network_share_surveyed: not stated
+    survey_method: no mandated method; DfT says CVI and DVI visual surveys have been the most common
+- source_url: https://assets.publishing.service.gov.uk/media/6accaf37b8542d3693fd42c5/rdc0131.ods
+  retrieved: '2026-12-15'
+  archive: sources/fffd2a6afee1b4912a399bc59f7c49f5df90366eb59a2fa0295f2221ced08274.ods
+  id: lon-dft-u-road-red-2024-25
+  statement: DfT's road condition statistics put 17 percent of London's unclassified local road length in the red
+    category, where maintenance should have been considered, in 2024-25.
+  value: 17
+  unit: percent of road length
+  period: 2024-25 (financial year)
+  kind: measured_condition
+  method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0131 (unclassified
+    roads), column 'FYE 2025', in the archived ODS workbook (last updated 14 October 2026).
+  confidence: provisional
+  caveats: A regional figure for the local authorities that supplied valid data that year, not for every London
+    authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL's own
+    network (the TLRN) is not a local authority road and is reported separately. There is no mandated survey method
+    for unclassified roads, and DfT says this table is not directly comparable with the classified road tables.
+    DfT says 27 of 33 London authorities supplied data in 2024 and more since; from 2020 to 2022 only 12 to 15 did.
+  condition_index:
+    name: Share of unclassified road length where maintenance should have been considered (red)
+    scale: share of 10-metre sections whose condition data indicated poor condition
+    survey_year: 2024-25
+    network_share_surveyed: not stated
+    survey_method: no mandated method; DfT says CVI and DVI visual surveys have been the most common
+- source_url: https://assets.publishing.service.gov.uk/media/6accaf37b8542d3693fd42c5/rdc0131.ods
+  retrieved: '2026-12-15'
+  archive: sources/fffd2a6afee1b4912a399bc59f7c49f5df90366eb59a2fa0295f2221ced08274.ods
+  id: lon-dft-u-road-red-2025-26
+  statement: DfT's road condition statistics put 19 percent of London's unclassified local road length in the red
+    category, where maintenance should have been considered, in 2025-26.
+  value: 19
+  unit: percent of road length
+  period: 2025-26 (financial year)
+  kind: measured_condition
+  method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0131 (unclassified
+    roads), column 'FYE 2026', in the archived ODS workbook (last updated 14 October 2026).
+  confidence: provisional
+  caveats: A regional figure for the local authorities that supplied valid data that year, not for every London
+    authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL's own
+    network (the TLRN) is not a local authority road and is reported separately. There is no mandated survey method
+    for unclassified roads, and DfT says this table is not directly comparable with the classified road tables.
+    DfT says 27 of 33 London authorities supplied data in 2024 and more since; from 2020 to 2022 only 12 to 15 did.
+  condition_index:
+    name: Share of unclassified road length where maintenance should have been considered (red)
+    scale: share of 10-metre sections whose condition data indicated poor condition
+    survey_year: 2025-26
+    network_share_surveyed: not stated
+    survey_method: no mandated method; DfT says CVI and DVI visual surveys have been the most common
