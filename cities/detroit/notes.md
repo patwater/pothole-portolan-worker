@@ -35,3 +35,13 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Discover result (2026-12-14)
 
 5 sources listed, found by web search only; no page was opened. Detroit has a request dataset from its Improve Detroit app on the city's open data portal, a 2025 transportation asset management plan that Michigan requires and that should carry PASER ratings, and a department page on pothole repair and a council budget response. The regional council of governments publishes pavement ratings too. Open after this run: whether the plan breaks condition out for local streets as well as major roads.
+
+## Extract result (2026-12-24)
+
+One claim written, provisional and `policy`, by `scripts/extract_detroit.py`. Detroit's archive is the thinnest yet.
+
+- **Unavailable:** the 2025 Transportation Asset Management Plan (which should carry PASER condition by road class), the pothole repair page and the DPW FY2024 budget answers to a council member. All three are on detroitmi.gov, whose robots.txt answered HTTP 403.
+- **Improve Detroit Issues dataset page** (DetroitData, updated 13 November 2026): describes the request data (one row per issue, with type, description, status and opened, acknowledged and closed times; SeeClickFix platform) and names ten departments that use the app, public works among them. Written as the one claim. It links CSV, GeoJSON and ArcGIS downloads, but none was archived, so no request count or close time exists here. The page also says addresses are withheld for seven sensitive request types; potholes are not among them, so any later use of the data must aggregate.
+- **SEMCOG pavement page:** not used for figures. Its poor-condition shares (2004, 2012 and a later summer) are for the whole SEMCOG region; the page names Detroit only in SEMCOG's own address. Its PASER description (1 to 10, good 8 to 10, fair 5 to 7, poor 1 to 4, visual inspection, collected each summer and fall) is the regional rating system and is mentioned in prose only. The script stops if the page later names Detroit elsewhere.
+
+**Sources wished for:** the 2025 TAMP PDF; the city's pothole repair page; the DPW FY2024 budget response; the Improve Detroit CSV or ArcGIS layer (aggregate pothole requests by year and median days to close); SEMCOG's PASER data for roads within Detroit (available on request, or through the Michigan Transportation Asset Management Council's dashboards); the city budget's street fund and road bond figures.
