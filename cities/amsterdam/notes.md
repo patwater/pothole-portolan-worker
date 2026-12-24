@@ -51,3 +51,7 @@ Four claims written, all provisional, by `scripts/extract_amsterdam.py`; one hel
 ## Assess result (2026-12-24)
 
 `scripts/assess_amsterdam.py` re-derived all 4 claims through html.parser: 1 supported (the catalog's 137 datasets, matched by the data owner facet node), 3 kept provisional (the article's bridge, quay wall and inspection-pledge figures, which are journalism reporting a commission's findings about structures, not pavement). None speculative.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all 4 claims. It is mostly a list of what is missing: no pavement condition, no report counts, no road spending or repair figures. The 2019 article's bridge and quay wall figures sit under Data regime, labelled as secondhand figures about structures, not the road surface.
