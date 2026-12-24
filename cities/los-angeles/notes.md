@@ -40,3 +40,14 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Nine sources listed, found by web search only; no page was opened. Condition has a strong lead: a PCI scores dataset, a historical PCI dataset, an ArcGIS PCI layer from October 2020, and StreetsLA's pages on current statistics and how streets are rated. Demand has an archived 311 dataset for 2013 and 2014 and the MyLA311 FAQ; a current 311 dataset was not found in this run. Repair and policy have the mayor's pothole surge release and a March 2026 Crosstown analysis, which is journalism and can be a lead only. No City Controller paving audit turned up.
 
 Open after this run: the PCI survey year and share of the network surveyed; whether a current MyLA311 dataset exists; whether the Controller has audited street resurfacing.
+
+## Extract result (2026-12-24)
+
+Seven claims, from `scripts/extract_los_angeles.py`, all provisional.
+
+- **StreetsLA, Current Statistics and Data page.** Pothole work in the winter storm response of February 4 to March 12, 2024: service requests closed, individual repairs and square feet repaired (program output; the desktop and mobile versions of the table agree). The average resurfacing cycles StreetsLA states, 15 to 20 years for select streets and 25 to 30 for local streets (policy). The page also gives the network as about 23,000 lane miles; not written, since no claim kind fits a network inventory.
+- **Mayor's release, February 21, 2026.** More than 10,000 potholes repaired since the December storm (a rounded lower bound), and the goal of repaving at least 120 lane miles by the end of 2026.
+- **Wrong city.** The archived `la-pci-scores` page is San Francisco Public Works' PCI dataset on data.sf.gov, not Los Angeles. Nothing is taken from it. Discover's search matched the wrong catalog entry; Los Angeles PCI must be found again.
+- **No figures.** The 2013-2014 311 catalog page describes call sources and wait times and points to the MyLA311 service request dataset from 2016 on (`ndkd-k878`), which was not archived. The MyLA311 FAQ says the new 311 platform did not migrate requests made before March 28, 2025. The Crosstown story (March 2026) is journalism, a lead only: it cites MyLA311 pothole report counts and StreetsLA paving miles, which are the primary data to find.
+
+**Sources wished for:** Los Angeles's own PCI dataset or StreetsLA's citywide PCI and grade shares; StreetsLA's how-streets-are-rated page at a working address; the MyLA311 service request dataset as an aggregate query (would need registration in the fetcher's dataset policy); StreetsLA's miles-paved series; the City Controller's or the budget's figures on street resurfacing spending.
