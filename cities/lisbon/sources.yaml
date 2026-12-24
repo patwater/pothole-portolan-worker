@@ -1,35 +1,54 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: lis-dados-abertos
   name: Lisboa open data catalog
   publisher: Câmara Municipal de Lisboa
   source_type: open_data_portal
   url: https://dadosabertos.cm-lisboa.pt/en/dataset?page=1
   status: listed
-  notes: 'The city''s open data catalog; may hold Na Minha Rua reports or road work data. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+  notes: 'The city''s open data catalog; may hold Na Minha Rua reports or road work data. Kinds: reported_demand.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: robots.txt could not
+    be read (temporary network failure); left listed to retry later (attempt 1 of 3).'
 - id: lis-pda-2023-2027
   name: Open data plan 2023 to 2027
   publisher: Câmara Municipal de Lisboa
   source_type: other
   url: https://lisboaaberta.cm-lisboa.pt/images/Documentos/PDA_2023-2027_compressed.pdf
-  status: listed
-  notes: 'The city''s plan for which datasets it will publish; may name the reports dataset. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The city''s plan for which datasets it will publish; may name the reports dataset. Kinds: policy.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, application/pdf,
+    447935 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/52a2981cee0c71ee428281e16ac0be747ffce6aaa6ca84b410374ea453e9117f.pdf
+  robots_checked: true
 - id: lis-reclamacao
   name: Suggestion, praise or complaint
   publisher: Câmara Municipal de Lisboa
   source_type: agency_page
   url: https://informacoeseservicos.lisboa.pt/contactos/contacte-nos/sugestao-elogio-ou-reclamacao
-  status: listed
-  notes: 'How residents report problems. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: unavailable
+  notes: 'How residents report problems. Kinds: policy. Listed by Discover 2026-12-15 from web search;
+    not opened. Fetch 2026-12-24: HTTP 403 Forbidden.'
+  retrieved: '2026-12-24'
 - id: lis-nam-na-minha-rua
   name: Urban hygiene drives most reports on Na Minha Rua
   publisher: Notícias ao Minuto
   source_type: other
   url: https://www.noticiasaominuto.com/pais/2598480/higiene-urbana-em-lisboa-motiva-maioria-das-ocorrencias-na-na-minha-rua
-  status: listed
-  notes: 'Journalism: a lead only. Points to the city''s report counts by type. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'Journalism: a lead only. Points to the city''s report counts by type. Listed by Discover 2026-12-15
+    from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html, 177989 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/154b3b17273e806c960a442dd49e92540936e0d57f300a948ae8afa7614262b1.html
+  robots_checked: true
 - id: lis-iscte-thesis
   name: Master's thesis (ISCTE) on Lisbon city reports
   publisher: ISCTE
   source_type: other
   url: https://repositorio.iscte-iul.pt/bitstream/10071/33571/1/master_pedro_silva_sousa.pdf
-  status: listed
-  notes: Academic work; a lead to how the report data are structured. Listed by Discover 2026-12-15 from web search; not opened.
+  status: fetched
+  notes: 'Academic work; a lead to how the report data are structured. Listed by Discover 2026-12-15 from
+    web search; not opened. Fetch 2026-12-24: HTTP 200, application/pdf, 3664086 bytes, final URL https://repositorio.iscte-iul.pt/server/api/core/bitstreams/cb80cfbc-5a2e-48eb-a72e-5e21228f1046/content.'
+  retrieved: '2026-12-24'
+  archive: sources/7f1520420978b5df47f5657810722996d73151d57e84079bbd3f5a10f0bd7ee3.pdf
+  robots_checked: true
