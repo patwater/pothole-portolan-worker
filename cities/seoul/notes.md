@@ -35,3 +35,16 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Discover result (2026-12-14)
 
 5 sources listed, found by web search only; no page was opened. Seoul publishes on its Open Data Plaza and a city safety portal; the searches returned two dataset pages whose titles were not shown, a city release putting 30.4 per cent of road area in aged pavement, and a news lead on a fall in potholes. Open after this run: what the two datasets hold, and how the city defines aged pavement.
+
+## Extract result (2026-12-24)
+
+Sixteen claims written, all provisional, by `scripts/extract_seoul.py`; one held. Sources are in Korean.
+
+- **Safety portal release, 15 August 2019 (502636).** 30.4% of total road area with aged pavement (노후 포장, undefined; recorded as measured_condition with index fields not stated) and the aim to reach zero by 2028; the Seoul Pavement Index (포장상태지수, SPI) average rose from 6.3 to 6.64 in a full survey of city-managed roads from 2018 to May 2019 (range not stated; the earlier survey's date not stated); pothole occurrences down 43% over five years though precipitation rose 32%; potholes per mm of precipitation 46.6 in 2015 and 24.8 in 2018; the 2018 30-year life-cycle plan, pavement life from 6.3 to 10 years. The 680 billion won (6800억원) of expected savings was written as spending and **held** by extract_common.run (proposal 2026-12-13-001), as expected.
+- **Safety portal release, 2 January 2026 (517228).** Potholes January to November 2025: 18,948 against a five-year average of 25,816, down 26.6% (the script checks the percentage against the two counts); road damage complaints January to September 2025: 15,771 against a three-year average of 17,044 (reported_demand); high-rigidity concrete at 136 of 403 central bus-lane stops, the rest by 2032; maintenance cycle from 8 to 10 years planned.
+- **Pothole counts are kind program_output.** The releases speak of pothole occurrences (발생) without saying how they are counted; the city's open dataset counts repairs (보수 개소수), so the counts are read as potholes found and repaired, not as a survey and not as resident reports.
+- **Etoday, 1 January 2026.** Repeats the 2026 release; used as a cross-check in the script. It says the standard model has been applied to main roads since March 2024, where the city release says from March 2025 (25년 3월); the dossier follows the city.
+- **Open Data Plaza OA-15385.** Pothole repair counts on city roads, file 2016_2025 (ten years), though the description says two years (2개년도). The xlsx was not archived, so no counts. **OA-22398**: a pothole repair location service drawn from the city's pavement management system (포장도로관리시스템), opened 2024-10-10 and closed (end dates 2026.05.06 and 2026.08.18 both appear on the page); no figures.
+- **Not found:** the SPI range, method and a recent survey; yearly pothole repair counts (in the unarchived OA-15385 file); repair times; road maintenance spending in a usable currency.
+
+**Sources wished for, for a later Discover:** the OA-15385 xlsx (yearly pothole repair counts, aggregate already); the city's pavement management system annual report with SPI by year and its scale; the Seoul road maintenance budget; Seoul's 120 Dasan call centre or 응답소 complaint statistics for road damage.
