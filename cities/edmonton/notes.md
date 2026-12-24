@@ -39,3 +39,19 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Eight sources listed, found by web search only; no page was opened. Edmonton publishes 311 open data and its public 311 site lists over 600,000 requests, so demand is well covered. Repair has city pages on roadway repair types and pothole damage claims, a city story on a new pothole tool, and press reports of more than 30,000 potholes filled in a year, which point to a city figure to find. No condition index or pavement audit turned up.
 
 Open after this run: whether the open data portal has a pothole repair or condition dataset; the year behind the 30,000 figure and its city source; whether 311 records carry close dates.
+
+## Extract result (2026-12-24)
+
+Twelve claims, all provisional, by `scripts/extract_edmonton.py`. Every page is checked for the City of Edmonton's name first.
+
+- **City story, "New tool in the battle against Edmonton's potholes" (Transforming Edmonton, posted May 21, 2025; the page also shows October 28, 2026, taken as an update).** The 2025 asphalt road maintenance budget (11.7 million Canadian dollars), 537,265 potholes filled in 2024 (quoted from a district inspector), 7,544 pothole reports to 311 in 2024 of which 20 percent were duplicates, 9,772 pothole notifications and 115,869 potholes repaired in 2025 up to May 4, and 12,000 km of paved streets and alleys (policy, as network context). The app ("Repair", launched January 2024) prioritises arterial and collector roads, larger and deeper holes and holes in the wheel path, and predicts new potholes from six years of data; kept as prose. Staff names in the story are not used.
+- **Pothole damage claims page.** Over 500,000 potholes filled in 2019 (lower bound); less than 10 percent of 2018 claims valid (upper bound); written notice within 30 days. Provincial highways such as Anthony Henday Drive are the province's.
+- **Types of roadway repairs page.** Gravel and oiled roads: 30 to 60 days after a notification to inspect and repair. The page gives no pothole standard for paved streets.
+- **311 open data page.** About 900,000 inquiries a year, all types, undated. Datasets cover 2014 to date, with exact locations withheld for privacy.
+- **Not used.** The open data portal page (no figures). The two CTV stories are journalism and their archived copies hold only headlines and captions ("more than 30,000 potholes filled so far this year", March 31, 2026; "more than 200% increase in pothole fills", April 15, 2025). The CBC neighbourhood complaints story was not retrieved.
+
+The one spending figure is in Canadian dollars, which the kind_units check accepts, so the currency hold (proposal 2026-12-13-001) did not apply.
+
+Note: the 2024 count of potholes filled (537,265) dwarfs the 7,544 resident reports, which suggests most filling is found by crews and inspectors rather than reported; the dossier should state both and let the difference stand, without reading either as condition.
+
+**Sources wished for:** a pavement condition index for Edmonton's roads (none was found by Discover; the city's Open Performance measures or the asset management plan may hold one); the 311 pothole request type counted by year and its close times from the 311 Requests dataset; the city's pothole repair standard for paved roads; the Open Budget lines for road maintenance and rehabilitation; any City Auditor report on road maintenance.
