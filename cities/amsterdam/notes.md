@@ -36,3 +36,14 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Discover result (2026-12-14)
 
 3 sources listed, found by web search only; no page was opened. Amsterdam was the thinnest search of this batch: the city's own data portal did not come back, only its page on the national catalog, the code of its Signalen reporting system, and one news lead on the maintenance backlog. A further Discover pass in Dutch on the city's own portal and council papers is needed. Open after this run: whether Amsterdam publishes its public space reports or any pavement condition measure at all.
+
+## Extract result (2026-12-24)
+
+Four claims written, all provisional, by `scripts/extract_amsterdam.py`; one held. Sources are in Dutch. None of the three archives is a pavement source.
+
+- **data.overheid.nl catalog page.** 137 datasets from the city's catalog (the data owner facet agrees); 27 under traffic and 25 under space and infrastructure. Only the first results page was archived; none of its datasets is about pavement or public reports.
+- **Binnenlands Bestuur, 8 February 2019.** Secondhand figures from the Commissie Civiele Constructies report: 850 traffic bridges, only a handful checked for structural safety; 200 km of quay walls, part in poor repair; the alderman's aim to inspect all bridges within eight years. The article writes eight and eleven as words. The eleven million a year for bridge inspections is a euro spending figure and was **held** by extract_common.run (proposal 2026-12-13-001), as expected. The article also mentions a 2015 report by the city's audit office (Rekenkamer) on bridge maintenance; not archived.
+- **Signalen code page.** Confirms the reporting system (Signalen, which replaced MORA, Meldingen openbare ruimte Amsterdam) is open source; no report figures.
+- **Not found:** any pavement condition measure, any count of public space reports about road surfaces, any road maintenance budget or repair output.
+
+**Sources wished for, for a later Discover (in Dutch):** the city's own open data portal (data.amsterdam.nl) for Signalen report aggregates by category (wegen, verkeer, straatmeubilair; bestrating); the city's road management plan or beheerplan (onderhoudsplan wegen) and any CROW visual inspection (globale visuele inspectie) results; the Rekenkamer Amsterdam reports on maintenance of public space (2015 bridges report and later); the Commissie Civiele Constructies report itself; the city budget's maintenance backlog (achterstallig onderhoud) for roads.
