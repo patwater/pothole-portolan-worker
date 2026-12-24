@@ -48,3 +48,7 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 - No spending figure was found, so the currency hold (proposal 2026-12-13-001) did not apply here.
 
 **Sources wished for:** an aggregate of IRIS requests in the roadway and pavement categories by year (the yearly CSVs are large and record-level, so an aggregate query or a city summary would be needed); the Excel annex to the transparency resolution; any pavement condition survey or index for the city's roads (none was found by Discover); the street maintenance line of the municipal budget; a newer service charter with 2023 and later figures.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_barcelona.py` re-derived all 14 claims by a second path (`pdftotext -raw` lines for the two PDFs; html.parser nodes for the catalog record). 10 supported, 4 kept provisional, none speculative. The charter prints the pavement row and the Level 1 achievement row twice each, and both copies agree. Kept provisional: the two 2020 figures (the charter says the pandemic depressed that year's indicators) and the two figures from the redacted transparency resolution.

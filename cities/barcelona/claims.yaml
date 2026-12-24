@@ -14,7 +14,7 @@
     and Infrastructure management (Carta de Serveis de Mobilitat i Infraestructures, Gerència), updated 6 June 2023,
     annex on indicators and objectives (metres quadrats de paviments renovats i reparats), the same in the service
     and the modality tables; the source writes thousands with a dot.
-  confidence: provisional
+  confidence: supported
   caveats: A measure of work done, covering both resurfacing of whole streets and small roadway repairs; it is not
     a measure of the pavement's state. The charter does not split it by type of work.
 - source_url: https://ajuntament.barcelona.cat/transparencia/sites/default/files/2024-12/GAMI%2020230606-Carta%20de%20Serveis.pdf
@@ -31,7 +31,7 @@
     and Infrastructure management (Carta de Serveis de Mobilitat i Infraestructures, Gerència), updated 6 June 2023,
     annex on indicators and objectives (metres quadrats de paviments renovats i reparats), the same in the service
     and the modality tables; the source writes thousands with a dot.
-  confidence: provisional
+  confidence: supported
   caveats: A measure of work done, covering both resurfacing of whole streets and small roadway repairs; it is not
     a measure of the pavement's state. The charter does not split it by type of work.
 - source_url: https://ajuntament.barcelona.cat/transparencia/sites/default/files/2024-12/GAMI%2020230606-Carta%20de%20Serveis.pdf
@@ -67,7 +67,7 @@
     and Infrastructure management (Carta de Serveis de Mobilitat i Infraestructures, Gerència), updated 6 June 2023,
     annex on indicators and objectives (metres quadrats de paviments renovats i reparats), the same in the service
     and the modality tables; the source writes thousands with a dot.
-  confidence: provisional
+  confidence: supported
   caveats: A measure of work done, covering both resurfacing of whole streets and small roadway repairs; it is not
     a measure of the pavement's state. The charter does not split it by type of work.
 - source_url: https://ajuntament.barcelona.cat/transparencia/sites/default/files/2024-12/GAMI%2020230606-Carta%20de%20Serveis.pdf
@@ -84,7 +84,7 @@
     and Infrastructure management (Carta de Serveis de Mobilitat i Infraestructures, Gerència), updated 6 June 2023,
     annex on indicators and objectives (metres quadrats de paviments renovats i reparats), the same in the service
     and the modality tables; the source writes thousands with a dot.
-  confidence: provisional
+  confidence: supported
   caveats: A measure of work done, covering both resurfacing of whole streets and small roadway repairs; it is not
     a measure of the pavement's state. The charter does not split it by type of work.
 - source_url: https://ajuntament.barcelona.cat/transparencia/sites/default/files/2024-12/GAMI%2020230606-Carta%20de%20Serveis.pdf
@@ -100,7 +100,7 @@
   method: Read from the service objectives of the service charter of Barcelona City Council's Mobility and Infrastructure
     management (Carta de Serveis de Mobilitat i Infraestructures, Gerència), updated 6 June 2023, annex on indicators
     and objectives; the same target is proposed for 2023.
-  confidence: provisional
+  confidence: supported
   caveats: The charter does not define which works count as Level 1 or from when the 45 days run.
 - source_url: https://ajuntament.barcelona.cat/transparencia/sites/default/files/2024-12/GAMI%2020230606-Carta%20de%20Serveis.pdf
   retrieved: '2026-12-21'
@@ -115,7 +115,7 @@
   method: Read from the achievement row (% assolit) of the 45-day objective in the service charter of Barcelona
     City Council's Mobility and Infrastructure management (Carta de Serveis de Mobilitat i Infraestructures, Gerència),
     updated 6 June 2023, annex on indicators and objectives; the source writes decimals with a comma.
-  confidence: provisional
+  confidence: supported
   caveats: Measures how quickly programmed priority works were done, not how quickly reported potholes were repaired;
     the charter does not say how many works the share is taken over.
 - source_url: https://ajuntament.barcelona.cat/transparencia/sites/default/files/2024-12/GAMI%2020230606-Carta%20de%20Serveis.pdf
@@ -131,7 +131,7 @@
   method: Read from the achievement row (% assolit) of the 45-day objective in the service charter of Barcelona
     City Council's Mobility and Infrastructure management (Carta de Serveis de Mobilitat i Infraestructures, Gerència),
     updated 6 June 2023, annex on indicators and objectives; the source writes decimals with a comma.
-  confidence: provisional
+  confidence: supported
   caveats: Measures how quickly programmed priority works were done, not how quickly reported potholes were repaired;
     the charter does not say how many works the share is taken over.
 - source_url: https://ajuntament.barcelona.cat/transparencia/sites/default/files/2024-12/GAMI%2020230606-Carta%20de%20Serveis.pdf
@@ -165,7 +165,7 @@
   method: Read from the achievement row (% assolit) of the 45-day objective in the service charter of Barcelona
     City Council's Mobility and Infrastructure management (Carta de Serveis de Mobilitat i Infraestructures, Gerència),
     updated 6 June 2023, annex on indicators and objectives; the source writes decimals with a comma.
-  confidence: provisional
+  confidence: supported
   caveats: Measures how quickly programmed priority works were done, not how quickly reported potholes were repaired;
     the charter does not say how many works the share is taken over.
 - source_url: https://ajuntament.barcelona.cat/transparencia/sites/default/files/2024-12/GAMI%2020230606-Carta%20de%20Serveis.pdf
@@ -181,7 +181,7 @@
   method: Read from the achievement row (% assolit) of the 45-day objective in the service charter of Barcelona
     City Council's Mobility and Infrastructure management (Carta de Serveis de Mobilitat i Infraestructures, Gerència),
     updated 6 June 2023, annex on indicators and objectives; the source writes decimals with a comma.
-  confidence: provisional
+  confidence: supported
   caveats: Measures how quickly programmed priority works were done, not how quickly reported potholes were repaired;
     the charter does not say how many works the share is taken over.
 - source_url: https://ajuntament.barcelona.cat/transparencia/sites/default/files/2025-12/2024_EXP_2931065_Acc%C3%A9s%20a%20dades%20relatives%20a%20incid%C3%A8ncies%20paviment%20urb%C3%A0%20%281%29.pdf
@@ -229,6 +229,6 @@
   kind: policy
   method: Count of the distinct years in the file names listed on the datos.gob.es record of the IRIS dataset (incidents,
     complaints, suggestions, queries and thanks managed by Barcelona City Council).
-  confidence: provisional
+  confidence: supported
   caveats: The record lists the files but gives no counts. The dataset covers every theme of request, not only pavement;
     counts taken from it would measure how much residents report, not the pavement.
