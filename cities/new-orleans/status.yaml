@@ -1,6 +1,6 @@
-stage: discovered
+stage: fetched
 blocked_on: null
 last_run:
-  behavior: discover
-  date: '2026-12-15'
-  workflow_run: duet-20261215
+  behavior: fetch
+  date: '2026-12-24'
+  workflow_run: '51633171895'

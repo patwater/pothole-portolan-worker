@@ -1,35 +1,60 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: nola-potholes
   name: Potholes
   publisher: City of New Orleans Department of Public Works
   source_type: agency_page
   url: https://nola.gov/next/public-works/topics/potholes/
-  status: listed
-  notes: 'How potholes are reported and repaired; may give counts filled. Kinds: program_output, policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'How potholes are reported and repaired; may give counts filled. Kinds: program_output, policy.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html,
+    84382 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/36612a1c6e933d930145bac5014040aa8dec239afdad05103f28ed1de66a24bc.html
+  robots_checked: true
 - id: nola-oig-311-potholes
   name: Inspection of NOLA 311 pothole repairs
   publisher: Office of Inspector General
   source_type: audit
   url: https://nolaoig.gov/?p=2892
-  status: listed
-  notes: 'The inspector general''s review of pothole repairs reported through 311; may give repair times and verification rates. Kinds: response_time, policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The inspector general''s review of pothole repairs reported through 311; may give repair times
+    and verification rates. Kinds: response_time, policy. Listed by Discover 2026-12-15 from web search;
+    not opened. Fetch 2026-12-24: HTTP 200, text/html, 279470 bytes, final URL https://nolaoig.gov/media/inspection-of-nolal-311-pothole-repairs/.'
+  retrieved: '2026-12-24'
+  archive: sources/48a0e7ec147bf1e5bf24fe2609a684cb5606ef3c34ac143dab1b3811d3c22434.html
+  robots_checked: true
 - id: nola-311-calls
   name: 311 OPCD calls (2012 to present), catalog record
   publisher: data.gov
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/311-opcd-calls-2012-present
-  status: listed
-  notes: 'Catalog record of the city''s 311 call data; points to the portal table. Kinds: reported_demand, response_time. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'Catalog record of the city''s 311 call data; points to the portal table. Kinds: reported_demand,
+    response_time. Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200,
+    text/html, 151536 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/cf7a1a6c580e9d3cd54d94527fccb23491b57709b0130006a43d2534a824f03c.html
+  robots_checked: true
 - id: nola-311
   name: NOLA 311
   publisher: City of New Orleans
   source_type: agency_page
   url: https://nola.gov/next/311/
-  status: listed
-  notes: 'The 311 service and its channels. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The 311 service and its channels. Kinds: policy. Listed by Discover 2026-12-15 from web search;
+    not opened. Fetch 2026-12-24: HTTP 200, text/html, 74820 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/4ecbf4c03814c16f00ac659711c021cbc8a155c4682f90db3b98acb57244dcf5.html
+  robots_checked: true
 - id: nola-public-infrastructure
   name: Public infrastructure
   publisher: City of New Orleans
   source_type: agency_page
   url: https://nola.gov/next/mayor-s-office-of-community-engagement/topics/resources-for-neighborhoods/public-infrastructure/
-  status: listed
-  notes: 'Resource page on street work. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'Resource page on street work. Kinds: policy. Listed by Discover 2026-12-15 from web search;
+    not opened. Fetch 2026-12-24: HTTP 200, text/html, 83982 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/c110f6faba5d99d52af5e40b3aa824df3c25f49cda03bdfac1f3caf7c89fa889.html
+  robots_checked: true
