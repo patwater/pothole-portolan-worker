@@ -73,3 +73,7 @@ Thirteen claims added from DfT's three regional tables, archived on 2026-12-15, 
 - DfT says FYE 2026 is the last year of these tables: the PAS 2161 standard from April 2026 has five categories not backward compatible with red, amber and green.
 
 The five pound-denominated spending claims stay held (proposal 2026-12-13-001 is still open). Sources wished for: London Councils' State of the City report 2022 (cited by the 2024 Assembly motion), a current LoTAG condition report, the other 31 boroughs' transparency reports, and any aggregate pothole report count.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_london.py` re-derived all 41 claims by a second path: the PDFs as `pdftotext -raw` lines, the DfT workbooks' `content.xml` by regular expressions over the XML text, with no XML parser. 16 supported, 25 kept provisional, none speculative. In raw reading order the City of London's B and C table prints after the unclassified table; it is the only other three-column table, so the reading stands. Kept provisional: the City of London B and C shares (3.56 km of B road), its estimated pothole count and approximate resurfacing, Lambeth's pothole count (the note's own counts do not add up), every TLRN green share (the heading says "condition score of 70+" while the footnote defines green as RCI under 40), TfL's steady-state need, both ALARM figures, DfT's London B and C red shares (partial coverage, some non-SCANNER returns), both green shares (voluntary returns) and the 2018-19 A road share (before the survey gap).

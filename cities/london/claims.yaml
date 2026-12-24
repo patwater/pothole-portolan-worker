@@ -12,7 +12,7 @@
   kind: measured_condition
   method: 'Read from table A2.1 (A roads) of the City of London''s 2026 transparency report: the 2023 row reads
     35% red, 40% amber, 25% green.'
-  confidence: provisional
+  confidence: supported
   caveats: Covers the Square Mile only, a 56 km carriageway network. In 2023 the table puts 40 percent amber and
     25 percent green. The report defines the categories but not the survey behind them; DfT's notes say classified
     roads are surveyed by SCANNER vehicles.
@@ -35,7 +35,7 @@
   kind: measured_condition
   method: 'Read from table A2.1 (A roads) of the City of London''s 2026 transparency report: the 2024 row reads
     43% red, 34% amber, 24% green.'
-  confidence: provisional
+  confidence: supported
   caveats: Covers the Square Mile only, a 56 km carriageway network. In 2024 the table puts 34 percent amber and
     24 percent green. The report defines the categories but not the survey behind them; DfT's notes say classified
     roads are surveyed by SCANNER vehicles.
@@ -58,7 +58,7 @@
   kind: measured_condition
   method: 'Read from table A2.1 (A roads) of the City of London''s 2026 transparency report: the 2025 row reads
     43% red, 32% amber, 25% green.'
-  confidence: provisional
+  confidence: supported
   caveats: Covers the Square Mile only, a 56 km carriageway network. In 2025 the table puts 32 percent amber and
     25 percent green. The report defines the categories but not the survey behind them; DfT's notes say classified
     roads are surveyed by SCANNER vehicles.
@@ -153,7 +153,7 @@
   kind: measured_condition
   method: 'Read from table A2.3 (U roads) of the City of London''s 2026 transparency report: the 2023 row reads
     22%.'
-  confidence: provisional
+  confidence: supported
   caveats: Covers the Square Mile only. The table gives the red share alone for unclassified roads. The report does
     not say how unclassified roads were surveyed.
   condition_index:
@@ -175,7 +175,7 @@
   kind: measured_condition
   method: 'Read from table A2.3 (U roads) of the City of London''s 2026 transparency report: the 2024 row reads
     22%.'
-  confidence: provisional
+  confidence: supported
   caveats: Covers the Square Mile only. The table gives the red share alone for unclassified roads. The report does
     not say how unclassified roads were surveyed.
   condition_index:
@@ -197,7 +197,7 @@
   kind: measured_condition
   method: 'Read from table A2.3 (U roads) of the City of London''s 2026 transparency report: the 2025 row reads
     20%.'
-  confidence: provisional
+  confidence: supported
   caveats: Covers the Square Mile only. The table gives the red share alone for unclassified roads. The report does
     not say how unclassified roads were surveyed.
   condition_index:
@@ -234,7 +234,7 @@
   kind: policy
   method: 'Read from section A3.1: ''Carriageway defects are investigated where they exceed the City''s intervention
     level of 20mm in depth''.'
-  confidence: provisional
+  confidence: supported
   caveats: An investigation threshold, not a repair deadline.
 - source_url: https://www.cityoflondon.gov.uk/assets/Services-Environment/Col-dft-funding-transparency-report-2026.pdf
   retrieved: '2026-12-13'
@@ -277,7 +277,7 @@
   kind: policy
   method: 'Read from table B3.1, row ''Carriageway Defect, 70mm +, Crossing Point/Bend'': target make-safe and permanent
     repair times both 2 hours.'
-  confidence: provisional
+  confidence: supported
   caveats: A target, not a measured response time. Shallower or shielded defects have targets of 24 hours to 25
     days, and defects of 40 to 54 mm that are shielded have none.
 - source_url: https://www.london.gov.uk/about-us/londonassembly/meetings/documents/s123305/Appendix%201-%20Letter%20from%20TfL%20Chief%20Finance%20Officer%20-%20TfLs%20Capital%20Renewals%20-%2029%20July%202026.pdf
@@ -610,7 +610,7 @@
   kind: measured_condition
   method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0121 (A roads
     and motorways), column 'FYE 2023', in the archived ODS workbook (last updated 14 October 2026).
-  confidence: provisional
+  confidence: supported
   caveats: 'A regional figure for the local authorities that supplied valid data that year, not for every London
     authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL''s own
     network (the TLRN) is not a local authority road and is reported separately. Surveys restarted for A roads in
@@ -634,7 +634,7 @@
   kind: measured_condition
   method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0121 (A roads
     and motorways), column 'FYE 2024', in the archived ODS workbook (last updated 14 October 2026).
-  confidence: provisional
+  confidence: supported
   caveats: 'A regional figure for the local authorities that supplied valid data that year, not for every London
     authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL''s own
     network (the TLRN) is not a local authority road and is reported separately. Surveys restarted for A roads in
@@ -658,7 +658,7 @@
   kind: measured_condition
   method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0121 (A roads
     and motorways), column 'FYE 2025', in the archived ODS workbook (last updated 14 October 2026).
-  confidence: provisional
+  confidence: supported
   caveats: 'A regional figure for the local authorities that supplied valid data that year, not for every London
     authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL''s own
     network (the TLRN) is not a local authority road and is reported separately. Surveys restarted for A roads in
@@ -682,7 +682,7 @@
   kind: measured_condition
   method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0121 (A roads
     and motorways), column 'FYE 2026', in the archived ODS workbook (last updated 14 October 2026).
-  confidence: provisional
+  confidence: supported
   caveats: A regional figure for the local authorities that supplied valid data that year, not for every London
     authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL's own
     network (the TLRN) is not a local authority road and is reported separately. Surveys restarted for A roads in
@@ -817,7 +817,7 @@
   kind: measured_condition
   method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0131 (unclassified
     roads), column 'FYE 2023', in the archived ODS workbook (last updated 14 October 2026).
-  confidence: provisional
+  confidence: supported
   caveats: A regional figure for the local authorities that supplied valid data that year, not for every London
     authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL's own
     network (the TLRN) is not a local authority road and is reported separately. There is no mandated survey method
@@ -841,7 +841,7 @@
   kind: measured_condition
   method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0131 (unclassified
     roads), column 'FYE 2024', in the archived ODS workbook (last updated 14 October 2026).
-  confidence: provisional
+  confidence: supported
   caveats: A regional figure for the local authorities that supplied valid data that year, not for every London
     authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL's own
     network (the TLRN) is not a local authority road and is reported separately. There is no mandated survey method
@@ -865,7 +865,7 @@
   kind: measured_condition
   method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0131 (unclassified
     roads), column 'FYE 2025', in the archived ODS workbook (last updated 14 October 2026).
-  confidence: provisional
+  confidence: supported
   caveats: A regional figure for the local authorities that supplied valid data that year, not for every London
     authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL's own
     network (the TLRN) is not a local authority road and is reported separately. There is no mandated survey method
@@ -889,7 +889,7 @@
   kind: measured_condition
   method: Read with the standard library from the London row (ONS code E12000007) of DfT's table RDC0131 (unclassified
     roads), column 'FYE 2026', in the archived ODS workbook (last updated 14 October 2026).
-  confidence: provisional
+  confidence: supported
   caveats: A regional figure for the local authorities that supplied valid data that year, not for every London
     authority, and DfT advises caution on year-on-year trends. Borough and City of London roads only; TfL's own
     network (the TLRN) is not a local authority road and is reported separately. There is no mandated survey method
