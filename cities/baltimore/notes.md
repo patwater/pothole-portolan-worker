@@ -46,3 +46,7 @@ Two claims written, both provisional and `policy`, by `scripts/extract_baltimore
 - **Unavailable at fetch:** the live 311 ArcGIS layer and both Comptroller performance audits of DOT (robots.txt HTTP 403).
 
 **Sources wished for:** Baltimore's own Open Baltimore 311 dataset or an aggregate query on it (yearly TRM-Potholes counts and days to close); the updated pavement condition index the Banner says DOT promised; DOT's budget or Repave Baltimore progress figures (lane miles resurfaced by year, potholes filled by year); the Comptroller's 2020 and FY16-17 DOT performance audits; any sprint results report.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_baltimore.py` re-derived both claims by a second path: it parses the story map's `__NEXT_DATA__` script as JSON, walks the tree for text members and reads each target from its own node. Both re-derive; both are kept provisional, because they are targets with no archived result, and the overview and the resurfacing section word the resurfacing unit differently.
