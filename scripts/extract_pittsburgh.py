@@ -78,7 +78,7 @@ def build(root):
     claims.append(led.base(
         PAVING, id="pgh-paving-rotation-window-2026",
         statement=f"Pittsburgh's 2026 paving rotation runs from {window}, district by district.",
-        value=window, unit="dates (2026)", period="2026", kind="policy",
+        value=window, unit="in 2026", period="2026", kind="policy",
         method=f"First start date and last end date in the 2026 paving rotation schedule on {PAVING_DOC}, in the page's order.",
         confidence="provisional",
         caveats="Planned dates, which the page does not say are final; each district's slot lasts about two weeks."))

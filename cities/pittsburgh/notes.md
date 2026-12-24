@@ -50,3 +50,7 @@ Three claims written, all provisional and all `policy`, by `scripts/extract_pitt
 ## Assess result (2026-12-24)
 
 `scripts/assess_pittsburgh.py` re-derived all three claims through html.parser text: 2 supported, 1 kept provisional (the rotation dates, which are planned). The rotation was rebuilt as nine dated rows, one per district, and the window taken as the earliest start and latest end, which matches Extract's first and last rows.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all three claims. It says plainly that no condition figure, request count, repair figure, paving output or spending figure was archived, and names the documents that would supply them. Before drafting, the rotation window claim's unit was changed to read "in 2026", and Assess was re-run (same result).

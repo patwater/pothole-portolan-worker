@@ -35,7 +35,7 @@
   id: pgh-paving-rotation-window-2026
   statement: Pittsburgh's 2026 paving rotation runs from May 4 to September 4, district by district.
   value: May 4 to September 4
-  unit: dates (2026)
+  unit: in 2026
   period: '2026'
   kind: policy
   method: First start date and last end date in the 2026 paving rotation schedule on the City of Pittsburgh Department
