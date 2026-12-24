@@ -92,13 +92,6 @@
   retrieved: '2026-12-13'
   archive: sources/98427883734b9b8d7576b3bf0bb38ed68b44dd4bc7bbe4057fb16804aa313569.html
   robots_checked: true
-- id: philly311-schema
-  name: '311 requests (public_cases_fc): column names only, no rows'
-  publisher: City of Philadelphia
-  source_type: open_data_portal
-  url: https://phl.carto.com/api/v2/sql?q=SELECT%20%2A%20FROM%20public_cases_fc%20LIMIT%200
-  status: listed
-  notes: 'Schema query, returns field names and types with no rows. Purpose: confirm the column names the aggregate queries use. Listed by Extract 2026-12-13.'
 - id: philly311-pothole-service-names-by-year
   name: '311 requests: counts by year and service name for pothole and street defect names, groups of 10 or more'
   publisher: City of Philadelphia
