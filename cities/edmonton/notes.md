@@ -59,3 +59,7 @@ Note: the 2024 count of potholes filled (537,265) dwarfs the 7,544 resident repo
 ## Assess result (2026-12-24)
 
 `scripts/assess_edmonton.py` re-derived all twelve claims from html.parser lines: 2 supported (the 20 percent duplicate share, read from the quote that repeats it, and the 30-day notice period), 10 kept provisional for the reasons in the script (years read from the story's posting date, figures quoted from staff, bounds and ranges, undated round figures).
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all twelve claims. No measured condition section content beyond the network length as context. The gap between 2024 potholes filled and 2024 resident reports is stated as two different counts, with no inference about road condition.
