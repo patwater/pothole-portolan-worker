@@ -59,7 +59,7 @@
   method: Read from the City of Cape Town's Infrastructure Report 2023, location-based analysis of Maitland, which
     analysed C3 service requests in the study area from 2020 to 2022; the text column is read on its own because
     the layout interleaves two columns.
-  confidence: provisional
+  confidence: supported
   caveats: Maitland is one study area near the city centre, not the whole city. A count of service requests measures
     how much residents report, which depends on the channels people use and trust, not the state of the roads.
 - source_url: https://www.capetown.gov.za/_documents/resource.capetown.gov.za/documentcentre/Documents/City%20research%20reports%20and%20review/CCT_Mayors_Infrastructure_Report_2023.pdf
@@ -89,7 +89,7 @@
   period: '2007'
   kind: policy
   method: Read from the City of Cape Town's Infrastructure Report 2023, location-based analysis of Maitland.
-  confidence: provisional
+  confidence: supported
   caveats: Residents can log requests by SMS, email, the web application and telephone; the request is tracked from
     logging to resolution.
 - source_url: https://www.capetown.gov.za/Media-and-news/City%20logging%20nearly%20115%20000%20service%20requests%20per%20month
@@ -103,7 +103,7 @@
   kind: reported_demand
   method: Read from the City of Cape Town's release of 1 August 2024, City logging nearly 115 000 service requests
     per month.
-  confidence: provisional
+  confidence: supported
   caveats: Covers every service, from electricity and water to accounts. A count of service requests measures how
     much residents report, which depends on the channels people use and trust, not the state of the roads.
 - source_url: https://www.capetown.gov.za/Media-and-news/City%20logging%20nearly%20115%20000%20service%20requests%20per%20month

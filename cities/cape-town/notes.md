@@ -49,3 +49,7 @@ Eleven claims written, all provisional, by `scripts/extract_cape_town.py`; one h
 - **Not found:** a road condition index or survey (South African practice would be a visual condition index; none is named in the archive), a citywide count of pothole requests, potholes repaired (the "Over 4 700 potholes fixed" release returned HTTP 404), and pothole repair times.
 
 **Sources wished for, for a later Discover:** the city's road asset management plan or pavement management system report with VCI by year; the Transport Department report the GOOD statement cites; the city's Annual Report and service delivery scorecard for roads indicators; C3 request aggregates by type from the open data portal; the potholes-fixed release at a working address.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_cape_town.py` re-derived all 11 claims by a second path (`pdftotext -raw` lines for both reports, which print the 2023 report's columns in order; html.parser for the release; the GOOD archive decompressed and read through html.parser): 3 supported (the Maitland 38% share, the C3 founding year, the 2023/24 request total), 8 kept provisional (approximate backlog figures, the inferred period of the 440 km, the Maitland change, the release's unclear base for the 3%, and the three GOOD party figures). None speculative.
