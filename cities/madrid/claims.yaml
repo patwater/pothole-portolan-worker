@@ -12,7 +12,7 @@
   method: Read from the total column of table 1 (total avisos recepcionados) of the transparency portal's summary
     of citizen reports for 2016 and 2017 (Datos de avisos 2016-2017, Dirección General de Transparencia y Atención
     a la Ciudadanía, April 2018); the twelve monthly figures add to it; the district table gives the same total.
-  confidence: provisional
+  confidence: supported
   caveats: The total covers every kind of report on the public way (cleaning, lighting, waste, trees, parks, public
     bicycles and others), not only pavement. A count of reports measures how much residents report, not the state
     of the streets. The summary's source is the city's data warehouse of the AVISA2 system.
@@ -28,7 +28,7 @@
   method: Read from the total column of table 1 (total avisos recepcionados) of the transparency portal's summary
     of citizen reports for 2016 and 2017 (Datos de avisos 2016-2017, Dirección General de Transparencia y Atención
     a la Ciudadanía, April 2018); the twelve monthly figures add to it.
-  confidence: provisional
+  confidence: supported
   caveats: The total covers every kind of report on the public way (cleaning, lighting, waste, trees, parks, public
     bicycles and others), not only pavement. A count of reports measures how much residents report, not the state
     of the streets. The summary's source is the city's data warehouse of the AVISA2 system.
@@ -96,7 +96,7 @@
   kind: policy
   method: Count of the distinct years in the file names (avisos recibidos and avisos tramitados) listed on the datos.gob.es
     record of the Avisos ciudadanos dataset published by Madrid City Council.
-  confidence: provisional
+  confidence: supported
   caveats: The record lists the files but gives no counts. Files from 2014 to 2018 come from the older AVISA2 system
     and files from 2018 on from the Avisos Madrid application (SIC), with a different structure; the current year's
     file is updated as the year goes on. The dataset covers sidewalks and roadways among other services, so counts
@@ -113,7 +113,7 @@
   kind: policy
   method: Count of the fields in the data dictionary on Madrid's open data page for the 2023 file of processed reports
     (Avisos ciudadanos tramitados (SIC), 2023).
-  confidence: provisional
+  confidence: supported
   caveats: The file is record-level, with street addresses and coordinates, so only aggregates may be taken from
     it; it was not archived in this round, and the page gives no counts. The received and resolved dates would allow
     a resolution time to be computed.
