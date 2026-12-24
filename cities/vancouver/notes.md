@@ -56,3 +56,7 @@ One claim, provisional, by `scripts/extract_vancouver.py`. The first pass read o
 The three catalog API reads listed on 2026-12-13 were refused under robots.txt on 2026-12-21, so no values exist; not sent back to discovered.
 
 **Sources wished for:** the pavement condition rating's distribution by rating class and its mean PCI, length-weighted; the Major Road Network rating dataset; 3-1-1 pothole call types counted by year and their close times; the city's capital plan and budget lines for street rehabilitation and pothole repair; the two records releases on vancouver.ca (2024-313, 2023-464), refused under robots.txt; any City auditor report on street maintenance.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_vancouver.py` re-derived the one claim from the page's og:description meta tag, a separate copy of the description from the JSON-LD record Extract read: it matches and stays provisional (a stated range, low end, with 2020 the only survey year named).
