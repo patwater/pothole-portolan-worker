@@ -36,3 +36,16 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Discover result (2026-12-14)
 
 8 sources listed, found by web search only; no page was opened. Cape Town has an open data portal, yearly Mayor's Infrastructure Reports that may carry road condition, an Auditor-General audit, and city releases with service request volumes and potholes fixed. Open after this run: whether the portal publishes service requests, and which condition index the infrastructure report uses (South African practice is often a visual condition index).
+
+## Extract result (2026-12-24)
+
+Eleven claims written, all provisional, by `scripts/extract_cape_town.py`; one held. Numbers are written the South African way (space for thousands, comma for decimals).
+
+- **Mayor's Infrastructure Report 2025.** Road maintenance backlog of approximately R14,8 billion (kind backlog, in rand, not converted; repeated on the risks page); over 1 700 km of roads requiring resurfacing (backlog); 440 km of roads resurfaced, rehabilitated or resealed, on the IDP midway review transport page, whose note dates its data to 2022/23 to 2024/25 (program_output). The transport total budget (R7,7 billion) was written as spending and **held** by extract_common.run (proposal 2026-12-13-001), as expected; the R5,2 billion public transport spend was not written. The 56% beside the road safety and maintenance programme is undefined in the text and not used.
+- **Infrastructure Report 2023.** The Maitland location-based analysis: potholes and road and walkway defects were 38% of transport service requests in the study area over 2020 to 2022, down 17% in the last year; the C3 system dates from 2007. The PDF interleaves two columns in both pdftotext modes, so the script reads one layout column at a time. The annexure G:4 chart of requests has no data labels, so no counts. Maitland is a study area, not the city.
+- **City release, 1 August 2024.** 1 377 748 service requests logged from 1 July 2023 to 30 June 2024; roads and stormwater (including potholes) 3%, listed under the top 20 requests with the base unstated.
+- **GOOD party statement, 19 July 2021.** Archived gzip-compressed; the script decompresses it. A politician's reading of a city Transport Department report that is not archived: a backlog of 35 000 potholes, a former threshold of 900 open pothole reports (up to 2018), and 7242 km (70%) of the network needing immediate preventative maintenance. Attributed, provisional.
+- **Not used:** the Auditor-General's 2025 audit (its performance audit covered water, sanitation, housing and electricity, not roads), and the open data portal page (no figures).
+- **Not found:** a road condition index or survey (South African practice would be a visual condition index; none is named in the archive), a citywide count of pothole requests, potholes repaired (the "Over 4 700 potholes fixed" release returned HTTP 404), and pothole repair times.
+
+**Sources wished for, for a later Discover:** the city's road asset management plan or pavement management system report with VCI by year; the Transport Department report the GOOD statement cites; the city's Annual Report and service delivery scorecard for roads indicators; C3 request aggregates by type from the open data portal; the potholes-fixed release at a working address.
