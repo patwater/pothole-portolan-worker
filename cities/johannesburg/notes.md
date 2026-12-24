@@ -51,3 +51,7 @@ Eight claims written, all provisional, by `scripts/extract_johannesburg.py`, all
 - **Auditor-General's SCOPA briefing (29 May 2026).** Read in full. It covers the city's 2024-25 audit outcome: the core municipality regressed to a qualified opinion and the group stayed unqualified with findings. It names the JRA as a key service delivery entity, but the entities' outcomes are shown by colour, which the text does not carry, and no road or pothole figure appears. Used in prose only.
 
 **Wanted for a later version:** the JRA's 2024/25 and 2022/23 integrated reports and Q2 performance reports (for pothole repair targets and VCI results), the State of Joburg's Road Network paper (for the condition index and its scale), the city's annual integrated report and the 30 June 2025 financial statements (404 at the listed addresses; new addresses needed), and the Auditor-General's report on the JRA itself.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_johannesburg.py` re-derived all eight claims from the Daily Maverick archive by a second path (html.parser, one text node per line), and checked the network lengths again as surfaced plus gravel equal to the total. None failed. All eight are kept provisional: each is the press reporting the JRA's figures with no JRA document archived, and the weekly report count gives no period for its average.

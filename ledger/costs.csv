@@ -291,3 +291,4 @@ timestamp_utc,behavior,model_tier,input_tokens,output_tokens,usd,note
 2026-12-24T07:37:42Z,draft,large,,,,city=mexico-city; turns=None; session=duet; cache_read=; cache_creation=; run=duet-20261224; outcome=ok
 2026-12-24T07:38:36Z,publish,small,,,,city=mexico-city; turns=None; session=duet; cache_read=; cache_creation=; run=duet-20261224; outcome=ok
 2026-12-24T07:40:45Z,extract,medium,,,,city=johannesburg; turns=None; session=duet; cache_read=; cache_creation=; run=duet-20261224; outcome=ok
+2026-12-24T07:41:44Z,assess,large,,,,city=johannesburg; turns=None; session=duet; cache_read=; cache_creation=; run=duet-20261224; outcome=ok
