@@ -68,3 +68,7 @@ No spending figure is in the archive, so the non-dollar currency hold (proposal 
 ## Assess result (2026-12-24)
 
 `scripts/assess_montreal.py` re-derived all four claims through html.parser lines: 1 supported (the crack sealing threshold), 3 kept provisional (the arterial pothole range, which has no year; the campaign count, since the page lists recent campaigns only; the undated all-types 311 average).
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from the four claims. Condition is described in words (PCI under ASTM D6433, IRI optional, six campaigns) with no measured value; demand gives only the all-types 311 average; repair covers the arterial range, mechanised filling and crack sealing. The missing datasets are listed under what could not be found.
