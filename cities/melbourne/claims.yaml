@@ -129,7 +129,7 @@
   kind: spending
   method: Read from the audit's table of VicRoads maintenance expenditure by category, 2015-16, row "Pavements",
     given in thousands of dollars.
-  confidence: provisional
+  confidence: supported
   caveats: Statewide, across all seven VicRoads regions; nominal dollars. The audit says maintenance funding fell
     by almost 60 per cent in real terms from 2010-11.
 - source_url: https://www.audit.vic.gov.au/report/maintaining-state-controlled-roadways/?section=
