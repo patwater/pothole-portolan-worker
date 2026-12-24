@@ -55,3 +55,7 @@ Eight claims written, all provisional, by `scripts/extract_johannesburg.py`, all
 ## Assess result (2026-12-24)
 
 `scripts/assess_johannesburg.py` re-derived all eight claims from the Daily Maverick archive by a second path (html.parser, one text node per line), and checked the network lengths again as surfaced plus gravel equal to the total. None failed. All eight are kept provisional: each is the press reporting the JRA's figures with no JRA document archived, and the weekly report count gives no period for its average.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all eight provisional claims. Before drafting, the VCI interval's unit was shortened to "years" so the rendered marker reads cleanly (extract and assess re-run; values unchanged). The condition section says plainly that no VCI result was archived; reports sit under "What residents reported" with a disclaimer, and potholes fixed under repair performance. The rand budget is named as held back.

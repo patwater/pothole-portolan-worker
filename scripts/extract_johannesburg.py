@@ -100,7 +100,7 @@ def build(root):
         DM, id="jhb-vci-interval-years",
         statement=f"Johannesburg assesses its roads and bridges by a Visual Road Condition Index (VCI) every {years_n} years, the "
                   "JRA's spokesperson said in 2026.",
-        value=years_n, unit="years between condition assessments", period="2026", kind="policy",
+        value=years_n, unit="years", period="2026", kind="policy",
         method=f"Read from {DOC}, quoting the JRA's spokesperson ('the City conducts a Visual Road Condition Index (VCI) every "
                "three years').",
         confidence="provisional",

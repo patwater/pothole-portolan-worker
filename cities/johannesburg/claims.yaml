@@ -105,7 +105,7 @@
   statement: Johannesburg assesses its roads and bridges by a Visual Road Condition Index (VCI) every 3 years, the
     JRA's spokesperson said in 2026.
   value: 3
-  unit: years between condition assessments
+  unit: years
   period: '2026'
   kind: policy
   method: Read from a Daily Maverick article of 17 March 2026 (produced by Our City News) quoting the Johannesburg
