@@ -61,3 +61,7 @@ The dataset queries themselves wait on proposal `queue/proposals/2026-12-13-002-
 Sixteen claims, from `scripts/extract_new_york.py`: the fourteen from the two Comptroller audits, unchanged, and two policy claims from the Street Pavement Ratings catalog page, the scale's good floor (8 on a 1 to 10 scale) and poor ceiling (3). The catalog page gives no shares, survey year or coverage. Stage moves to extracted; current figures still wait on proposal 2026-12-13-002 and on the MMR chapters, which failed to fetch.
 
 **Sources wished for:** the Mayor's Management Report and Preliminary MMR DOT chapters at addresses that fetch (they report the share of streets rated good and pothole repair times), the work orders metadata PDF, and the three dataset queries named in the proposal.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_new_york.py` re-derived all 16 claims through html.parser, sentence by sentence, taking each figure by its position among the sentence's numbers: 7 supported, 9 kept provisional, none speculative. The FY2015 citywide count equals its local and arterial parts, and the FY2001 sample leaves the 14 open orders the audit names. Kept provisional: the MMR repair counts and averages (the audit found duplicates and questioned the records behind them), the bridge count DOT gave the auditors, the approximate arterial and bridge share, the FY2002 count and the FY2001 sample.

@@ -120,7 +120,7 @@
   period: FY2015 (July 1, 2014 to June 30, 2015)
   kind: response_time
   method: Read from the audit findings of Comptroller audit ME15-114A.
-  confidence: provisional
+  confidence: supported
   caveats: The auditors' analysis of street potholes tracked by DOT's Street Maintenance Unit in FY2015; arterial
     highway and bridge repairs were not tracked and are not included. Repairs after day 15 fall outside the window
     in which the city is shielded from pothole damage claims under Administrative Code §7-201(c)(2).
@@ -135,7 +135,7 @@
   period: FY2015 (July 1, 2014 to June 30, 2015)
   kind: response_time
   method: Read from the audit findings of Comptroller audit ME15-114A.
-  confidence: provisional
+  confidence: supported
   caveats: The auditors' analysis of street potholes tracked by DOT's Street Maintenance Unit in FY2015; arterial
     highway and bridge repairs were not tracked and are not included.
 - source_url: https://comptroller.nyc.gov/reports/audit-report-on-the-department-of-transportations-tracking-of-pothole-repairs
@@ -149,7 +149,7 @@
   period: '2016'
   kind: policy
   method: Read from the executive summary of Comptroller audit ME15-114A.
-  confidence: provisional
+  confidence: supported
   caveats: The audit recommended cutting the goal to 15 days to match the liability window; DOT agreed with three
     of the audit's eight recommendations and disagreed with five. Whether the goal has changed since 2016 is not
     known from this source.
@@ -164,7 +164,7 @@
   period: '2016'
   kind: policy
   method: Read from the executive summary of Comptroller audit ME15-114A.
-  confidence: provisional
+  confidence: supported
   caveats: The audit's paraphrase of the code; the code itself was not fetched.
 - source_url: https://comptroller.nyc.gov/reports/audit-report-on-the-performance-of-the-new-york-city-department-of-transportations-pothole-repair-program
   retrieved: '2026-12-13'
@@ -191,7 +191,7 @@
   period: '2002'
   kind: policy
   method: Read from the executive summary of Comptroller audit MJ02-119A.
-  confidence: provisional
+  confidence: supported
   caveats: The auditors called the 30-day component arbitrary and noted that the standard said nothing of the other
     35 percent of orders. DOT generally agreed with the audit's eight recommendations but disagreed with this finding.
 - source_url: https://comptroller.nyc.gov/reports/audit-report-on-the-performance-of-the-new-york-city-department-of-transportations-pothole-repair-program
@@ -221,7 +221,7 @@
   kind: policy
   method: 'Read from the description on the data.gov catalog page for the Street Pavement Ratings dataset: Good
     8.00 to 10, Fair 4.00 to 7.00 (7 is good on local streets), Poor 1.00 to 3.00.'
-  confidence: provisional
+  confidence: supported
   caveats: NYC DOT's catalog description of the Street Pavement Ratings dataset, as retrieved in 2026. Inspectors
     rate pavement on a 1 to 10 scale; fair is 4 to 7, except that on local streets a 7 counts as good. The catalog
     page gives no shares, no survey year and no share of streets rated.
@@ -237,7 +237,7 @@
   kind: policy
   method: 'Read from the description on the data.gov catalog page for the Street Pavement Ratings dataset: Good
     8.00 to 10, Fair 4.00 to 7.00 (7 is good on local streets), Poor 1.00 to 3.00.'
-  confidence: provisional
+  confidence: supported
   caveats: NYC DOT's catalog description of the Street Pavement Ratings dataset, as retrieved in 2026. Inspectors
     rate pavement on a 1 to 10 scale; fair is 4 to 7, except that on local streets a 7 counts as good. The catalog
     page gives no shares, no survey year and no share of streets rated.
