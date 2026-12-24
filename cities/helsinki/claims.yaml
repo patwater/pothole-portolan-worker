@@ -46,7 +46,7 @@
   method: Read from the total row of table 2 in the City of Helsinki Urban Environment Division's 2022 report on
     the construction priority order of unbuilt gravel streets (Kaupunkiympäristön aineistoja 2022:5, in Finnish),
     checked against the counts in section 1.2.
-  confidence: provisional
+  confidence: supported
   caveats: These are streets in Helsinki's local-plan areas not yet built to their approved street plans; most are
     gravel, some surface-dressed and a few paved. From the 2007 update of the inventory, as summarised in the 2022
     report. Streets leave the list when built or removed by a plan change, so the count is a construction backlog,
@@ -63,7 +63,7 @@
   method: Read from the total row of table 2 in the City of Helsinki Urban Environment Division's 2022 report on
     the construction priority order of unbuilt gravel streets (Kaupunkiympäristön aineistoja 2022:5, in Finnish);
     the decimal comma is read as a point.
-  confidence: provisional
+  confidence: supported
   caveats: These are streets in Helsinki's local-plan areas not yet built to their approved street plans; most are
     gravel, some surface-dressed and a few paved. From the 2007 update of the inventory, as summarised in the 2022
     report. Streets leave the list when built or removed by a plan change, so the count is a construction backlog,
@@ -80,7 +80,7 @@
   method: Read from the total row of table 3 in the City of Helsinki Urban Environment Division's 2022 report on
     the construction priority order of unbuilt gravel streets (Kaupunkiympäristön aineistoja 2022:5, in Finnish),
     checked against the six district captions in chapter 6, which sum to it.
-  confidence: provisional
+  confidence: supported
   caveats: These are streets in Helsinki's local-plan areas not yet built to their approved street plans; most are
     gravel, some surface-dressed and a few paved. The 2021 inventory excludes Östersundom, whose 17 gravel streets
     the report lists separately. Streets leave the list when built or removed by a plan change, so the count is
@@ -97,7 +97,7 @@
   method: Read from the total row of table 3 in the City of Helsinki Urban Environment Division's 2022 report on
     the construction priority order of unbuilt gravel streets (Kaupunkiympäristön aineistoja 2022:5, in Finnish);
     the decimal comma is read as a point.
-  confidence: provisional
+  confidence: supported
   caveats: These are streets in Helsinki's local-plan areas not yet built to their approved street plans; most are
     gravel, some surface-dressed and a few paved. The 2021 inventory excludes Östersundom, whose 17 gravel streets
     the report lists separately. Streets leave the list when built or removed by a plan change, so the count is
@@ -115,7 +115,7 @@
   method: Read from section 4.2.3 of the City of Helsinki Urban Environment Division's 2022 report on the construction
     priority order of unbuilt gravel streets (Kaupunkiympäristön aineistoja 2022:5, in Finnish), which follows the
     Finnish Road Administration's 2008 guideline on gravel road surface condition (Tiehallinto 2008).
-  confidence: provisional
+  confidence: supported
   caveats: The three sub-scores are averaged and rounded to a whole number. The report publishes only each street's
     combined priority score, not its surface score, so no condition distribution can be read from it.
 - source_url: https://www.hel.fi/en/decision-making/get-involved/develop-the-city/statistics-and-utilization-of-feedback
@@ -160,7 +160,7 @@
   period: '2025'
   kind: response_time
   method: Read from the City of Helsinki page Statistics and utilization of feedback (updated 15 October 2026).
-  confidence: provisional
+  confidence: supported
   caveats: The time to answer a feedback item where the sender asked for a reply, across all city services; it is
     not the time taken to repair a pothole. The page says response times fell from over two weeks after the new
     service began to about one and a half weeks.
@@ -175,7 +175,7 @@
   kind: policy
   method: Read from the City of Helsinki page Statistics and utilization of feedback (updated 15 October 2026) (the
     text says five).
-  confidence: provisional
+  confidence: supported
   caveats: An aim for answering feedback, not for repairing streets. Elsewhere the page says the city strives to
     respond within a week where the sender wants a reply.
 - source_url: https://www.hel.fi/en/news/asphalting-of-streets-begins-see-worksites-in-helsinki-map-service

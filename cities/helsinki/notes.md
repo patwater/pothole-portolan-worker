@@ -51,3 +51,7 @@ Twelve claims written, all provisional, by `scripts/extract_helsinki.py`. Only f
 - **Open311 API description**: documentation only (endpoints, moderated publication, annual key renewal). No figure.
 
 **Sources wished for:** the pavement condition measurements of the main street network (hri.fi dataset 3ef1345d-10b6-4768-98a7-ba55496cdd2c) and its WFS layer; Open311 service listing and request search on palautteet.hel.fi, aggregated by service code; a yearly street maintenance budget or annual report of the Urban Environment Division; the count of streets or kilometres in the 2026 resurfacing programme.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_helsinki.py` re-derived all 12 claims by a second path: 7 supported, 5 kept provisional, none speculative. Each gravel street total was rebuilt by adding the district rows of its table in the `pdftotext -raw` lines, and the 2021 totals also by adding the six district captions of chapter 6; all agree with the printed totals. The feedback page and asphalting news were read through html.parser. Kept provisional: the 1995 count and length (known only through the 2022 report's summary), the approximate feedback volume and Urban Environment share, and the approximate two-week site aim.
