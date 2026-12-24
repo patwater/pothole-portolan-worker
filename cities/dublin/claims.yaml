@@ -12,7 +12,7 @@
   kind: policy
   method: Read from indicator R1 A.(b) of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024.
-  confidence: provisional
+  confidence: supported
   caveats: The share of the class's length that received a rating in the period; it measures how much of the network
     was surveyed, not the condition of the roads.
 - source_url: https://www.dublincity.ie/sites/default/files/2025-11/dublin-city-council-annual-report-and-accounts-2024.pdf
@@ -27,7 +27,7 @@
   kind: measured_condition
   method: Read from indicator R1 B.(b.1) of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024; the four bands for the class sum to the share rated (93.82 percent).
-  confidence: provisional
+  confidence: supported
   caveats: A share of the class's whole length, not of the length rated; 6.18 percent of Local Primary roads had
     no rating in the period. Band 1-4 is described nationally as some to severe structural distress.
   condition_index:
@@ -50,7 +50,7 @@
   kind: measured_condition
   method: Read from indicator R1 B.(b.2) of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024; the four bands for the class sum to the share rated (93.82 percent).
-  confidence: provisional
+  confidence: supported
   caveats: A share of the class's whole length, not of the length rated; 6.18 percent of Local Primary roads had
     no rating in the period. Band 5-6 is described nationally as surface defects and localised distress.
   condition_index:
@@ -73,7 +73,7 @@
   kind: measured_condition
   method: Read from indicator R1 B.(b.3) of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024; the four bands for the class sum to the share rated (93.82 percent).
-  confidence: provisional
+  confidence: supported
   caveats: A share of the class's whole length, not of the length rated; 6.18 percent of Local Primary roads had
     no rating in the period. Band 7-8 is described nationally as surface defects.
   condition_index:
@@ -96,7 +96,7 @@
   kind: measured_condition
   method: Read from indicator R1 B.(b.4) of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024; the four bands for the class sum to the share rated (93.82 percent).
-  confidence: provisional
+  confidence: supported
   caveats: A share of the class's whole length, not of the length rated; 6.18 percent of Local Primary roads had
     no rating in the period. Band 9-10 is described nationally as no defects or less than 10 percent defective.
   condition_index:
@@ -119,7 +119,7 @@
   kind: policy
   method: Read from indicator R1 A.(c) of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024.
-  confidence: provisional
+  confidence: supported
   caveats: The share of the class's length that received a rating in the period; it measures how much of the network
     was surveyed, not the condition of the roads.
 - source_url: https://www.dublincity.ie/sites/default/files/2025-11/dublin-city-council-annual-report-and-accounts-2024.pdf
@@ -134,7 +134,7 @@
   kind: measured_condition
   method: Read from indicator R1 B.(c.1) of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024; the four bands for the class sum to the share rated (60.11 percent).
-  confidence: provisional
+  confidence: supported
   caveats: A share of the class's whole length, not of the length rated; 39.89 percent of Local Secondary roads
     had no rating in the period. Band 1-4 is described nationally as some to severe structural distress.
   condition_index:
@@ -157,7 +157,7 @@
   kind: measured_condition
   method: Read from indicator R1 B.(c.2) of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024; the four bands for the class sum to the share rated (60.11 percent).
-  confidence: provisional
+  confidence: supported
   caveats: A share of the class's whole length, not of the length rated; 39.89 percent of Local Secondary roads
     had no rating in the period. Band 5-6 is described nationally as surface defects and localised distress.
   condition_index:
@@ -180,7 +180,7 @@
   kind: measured_condition
   method: Read from indicator R1 B.(c.3) of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024; the four bands for the class sum to the share rated (60.11 percent).
-  confidence: provisional
+  confidence: supported
   caveats: A share of the class's whole length, not of the length rated; 39.89 percent of Local Secondary roads
     had no rating in the period. Band 7-8 is described nationally as surface defects.
   condition_index:
@@ -203,7 +203,7 @@
   kind: measured_condition
   method: Read from indicator R1 B.(c.4) of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024; the four bands for the class sum to the share rated (60.11 percent).
-  confidence: provisional
+  confidence: supported
   caveats: A share of the class's whole length, not of the length rated; 39.89 percent of Local Secondary roads
     had no rating in the period. Band 9-10 is described nationally as no defects or less than 10 percent defective.
   condition_index:
@@ -226,7 +226,7 @@
   kind: policy
   method: Read from indicator R1 A.(d) of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024.
-  confidence: provisional
+  confidence: supported
   caveats: The share of the class's length that received a rating in the period; it measures how much of the network
     was surveyed, not the condition of the roads.
 - source_url: https://www.dublincity.ie/sites/default/files/2025-11/dublin-city-council-annual-report-and-accounts-2024.pdf
@@ -332,7 +332,7 @@
   kind: program_output
   method: Read from indicator R2 A.1 of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024.
-  confidence: provisional
+  confidence: supported
   caveats: Under the NOAC guidance, strengthening is a structural overlay or inlay and includes reconstruction.
 - source_url: https://www.dublincity.ie/sites/default/files/2025-11/dublin-city-council-annual-report-and-accounts-2024.pdf
   retrieved: '2026-12-17'
@@ -345,7 +345,7 @@
   kind: program_output
   method: Read from indicator R2 C.1 of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024.
-  confidence: provisional
+  confidence: supported
   caveats: Under the NOAC guidance, strengthening is a structural overlay or inlay and includes reconstruction.
 - source_url: https://www.dublincity.ie/sites/default/files/2025-11/dublin-city-council-annual-report-and-accounts-2024.pdf
   retrieved: '2026-12-17'
@@ -358,7 +358,7 @@
   kind: program_output
   method: Read from indicator R2 B.1 of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024.
-  confidence: provisional
+  confidence: supported
   caveats: Resealing is a surface dressing; the council reports none in 2024, and the reported spending on it is
     also zero.
 - source_url: https://www.dublincity.ie/sites/default/files/2025-11/dublin-city-council-annual-report-and-accounts-2024.pdf
@@ -372,7 +372,7 @@
   kind: program_output
   method: Read from indicator R2 D.1 of the NOAC performance indicator report for 2024 in Dublin City Council's
     Annual Report and Accounts 2024.
-  confidence: provisional
+  confidence: supported
   caveats: Resealing is a surface dressing; the council reports none in 2024, and the reported spending on it is
     also zero.
 - source_url: https://www.dublincity.ie/sites/default/files/2025-11/dublin-city-council-annual-report-and-accounts-2024.pdf
@@ -467,7 +467,7 @@
   kind: reported_demand
   method: Read from the roads and public realm indicators in Dublin City Council's Annual Service Delivery Plan
     2025 end of year report; the two half-year figures (6,111 and 5,375) sum to the total.
-  confidence: provisional
+  confidence: supported
   caveats: A count of requests made to the roads service, covering every kind of request it handles, not potholes
     alone. It measures how much people report, which depends on awareness and ease of reporting, and it does not
     measure the roads.
@@ -495,7 +495,7 @@
   kind: program_output
   method: Read from the roads and public realm indicators in Dublin City Council's Annual Service Delivery Plan
     2025 end of year report; the two half-year figures (2,419 and 1,975) sum to the total.
-  confidence: provisional
+  confidence: supported
   caveats: Defects include potholes among other hazards; the pothole share is not given, and making safe can be
     a temporary repair. The same table records 4,903 defects in the year.
 - source_url: https://www.dublincity.ie/sites/default/files/2026-05/annual-service-delivery-plan-progress-report-2025.pdf
@@ -510,7 +510,7 @@
   kind: response_time
   method: Read from the roads and public realm indicators in Dublin City Council's Annual Service Delivery Plan
     2025 end of year report.
-  confidence: provisional
+  confidence: supported
   caveats: No target is stated in the table, and no figure for the whole year is given.
 - source_url: https://www.dublincity.ie/sites/default/files/2026-05/annual-service-delivery-plan-progress-report-2025.pdf
   retrieved: '2026-12-17'
@@ -524,7 +524,7 @@
   kind: response_time
   method: Read from the roads and public realm indicators in Dublin City Council's Annual Service Delivery Plan
     2025 end of year report.
-  confidence: provisional
+  confidence: supported
   caveats: No target is stated in the table, and no figure for the whole year is given.
 - source_url: https://www.dublincity.ie/sites/default/files/2026-05/annual-service-delivery-plan-progress-report-2025.pdf
   retrieved: '2026-12-17'
@@ -538,6 +538,6 @@
   kind: policy
   method: Read from the target column of the roads and public realm indicators in Dublin City Council's Annual Service
     Delivery Plan 2025 end of year report.
-  confidence: provisional
+  confidence: supported
   caveats: A target tied to an investment of 12.5 million euros, with about 32 km of footpaths; the report gives
     progress as percentages whose basis it does not explain, not kilometres achieved.
