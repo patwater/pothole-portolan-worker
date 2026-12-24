@@ -447,7 +447,7 @@ def build(root):
     names_san_diego(t, "Get It Done tips page")
     mil, since = t.groups(r"received and processed more than (\d+) million reports since it launched in (\d+)", "total reports")
     add("sd-gid-tips", id="sd-gid-reports-since-launch",
-        statement=f"San Diego's Get It Done program has received and processed more than {mil} million reports of all types since it "
+        statement=f"San Diego's Get It Done program has received and processed more than {mil} million reports (service requests) of all types since it "
                   f"launched in {since}, as of the 2026 retrieval.",
         value=num(mil), unit="million reports", period=f"{since}-2026", kind="reported_demand",
         method="Read from the City of San Diego open data portal article Tips for working with Get It Done data.",

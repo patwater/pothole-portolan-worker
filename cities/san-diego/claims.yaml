@@ -25,7 +25,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2024-01/pavement-management-plan-report.pdf
   retrieved: '2026-12-21'
   archive: sources/1ea6ee3bdb1acc9a9715d5eab1af1709e10bb34c7fb3003191e0599c3972be3d.pdf
@@ -123,7 +123,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2024-01/pavement-management-plan-report.pdf
   retrieved: '2026-12-21'
   archive: sources/1ea6ee3bdb1acc9a9715d5eab1af1709e10bb34c7fb3003191e0599c3972be3d.pdf
@@ -148,7 +148,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2024-01/pavement-management-plan-report.pdf
   retrieved: '2026-12-21'
   archive: sources/1ea6ee3bdb1acc9a9715d5eab1af1709e10bb34c7fb3003191e0599c3972be3d.pdf
@@ -173,7 +173,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2024-01/pavement-management-plan-report.pdf
   retrieved: '2026-12-21'
   archive: sources/1ea6ee3bdb1acc9a9715d5eab1af1709e10bb34c7fb3003191e0599c3972be3d.pdf
@@ -198,7 +198,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2024-01/pavement-management-plan-report.pdf
   retrieved: '2026-12-21'
   archive: sources/1ea6ee3bdb1acc9a9715d5eab1af1709e10bb34c7fb3003191e0599c3972be3d.pdf
@@ -223,7 +223,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2024-01/pavement-management-plan-report.pdf
   retrieved: '2026-12-21'
   archive: sources/1ea6ee3bdb1acc9a9715d5eab1af1709e10bb34c7fb3003191e0599c3972be3d.pdf
@@ -248,7 +248,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2024-01/pavement-management-plan-report.pdf
   retrieved: '2026-12-21'
   archive: sources/1ea6ee3bdb1acc9a9715d5eab1af1709e10bb34c7fb3003191e0599c3972be3d.pdf
@@ -272,7 +272,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2024-01/pavement-management-plan-report.pdf
   retrieved: '2026-12-21'
   archive: sources/1ea6ee3bdb1acc9a9715d5eab1af1709e10bb34c7fb3003191e0599c3972be3d.pdf
@@ -296,7 +296,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2024-01/pavement-management-plan-report.pdf
   retrieved: '2026-12-21'
   archive: sources/1ea6ee3bdb1acc9a9715d5eab1af1709e10bb34c7fb3003191e0599c3972be3d.pdf
@@ -311,7 +311,7 @@
     Plan (January 2024); elsewhere it says over 6,600 lane miles of streets and alleys.
   caveats: The network the Transportation Department manages; the street maintenance audit describes the same network
     as about 3,000 miles of streets (centreline, not lane miles).
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2024-01/pavement-management-plan-report.pdf
   retrieved: '2026-12-21'
   archive: sources/1ea6ee3bdb1acc9a9715d5eab1af1709e10bb34c7fb3003191e0599c3972be3d.pdf
@@ -325,7 +325,7 @@
     Plan (January 2024).
   caveats: An allocation, not money spent; the street maintenance audit found the program spent 79 percent of its
     allocations over six years.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2024-01/pavement-management-plan-report.pdf
   retrieved: '2026-12-21'
   archive: sources/1ea6ee3bdb1acc9a9715d5eab1af1709e10bb34c7fb3003191e0599c3972be3d.pdf
@@ -339,7 +339,7 @@
     Plan (January 2024).
   caveats: An allocation, not money spent; the street maintenance audit found the program spent 79 percent of its
     allocations over six years.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -353,7 +353,7 @@
     Update (April 2026); maintenance and rehabilitation add to the total.
   caveats: Lane miles treated measure work done, not the condition of the network. The update calls it the fourth
     highest mileage of the last decade.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -367,7 +367,7 @@
     Update (April 2026); maintenance and rehabilitation add to the total.
   caveats: Lane miles treated measure work done, not the condition of the network. Against an initial goal of 300
     lane miles.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -382,7 +382,7 @@
     Update (April 2026); maintenance and rehabilitation add to the total.
   caveats: Lane miles treated measure work done, not the condition of the network. Against an initial goal of 125
     lane miles.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -442,7 +442,7 @@
     Update (April 2026).
   caveats: A target set to the adopted budget, well below the 816 lane miles the original plan scheduled for that
     year.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -456,7 +456,7 @@
   method: Read from section 4.1 of the City of San Diego Transportation Department's Pavement Management Plan FY2026
     Update (April 2026).
   caveats: A goal, not a measurement. The update projects the network to slip below it at current funding.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -469,7 +469,7 @@
   method: Read from the introduction of the City of San Diego Transportation Department's Pavement Management Plan
     FY2026 Update (April 2026).
   caveats: Replaced by the lower goal because of funding shortfalls; a goal, not a measurement.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -482,7 +482,7 @@
   method: Read from section 4.1 of the City of San Diego Transportation Department's Pavement Management Plan FY2026
     Update (April 2026); maintenance and rehabilitation add to the total.
   caveats: An allocation, not money spent.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -495,7 +495,7 @@
   method: Read from section 4.1 of the City of San Diego Transportation Department's Pavement Management Plan FY2026
     Update (April 2026); maintenance and rehabilitation add to the total.
   caveats: An allocation, not money spent.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -508,7 +508,7 @@
   method: Read from section 4.1 of the City of San Diego Transportation Department's Pavement Management Plan FY2026
     Update (April 2026); maintenance and rehabilitation add to the total.
   caveats: An allocation, not money spent.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -535,7 +535,7 @@
   method: Read from section 4 of the City of San Diego Transportation Department's Pavement Management Plan FY2026
     Update (April 2026).
   caveats: Measured against the original plan's route to a PCI of 70 in ten years.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -548,7 +548,7 @@
   method: Read from section 4 of the City of San Diego Transportation Department's Pavement Management Plan FY2026
     Update (April 2026).
   caveats: Measured against the original plan's route to a PCI of 70 in ten years.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -636,7 +636,7 @@
     Plan FY2026 Update (April 2026).
   caveats: The IBA reports that about 43 percent of the street network lies in these communities. The metric covers
     slurry seal and overlay selection only.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -650,7 +650,7 @@
   method: Read from section 2.3 of the City of San Diego Transportation Department's Pavement Management Plan FY2026
     Update (April 2026).
   caveats: A share of streets selected, not of lane miles paved or dollars spent.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -664,7 +664,7 @@
   method: Read from section 3.3 of the City of San Diego Transportation Department's Pavement Management Plan FY2026
     Update (April 2026).
   caveats: A statement of practice, not a measured completion rate or a repair time; no response time is given.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -705,7 +705,7 @@
   method: Read from section 1.4 of the City of San Diego Transportation Department's Pavement Management Plan FY2026
     Update (April 2026) (the text says four).
   caveats: The city surveyed in 2016 and 2023, not every four years; a new assessment has been requested for FY2027.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2026-04/fy2026-pmp-update.pdf
   retrieved: '2026-12-21'
   archive: sources/64f0a1aff20563b5779d1fcb2f17b09f95e85d012a54ac45ec000c17d05c7718.pdf
@@ -719,7 +719,7 @@
   method: Read from section 3.4 of the City of San Diego Transportation Department's Pavement Management Plan FY2026
     Update (April 2026).
   caveats: A goal to request funding, not to build; no construction funding was allocated in FY2025.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2025-05/25-16-pmp-fy-2025-update-report-final.pdf
   retrieved: '2026-12-21'
   archive: sources/827d871c9bec48e4d101b2b9d276411c4a34dee98cbf77c467b8ca5c383911a1.pdf
@@ -746,7 +746,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2025-05/25-16-pmp-fy-2025-update-report-final.pdf
   retrieved: '2026-12-21'
   archive: sources/827d871c9bec48e4d101b2b9d276411c4a34dee98cbf77c467b8ca5c383911a1.pdf
@@ -773,7 +773,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2025-05/25-16-pmp-fy-2025-update-report-final.pdf
   retrieved: '2026-12-21'
   archive: sources/827d871c9bec48e4d101b2b9d276411c4a34dee98cbf77c467b8ca5c383911a1.pdf
@@ -800,7 +800,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2025-05/25-16-pmp-fy-2025-update-report-final.pdf
   retrieved: '2026-12-21'
   archive: sources/827d871c9bec48e4d101b2b9d276411c4a34dee98cbf77c467b8ca5c383911a1.pdf
@@ -827,7 +827,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2025-05/25-16-pmp-fy-2025-update-report-final.pdf
   retrieved: '2026-12-21'
   archive: sources/827d871c9bec48e4d101b2b9d276411c4a34dee98cbf77c467b8ca5c383911a1.pdf
@@ -854,7 +854,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2025-05/25-16-pmp-fy-2025-update-report-final.pdf
   retrieved: '2026-12-21'
   archive: sources/827d871c9bec48e4d101b2b9d276411c4a34dee98cbf77c467b8ca5c383911a1.pdf
@@ -881,7 +881,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2025-05/25-16-pmp-fy-2025-update-report-final.pdf
   retrieved: '2026-12-21'
   archive: sources/827d871c9bec48e4d101b2b9d276411c4a34dee98cbf77c467b8ca5c383911a1.pdf
@@ -908,7 +908,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2025-05/25-16-pmp-fy-2025-update-report-final.pdf
   retrieved: '2026-12-21'
   archive: sources/827d871c9bec48e4d101b2b9d276411c4a34dee98cbf77c467b8ca5c383911a1.pdf
@@ -934,7 +934,7 @@
       local and residential streets, and the outermost lane in each direction for prime, major and collector streets.
       Each segment''s PCI follows ASTM D6433 (distress only, no roughness); network figures are weighted by street
       area, include paved unimproved streets and exclude unpaved ones.'
-  confidence: provisional
+  confidence: supported
 - source_url: https://sandiego.gov/sites/default/files/2024-02/24-07_performance_audit_citys_street_maintenance.pdf
   retrieved: '2026-12-21'
   archive: sources/2139ea02f28bbe503a93b0f4ba479553f0b3ade914f4d790cc98c8f265f4803f.pdf
@@ -964,7 +964,7 @@
     Maintenance Program (OCA-24-07, February 2024).
   caveats: Unimproved streets need grading, drainage and utilities before paving, so they sit outside the regular
     paving programme; unpaved ones are not in the condition survey.
-  confidence: provisional
+  confidence: supported
 - source_url: https://sandiego.gov/sites/default/files/2024-02/24-07_performance_audit_citys_street_maintenance.pdf
   retrieved: '2026-12-21'
   archive: sources/2139ea02f28bbe503a93b0f4ba479553f0b3ade914f4d790cc98c8f265f4803f.pdf
@@ -979,7 +979,7 @@
     Maintenance Program (OCA-24-07, February 2024).
   caveats: Unimproved streets need grading, drainage and utilities before paving, so they sit outside the regular
     paving programme; unpaved ones are not in the condition survey.
-  confidence: provisional
+  confidence: supported
 - source_url: https://sandiego.gov/sites/default/files/2024-02/24-07_performance_audit_citys_street_maintenance.pdf
   retrieved: '2026-12-21'
   archive: sources/2139ea02f28bbe503a93b0f4ba479553f0b3ade914f4d790cc98c8f265f4803f.pdf
@@ -993,7 +993,7 @@
   method: Read from finding 5 in the report highlights of the City Auditor's Performance Audit of the City's Street
     Maintenance Program (OCA-24-07, February 2024).
   caveats: The audit ties this to limited capacity, not to a lack of need.
-  confidence: provisional
+  confidence: supported
 - source_url: https://sandiego.gov/sites/default/files/2024-02/24-07_performance_audit_citys_street_maintenance.pdf
   retrieved: '2026-12-21'
   archive: sources/2139ea02f28bbe503a93b0f4ba479553f0b3ade914f4d790cc98c8f265f4803f.pdf
@@ -1008,7 +1008,7 @@
     Maintenance Program (OCA-24-07, February 2024).
   caveats: An upper bound across five years; the yearly shares are in the audit's body, not extracted here. The
     FY2026 update reports that FY2025 surpassed its goals.
-  confidence: provisional
+  confidence: supported
 - source_url: https://sandiego.gov/sites/default/files/2024-02/24-07_performance_audit_citys_street_maintenance.pdf
   retrieved: '2026-12-21'
   archive: sources/2139ea02f28bbe503a93b0f4ba479553f0b3ade914f4d790cc98c8f265f4803f.pdf
@@ -1023,7 +1023,7 @@
     Maintenance Program (OCA-24-07, February 2024).
   caveats: A budget request, not the assessment's final cost. The audit found that the city went more than seven
     years without an assessment.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2024-04/24-11-2024-high-risk-re-review-performance-audit-of-the-citys-pothole-repair-operations.pdf
   retrieved: '2026-12-21'
   archive: sources/1457bb8cd42625f65902eeab9ea45a99d65c4e52b4473968cf7546edca445f1c.pdf
@@ -1096,7 +1096,7 @@
   method: 'Read from Topic 3 of the City Auditor''s 2024 High Risk Re-Review: Performance Audit of the City''s Pothole
     Repair Operations (OCA-24-11, April 2024).'
   caveats: The re-review found the department does not formally monitor the number actually responded to.
-  confidence: provisional
+  confidence: supported
 - source_url: https://www.sandiego.gov/sites/default/files/2024-04/24-11-2024-high-risk-re-review-performance-audit-of-the-citys-pothole-repair-operations.pdf
   retrieved: '2026-12-21'
   archive: sources/1457bb8cd42625f65902eeab9ea45a99d65c4e52b4473968cf7546edca445f1c.pdf
@@ -1111,13 +1111,13 @@
     Repair Operations (OCA-24-11, April 2024), based on fleet maintenance records.'
   caveats: When a truck is out, its crew assists others rather than repairing potholes on its own. The audit estimated
     a backup truck would let crews respond to 11 percent more requests.
-  confidence: provisional
+  confidence: supported
 - source_url: https://data.sandiego.gov/help/articles/tips-getitdone-311-requests/
   retrieved: '2026-12-21'
   archive: sources/5ce3fa7753fe8ea1db224fb44f4a5f406c3fde84d66c730d46e4b92af58015b1.html
   id: sd-gid-reports-since-launch
-  statement: San Diego's Get It Done program has received and processed more than 3 million reports of all types
-    since it launched in 2016, as of the 2026 retrieval.
+  statement: San Diego's Get It Done program has received and processed more than 3 million reports (service requests)
+    of all types since it launched in 2016, as of the 2026 retrieval.
   value: 3
   unit: million reports
   period: 2016-2026
