@@ -64,3 +64,7 @@ Four claims, all provisional, by `scripts/extract_montreal.py`. Every datastore 
 No spending figure is in the archive, so the non-dollar currency hold (proposal 2026-12-13-001) did not come into play; Canadian dollars would pass it in any case.
 
 **Sources wished for:** the 2024 arterial and 2022 local survey CSVs as aggregates (mean PCI and share by `Etat_PCI`, length-weighted), which need a route the robots.txt rules allow; the filling summary table (bilan XLSX); the 311 pothole request type ("nid-de-poule") counted by year; the city's three-year capital program (PDI) lines for road rehabilitation; the Bureau du vérificateur général's reports on road maintenance; the 2020-2022 condition map PDF.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_montreal.py` re-derived all four claims through html.parser lines: 1 supported (the crack sealing threshold), 3 kept provisional (the arterial pothole range, which has no year; the campaign count, since the page lists recent campaigns only; the undated all-types 311 average).

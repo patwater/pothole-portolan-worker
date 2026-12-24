@@ -28,7 +28,7 @@
   method: 'Read from the crack sealing paragraph of the road maintenance page: ''Les petites fissures, d''une largeur
     inférieure à 1,9 centimètre (¾ pouce), sont réparées avec un enduit composé d''asphalte et de caoutchouc et
     les fissures plus grandes avec un mélange d''asphalte froid.'''
-  confidence: provisional
+  confidence: supported
   caveats: A practice described by the city as preventive maintenance; the page gives no figure for how many kilometres
     of cracks are sealed each year.
 - source_url: https://www.donneesquebec.ca/recherche/dataset/vmtl-condition-chaussees-reseau-routier
