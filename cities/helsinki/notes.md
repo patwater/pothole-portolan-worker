@@ -55,3 +55,7 @@ Twelve claims written, all provisional, by `scripts/extract_helsinki.py`. Only f
 ## Assess result (2026-12-24)
 
 `scripts/assess_helsinki.py` re-derived all 12 claims by a second path: 7 supported, 5 kept provisional, none speculative. Each gravel street total was rebuilt by adding the district rows of its table in the `pdftotext -raw` lines, and the 2021 totals also by adding the six district captions of chapter 6; all agree with the printed totals. The feedback page and asphalting news were read through html.parser. Kept provisional: the 1995 count and length (known only through the 2022 report's summary), the approximate feedback volume and Urban Environment share, and the approximate two-week site aim.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all 12 claims. It says plainly that no measured condition figure and no pothole report count could be archived, because the open datasets are on hri.fi, and places the unbuilt gravel street inventory under spending and repair performance as a construction backlog, not as condition.
