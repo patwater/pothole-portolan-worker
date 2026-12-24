@@ -12,7 +12,7 @@
   kind: program_output
   method: Read from the Winter Storm Emergency Response Statistics table (2/4/24 through 3/12/24) on StreetsLA's
     Current Statistics and Data page, potholes row; the page's mobile view of the table gives the same figures.
-  confidence: provisional
+  confidence: supported
   caveats: Emergency response figures for one winter storm period, not a year. StreetsLA does not say how a repair
     relates to a service request (one request can lead to several repairs). Counts of crew work, not a measure of
     pavement condition. Requests closed count work done on residents' reports; they are not a count of reports made.
@@ -28,7 +28,7 @@
   kind: program_output
   method: Read from the Winter Storm Emergency Response Statistics table (2/4/24 through 3/12/24) on StreetsLA's
     Current Statistics and Data page, potholes row; the page's mobile view of the table gives the same figures.
-  confidence: provisional
+  confidence: supported
   caveats: Emergency response figures for one winter storm period, not a year. StreetsLA does not say how a repair
     relates to a service request (one request can lead to several repairs). Counts of crew work, not a measure of
     pavement condition.
@@ -44,7 +44,7 @@
   kind: program_output
   method: Read from the Winter Storm Emergency Response Statistics table (2/4/24 through 3/12/24) on StreetsLA's
     Current Statistics and Data page, potholes row; the page's mobile view of the table gives the same figures.
-  confidence: provisional
+  confidence: supported
   caveats: Emergency response figures for one winter storm period, not a year. StreetsLA does not say how a repair
     relates to a service request (one request can lead to several repairs). Counts of crew work, not a measure of
     pavement condition.

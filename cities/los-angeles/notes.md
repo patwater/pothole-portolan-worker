@@ -51,3 +51,7 @@ Seven claims, from `scripts/extract_los_angeles.py`, all provisional.
 - **No figures.** The 2013-2014 311 catalog page describes call sources and wait times and points to the MyLA311 service request dataset from 2016 on (`ndkd-k878`), which was not archived. The MyLA311 FAQ says the new 311 platform did not migrate requests made before March 28, 2025. The Crosstown story (March 2026) is journalism, a lead only: it cites MyLA311 pothole report counts and StreetsLA paving miles, which are the primary data to find.
 
 **Sources wished for:** Los Angeles's own PCI dataset or StreetsLA's citywide PCI and grade shares; StreetsLA's how-streets-are-rated page at a working address; the MyLA311 service request dataset as an aggregate query (would need registration in the fetcher's dataset policy); StreetsLA's miles-paved series; the City Controller's or the budget's figures on street resurfacing spending.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_los_angeles.py` re-derived all seven claims through html.parser: the storm table's pothole row cell by cell (the mobile view agrees), the cycles and the mayor's figures from the joined text. 3 supported (the storm figures), 4 kept provisional: the two average cycles (no period stated), the rounded lower bound of potholes repaired, and the repaving goal.
