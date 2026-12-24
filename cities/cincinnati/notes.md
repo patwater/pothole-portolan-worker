@@ -44,10 +44,14 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 - **311 pothole page.** Crews respond within two weeks, often within a few days.
 - **February 2023 release.** 643 pothole requests received (excluding duplicates), 691 closed and 2,039 potholes repaired, January 1 to February 9, 2023.
 - **Internal Audit, July 2023.** All 16 sampled repair logs incomplete; crews of two to four may get up to 30 requests a day. The audit's main findings (no SOP, paper process, no systematic street inspection, the only metric "a reasonable amount of time") are qualitative and go in prose.
-- **Not used for figures:** the WCPO story (February 2024; journalism, a lead to a DOTE report to council giving a PCI of 70) and the 2017 CincyInsights launch release (no figure).
+- **Not used for figures:** the WCPO story (February 2024; journalism, a lead to a DOTE report to council giving a PCI of 70) and the December 2016 CincyInsights launch release (no figure).
 
 **Sources wished for:** the CincyInsights pothole dashboard or its open data dataset (yearly pothole request counts and days to close, aggregated); the DOTE report to council that WCPO cites; the city's approved capital budget for street rehabilitation; the 311 condition-rating page (HTTP 404 at fetch).
 
 ## Assess result (2026-12-24)
 
 `scripts/assess_cincinnati.py` re-derived all 66 claims by a second path (the report's `pdftotext -raw` lines, the city pages through html.parser, the rehab table read cell by cell after each row label): 45 supported, 21 kept provisional, none speculative. The band table's miles sum to the rated total of 984.43, and the network PCI (61) and backlog share (21.6 percent) are each stated twice in the report and agree. Kept provisional: the network PCI (the scenarios start from 60.3 and the city page says 67), the backlog share (its cut at 40 does not match the band table), the undated page PCI, the three budget-model figures, the approximate 25 million dollar program and the stated 50 to 100 lane miles, every FY2024 and FY2025 table figure (estimates), the six-week 2023 counts, and the two audit figures. Before this run the stated-range statement was amended to name its year.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all 66 claims (45 supported, 21 provisional). The condition section reports the 2025 survey (PCI 61, band table, backlog, coverage, the late-summer pothole distress shares) and treats the street rehab page's undated PCI of 67 as the city's statement, not set against the survey. Reported demand is the six-week 2023 count only, with the standard disclaimer. Spending and repair performance carries the 311 response window, the 2023 audit, the rehab program's FY2018 to FY2025 table and the consultant's budget-model figures. What could not be found: yearly request counts and close times (CincyInsights dashboard and dataset not archived), performance against any repair target, the basis of the page's PCI, earlier surveys, actual spending, and the 404 condition-rating page.

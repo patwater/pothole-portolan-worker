@@ -19,7 +19,7 @@ What is used:
 What is not used:
 - The WCPO story (February 2024) is journalism. Its figures (an overall PCI of 70, about 1,100
   pothole requests in early 2024) are leads only; the city documents behind them were not archived.
-- The 2017 CincyInsights launch release names a potholes dashboard and the open data portal but
+- The December 2016 CincyInsights launch release names a potholes dashboard and the open data portal but
   gives no pothole figure.
 
 Run with: python3 -I scripts/extract_cincinnati.py [--root DIR]
