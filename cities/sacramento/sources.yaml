@@ -1,49 +1,82 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: sac-pcr-2025
   name: Sacramento 2025 Pavement Condition Report
   publisher: City of Sacramento Public Works
   source_type: pavement_report
   url: https://www.cityofsacramento.gov/content/dam/portal/pw/Maintenance-Services/Sacramento%202025%20Pavement%20Condition%20Report.pdf
-  status: listed
-  notes: 'The latest condition report; likely gives the index, scale, survey year and backlog. Kinds: measured_condition, backlog, spending. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The latest condition report; likely gives the index, scale, survey year and backlog. Kinds:
+    measured_condition, backlog, spending. Listed by Discover 2026-12-15 from web search; not opened.
+    Fetch 2026-12-24: HTTP 200, application/pdf, 13645889 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/019cf7ae3d1fe43288c3bdd98694b5b88424cf072cf26f2a376b11eab4877172.pdf
+  robots_checked: true
 - id: sac-pavement-update-2022
   name: Sacramento 2022 Pavement Update
   publisher: City of Sacramento Public Works
   source_type: pavement_report
   url: https://www.cityofsacramento.gov/content/dam/portal/pw/Maintenance-Services/Sacramento-2022-Pavement-Update-FINAL.pdf
-  status: listed
-  notes: 'The prior update, for a second year of the same measures. Kinds: measured_condition, backlog. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The prior update, for a second year of the same measures. Kinds: measured_condition, backlog.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, application/pdf,
+    11111645 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/fb3d06562bcdce5b69ccc3415d510d434c841dc54ff32ba13881c5cba2874edc.pdf
+  robots_checked: true
 - id: sac-pavement-update-2020
   name: Sacramento 2020 Pavement Update
   publisher: City of Sacramento Public Works
   source_type: pavement_report
   url: https://www.cityofsacramento.org/-/media/Corporate/Files/Public-Works/Maintenance-Services/Sacramento-2020-Pavement-Update---FINAL-3-25-20.pdf?la=en
-  status: listed
-  notes: 'An earlier update, for the trend. Kinds: measured_condition. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'An earlier update, for the trend. Kinds: measured_condition. Listed by Discover 2026-12-15 from
+    web search; not opened. Fetch 2026-12-24: HTTP 200, text/html, 3549900 bytes, final URL https://www.cityofsacramento.gov/public-works/maintenance-services.'
+  retrieved: '2026-12-24'
+  archive: sources/de589fd21d8b257626b2f087e30da1389f01f79b7bd014f6f83ae34ac313d0f0.html
+  robots_checked: true
 - id: sac-street-maintenance
   name: Street maintenance
   publisher: City of Sacramento Public Works
   source_type: agency_page
   url: https://www.cityofsacramento.gov/public-works/maintenance-services/street-maintenance
-  status: listed
-  notes: 'The street maintenance program. Kinds: policy, program_output. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The street maintenance program. Kinds: policy, program_output. Listed by Discover 2026-12-15
+    from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html, 3541672 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/5ca09a2a68a17a611ae6c8baf4ac0db6d440dbc93bbf61c9d55aaa842a401afc.html
+  robots_checked: true
 - id: sac-311
   name: Sacramento 311
   publisher: City of Sacramento
   source_type: agency_page
   url: https://www.cityofsacramento.gov/information-technology/311
-  status: listed
-  notes: 'The 311 service; may link request data. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The 311 service; may link request data. Kinds: reported_demand. Listed by Discover 2026-12-15
+    from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html, 3557506 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/bbd5ebbe4bfb0713eeb092c3f5cbde433e885eae0368387ff2c10ecb43cb1f4c.html
+  robots_checked: true
 - id: sac-311-incident-maps
   name: 311 incident maps
   publisher: City of Sacramento
   source_type: open311
   url: https://cityofsacramento.gov/information-technology/311/incident-maps
-  status: listed
-  notes: 'Mapped 311 incidents; may include pothole requests. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'Mapped 311 incidents; may include pothole requests. Kinds: reported_demand. Listed by Discover
+    2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html, 3535454 bytes, final
+    URL https://www.cityofsacramento.gov/information-technology/311/incident-maps.'
+  retrieved: '2026-12-24'
+  archive: sources/31add0c41c436ceca09f331e930f942a7742ea724cd80c0afd5cf1806406766e.html
+  robots_checked: true
 - id: sac-cityexpress-7700
   name: Sacramento repairs more than 7,700 potholes in less than 50 days (May 2026)
   publisher: Sacramento City Express
   source_type: agency_page
   url: https://sacramentocityexpress.com/2026/05/08/sacramento-repairs-more-than-7700-potholes-in-less-than-50-days/
-  status: listed
-  notes: 'The city''s own news site on a repair push. Kinds: program_output. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The city''s own news site on a repair push. Kinds: program_output. Listed by Discover 2026-12-15
+    from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html, 294141 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/04434391fe326e499e32fb064f5a96098f65b86f9c049c5a2e919c0e7dac2f14.html
+  robots_checked: true
