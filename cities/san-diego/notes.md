@@ -53,3 +53,7 @@ Sixty-three claims written, all provisional, by `scripts/extract_san_diego.py`. 
 ## Assess result (2026-12-24)
 
 `scripts/assess_san_diego.py` re-derived all 63 claims from the `pdftotext -raw` text (and html.parser for the tips page): 43 supported, 20 kept provisional, none speculative. Cross-checks: the FY2025 lane-mile parts add to the printed total, the FY2026 funding parts add to 83 million dollars, the FY2026 goal parts add to 370, the seven condition bands sum to 100, the network PCI of 63 appears in both the executive summary and section 2.2.1, and the known-funding figure is the same in all three scenario tables. Before this run the Get It Done total's statement was amended to say it counts service requests, which the mechanical check requires of reported demand. Kept provisional: converted 2011 and 2016 scores, approximate, lower-bound and ranged figures, the planning scenarios, and the pothole budget whose fiscal year is not stated.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all 63 claims. Condition (the 2023 assessment, bands, street classes, districts, the converted 2011 and 2016 scores) sits under the survey heading; Get It Done counts sit under what residents reported, with the disclaimer; pothole operations, paving output, funding, the ten-year scenarios and unimproved streets sit under spending and repair performance. Model projections of PCI are named as projections and not given as figures.
