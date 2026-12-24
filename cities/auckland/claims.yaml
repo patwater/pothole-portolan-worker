@@ -56,7 +56,7 @@
   period: 2021/22
   kind: measured_condition
   method: Read from Auckland Transport's Monthly Indicators Report for January 2023 (measure 2.6.7 or 2.6.8 commentary).
-  confidence: provisional
+  confidence: supported
   caveats: A ride-quality measure from AT's own reporting against its statement of intent; the annual result judged
     against the target (78 percent urban, 88 percent rural in 2022/23).
   condition_index:
@@ -78,7 +78,7 @@
   period: 2021/22
   kind: measured_condition
   method: Read from Auckland Transport's Monthly Indicators Report for January 2023 (measure 2.6.7 or 2.6.8 commentary).
-  confidence: provisional
+  confidence: supported
   caveats: A ride-quality measure from AT's own reporting against its statement of intent; the annual result judged
     against the target (78 percent urban, 88 percent rural in 2022/23).
   condition_index:
@@ -101,7 +101,7 @@
   kind: policy
   method: Read from the statement-of-intent targets in Auckland Transport's Monthly Indicators Report for January
     2023.
-  confidence: provisional
+  confidence: supported
   caveats: A target set in AT's 2022/23 statement of intent, not a result.
 - source_url: https://at.govt.nz/media/1991328/business-report-monthly-indicators-report-attachment2-auckland-transport.pdf
   retrieved: '2026-12-13'
@@ -115,7 +115,7 @@
   kind: policy
   method: Read from the statement-of-intent targets in Auckland Transport's Monthly Indicators Report for January
     2023.
-  confidence: provisional
+  confidence: supported
   caveats: A target set in AT's 2022/23 statement of intent, not a result.
 - source_url: https://at.govt.nz/media/1991328/business-report-monthly-indicators-report-attachment2-auckland-transport.pdf
   retrieved: '2026-12-13'
@@ -197,7 +197,7 @@
   kind: policy
   method: Read from the statement-of-intent targets in Auckland Transport's Monthly Indicators Report for January
     2023.
-  confidence: provisional
+  confidence: supported
   caveats: A target, not a result.
 - source_url: https://at.govt.nz/media/1991328/business-report-monthly-indicators-report-attachment2-auckland-transport.pdf
   retrieved: '2026-12-13'
@@ -210,7 +210,7 @@
   period: February 2022 to January 2023
   kind: response_time
   method: Read from measure 2.7.9 of Auckland Transport's Monthly Indicators Report for January 2023.
-  confidence: provisional
+  confidence: supported
   caveats: The 2022/23 target is 85 percent. The report says the data relate to jobs that the call centre dispatched
     to maintenance contractors. The time frames themselves are not stated, and the measure covers all road and footpath
     requests, not potholes alone.
@@ -226,7 +226,7 @@
   kind: policy
   method: Read from the statement-of-intent targets in Auckland Transport's Monthly Indicators Report for January
     2023.
-  confidence: provisional
+  confidence: supported
   caveats: A target, not a result.
 - source_url: https://aucklandtransport.govt.nz/media/1986322/item-13_attachment-3-asset-management-plan.pdf
   retrieved: '2026-12-13'
@@ -255,10 +255,10 @@
   archive: sources/588cc3d6c1446cdbb763326a5373c38777ecb7600687237afce23b216e1e9115.pdf
   id: akl-pavement-surface-very-poor-2020
   statement: Auckland Transport's 2021 asset management plan puts 3.0 percent of its road pavement surfaces in very
-    poor condition.
+    poor condition, from June 2020 condition data.
   value: 3.0
   unit: percent of road pavement surfaces
-  period: '2020'
+  period: June 2020
   kind: measured_condition
   method: Read from section 7.1.2 of the Auckland Transport Asset Management Plan 2021 (2021-2031), submitted for
     board approval in July 2021.
@@ -268,7 +268,7 @@
   condition_index:
     name: AT asset condition rating, very poor grade
     scale: five grades from very good to very poor; this is the share in the very poor grade
-    survey_year: 2020
+    survey_year: June 2020
     network_share_surveyed: not stated
     survey_method: not stated
 - source_url: https://aucklandtransport.govt.nz/media/1986322/item-13_attachment-3-asset-management-plan.pdf
@@ -276,10 +276,10 @@
   archive: sources/588cc3d6c1446cdbb763326a5373c38777ecb7600687237afce23b216e1e9115.pdf
   id: akl-pavement-base-very-poor-2020
   statement: Auckland Transport's 2021 asset management plan puts 3.8 percent of its road pavement bases in very
-    poor condition.
+    poor condition, from June 2020 condition data.
   value: 3.8
   unit: percent of road pavement bases
-  period: '2020'
+  period: June 2020
   kind: measured_condition
   method: Read from section 7.1.2 of the Auckland Transport Asset Management Plan 2021 (2021-2031), submitted for
     board approval in July 2021.
@@ -289,7 +289,7 @@
   condition_index:
     name: AT asset condition rating, very poor grade
     scale: five grades from very good to very poor; this is the share in the very poor grade
-    survey_year: 2020
+    survey_year: June 2020
     network_share_surveyed: not stated
     survey_method: not stated
 - source_url: https://aucklandtransport.govt.nz/media/1986322/item-13_attachment-3-asset-management-plan.pdf
@@ -304,7 +304,7 @@
   kind: measured_condition
   method: Read from the 2019/2020 column of Table 7-7 (sealed roads governance indicators) in the Auckland Transport
     Asset Management Plan 2021 (2021-2031), submitted for board approval in July 2021.
-  confidence: provisional
+  confidence: supported
   caveats: The plan's target is 97 percent. Acceptable condition is not defined in this table.
   condition_index:
     name: Share of carriageway surface in acceptable condition as defined by AT's asset management plan
@@ -324,7 +324,7 @@
   kind: measured_condition
   method: Read from the 2019/2020 column of Table 7-7 (sealed roads governance indicators) in the Auckland Transport
     Asset Management Plan 2021 (2021-2031), submitted for board approval in July 2021.
-  confidence: provisional
+  confidence: supported
   caveats: The plan's target is 92 percent. The plan's own definition of the measure is not given in this table.
   condition_index:
     name: Road maintenance standards (ride quality) as measured by smooth travel exposure (STE)
@@ -346,7 +346,7 @@
   kind: measured_condition
   method: Read from the 2019/2020 column of Table 7-7 (sealed roads governance indicators) in the Auckland Transport
     Asset Management Plan 2021 (2021-2031), submitted for board approval in July 2021.
-  confidence: provisional
+  confidence: supported
   caveats: The plan's target is 81 percent. The plan's own definition of the measure is not given in this table.
   condition_index:
     name: Road maintenance standards (ride quality) as measured by smooth travel exposure (STE)
@@ -377,10 +377,10 @@
   archive: sources/588cc3d6c1446cdbb763326a5373c38777ecb7600687237afce23b216e1e9115.pdf
   id: akl-pavement-base-very-poor-value-2020
   statement: Auckland Transport's 2021 asset management plan values its road pavement base in very poor condition
-    at 275 million New Zealand dollars.
+    at 275 million New Zealand dollars, from its 2020 valuation.
   value: 275
   unit: million New Zealand dollars
-  period: '2020'
+  period: 2020 valuation
   kind: backlog
   method: Read from section 3 (condition of road pavement base assets) of the Auckland Transport Asset Management
     Plan 2021 (2021-2031), submitted for board approval in July 2021.
@@ -400,7 +400,7 @@
   kind: spending
   method: Read from section 7.1.5 of the Auckland Transport Asset Management Plan 2021 (2021-2031), submitted for
     board approval in July 2021.
-  confidence: provisional
+  confidence: supported
   caveats: A recommended investment need, not a budget or money spent. The plan says it would reverse earlier declines
     in maintenance budgets.
 - source_url: https://aucklandtransport.govt.nz/media/1986322/item-13_attachment-3-asset-management-plan.pdf
@@ -415,7 +415,7 @@
   kind: spending
   method: Read from the 2021/2022 column of Table 7-6 (sealed road renewals investment, asset needs, uninflated)
     in the Auckland Transport Asset Management Plan 2021 (2021-2031), submitted for board approval in July 2021.
-  confidence: provisional
+  confidence: supported
   caveats: Asset needs before funding constraints, uninflated; not a budget or money spent. It covers pavement rehabilitation,
     chipseal and asphalt resurfacing, preseal repairs, and technical support.
 - source_url: https://at.govt.nz/about-us/news-events/media-centre/2024-media-releases/a-pothole-promise-made-is-a-pothole-promise-kept
@@ -429,7 +429,7 @@
   period: from October 2024
   kind: policy
   method: Read from Auckland Transport's 28 November 2024 release on its pothole promise.
-  confidence: provisional
+  confidence: supported
   caveats: The release says the 24-hour target covers about 1,400 km of arterial and regional sealed roads. AT's
     pothole page says a pothole repair is a temporary repair to make the road safe.
 - source_url: https://at.govt.nz/about-us/news-events/media-centre/2024-media-releases/a-pothole-promise-made-is-a-pothole-promise-kept
@@ -443,7 +443,7 @@
   period: from October 2024
   kind: policy
   method: Read from Auckland Transport's 28 November 2024 release on its pothole promise (the text says five).
-  confidence: provisional
+  confidence: supported
   caveats: The share of potholes the five-day time applies to is not stated.
 - source_url: https://at.govt.nz/about-us/news-events/media-centre/2024-media-releases/a-pothole-promise-made-is-a-pothole-promise-kept
   retrieved: '2026-12-13'
@@ -497,7 +497,7 @@
   period: 2024/25
   kind: policy
   method: Read from Auckland Transport's 28 November 2024 release on its pothole promise.
-  confidence: provisional
+  confidence: supported
   caveats: An intention stated in a release, not a result.
 - source_url: https://at.govt.nz/about-us/news-events/media-centre/2024-media-releases/a-pothole-promise-made-is-a-pothole-promise-kept
   retrieved: '2026-12-13'
@@ -509,7 +509,7 @@
   period: 2024/25
   kind: policy
   method: Read from Auckland Transport's 28 November 2024 release on its pothole promise.
-  confidence: provisional
+  confidence: supported
   caveats: A commitment, not a result; the 2026 release reports what was achieved.
 - source_url: https://at.govt.nz/about-us/news-events/media-centre/2026-media-releases/at-sets-new-road-reno-record
   retrieved: '2026-12-13'
@@ -584,6 +584,6 @@
   period: as stated in June 2026
   kind: policy
   method: Read from Auckland Transport's 11 June 2026 release on its road renewal record.
-  confidence: provisional
+  confidence: supported
   caveats: A range stated against a network of 7,000 km of sealed roads; AT's pothole page gives just over 7,800
     km and the 2021 asset management plan gives 6,843 km, so the base varies by source.

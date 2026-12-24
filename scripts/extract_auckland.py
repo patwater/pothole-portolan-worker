@@ -192,15 +192,15 @@ def build(root):
         claims.append(led.base(
             AMP, id=f"akl-pavement-{key}-very-poor-2020",
             statement=f"Auckland Transport's 2021 asset management plan puts {value} percent of its {label} in very poor "
-                      "condition.",
-            value=value, unit=f"percent of {label}", period="2020", kind="measured_condition",
+                      "condition, from June 2020 condition data.",
+            value=value, unit=f"percent of {label}", period="June 2020", kind="measured_condition",
             method=f"Read from section 7.1.2 of {AMP_DOC}.",
             confidence="provisional",
             caveats="The plan's condition figures are drawn from inventory and condition reports of June 2020. Whether "
                     "the share is by length, area or value is not stated.",
             condition_index={"name": "AT asset condition rating, very poor grade",
                              "scale": "five grades from very good to very poor; this is the share in the very poor grade",
-                             "survey_year": 2020, "network_share_surveyed": NOT_STATED,
+                             "survey_year": "June 2020", "network_share_surveyed": NOT_STATED,
                              "survey_method": NOT_STATED}))
     a.require(r"Road roughness \(NAASRA\) is a measure of the condition of the pavement base", "NAASRA note")
     cw_now, cw_t, r_now, r_t, u_now, u_t = a.groups(
@@ -245,8 +245,8 @@ def build(root):
     claims.append(led.base(
         AMP, id="akl-pavement-base-very-poor-value-2020",
         statement=f"Auckland Transport's 2021 asset management plan values its road pavement base in very poor condition at "
-                  f"{vp} million New Zealand dollars.",
-        value=num(vp), unit=NZD, period="2020", kind="backlog",
+                  f"{vp} million New Zealand dollars, from its 2020 valuation.",
+        value=num(vp), unit=NZD, period="2020 valuation", kind="backlog",
         method=f"Read from section 3 (condition of road pavement base assets) of {AMP_DOC}.",
         confidence="provisional",
         caveats="The value of assets in very poor condition, from the 2020 valuation; it is not a costed estimate of the "
