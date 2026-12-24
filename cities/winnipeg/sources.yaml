@@ -1,49 +1,73 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: wpg-311-performance
   name: 311 performance data
   publisher: City of Winnipeg
   source_type: agency_page
   url: https://www.winnipeg.ca/311-city-services/about-311/311-performance-data
-  status: listed
-  notes: 'The city''s published 311 performance figures; may give pothole request volume and service times. Kinds: reported_demand, response_time. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: unavailable
+  notes: 'The city''s published 311 performance figures; may give pothole request volume and service times.
+    Kinds: reported_demand, response_time. Listed by Discover 2026-12-15 from web search; not opened.
+    Fetch 2026-12-24: HTTP 403 Forbidden.'
+  retrieved: '2026-12-24'
 - id: wpg-servicestat
   name: ServiceStat
   publisher: City of Winnipeg
   source_type: open_data_portal
   url: https://legacy.winnipeg.ca/interhom/serviceStat
-  status: listed
-  notes: 'The city''s service measures site; may include pothole repair measures. Kinds: response_time, program_output. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: unavailable
+  notes: 'The city''s service measures site; may include pothole repair measures. Kinds: response_time,
+    program_output. Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP
+    403 Forbidden.'
+  retrieved: '2026-12-24'
 - id: wpg-servicestat-definitions
   name: ServiceStat definitions
   publisher: City of Winnipeg
   source_type: agency_page
   url: https://legacy.winnipeg.ca/interhom/serviceStat/definitions.stm
-  status: listed
-  notes: 'Defines each ServiceStat measure, so the pothole measures can be read correctly. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: unavailable
+  notes: 'Defines each ServiceStat measure, so the pothole measures can be read correctly. Kinds: policy.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 403 Forbidden.'
+  retrieved: '2026-12-24'
 - id: wpg-potholes
   name: Potholes
   publisher: City of Winnipeg Public Works
   source_type: agency_page
   url: https://legacy.winnipeg.ca/PublicWorks/streets/streetSidewalkMaintenance/potholes.stm
-  status: listed
-  notes: 'How potholes are repaired; may give counts filled per year. Kinds: program_output, policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'How potholes are repaired; may give counts filled per year. Kinds: program_output, policy. Listed
+    by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html, 120355
+    bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/366b4adc8164dd36deae2d6c82095fc1f37ee94e762f09b3e2f0d61c311f70e1.html
+  robots_checked: true
 - id: wpg-street-conditions-map
   name: Street conditions map
   publisher: City of Winnipeg Public Works
   source_type: agency_page
   url: https://legacy.winnipeg.ca/publicworks/maps/streetconditions.asp
-  status: listed
-  notes: 'A map of street condition ratings; may show the condition scale. Kinds: measured_condition. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'A map of street condition ratings; may show the condition scale. Kinds: measured_condition.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html,
+    135476 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/75f61fbfb08509251c664463985394f92f23b69b3031a9a12fcc41834e2601cd.html
+  robots_checked: true
 - id: wpg-crews-patching
   name: Crews out patching potholes
   publisher: City of Winnipeg
   source_type: agency_page
   url: https://www.winnipeg.ca/people-culture/our-city-our-stories/crews-out-patching-potholes
-  status: listed
-  notes: 'City story on the patching season; may give counts. Kinds: program_output. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: unavailable
+  notes: 'City story on the patching season; may give counts. Kinds: program_output. Listed by Discover
+    2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 403 Forbidden.'
+  retrieved: '2026-12-24'
 - id: wpg-cbc-311-targets
   name: 311 calls handled so slowly Winnipeg misses nearly half its targets
   publisher: CBC News
   source_type: other
   url: https://amp.cbc.ca/news/canada/manitoba/multimedia/311-calls-for-help-handled-so-slowly-winnipeg-misses-nearly-half-its-targets-1.3461382
   status: listed
-  notes: 'Journalism: a lead only. Points to the city''s 311 target data. Listed by Discover 2026-12-15 from web search; not opened.'
+  notes: 'Journalism: a lead only. Points to the city''s 311 target data. Listed by Discover 2026-12-15
+    from web search; not opened. Fetch 2026-12-24: robots.txt could not be read (temporary network failure);
+    left listed to retry later (attempt 1 of 3).'
