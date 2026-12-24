@@ -51,3 +51,16 @@ What the catalog pages say, without values:
 - **311 requests.** Resources from 2014 to date.
 
 Every download URL points to donnees.montreal.ca, which refused by robots.txt. Listed for the next fetch: schema reads (limit=0, fields and row total only) through the Données Québec datastore API for the 311 resource from 2022, the 2024 arterial and 2022 local survey CSVs and the 2020 filling CSV. Aggregate SQL queries follow once the fields are known. The XLSX summary has no datastore copy and stays out of reach. Stage set back to discovered.
+
+## Extract result, second pass (2026-12-24)
+
+Four claims, all provisional, by `scripts/extract_montreal.py`. Every datastore schema read listed on 2026-12-13 came back unavailable on 2026-12-21 (disallowed by robots.txt for this user agent), so no dataset value could be read and the city is not sent back to discovered; the draft goes forward on the city's own statements.
+
+- **Road maintenance page (February 2023).** The 120,000 to 200,000 potholes a year on the arterial network (first pass), and the crack sealing practice: cracks narrower than 1.9 cm get an asphalt-rubber compound, wider ones cold mix (policy). The page also says winter repairs use cold asphalt as urgent but temporary fixes, with hot mix from spring; kept as prose.
+- **Pavement condition indicators catalog page.** Six survey campaigns by multifunction vehicle listed from 2010 to 2024 (program_output): 2024, 2020 and 2018 arterial (RAAV), 2022 local, 2015 and 2010 complete network. The city follows the provincial ministry's reading of condition: PCI computed under ASTM D6433 from surface distress, with IRI (ASTM E1926) as an optional ride indicator. The data dictionary has `Indice_PCI`, `Etat_PCI` (an interpretation by road hierarchy), `Indice_IRI`, `Etat_IRI`, segment length and survey date. No values, so no measured_condition claim.
+- **311 catalog page.** From an annual average of one million calls, 750,000 requests of all types are created (reported_demand, all request types, no year given). Boroughs code and process requests differently, and target times vary by borough.
+- **Filling works catalog page.** Mechanised filling with GPS logging since December 2016 by the central road service (SIRR), arterial network first, borough and manual repairs excluded, raw rows with duplicates. No counts; prose only.
+
+No spending figure is in the archive, so the non-dollar currency hold (proposal 2026-12-13-001) did not come into play; Canadian dollars would pass it in any case.
+
+**Sources wished for:** the 2024 arterial and 2022 local survey CSVs as aggregates (mean PCI and share by `Etat_PCI`, length-weighted), which need a route the robots.txt rules allow; the filling summary table (bilan XLSX); the 311 pothole request type ("nid-de-poule") counted by year; the city's three-year capital program (PDI) lines for road rehabilitation; the Bureau du vérificateur général's reports on road maintenance; the 2020-2022 condition map PDF.

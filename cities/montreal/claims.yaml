@@ -15,3 +15,53 @@
   confidence: provisional
   caveats: A range stated by the city, not a count for any one year, and limited to the arterial network; the boroughs'
     own repairs on local streets are not included.
+- source_url: https://montreal.ca/articles/entretenir-les-chaussees-toute-lannee-20383
+  retrieved: '2026-12-13'
+  archive: sources/5bdca3c104382a6cb241cddbd6c3da17f3430b60c7beab4a95078054858eda16.html
+  id: mtl-crack-seal-width-threshold
+  statement: Montreal's road maintenance page (updated February 2023) says cracks narrower than 1.9 centimetres
+    are sealed with an asphalt and rubber compound, and wider ones with cold asphalt mix.
+  value: 1.9
+  unit: centimetres of crack width
+  period: stated February 2023
+  kind: policy
+  method: 'Read from the crack sealing paragraph of the road maintenance page: ''Les petites fissures, d''une largeur
+    inférieure à 1,9 centimètre (¾ pouce), sont réparées avec un enduit composé d''asphalte et de caoutchouc et
+    les fissures plus grandes avec un mélange d''asphalte froid.'''
+  confidence: provisional
+  caveats: A practice described by the city as preventive maintenance; the page gives no figure for how many kilometres
+    of cracks are sealed each year.
+- source_url: https://www.donneesquebec.ca/recherche/dataset/vmtl-condition-chaussees-reseau-routier
+  retrieved: '2026-12-13'
+  archive: sources/69a268abe41b2b9f1baa725bb6dc34bbde51ccfee8eba222af573a605fabf958.html
+  id: mtl-pavement-survey-campaigns-2010-2024
+  statement: 'Montreal''s pavement condition dataset lists 6 survey campaigns by multifunction vehicle from 2010
+    to 2024: two of the complete network, three of the arterial network and one of the local network.'
+  value: 6
+  unit: pavement survey campaigns
+  period: 2010-2024
+  kind: program_output
+  method: Count of the campaigns listed in the description of the 'Indicateurs de condition des chaussées du réseau
+    routier' dataset on Données Québec (2024 arterial, 2022 local, 2020 and 2018 arterial, 2015 and 2010 complete
+    network).
+  confidence: provisional
+  caveats: The page says campaigns are run from time to time ('ponctuellement') and lists those of recent years,
+    so earlier campaigns may exist. It names the index (PCI under ASTM D6433, with IRI as an option) but gives no
+    index values, scale cut-offs or share of the network surveyed.
+- source_url: https://www.donneesquebec.ca/recherche/fr/dataset/vmtl-requete-311
+  retrieved: '2026-12-13'
+  archive: sources/a0ff2c2a11ac7f2bbd1d9baefff3ab6480e3501272e746a0cc7b7e28052cdf94.html
+  id: mtl-311-requests-created-yearly-all-types
+  statement: Montreal's 311 dataset description says that from an annual average of one million calls, 750,000 requests
+    of all types are created; the rest are general questions answered on the spot.
+  value: 750000
+  unit: 311 requests a year (all request types)
+  period: dataset description as retrieved December 2026
+  kind: reported_demand
+  method: 'Read from the description of the ''Demandes de services citoyennes (Requêtes 311)'' dataset on Données
+    Québec: ''Pour une moyenne annuelle d''un million d''appels, 750 000 demandes sont créées.'' No year is given
+    for the average.'
+  confidence: provisional
+  caveats: Covers every kind of 311 request, not potholes alone, and is given for the phone channel; the years behind
+    the average are not stated. Boroughs record and process requests differently. It counts what residents ask for
+    and does not measure road condition.
