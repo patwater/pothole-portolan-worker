@@ -47,3 +47,7 @@ One claim, provisional, by `scripts/extract_washington_dc.py`: DDOT's request re
 - **DDOT pavement map service (`dc-pavement-map-layers`).** A layer list only: PCI layers for fiscal years 2012, 2013 and 2014 and an IRI (International Roughness Index) layer for fiscal year 2014, with fields by ward, ANC, quadrant and lane. It holds no values, and its newest condition layer is FY2014. Mentioned in the dossier's prose as part of the data regime, with no figure.
 - **311 (`dc-311-2026`).** The data.gov catalog entry for the 2026 dataset, published by the Office of Unified Communications: a description and download links, no counts. The 2025 entry was a 404 on catalog-beta.
 - **Sources wished for, written into the dossier's "what could not be found":** DDOT's own PCI dataset on opendata.dc.gov (the archived catalog entries pointed to Montgomery County instead); the PavementConditionIndex feature service (three temporary network failures); aggregate statistics queries on that service and on the 311 ServiceRequests feature service (layer 21), grouped by service code and year, with no records; DDOT's Transportation Asset Management Plan and PaveDC plan (both linked in the DDOT site's navigation); DDOT's performance plan or KPI reports for pothole repair times; and DDOT's paving budget.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_washington_dc.py` re-derived the one claim through html.parser, reading the moratorium heading and its description separately (both say five years): supported.

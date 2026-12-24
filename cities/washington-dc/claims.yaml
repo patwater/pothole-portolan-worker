@@ -12,6 +12,6 @@
   kind: policy
   method: Read from DDOT's request repairs page, which links a list of streets under the moratorium (the text says
     five).
-  confidence: provisional
+  confidence: supported
   caveats: A rule protecting new pavement from utility cuts, not a measure of condition or repair. The page gives
     no count of streets under the moratorium.
