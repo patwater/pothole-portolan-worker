@@ -36,3 +36,14 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Discover result (2026-12-14)
 
 6 sources listed, found by web search only; no page was opened. Madrid publishes its citizen reports (Avisa Madrid) as yearly open data files with field documentation and a category guide, and the transparency portal has an older two-year summary. No pavement condition report turned up. Open after this run: the pavement category codes and whether the city publishes a condition index.
+
+## Extract result (2026-12-24)
+
+Seven claims written, all provisional, by `scripts/extract_madrid.py`. Sources are in Spanish; numbers use a dot for thousands.
+
+- **Transparency portal summary, Datos de avisos 2016-2017 (April 2018).** All citizen reports received: 517,344 in 2017 and 546,052 in 2016 (the twelve months add to each total, and the 2017 district table agrees). Table 4 splits 2017 by section and anomaly by month; its pavements row (PAVIMENTOS) has no annual total, so the 2017 figure, 33,777, is the sum of its twelve months, 6.5 percent of all reports. February was the busiest month (3,945) and August the quietest (1,864). The section table's monthly totals match table 1. All of these are reported demand, not condition, and the pavements section is not defined in any archived source.
+- **datos.gob.es record of the Avisos ciudadanos dataset.** Yearly files for 13 years, 2014 to 2026, in 47 downloads; coverage 2014-01-01 to 2026-12-18, updated daily. The files moved from the AVISA2 system to the Avisos Madrid application (SIC) in 2018. No counts.
+- **Madrid open data page for the 2023 file of processed reports.** The data dictionary lists 27 fields per report, including two category levels, received and resolved dates and times, street name and number and coordinates. Record-level, so only aggregates may ever be taken. The file itself (85.0 MB CSV) was not archived.
+- **Not found in the archive:** any pavement condition survey or index, any paving budget (a euro spending figure would be held back by extract_common.run under proposal 2026-12-13-001 in any case), any repair output, and any pothole-specific category. The field documentation (HTTP 404), the June 2024 category guide (robots.txt 403) and the conference presentation on infrastructure technology (HTTP 404) were unavailable.
+
+**Sources wished for, for a later Discover:** an aggregate of the yearly SIC files by CATEGORIA_NIVEL1 and NIVEL2 (computed from the CSV, aggregates only), giving recent pavement report counts and resolution times; the city's paving plan (Plan de asfaltado / operación asfalto) figures for square metres resurfaced and budget; any municipal pavement inventory or condition index; the current category guide.
