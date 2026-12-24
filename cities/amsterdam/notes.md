@@ -47,3 +47,7 @@ Four claims written, all provisional, by `scripts/extract_amsterdam.py`; one hel
 - **Not found:** any pavement condition measure, any count of public space reports about road surfaces, any road maintenance budget or repair output.
 
 **Sources wished for, for a later Discover (in Dutch):** the city's own open data portal (data.amsterdam.nl) for Signalen report aggregates by category (wegen, verkeer, straatmeubilair; bestrating); the city's road management plan or beheerplan (onderhoudsplan wegen) and any CROW visual inspection (globale visuele inspectie) results; the Rekenkamer Amsterdam reports on maintenance of public space (2015 bridges report and later); the Commissie Civiele Constructies report itself; the city budget's maintenance backlog (achterstallig onderhoud) for roads.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_amsterdam.py` re-derived all 4 claims through html.parser: 1 supported (the catalog's 137 datasets, matched by the data owner facet node), 3 kept provisional (the article's bridge, quay wall and inspection-pledge figures, which are journalism reporting a commission's findings about structures, not pavement). None speculative.

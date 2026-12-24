@@ -12,7 +12,7 @@
   kind: policy
   method: Read from the dataset count on the data.overheid.nl page for the Gemeente Amsterdam catalog; the data
     owner facet gives the same number.
-  confidence: provisional
+  confidence: supported
   caveats: The theme facets put 27 of them under traffic (Verkeer) and 25 under space and infrastructure (Ruimte
     en infrastructuur); a dataset can carry more than one theme. Only the first page of results was archived, and
     none of the datasets on it concerns pavement or reports from the public.
