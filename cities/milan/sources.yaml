@@ -1,28 +1,43 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: mil-open-data
   name: Open data
   publisher: Comune di Milano
   source_type: open_data_portal
   url: https://www.comune.milano.it/en/servizi/open-data
-  status: listed
-  notes: 'The city''s open data service; may hold road work or reports data. Kinds: reported_demand, spending. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: unavailable
+  notes: 'The city''s open data service; may hold road work or reports data. Kinds: reported_demand, spending.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: not retrieved, robots.txt
+    returned HTTP 403.'
+  retrieved: '2026-12-24'
 - id: mil-strade-metropolitane
   name: Strade metropolitane
   publisher: Città metropolitana di Milano
   source_type: pavement_report
   url: https://opencms10.cittametropolitana.mi.it/export/sites/default/infrastrutture/documenti/Strade_metropolitane.pdf
   status: listed
-  notes: 'The metropolitan authority''s roads document; covers its own roads, not city streets. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  notes: 'The metropolitan authority''s roads document; covers its own roads, not city streets. Kinds:
+    policy. Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: robots.txt could
+    not be read (temporary network failure); left listed to retry later (attempt 1 of 3).'
 - id: mil-ilgiorno-rattoppi
   name: Record work to patch potholes and streets
   publisher: Il Giorno
   source_type: other
   url: https://www.ilgiorno.it/milano/cronaca/record-di-lavori-per-rattoppare-buche-e-strade-534bbba7
-  status: listed
-  notes: 'Journalism: a lead only. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'Journalism: a lead only. Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24:
+    HTTP 200, text/html, 297012 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/8dc1e1651df3ccbcfc913633afbcbe567b5a42df624e081a8c8b3d3c4e56d36c.html
+  robots_checked: true
 - id: mil-autoit-risarcimenti-2025
   name: Potholes in Milan and denied compensation claims (July 2025)
   publisher: auto.it
   source_type: other
   url: https://www.auto.it/news/attualita/2025/07/23-8284672/attualita_buche-stradali-milano-risarcimenti
-  status: listed
-  notes: 'Journalism: a lead only. Points to the city''s claims figures. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'Journalism: a lead only. Points to the city''s claims figures. Listed by Discover 2026-12-15
+    from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html, 196094 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/6c12ca505a4aba015f70d732d304803d37367aed7f5f137b06f35ab6997d78d0.html
+  robots_checked: true
