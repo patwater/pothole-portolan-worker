@@ -52,3 +52,7 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Assess result (2026-12-24)
 
 `scripts/assess_ottawa.py` re-derived all 27 claims by a second path: table rows from `pdftotext -raw` lines, and, for the two charts whose labels raw mode scrambles (the roads condition profile and the average age), word positions from `pdftotext -bbox`, taking the figures on the Roads bar's line left to right. 16 supported, 11 kept provisional, none speculative. The roads gap equals need less funding, and the 2022 plan's three class differences add up to its cost less its planned investment. Kept provisional: the chart-read average age, the 2033 expected and target PQI, the modelled renewal need and gap, the 2022 plan's preliminary cost estimates, and the two equity-area PQI figures (the areas are not defined in the archived text).
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all 27 claims (16 supported, 11 provisional). Condition: the average PQI for 2019 and 2023 with the survey method and cycles, the replacement-cost condition profile and the equity-area averages. Demand and pothole repair: none, said plainly, because every ottawa.ca page was refused. Spending: the 2025 plan's roads inventory, valuation, renewal need, funding, gap and funding ratio, and the 2022 plan's resurfacing funding difference by road class, kept apart from the 2025 figures because the 2022 price year is not stated. The 2033 expected and target PQI appear in the summary as forecasts and targets, not as measurements.
