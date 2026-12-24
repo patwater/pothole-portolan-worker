@@ -51,3 +51,7 @@ Seven claims written, all provisional, by `scripts/extract_madrid.py`. Sources a
 ## Assess result (2026-12-24)
 
 `scripts/assess_madrid.py` re-derived all 7 claims by a second path (the summary PDF's `pdftotext -raw` lines, each table row one line, figures re-added; the two portal pages through html.parser): 4 supported, 3 kept provisional, none speculative. The yearly-file count from the datos.gob.es record matches the year headings on Madrid's own portal page (2014 to 2026). The section table's grand total (517,344) equals table 1's 2017 total, so the pavements share is taken over the same base. Kept provisional: the three pavements figures, because the PAVIMENTOS section is not defined in any archived source and the annual figure is a sum the source does not print.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all 7 claims (4 supported, 3 provisional). The dossier says plainly that no condition survey, spending, repair output or response time was found, and that the only pavement report count is from 2017. The two personal-data warnings are the publisher's office contact email in the PDF footer and on the national catalog page; neither is a resident's data, and neither is reproduced in the dossier.
