@@ -53,3 +53,7 @@ Eleven claims written, all provisional, by `scripts/extract_cape_town.py`; one h
 ## Assess result (2026-12-24)
 
 `scripts/assess_cape_town.py` re-derived all 11 claims by a second path (`pdftotext -raw` lines for both reports, which print the 2023 report's columns in order; html.parser for the release; the GOOD archive decompressed and read through html.parser): 3 supported (the Maitland 38% share, the C3 founding year, the 2023/24 request total), 8 kept provisional (approximate backlog figures, the inferred period of the 440 km, the Maitland change, the release's unclear base for the 3%, and the three GOOD party figures). None speculative.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from 10 of the 11 claims. The C3 founding year (`cpt-c3-system-established`) is left out of the prose because the renderer formats a year value with a thousands separator (it would read "2,007"); a later extract could restate it with a unit that renders well. The backlog and resurfacing figures sit under Spending and repair performance as estimates of work needed, and the condition section says plainly that no index or survey was found. The GOOD party figures are attributed as a political statement quoting an unarchived city report. The four personal-data warnings are three PDFs flagged for hand review and the GOOD page's site email; the dossier reproduces none of them.
