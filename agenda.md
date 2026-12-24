@@ -58,11 +58,6 @@ These five are a proposal for the supervisor to confirm. The one-line regime des
 40. amsterdam: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a city under a national inspection standard with open report data.
 41. cape-town: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a second South African city, with the city itself rather than an agency holding the data.
 42. seoul: added by the supervisor on 2026-12-14 (owner request to scout more cities, open data first). Hypothesis: tests a city that may count repairs directly rather than complaints.
-
-## Research questions
-
-- Which cities publish both a condition index and a record-level demand feed, and how do the two relate?
-- How many cities publish the share of their network that was actually surveyed?
 43. houston: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a very large Sun Belt city where drainage and streets may share a budget.
 44. dallas: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a city where a pavement condition index meets bond programme reporting.
 45. phoenix: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a hot, dry city where heat rather than freeze and thaw drives pavement wear.
@@ -80,3 +75,8 @@ These five are a proposal for the supervisor to confirm. The one-line regime des
 57. brisbane: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a large single council that owns most of its city's road network.
 58. taipei: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests an East Asian city whose citizen hotline reports are open data.
 59. santiago: added by the supervisor on 2026-12-15 (owner request to scout seventeen more cities, open data first). Hypothesis: tests a fragmented metropolis where the national level may hold the data.
+
+## Research questions
+
+- Which cities publish both a condition index and a record-level demand feed, and how do the two relate?
+- How many cities publish the share of their network that was actually surveyed?
