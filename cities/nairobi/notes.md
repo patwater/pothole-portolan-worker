@@ -53,3 +53,7 @@ Two claims written by `scripts/extract_nairobi.py`, both from Nairobi City Count
 - **No figures.** The two Auditor-General entries are Parliament library item pages; the PDFs behind them (the urban roads authority's Road Maintenance Levy Fund account for the year to June 2023, and its own accounts for the year to June 2024) were not archived. The Standard and Business Daily stories are leads only. The Business Daily story points to the Kenya Roads Board's road condition survey, which is the source to fetch.
 
 **Sources wished for** (not listed now; the goal of this run is a draft from what is archived): the three Kenya Roads Board documents already listed (fetch failed on robots.txt), the two Auditor-General report PDFs linked from the item pages, the urban roads authority's accounts at a working address, the Controller of Budget's county budget implementation review for Nairobi (actual spending on roads), and any county or national road condition survey that breaks out Nairobi. No complaints channel publishing counts has been found.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_nairobi.py` re-derived both claims from the budget's `pdftotext -raw` lines and recomputed each share from the row's shilling figures and the county total row; both agree to two decimals. Both kept provisional: shares of a submitted budget for a vote that covers more than roads.
