@@ -39,7 +39,7 @@
   method: Read from Table 1.1, PCI ranges by percent, of the 2025 pavement evaluation report prepared by Roadway
     Asset Services for Cincinnati's Department of Transportation and Engineering (dated March 2026) (percent of
     network miles column).
-  confidence: provisional
+  confidence: supported
   caveats: By area the same band holds 5.8 percent of rated pavement. Shares are of the 984.43 centerline miles
     that received a PCI.
   condition_index:
@@ -64,7 +64,7 @@
   method: Read from Table 1.1, PCI ranges by percent, of the 2025 pavement evaluation report prepared by Roadway
     Asset Services for Cincinnati's Department of Transportation and Engineering (dated March 2026) (percent of
     network miles column).
-  confidence: provisional
+  confidence: supported
   caveats: By area the same band holds 12.6 percent of rated pavement. Shares are of the 984.43 centerline miles
     that received a PCI.
   condition_index:
@@ -89,7 +89,7 @@
   method: Read from Table 1.1, PCI ranges by percent, of the 2025 pavement evaluation report prepared by Roadway
     Asset Services for Cincinnati's Department of Transportation and Engineering (dated March 2026) (percent of
     network miles column).
-  confidence: provisional
+  confidence: supported
   caveats: By area the same band holds 27.7 percent of rated pavement. Shares are of the 984.43 centerline miles
     that received a PCI.
   condition_index:
@@ -114,7 +114,7 @@
   method: Read from Table 1.1, PCI ranges by percent, of the 2025 pavement evaluation report prepared by Roadway
     Asset Services for Cincinnati's Department of Transportation and Engineering (dated March 2026) (percent of
     network miles column).
-  confidence: provisional
+  confidence: supported
   caveats: By area the same band holds 24.5 percent of rated pavement. Shares are of the 984.43 centerline miles
     that received a PCI.
   condition_index:
@@ -139,7 +139,7 @@
   method: Read from Table 1.1, PCI ranges by percent, of the 2025 pavement evaluation report prepared by Roadway
     Asset Services for Cincinnati's Department of Transportation and Engineering (dated March 2026) (percent of
     network miles column).
-  confidence: provisional
+  confidence: supported
   caveats: By area the same band holds 13.7 percent of rated pavement. Shares are of the 984.43 centerline miles
     that received a PCI.
   condition_index:
@@ -164,7 +164,7 @@
   method: Read from Table 1.1, PCI ranges by percent, of the 2025 pavement evaluation report prepared by Roadway
     Asset Services for Cincinnati's Department of Transportation and Engineering (dated March 2026) (percent of
     network miles column).
-  confidence: provisional
+  confidence: supported
   caveats: By area the same band holds 14.1 percent of rated pavement. Shares are of the 984.43 centerline miles
     that received a PCI.
   condition_index:
@@ -189,7 +189,7 @@
   method: Read from Table 1.1, PCI ranges by percent, of the 2025 pavement evaluation report prepared by Roadway
     Asset Services for Cincinnati's Department of Transportation and Engineering (dated March 2026) (percent of
     network miles column).
-  confidence: provisional
+  confidence: supported
   caveats: By area the same band holds 1.6 percent of rated pavement. Shares are of the 984.43 centerline miles
     that received a PCI.
   condition_index:
@@ -238,7 +238,7 @@
   kind: program_output
   method: Read from Table 3.1, inspection breakdown, of the 2025 pavement evaluation report prepared by Roadway
     Asset Services for Cincinnati's Department of Transportation and Engineering (dated March 2026).
-  confidence: provisional
+  confidence: supported
   caveats: That is 97.27 percent of the network. The rest was not collected because it was not accessible, gated,
     under construction or for other reasons the table lists.
 - source_url: https://vendorselfservice.cincinnati-oh.gov/sites/dote/assets/Street%20Rehab%20Program/Cincinnati-2025-Results-of-Pavement-Condition-Survey-Final-Report.pdf
@@ -253,7 +253,7 @@
   method: Read from Table 6.7, asphalt distress breakdown by percentage of segments, of the 2025 pavement evaluation
     report prepared by Roadway Asset Services for Cincinnati's Department of Transportation and Engineering (dated
     March 2026).
-  confidence: provisional
+  confidence: supported
   caveats: A segment counts if it shows any pothole of that severity. The survey ran from August to September, after
     the late-winter season when potholes mostly form, and covered one lane per section.
   condition_index:
@@ -278,7 +278,7 @@
   method: Read from Table 6.7, asphalt distress breakdown by percentage of segments, of the 2025 pavement evaluation
     report prepared by Roadway Asset Services for Cincinnati's Department of Transportation and Engineering (dated
     March 2026).
-  confidence: provisional
+  confidence: supported
   caveats: A segment counts if it shows any pothole of that severity. The survey ran from August to September, after
     the late-winter season when potholes mostly form, and covered one lane per section.
   condition_index:
@@ -347,7 +347,7 @@
   period: '2026'
   kind: policy
   method: Read from the Street Rehabilitation Program page of Cincinnati's Department of Transportation and Engineering.
-  confidence: provisional
+  confidence: supported
   caveats: A lane mile is 10 feet wide by 1 mile long. The February 2023 public services release gives the patched
     network as over 3,000 lane miles.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
@@ -368,7 +368,8 @@
   retrieved: '2026-12-21'
   archive: sources/d10f9ae2ca4d9f73bc9daacbd27c525f68a418e863ee2847d54ceae8421a6147.html
   id: cin-lane-miles-rehabbed-per-year-stated
-  statement: Cincinnati's program page says the city rehabilitates approximately 50 to 100 lane miles a year.
+  statement: Cincinnati's program page, as it read in 2026, says the city rehabilitates approximately 50 to 100
+    lane miles a year.
   value: 50 to 100
   unit: lane miles per year
   period: '2026'
@@ -411,7 +412,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2018 column).
-  confidence: provisional
+  confidence: supported
   caveats: Budgeted amounts, not money spent, rounded to the nearest hundred thousand dollars.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -425,7 +426,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2019 column).
-  confidence: provisional
+  confidence: supported
   caveats: Budgeted amounts, not money spent, rounded to the nearest hundred thousand dollars.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -439,7 +440,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2020 column).
-  confidence: provisional
+  confidence: supported
   caveats: Budgeted amounts, not money spent, rounded to the nearest hundred thousand dollars.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -453,7 +454,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2021 column).
-  confidence: provisional
+  confidence: supported
   caveats: Budgeted amounts, not money spent, rounded to the nearest hundred thousand dollars.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -467,7 +468,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2022 column).
-  confidence: provisional
+  confidence: supported
   caveats: Budgeted amounts, not money spent, rounded to the nearest hundred thousand dollars.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -481,7 +482,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2023 column).
-  confidence: provisional
+  confidence: supported
   caveats: Budgeted amounts, not money spent, rounded to the nearest hundred thousand dollars.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -525,7 +526,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2018 column).
-  confidence: provisional
+  confidence: supported
   caveats: Budgeted amounts, not money spent, rounded to the nearest hundred thousand dollars.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -539,7 +540,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2019 column).
-  confidence: provisional
+  confidence: supported
   caveats: Budgeted amounts, not money spent, rounded to the nearest hundred thousand dollars.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -553,7 +554,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2020 column).
-  confidence: provisional
+  confidence: supported
   caveats: Budgeted amounts, not money spent, rounded to the nearest hundred thousand dollars.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -567,7 +568,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2021 column).
-  confidence: provisional
+  confidence: supported
   caveats: Budgeted amounts, not money spent, rounded to the nearest hundred thousand dollars.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -581,7 +582,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2018 column).
-  confidence: provisional
+  confidence: supported
   caveats: A unit cost as the page reports it, not a total.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -595,7 +596,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2019 column).
-  confidence: provisional
+  confidence: supported
   caveats: A unit cost as the page reports it, not a total.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -609,7 +610,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2020 column).
-  confidence: provisional
+  confidence: supported
   caveats: A unit cost as the page reports it, not a total.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -623,7 +624,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2021 column).
-  confidence: provisional
+  confidence: supported
   caveats: A unit cost as the page reports it, not a total.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -637,7 +638,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2022 column).
-  confidence: provisional
+  confidence: supported
   caveats: A unit cost as the page reports it, not a total.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -651,7 +652,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2023 column).
-  confidence: provisional
+  confidence: supported
   caveats: A unit cost as the page reports it, not a total.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -680,7 +681,7 @@
   kind: program_output
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2018 column).
-  confidence: provisional
+  confidence: supported
   caveats: A count of work done, not a measure of pavement condition. Lane miles completed in a season may be funded
     from several prior fiscal years.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
@@ -695,7 +696,7 @@
   kind: program_output
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2019 column).
-  confidence: provisional
+  confidence: supported
   caveats: A count of work done, not a measure of pavement condition. Lane miles completed in a season may be funded
     from several prior fiscal years.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
@@ -710,7 +711,7 @@
   kind: program_output
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2020 column).
-  confidence: provisional
+  confidence: supported
   caveats: A count of work done, not a measure of pavement condition. Lane miles completed in a season may be funded
     from several prior fiscal years.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
@@ -725,7 +726,7 @@
   kind: program_output
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2021 column).
-  confidence: provisional
+  confidence: supported
   caveats: A count of work done, not a measure of pavement condition. Lane miles completed in a season may be funded
     from several prior fiscal years.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
@@ -740,7 +741,7 @@
   kind: program_output
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2022 column).
-  confidence: provisional
+  confidence: supported
   caveats: A count of work done, not a measure of pavement condition. Lane miles completed in a season may be funded
     from several prior fiscal years.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
@@ -755,7 +756,7 @@
   kind: program_output
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2023 column).
-  confidence: provisional
+  confidence: supported
   caveats: A count of work done, not a measure of pavement condition. Lane miles completed in a season may be funded
     from several prior fiscal years.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
@@ -801,7 +802,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2018 column).
-  confidence: provisional
+  confidence: supported
   caveats: A unit cost as the page reports it, not a total.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -815,7 +816,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2019 column).
-  confidence: provisional
+  confidence: supported
   caveats: A unit cost as the page reports it, not a total.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -829,7 +830,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2020 column).
-  confidence: provisional
+  confidence: supported
   caveats: A unit cost as the page reports it, not a total.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -843,7 +844,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2021 column).
-  confidence: provisional
+  confidence: supported
   caveats: A unit cost as the page reports it, not a total.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -857,7 +858,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2022 column).
-  confidence: provisional
+  confidence: supported
   caveats: A unit cost as the page reports it, not a total.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -871,7 +872,7 @@
   kind: spending
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2023 column).
-  confidence: provisional
+  confidence: supported
   caveats: A unit cost as the page reports it, not a total.
 - source_url: https://cincinnati-oh.gov/dote/street-sidewalk-rehab/street-rehabilitation-program
   retrieved: '2026-12-21'
@@ -900,7 +901,7 @@
   kind: program_output
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2018 column).
-  confidence: provisional
+  confidence: supported
   caveats: A count of work done, not a measure of pavement condition. Lane miles completed in a season may be funded
     from several prior fiscal years. No preventive maintenance was done in fiscal 2021, because of the COVID-19
     pandemic.
@@ -916,7 +917,7 @@
   kind: program_output
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2019 column).
-  confidence: provisional
+  confidence: supported
   caveats: A count of work done, not a measure of pavement condition. Lane miles completed in a season may be funded
     from several prior fiscal years. No preventive maintenance was done in fiscal 2021, because of the COVID-19
     pandemic.
@@ -932,7 +933,7 @@
   kind: program_output
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2020 column).
-  confidence: provisional
+  confidence: supported
   caveats: A count of work done, not a measure of pavement condition. Lane miles completed in a season may be funded
     from several prior fiscal years. No preventive maintenance was done in fiscal 2021, because of the COVID-19
     pandemic.
@@ -948,7 +949,7 @@
   kind: program_output
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2022 column).
-  confidence: provisional
+  confidence: supported
   caveats: A count of work done, not a measure of pavement condition. Lane miles completed in a season may be funded
     from several prior fiscal years. No preventive maintenance was done in fiscal 2021, because of the COVID-19
     pandemic.
@@ -964,7 +965,7 @@
   kind: program_output
   method: Read from the cost-of-street-rehab-by-lane-mile table on the Street Rehabilitation Program page of Cincinnati's
     Department of Transportation and Engineering (FY 2023 column).
-  confidence: provisional
+  confidence: supported
   caveats: A count of work done, not a measure of pavement condition. Lane miles completed in a season may be funded
     from several prior fiscal years. No preventive maintenance was done in fiscal 2021, because of the COVID-19
     pandemic.
@@ -1012,7 +1013,7 @@
   period: '2026'
   kind: policy
   method: Read from the Pothole Repair on City Street request page of 311Cincy (the text says two weeks).
-  confidence: provisional
+  confidence: supported
   caveats: The page says high volume and bad weather can lengthen the timeline. The 2023 internal audit found the
     only metric then in use was that potholes be filled within a reasonable amount of time. Highways and their ramps
     belong to the state and private streets are not repaired.

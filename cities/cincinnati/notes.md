@@ -47,3 +47,7 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 - **Not used for figures:** the WCPO story (February 2024; journalism, a lead to a DOTE report to council giving a PCI of 70) and the 2017 CincyInsights launch release (no figure).
 
 **Sources wished for:** the CincyInsights pothole dashboard or its open data dataset (yearly pothole request counts and days to close, aggregated); the DOTE report to council that WCPO cites; the city's approved capital budget for street rehabilitation; the 311 condition-rating page (HTTP 404 at fetch).
+
+## Assess result (2026-12-24)
+
+`scripts/assess_cincinnati.py` re-derived all 66 claims by a second path (the report's `pdftotext -raw` lines, the city pages through html.parser, the rehab table read cell by cell after each row label): 45 supported, 21 kept provisional, none speculative. The band table's miles sum to the rated total of 984.43, and the network PCI (61) and backlog share (21.6 percent) are each stated twice in the report and agree. Kept provisional: the network PCI (the scenarios start from 60.3 and the city page says 67), the backlog share (its cut at 40 does not match the band table), the undated page PCI, the three budget-model figures, the approximate 25 million dollar program and the stated 50 to 100 lane miles, every FY2024 and FY2025 table figure (estimates), the six-week 2023 counts, and the two audit figures. Before this run the stated-range statement was amended to name its year.

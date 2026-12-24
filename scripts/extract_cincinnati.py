@@ -225,7 +225,8 @@ def build(root):
     rng = r.get(r"We rehabilitate approximately (\d+ to \d+) lane miles per year out of the estimated", "lane miles a year")
     claims.append(led.base(
         REHAB, id="cin-lane-miles-rehabbed-per-year-stated",
-        statement=f"Cincinnati's program page says the city rehabilitates approximately {rng} lane miles a year.",
+        statement=f"Cincinnati's program page, as it read in 2026, says the city rehabilitates approximately {rng} lane miles a "
+                  "year.",
         value=rng, unit="lane miles per year", period="2026", kind="program_output",
         method=f"Read from {REHAB_DOC}.",
         confidence="provisional",
