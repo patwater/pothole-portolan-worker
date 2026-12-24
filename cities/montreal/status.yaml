@@ -1,6 +1,6 @@
-stage: queued
+stage: drafted
 blocked_on: null
 last_run:
-  behavior: publish
+  behavior: draft
   date: '2026-12-24'
   workflow_run: duet-20261224

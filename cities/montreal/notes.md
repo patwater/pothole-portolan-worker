@@ -72,3 +72,7 @@ No spending figure is in the archive, so the non-dollar currency hold (proposal 
 ## Draft result (2026-12-24)
 
 `dossier.md` written from the four claims. Condition is described in words (PCI under ASTM D6433, IRI optional, six campaigns) with no measured value; demand gives only the all-types 311 average; repair covers the arterial range, mechanised filling and crack sealing. The missing datasets are listed under what could not be found.
+
+## Draft, revised (2026-12-24)
+
+The summary's opening comparison with other cities was dropped, since nothing archived supports it, and a repeated phrase was removed. The queued draft is withdrawn for re-rendering.

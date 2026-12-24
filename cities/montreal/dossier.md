@@ -9,7 +9,7 @@ ledger: claims.yaml
 
 ## Summary
 
-Montreal publishes more pothole and pavement data than most cities, as open datasets of pavement condition surveys, of mechanised pothole filling and of 311 requests, but none of the files themselves could be read for this dossier, because the servers that hold them refused this project's fetcher under their robots.txt rules. What remains are the city's own statements about its programs. It puts its yearly pothole repairs at {{claim:mtl-potholes-repaired-arterial-yearly}}, on the arterial network alone, and its condition dataset lists {{claim:mtl-pavement-survey-campaigns-2010-2024}} carried out by instrumented vehicles. No condition score, request count for potholes or spending figure could be archived, and a request count would not measure the pavement in any case.
+Montreal publishes open datasets of pavement condition surveys, of mechanised pothole filling and of 311 requests, but none of the files themselves could be read for this dossier, because the servers that hold them refused this project's fetcher under their robots.txt rules. What remains are the city's own statements about its programs. It puts its yearly pothole repairs at {{claim:mtl-potholes-repaired-arterial-yearly}}, not counting the boroughs' own work, and its condition dataset lists {{claim:mtl-pavement-survey-campaigns-2010-2024}} carried out by instrumented vehicles. No condition score, request count for potholes or spending figure could be archived, and a request count would not measure the pavement in any case.
 
 Every number below carries a footnote with its source address, retrieval date, archived copy, method and caveats. The sources are in French; the methods are given in English.
 
