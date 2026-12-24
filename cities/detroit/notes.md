@@ -45,3 +45,7 @@ One claim written, provisional and `policy`, by `scripts/extract_detroit.py`. De
 - **SEMCOG pavement page:** not used for figures. Its poor-condition shares (2004, 2012 and a later summer) are for the whole SEMCOG region; the page names Detroit only in SEMCOG's own address. Its PASER description (1 to 10, good 8 to 10, fair 5 to 7, poor 1 to 4, visual inspection, collected each summer and fall) is the regional rating system and is mentioned in prose only. The script stops if the page later names Detroit elsewhere.
 
 **Sources wished for:** the 2025 TAMP PDF; the city's pothole repair page; the DPW FY2024 budget response; the Improve Detroit CSV or ArcGIS layer (aggregate pothole requests by year and median days to close); SEMCOG's PASER data for roads within Detroit (available on request, or through the Michigan Transportation Asset Management Council's dashboards); the city budget's street fund and road bond figures.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_detroit.py` re-derived the one claim from the page's JSON-LD dataset description, a separate copy of the text: ten departments, supported.
