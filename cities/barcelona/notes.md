@@ -36,3 +36,15 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Discover result (2026-12-14)
 
 4 sources listed, found by web search only; no page was opened. Barcelona's IRIS system for incidents and complaints is published as yearly open data files, and the transparency portal holds an answer to an access request about urban pavement incidents. No pavement condition survey turned up. Open after this run: the IRIS category for the roadway, and whether the city publishes any pavement condition index.
+
+## Extract result (2026-12-24)
+
+14 claims written, all provisional, by `scripts/extract_barcelona.py`. Sources are in Catalan (and the request in Spanish); methods are in English. Numbers use the Catalan convention (a dot for thousands, a comma for decimals) and are read with `num_es`.
+
+- **Mobility and Infrastructure service charter** (Carta de Serveis, updated 6 June 2023). Square metres of pavement renewed and repaired, 2018 to 2022 (219,234; 132,812; 77,692; 50,395; 85,191), read from two tables that agree; the 45-day target for programmed, priority Level 1 paving works (90 percent) and the share achieved each year (91.00, 42.86, 36.15, 42 and 45.27 percent). The charter's other indicators (signals, escalators, lifts, signs, crossings) are not pavement figures; its 30-day complaint response maximum applies to all complaints.
+- **Transparency resolution, file 2024_EXP_2931065** (request of 18 September 2024, signed 4 November 2024). 174 court cases in progress over accidents and injuries tied to poor pavement, and 822 case files the legal services said they would have to review one by one to give the amounts of final judgments (that part was declined as too large a task). The archived copy is a print of a redacted document; several sentences are cut off, and the one introducing the 822 files is among them, so the claim states only what the sentence says. The spreadsheet of Bcn Butxaca app reports on pavement by district, 2019 to 2023, that the resolution says was delivered with it is not in the archive. No personal names from the document are used.
+- **IRIS catalog record** (datos.gob.es). Lists 24 downloads, yearly CSV and XML files for 2014 to 2025, with no counts.
+- **Unavailable:** the IRIS resource on Open Data BCN (robots.txt HTTP 403).
+- No spending figure was found, so the currency hold (proposal 2026-12-13-001) did not apply here.
+
+**Sources wished for:** an aggregate of IRIS requests in the roadway and pavement categories by year (the yearly CSVs are large and record-level, so an aggregate query or a city summary would be needed); the Excel annex to the transparency resolution; any pavement condition survey or index for the city's roads (none was found by Discover); the street maintenance line of the municipal budget; a newer service charter with 2023 and later figures.
