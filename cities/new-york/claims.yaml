@@ -209,3 +209,35 @@
   confidence: provisional
   caveats: An audit sample, not a citywide measure. The completed orders (99 percent of the sample) had been open
     from one to 2494 days; 14 orders were still open on April 16, 2002.
+- source_url: https://catalog.data.gov/dataset/street-pavement-rating
+  retrieved: '2026-12-13'
+  archive: sources/e5e48fa989fccb5b1219f9d524b246cc2ad2643692122d54b83cac3dc85924bb.html
+  id: nyc-pavement-rating-good-min
+  statement: New York City's street pavement rating, a 1 to 10 scale set by inspectors, rates a street good from
+    8 to 10, as the dataset's 2026 catalog description states.
+  value: 8
+  unit: rating points (1 to 10 scale)
+  period: 2026 (catalog description)
+  kind: policy
+  method: 'Read from the description on the data.gov catalog page for the Street Pavement Ratings dataset: Good
+    8.00 to 10, Fair 4.00 to 7.00 (7 is good on local streets), Poor 1.00 to 3.00.'
+  confidence: provisional
+  caveats: NYC DOT's catalog description of the Street Pavement Ratings dataset, as retrieved in 2026. Inspectors
+    rate pavement on a 1 to 10 scale; fair is 4 to 7, except that on local streets a 7 counts as good. The catalog
+    page gives no shares, no survey year and no share of streets rated.
+- source_url: https://catalog.data.gov/dataset/street-pavement-rating
+  retrieved: '2026-12-13'
+  archive: sources/e5e48fa989fccb5b1219f9d524b246cc2ad2643692122d54b83cac3dc85924bb.html
+  id: nyc-pavement-rating-poor-max
+  statement: New York City's street pavement rating, a 1 to 10 scale set by inspectors, rates a street poor from
+    1 to 3, as the dataset's 2026 catalog description states.
+  value: 3
+  unit: rating points (1 to 10 scale)
+  period: 2026 (catalog description)
+  kind: policy
+  method: 'Read from the description on the data.gov catalog page for the Street Pavement Ratings dataset: Good
+    8.00 to 10, Fair 4.00 to 7.00 (7 is good on local streets), Poor 1.00 to 3.00.'
+  confidence: provisional
+  caveats: NYC DOT's catalog description of the Street Pavement Ratings dataset, as retrieved in 2026. Inspectors
+    rate pavement on a 1 to 10 scale; fair is 4 to 7, except that on local streets a 7 counts as good. The catalog
+    page gives no shares, no survey year and no share of streets rated.

@@ -55,3 +55,9 @@ Fourteen claims written, all provisional, all from two NYC Comptroller audit pag
 The dataset queries themselves wait on proposal `queue/proposals/2026-12-13-002-register-new-york-datasets.md`, because the fetcher refuses a query on any dataset not registered in its policy and that file is supervisor-owned. Once approved: a grouped 311 query on Street Condition and Highway Condition requests by descriptor and year (groups of 10 or more, reported demand only), closed work orders by year on `x9wy-ing4` (and report-to-repair days if it has both dates), and pavement rating category by year on `6yyb-pb25`.
 
 **2026-12-24, fetch unblocked.** The `nyc-dataset-columns` source was removed. The Socrata catalog response carries metadata fields named description, contact_email and columns_description, and the personal-data check reads those names as record-level columns, so every scheduled Fetch failed on it and blocked the city (runs 49489897510 on Dec 15 and the Dec 17 run). The column names it was meant to confirm are only needed for the dataset queries that wait on proposal 2026-12-13-002, so nothing is lost now. The draft goes ahead from the archived audits and catalog pages.
+
+## Extract result (2026-12-24)
+
+Sixteen claims, from `scripts/extract_new_york.py`: the fourteen from the two Comptroller audits, unchanged, and two policy claims from the Street Pavement Ratings catalog page, the scale's good floor (8 on a 1 to 10 scale) and poor ceiling (3). The catalog page gives no shares, survey year or coverage. Stage moves to extracted; current figures still wait on proposal 2026-12-13-002 and on the MMR chapters, which failed to fetch.
+
+**Sources wished for:** the Mayor's Management Report and Preliminary MMR DOT chapters at addresses that fetch (they report the share of streets rated good and pothole repair times), the work orders metadata PDF, and the three dataset queries named in the proposal.

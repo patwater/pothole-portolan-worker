@@ -3,14 +3,15 @@
 
 Every current New York source failed to fetch on 2026-12-13: the Mayor's Management Report and
 Preliminary MMR DOT chapters, the pothole work orders metadata PDF and the mayor's September 2026
-release. The three open data pages that were archived are catalog pages with no figures in them.
+release. The three open data pages that were archived are catalog pages; the only figures in them
+are the street pavement rating scale, which this version records as two policy claims.
 What remains are three NYC Comptroller audit pages, which quote the MMR and report the auditors'
 own samples. This version takes its claims from the two pothole audits (2002 and 2016). The 2012
 audit of DOT's MMR indicators holds no pothole figure; its finding is kept in the notes.
 
 The figures are therefore historical, Fiscal Years 2001 to 2015. Aggregate queries on the city's
-311, closed pothole work order and street pavement rating datasets are listed for the next Fetch
-(see cities/new-york/notes.md).
+311, closed pothole work order and street pavement rating datasets wait on proposal
+queue/proposals/2026-12-13-002-register-new-york-datasets.md (see cities/new-york/notes.md).
 
 Run with: python3 -I scripts/extract_new_york.py [--root DIR]
 """
@@ -186,6 +187,31 @@ def build(root):
         confidence="provisional",
         caveats=f"An audit sample, not a citywide measure. The completed orders ({pct} percent of the sample) had been open "
                 f"from {lo2} to {hi2.replace(',', '')} days; 14 orders were still open on April 16, 2002."))
+
+    # ---- Street Pavement Ratings catalog page: the rating scale --------------------------------------
+    pr_id = "nyc-street-pavement-rating"
+    pr = led.arc(pr_id)
+    pr.require(r"Street Pavement Ratings Published by data\.cityofnewyork\.us", "catalog title")
+    good, fair_lo, fair_hi, poor_lo, poor_hi = pr.groups(
+        r"Ratings are based on a scale from 1 to 10, and results are grouped in the following categories: - Good \(%\) - "
+        r"ratings of (\d+)\.00 to 10 - Fair \(%\) - ratings of (\d+)\.00 to (\d+)\.00 \(except on local streets where a 7 "
+        r"is good\) - Poor \(%\) - ratings of (\d+)\.00 to (\d+)\.00", "rating categories")
+    if (int(fair_lo), int(fair_hi), int(poor_lo)) != (int(poor_hi) + 1, int(good) - 1, 1):
+        raise ExtractError("pavement rating bands are not contiguous")
+    pr.require(r"Inspectors rate roadway pavement conditions throughout the five boroughs", "rating method")
+    scale = ("NYC DOT's catalog description of the Street Pavement Ratings dataset, as retrieved in 2026. Inspectors rate "
+             "pavement on a 1 to 10 scale; fair is 4 to 7, except that on local streets a 7 counts as good. The catalog "
+             "page gives no shares, no survey year and no share of streets rated.")
+    for key, value, label in (("good-min", int(good), f"rates a street good from {good} to 10"),
+                              ("poor-max", int(poor_hi), f"rates a street poor from 1 to {poor_hi}")):
+        claims.append(led.base(
+            pr_id, id=f"nyc-pavement-rating-{key}",
+            statement=f"New York City's street pavement rating, a 1 to 10 scale set by inspectors, {label}, as the dataset's "
+                      "2026 catalog description states.",
+            value=value, unit="rating points (1 to 10 scale)", period="2026 (catalog description)", kind="policy",
+            method="Read from the description on the data.gov catalog page for the Street Pavement Ratings dataset: Good 8.00 "
+                   "to 10, Fair 4.00 to 7.00 (7 is good on local streets), Poor 1.00 to 3.00.",
+            confidence="provisional", caveats=scale))
     return claims
 
 
