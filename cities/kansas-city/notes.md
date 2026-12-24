@@ -61,3 +61,7 @@ Not sent back to discovered; the draft goes forward on what is archived. **Sourc
 ## Assess result (2026-12-24)
 
 `scripts/assess_kansas_city.py` re-derived the one claim by a second path (a regex over the archived count response, and the chart's text through html.parser): it matches, and stays provisional because the dataset's columns have not been read, so whether every row is one request opened in 2022 is not confirmed.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from the one provisional claim, under "What residents reported", with a plain account of what is missing on condition, repair performance and spending. The KSHB triage account is mentioned as journalism and a lead, without figures.
