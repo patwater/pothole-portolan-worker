@@ -1,0 +1,1387 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+<script>
+// ---- create a safe wp + lodash surface BEFORE anyone touches it ----
+(function(w){
+  // Ensure a global lodash object exists
+  var _ = w.lodash || w._ || (w._ = {});
+  if (typeof _.get !== 'function') _.get = function(obj, path, def){
+    if (obj == null) return def;
+    var p = Array.isArray(path) ? path : String(path).replace(/\[(\d+)\]/g,'.$1').split('.');
+    for (var i=0, cur=obj; i<p.length; i++){ var k=p[i]; if (!k && k!==0) continue; cur=(cur!=null)?cur[k]:undefined; if (cur===undefined) return def; obj=cur; }
+    return obj;
+  };
+  if (typeof _.flatMap !== 'function') _.flatMap = function(arr, it){
+    if (!arr) return []; var out=[], fn=it||function(x){return x;};
+    for (var i=0;i<arr.length;i++){ var v=fn(arr[i],i); if (Array.isArray(v)) for (var j=0;j<v.length;j++) out.push(v[j]); else if (v!=null) out.push(v); }
+    return out;
+  };
+  if (typeof _.isNil !== 'function') _.isNil = function(v){ return v==null; };
+  if (typeof _.default === 'undefined') _.default = _; // for bundlers expecting default export
+
+  // Ensure wp namespace exists and expose lodash on it
+  w.wp = w.wp || {};
+  w.wp.lodash = w.wp.lodash || _;
+
+  // Harmless DOM forEach polyfills
+  if (w.NodeList && !NodeList.prototype.forEach) NodeList.prototype.forEach = Array.prototype.forEach;
+  if (w.HTMLCollection && !HTMLCollection.prototype.forEach) HTMLCollection.prototype.forEach = Array.prototype.forEach;
+})(window);
+</script>
+<script>
+// Treat errors from known non-critical sources as handled
+(function(){
+  var SILENCE = [/flip\.min\.js/i, /componentsNew\.js/i, /analysis\.js/i, /frontend-inspector/i];
+
+  // Capture phase so we get it before anyone else (including WPForms)
+  window.addEventListener('error', function(e){
+    try {
+      var src = (e && (e.filename || (e.error && e.error.fileName) || '')) + '';
+      if (SILENCE.some(function(rx){ return rx.test(src); })) {
+        e.preventDefault && e.preventDefault();
+        e.stopImmediatePropagation && e.stopImmediatePropagation();
+        return true; // marks as handled
+      }
+    } catch(_) {}
+  }, true);
+
+  window.addEventListener('unhandledrejection', function(e){
+    try {
+      var msg = (e && (e.reason && (e.reason.stack || e.reason.message) || e.reason || '') ) + '';
+      if (SILENCE.some(function(rx){ return rx.test(msg); })) {
+        e.preventDefault && e.preventDefault();
+        e.stopImmediatePropagation && e.stopImmediatePropagation();
+        return true;
+      }
+    } catch(_) {}
+  }, true);
+})();
+</script>
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<script src="https://wpln.org/wp-content/plugins/wpln-core-functionality/inc/js/turbo-7.3.0.js" type="module"></script><meta name="turbo-cache-control" content="no-cache">
+	<!-- This site is optimized with the Yoast SEO Premium plugin v29.1 (Yoast SEO v29.1) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->
+	<title>From Trash Problems To Potholes, City Data Reveal Nashville’s Common Complaints | WPLN News</title>
+	<meta name="description" content="The city of Nashville now knows better than ever what bothers its residents." />
+	<link rel="canonical" href="https://wpln.drupal.publicbroadcasting.net/post/trash-problems-potholes-city-data-reveal-nashville-s-common-complaints" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="From Trash Problems To Potholes, City Data Reveal Nashville’s Common Complaints" />
+	<meta property="og:description" content="The city of Nashville now knows better than ever what bothers its residents." />
+	<meta property="og:url" content="https://wpln.org/post/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints/" />
+	<meta property="og:site_name" content="WPLN News" />
+	<meta property="article:publisher" content="https://www.facebook.com/NashvillePublicRadio/" />
+	<meta property="article:published_time" content="2019-01-14T13:27:27+00:00" />
+	<meta property="article:modified_time" content="2019-12-11T13:29:30+00:00" />
+	<meta property="og:image" content="https://wpln.org/wp-content/uploads/sites/7/2019/01/Nashville_garbage_0601.jpg" />
+	<meta property="og:image:width" content="1400" />
+	<meta property="og:image:height" content="1030" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="author" content="Tony Gonzalez" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:creator" content="@TGonzalez" />
+	<meta name="twitter:site" content="@WPLN" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="Tony Gonzalez" />
+	<meta name="twitter:label2" content="Est. reading time" />
+	<meta name="twitter:data2" content="2 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"NewsArticle","@id":"https:\/\/wpln.org\/post\/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints\/#article","isPartOf":{"@id":"https:\/\/wpln.org\/post\/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints\/"},"author":[{"@id":"https:\/\/wpln.org\/#\/schema\/person\/c8ea3d5b53f33c82989c12b09597dc8d"}],"headline":"From Trash Problems To Potholes, City Data Reveal Nashville’s Common Complaints","datePublished":"2019-01-14T13:27:27+00:00","dateModified":"2019-12-11T13:29:30+00:00","mainEntityOfPage":{"@id":"https:\/\/wpln.org\/post\/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints\/"},"wordCount":428,"publisher":{"@id":"https:\/\/wpln.org\/#organization"},"image":{"@id":"https:\/\/wpln.org\/post\/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints\/#primaryimage"},"thumbnailUrl":"https:\/\/wpln.org\/wp-content\/uploads\/sites\/7\/2019\/01\/Nashville_garbage_0601.jpg","articleSection":["WPLN News"],"inLanguage":"en-US","copyrightYear":"2019","copyrightHolder":{"@id":"https:\/\/nashvillepublicradio.org\/#organization"}},{"@type":"WebPage","@id":"https:\/\/wpln.org\/post\/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints\/","url":"https:\/\/wpln.org\/post\/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints\/","name":"From Trash Problems To Potholes, City Data Reveal Nashville’s Common Complaints | WPLN News","isPartOf":{"@id":"https:\/\/wpln.org\/#website"},"primaryImageOfPage":{"@id":"https:\/\/wpln.org\/post\/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints\/#primaryimage"},"image":{"@id":"https:\/\/wpln.org\/post\/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints\/#primaryimage"},"thumbnailUrl":"https:\/\/wpln.org\/wp-content\/uploads\/sites\/7\/2019\/01\/Nashville_garbage_0601.jpg","datePublished":"2019-01-14T13:27:27+00:00","dateModified":"2019-12-11T13:29:30+00:00","description":"The city of Nashville now knows better than ever what bothers its residents.","breadcrumb":{"@id":"https:\/\/wpln.org\/post\/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/wpln.org\/post\/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/wpln.org\/post\/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints\/#primaryimage","url":"https:\/\/wpln.org\/wp-content\/uploads\/sites\/7\/2019\/01\/Nashville_garbage_0601.jpg","contentUrl":"https:\/\/wpln.org\/wp-content\/uploads\/sites\/7\/2019\/01\/Nashville_garbage_0601.jpg","width":1400,"height":1030},{"@type":"BreadcrumbList","@id":"https:\/\/wpln.org\/post\/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/wpln.org\/"},{"@type":"ListItem","position":2,"name":"From Trash Problems To Potholes, City Data Reveal Nashville’s Common Complaints"}]},{"@type":"WebSite","@id":"https:\/\/wpln.org\/#website","url":"https:\/\/wpln.org\/","name":"WPLN News","description":"Nashville&#039;s local news and NPR station","publisher":{"@id":"https:\/\/wpln.org\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/wpln.org\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/wpln.org\/#organization","name":"WPLN News | Nashville Public Radio","url":"https:\/\/wpln.org\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/wpln.org\/#\/schema\/logo\/image\/","url":"https:\/\/wpln.org\/wp-content\/uploads\/sites\/7\/2022\/08\/wpln-news-logo-swoosh.png","contentUrl":"https:\/\/wpln.org\/wp-content\/uploads\/sites\/7\/2022\/08\/wpln-news-logo-swoosh.png","width":1200,"height":901,"caption":"WPLN News | Nashville Public Radio"},"image":{"@id":"https:\/\/wpln.org\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/NashvillePublicRadio\/","https:\/\/x.com\/WPLN"]},{"@type":"Person","@id":"https:\/\/wpln.org\/#\/schema\/person\/c8ea3d5b53f33c82989c12b09597dc8d","name":"Tony Gonzalez","image":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/secure.gravatar.com\/avatar\/65303abcb69a0c0d1a0fa3823f4f180afb17f8602a250cef4efe114e8150521f?s=96&d=mm&r=g436cac2348c7ea0335c467b8bdaccf7f","url":"https:\/\/secure.gravatar.com\/avatar\/65303abcb69a0c0d1a0fa3823f4f180afb17f8602a250cef4efe114e8150521f?s=96&d=mm&r=g","contentUrl":"https:\/\/secure.gravatar.com\/avatar\/65303abcb69a0c0d1a0fa3823f4f180afb17f8602a250cef4efe114e8150521f?s=96&d=mm&r=g","caption":"Tony Gonzalez"},"description":"Tony Gonzalez is WPLN's news director. Since 2015, he has had multiple newsroom roles, including overseeing WPLN’s special projects, producing the Curious Nashville podcast, and reporting. Since arriving in Nashville in 2011, he’s covered major breaking news, tapped into data and public records for civics stories, and featured inspiring people and unusual tales. He lives in East Nashville with his wife and second grader and dabbles in hobbies like juggling, gardening, and birdwatching.","sameAs":["https:\/\/x.com\/TGonzalez"],"url":"https:\/\/wpln.org\/post\/author\/tgonzalez\/"}]}</script>
+	<!-- / Yoast SEO Premium plugin. -->
+
+
+<meta property="og:title" content="From Trash Problems To Potholes, City Data Reveal Nashville’s Common Complaints"/>
+<meta property="og:description" content="The city of Nashville now knows better than ever what bothers its residents."/>
+<meta property="og:image" content="https://wpln.org/wp-content/uploads/sites/7/2019/01/Nashville_garbage_0601.jpg"/>
+<meta property="og:image:width" content="1400" />
+<meta property="og:image:height" content="1030" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:type" content="article"/>
+<meta property="og:article:published_time" content="2019-01-14 07:27:27"/>
+<meta property="og:article:modified_time" content="2019-12-11 07:29:30"/>
+<meta property="og:locale" content="en_US"/>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="From Trash Problems To Potholes, City Data Reveal Nashville’s Common Complaints"/>
+<meta name="twitter:description" content="The city of Nashville now knows better than ever what bothers its residents."/>
+<meta name="twitter:image" content="https://wpln.org/wp-content/uploads/sites/7/2019/01/Nashville_garbage_0601.jpg"/>
+<meta name="author" content="Tony Gonzalez"/>
+<link rel='dns-prefetch' href='//static.addtoany.com' />
+<link rel='dns-prefetch' href='//www.speakpipe.com' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='dns-prefetch' href='//use.fontawesome.com' />
+<link rel='dns-prefetch' href='//v0.wordpress.com' />
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="WPLN News &raquo; Feed" href="https://wpln.org/feed/" />
+<link rel="alternate" type="application/rss+xml" title="WPLN News &raquo; Comments Feed" href="https://wpln.org/comments/feed/" />
+	<style id="wpln-load-more-css">
+		/* Batches are invisible to the layout, so existing lists and grids are untouched. */
+		.wpln-lm-batch { display: contents; }
+
+		.wpln-load-more {
+			grid-column: 1 / -1;
+			list-style: none;
+			text-align: center;
+			margin: 2em 0;
+		}
+		.wpln-load-more__loading { display: none; }
+		.wpln-lm-batch[aria-busy="true"] .wpln-load-more__label   { display: none; }
+		.wpln-lm-batch[aria-busy="true"] .wpln-load-more__loading { display: inline; }
+		.wpln-lm-batch[aria-busy="true"] .wpln-load-more__button  { pointer-events: none; opacity: .7; }
+	</style>
+	<script id="wpln-load-more-js">
+	(function () {
+		if (window.wplnLoadMoreInit) return;
+		window.wplnLoadMoreInit = true;
+
+		var KEY = 'wplnLoadMore';
+		var RESTORE_KEY = 'wplnLoadMoreRestore';
+
+		function pageKey() { return location.pathname + location.search; }
+		function readStore(k) {
+			try { return JSON.parse(sessionStorage.getItem(k)); } catch (e) { return null; }
+		}
+		function writeStore(k, v) {
+			try {
+				if (v === null) sessionStorage.removeItem(k);
+				else sessionStorage.setItem(k, JSON.stringify(v));
+			} catch (e) {}
+		}
+		function setBusy(box, on) {
+			if (on) box.setAttribute('aria-busy', 'true'); else box.removeAttribute('aria-busy');
+		}
+		function fill(box, html) {
+			box.innerHTML = html;
+			box.setAttribute('data-wpln-loaded', '');
+		}
+
+		// Fetch one page and pull out the batch with this id.
+		function fetchBatch(url, id) {
+			return fetch(url, { credentials: 'same-origin' })
+				.then(function (r) { return r.ok ? r.text() : null; })
+				.then(function (html) {
+					if (!html) return null;
+					var doc = new DOMParser().parseFromString(html, 'text/html');
+					var b = doc.getElementById(id);
+					return b ? b.innerHTML : null;
+				})
+				.catch(function () { return null; });
+		}
+
+		// Button click: load the next batch in place.
+		window.addEventListener('click', function (e) {
+			var btn = e.target && e.target.closest ? e.target.closest('a.wpln-load-more__button') : null;
+			if (!btn) return;
+			if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // new tab etc.
+			var box = btn.closest('.wpln-lm-batch');
+			if (!box) return;
+			e.preventDefault();
+			if (box.getAttribute('aria-busy') === 'true') return;
+
+			var byKeyboard = e.detail === 0;
+			setBusy(box, true);
+			fetchBatch(btn.href, box.id).then(function (html) {
+				if (html === null) { window.location.href = btn.href; return; } // fall back to the plain page
+				setBusy(box, false);
+				fill(box, html);
+				if (byKeyboard) {
+					var first = box.querySelector('a[href]');
+					if (first) first.focus({ preventScroll: true });
+				}
+			});
+		}, true);
+
+		// Leaving the page: remember how far each list got, and the scroll position.
+		document.addEventListener('turbo:before-visit', function () {
+			if (!document.querySelector('.wpln-lm-batch')) return;
+			var groups = {}, any = false;
+			document.querySelectorAll('.wpln-lm-batch[data-wpln-loaded]').forEach(function (b) {
+				var g = b.getAttribute('data-wpln-lm-group');
+				var p = parseInt(b.getAttribute('data-wpln-lm-page'), 10);
+				if (g && p > (groups[g] || 1)) { groups[g] = p; any = true; }
+			});
+			var data = readStore(KEY) || {};
+			if (any) data[pageKey()] = { groups: groups, y: window.scrollY };
+			else delete data[pageKey()];
+			writeStore(KEY, data);
+		});
+
+		// Back/forward: note where we're headed (survives a full reload, e.g. pages with forms).
+		document.addEventListener('turbo:visit', function (e) {
+			if (!e.detail || e.detail.action !== 'restore') return;
+			try {
+				var u = new URL(e.detail.url, location.href);
+				writeStore(RESTORE_KEY, { url: u.pathname + u.search, t: Date.now() });
+			} catch (err) {}
+		});
+
+		// Arriving back: reload the same batches (all at once), then return to the same spot.
+		document.addEventListener('turbo:load', async function () {
+			var flag = readStore(RESTORE_KEY);
+			writeStore(RESTORE_KEY, null);
+			if (!flag || flag.url !== pageKey() || Date.now() - flag.t > 15000) return;
+
+			var saved = (readStore(KEY) || {})[pageKey()];
+			if (!saved || !saved.groups) return;
+
+			var jobs = [], firstBtn = null;
+			Object.keys(saved.groups).forEach(function (g) {
+				var last = saved.groups[g], s = 2;
+				while (s <= last && !document.getElementById(g + '-' + s)) s++;
+				var start = document.getElementById(g + '-' + s);
+				var btn = start && start.querySelector('a.wpln-load-more__button');
+				var tpl = btn && btn.getAttribute('data-wpln-lm-template');
+				if (!tpl) return;
+				if (!firstBtn) firstBtn = btn;
+
+				setBusy(start, true);
+				var reqs = [];
+				for (var p = s; p <= last; p++) {
+					reqs.push(fetchBatch(tpl.replace('__PAGE__', p), g + '-' + p));
+				}
+				jobs.push(Promise.all(reqs).then(function (batches) {
+					setBusy(start, false);
+					for (var i = 0; i < batches.length; i++) {
+						var box = document.getElementById(g + '-' + (s + i));
+						if (!box || batches[i] === null) break;
+						fill(box, batches[i]);
+					}
+				}));
+			});
+
+			if (!jobs.length) return;
+			firstBtn.scrollIntoView({ block: 'center' });
+			await Promise.all(jobs);
+			window.scrollTo(0, saved.y);
+		});
+	})();
+	</script>
+	<meta name="author" content="Tony Gonzalez" /><meta name="category" content="WPLN News" /><link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://wpln.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwpln.org%2Fpost%2Ffrom-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://wpln.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwpln.org%2Fpost%2Ffrom-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='genesis-blocks-style-css-css' href='https://wpln.org/wp-content/plugins/genesis-blocks/dist/style-blocks.build.css?ver=1788679050' media='all' />
+<link rel='stylesheet' id='sbr_styles-css' href='https://wpln.org/wp-content/plugins/reviews-feed/assets/css/sbr-styles.min.css?ver=2.21.0' media='all' />
+<link rel='stylesheet' id='sbi-tokens-local-css' href='https://wpln.org/wp-content/plugins/instagram-feed-pro/assets/tokens/sb-tokens-local.css?ver=6.18.0' media='all' />
+<link rel='stylesheet' id='sbi_styles-css' href='https://wpln.org/wp-content/plugins/instagram-feed-pro/css/sbi-styles.min.css?ver=6.18.0' media='all' />
+<link rel='stylesheet' id='genesis-simple-share-plugin-css-css' href='https://wpln.org/wp-content/plugins/genesis-simple-share/assets/css/share.min.css?ver=0.1.0' media='all' />
+<link rel='stylesheet' id='genesis-simple-share-genericons-css-css' href='https://wpln.org/wp-content/plugins/genesis-simple-share/assets/css/genericons.min.css?ver=0.1.0' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--theme-primary: #0073e5;--wp--preset--color--theme-secondary: #1D60E0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 12px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 20px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-size--normal: 18px;--wp--preset--font-size--larger: 24px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-theme-primary-color{color: var(--wp--preset--color--theme-primary) !important;}.has-theme-secondary-color{color: var(--wp--preset--color--theme-secondary) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-theme-primary-background-color{background-color: var(--wp--preset--color--theme-primary) !important;}.has-theme-secondary-background-color{background-color: var(--wp--preset--color--theme-secondary) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-theme-primary-border-color{border-color: var(--wp--preset--color--theme-primary) !important;}.has-theme-secondary-border-color{border-color: var(--wp--preset--color--theme-secondary) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-normal-font-size{font-size: var(--wp--preset--font-size--normal) !important;}.has-larger-font-size{font-size: var(--wp--preset--font-size--larger) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='contact-form-7-css' href='https://wpln.org/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.6' media='all' />
+<link rel='stylesheet' id='inf-font-awesome-css' href='https://wpln.org/wp-content/plugins/post-slider-and-carousel/assets/css/font-awesome.min.css?ver=7.2.0' media='all' />
+<link rel='stylesheet' id='owl-carousel-css' href='https://wpln.org/wp-content/plugins/post-slider-and-carousel/assets/css/owl.carousel.min.css?ver=3.5.9' media='all' />
+<link rel='stylesheet' id='psacp-public-style-css' href='https://wpln.org/wp-content/plugins/post-slider-and-carousel/assets/css/psacp-public.min.css?ver=3.5.9' media='all' />
+<link rel='stylesheet' id='tick-css' href='https://wpln.org/wp-content/plugins/ultimeter-premium/assets/css/pro/tick.core.min.css?ver=3.0.8' media='all' />
+<link rel='stylesheet' id='tick-flip-css' href='https://wpln.org/wp-content/plugins/ultimeter-premium/assets/css/pro/flip.min.css?ver=3.0.8' media='all' />
+<link rel='stylesheet' id='ultimeter-css' href='https://wpln.org/wp-content/plugins/ultimeter-premium/assets/css/ultimeter-public.css?ver=3.0.8' media='all' />
+<link rel='stylesheet' id='crp-public-css' href='https://wpln.org/wp-content/plugins/custom-related-posts/dist/public.css?ver=1.8.4' media='all' />
+<link rel='stylesheet' id='ctf_styles-css' href='https://wpln.org/wp-content/plugins/custom-twitter-feeds/css/ctf-styles.min.css?ver=2.13.0' media='all' />
+<link rel='stylesheet' id='lbwps-styles-photoswipe5-main-css' href='https://wpln.org/wp-content/plugins/lightbox-photoswipe/assets/ps5/styles/main.css?ver=5.25.3' media='all' />
+<link rel='stylesheet' id='super-rss-reader-css' href='https://wpln.org/wp-content/plugins/super-rss-reader/public/css/style.min.css?ver=5.7' media='all' />
+<link rel='stylesheet' id='ppress-frontend-css' href='https://wpln.org/wp-content/plugins/wp-user-avatar/assets/css/frontend.min.css?ver=4.18.3' media='all' />
+<link rel='stylesheet' id='ppress-flatpickr-css' href='https://wpln.org/wp-content/plugins/wp-user-avatar/assets/flatpickr/flatpickr.min.css?ver=4.18.3' media='all' />
+<link rel='stylesheet' id='ppress-select2-css' href='https://wpln.org/wp-content/plugins/wp-user-avatar/assets/select2/select2.min.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='flat-audio-skin-css' href='https://wpln.org/wp-content/themes/wpln-genesis-child/jplayer/skin/flat-audio/css/jplayer-flat-audio-theme.css?ver=1797613041' media='' />
+<link rel='stylesheet' id='probublica-css-css' href='https://wpln.org/wp-content/themes/wpln-genesis-child/js/formrenderer.css?ver=1797613041' media='' />
+<style id="jetpack-stats-inline-css">
+img#wpstats{display:none}
+/*# sourceURL=jetpack-stats-inline-css */
+</style>
+<link rel='stylesheet' id='wpforms-form-locker-frontend-css' href='https://wpln.org/wp-content/plugins/wpforms-form-locker/assets/css/frontend.min.css?ver=2.8.0' media='all' />
+<link rel='stylesheet' id='wpln-child-style-css' href='https://wpln.org/wp-content/themes/wpln-genesis-child/style.css?ver=1797613041' media='all' />
+<link rel='stylesheet' id='wpln-genesis-child-fonts-css' href='https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&#038;display=swap' media='all' />
+<link rel='stylesheet' id='font-awesome-free-css' href='//use.fontawesome.com/releases/v5.11.0/css/all.css?ver=5.0.0' media='all' />
+<link rel='stylesheet' id='dashicons-css' href='https://wpln.org/wp-includes/css/dashicons.min.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='wpln-genesis-child-gutenberg-css' href='https://wpln.org/wp-content/themes/wpln-genesis-child/lib/gutenberg/front-end.css?ver=1797613041' media='all' />
+<style id="wpln-genesis-child-gutenberg-inline-css">
+.gb-block-post-grid .gb-post-grid-items h2 a:hover {
+	color: #0073e5;
+}
+
+.site-container .wp-block-button .wp-block-button__link {
+	background-color: #0073e5;
+}
+
+.wp-block-button .wp-block-button__link:not(.has-background),
+.wp-block-button .wp-block-button__link:not(.has-background):focus,
+.wp-block-button .wp-block-button__link:not(.has-background):hover {
+	color: #ffffff;
+}
+
+.site-container .wp-block-button.is-style-outline .wp-block-button__link {
+	color: #0073e5;
+}
+
+.site-container .wp-block-button.is-style-outline .wp-block-button__link:focus,
+.site-container .wp-block-button.is-style-outline .wp-block-button__link:hover {
+	color: #2396ff;
+}		.site-container .has-small-font-size {
+			font-size: 12px;
+		}		.site-container .has-normal-font-size {
+			font-size: 18px;
+		}		.site-container .has-large-font-size {
+			font-size: 20px;
+		}		.site-container .has-larger-font-size {
+			font-size: 24px;
+		}		.site-container .has-theme-primary-color,
+		.site-container .wp-block-button .wp-block-button__link.has-theme-primary-color,
+		.site-container .wp-block-button.is-style-outline .wp-block-button__link.has-theme-primary-color {
+			color: #0073e5;
+		}
+
+		.site-container .has-theme-primary-background-color,
+		.site-container .wp-block-button .wp-block-button__link.has-theme-primary-background-color,
+		.site-container .wp-block-pullquote.is-style-solid-color.has-theme-primary-background-color {
+			background-color: #0073e5;
+		}		.site-container .has-theme-secondary-color,
+		.site-container .wp-block-button .wp-block-button__link.has-theme-secondary-color,
+		.site-container .wp-block-button.is-style-outline .wp-block-button__link.has-theme-secondary-color {
+			color: #1D60E0;
+		}
+
+		.site-container .has-theme-secondary-background-color,
+		.site-container .wp-block-button .wp-block-button__link.has-theme-secondary-background-color,
+		.site-container .wp-block-pullquote.is-style-solid-color.has-theme-secondary-background-color {
+			background-color: #1D60E0;
+		}
+/*# sourceURL=wpln-genesis-child-gutenberg-inline-css */
+</style>
+<link rel='stylesheet' id='simple-social-icons-font-css' href='https://wpln.org/wp-content/plugins/simple-social-icons/css/style.css?ver=4.0.0' media='all' />
+<link rel='stylesheet' id='genesis-printstyle-plus-css' href='https://wpln.org/wp-content/plugins/genesis-printstyle-plus/css/print-html5.min.css?ver=1676027387' media='print' />
+<link rel='stylesheet' id='genesis-printstyle-plus-additions-css' href='https://wpln.org/wp-content/themes/wpln-genesis-child/print-additions.css?ver=1676027387' media='print' />
+<link rel='stylesheet' id='addtoany-css' href='https://wpln.org/wp-content/plugins/add-to-any/addtoany.min.css?ver=1.16' media='all' />
+<link rel='stylesheet' id='wpln-audio-player-css' href='https://wpln.org/wp-content/themes/wpln-genesis-child/inc/css/audio-player.css?ver=1797613041' media='all' />
+<link rel='stylesheet' id='sbi_quickscroll-css' href='https://wpln.org/wp-content/plugins/instagram-feed-pro/css/sbi-quickscroll.css?ver=6.18.0' media='all' />
+<link rel='stylesheet' id='boxzilla-css' href='https://wpln.org/wp-content/plugins/boxzilla/assets/css/styles.css?ver=3.4.11' media='all' />
+<link rel='stylesheet' id='wpln-player-css' href='https://wpln.org/wp-content/plugins/wpln-core-functionality/inc/css/player.css?ver=1797613041' media='all' />
+<script id="wpln-functionality-js" src="https://wpln.org/wp-content/themes/wpln-genesis-child/js/functionality.js?ver=1797613041"></script>
+<script id="jquery-core-js" src="https://wpln.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://wpln.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="genesis-simple-share-plugin-js-js" src="https://wpln.org/wp-content/plugins/genesis-simple-share/assets/js/sharrre/jquery.sharrre.min.js?ver=0.1.0"></script>
+<script id="genesis-simple-share-waypoint-js-js" src="https://wpln.org/wp-content/plugins/genesis-simple-share/assets/js/waypoints.min.js?ver=0.1.0"></script>
+<script id="wp-hooks-js" src="https://wpln.org/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="tick-js" src="https://wpln.org/wp-content/plugins/ultimeter-premium/assets/js/pro/tick.core.kickstart.min.js?ver=3.0.8"></script>
+<script id="tick-flip-js" src="https://wpln.org/wp-content/plugins/ultimeter-premium/assets/js/pro/flip.min.js?ver=3.0.8"></script>
+<script id="addtoany-core-js-before">
+window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={};
+a2a_config.callbacks.push({ready:function(){document.querySelectorAll(".a2a_s_undefined").forEach(function(emptyIcon){emptyIcon.parentElement.style.display="none";})}});
+
+//# sourceURL=addtoany-core-js-before
+</script>
+<script id="addtoany-core-js" defer src="https://static.addtoany.com/menu/page.js"></script>
+<script id="addtoany-jquery-js" defer src="https://wpln.org/wp-content/plugins/add-to-any/addtoany.min.js?ver=1.1"></script>
+<script id="lbwps-options-js-extra">
+var lbwpsOptions = {"label_ui_close":"Close [Esc]","label_ui_zoom":"Zoom","label_ui_prev":"Previous [\u2190]","label_ui_next":"Next [\u2192]","label_ui_error":"The image cannot be loaded","label_ui_fullscreen":"Toggle fullscreen [F]","label_ui_download":"Download image","history":"1","show_fullscreen":"1","show_download":"0","show_caption":"1","loop":"1","close_on_click":"1","use_alt":"0","usecaption":"1","desktop_slider":"1","spacing":"12","idletime":"4000","hide_scrollbars":"1","caption_type":"overlay","bg_opacity":"70","padding_left":"0","padding_top":"0","padding_right":"0","padding_bottom":"0"};
+//# sourceURL=lbwps-options-js-extra
+</script>
+<script id="say-what-js-js-extra">
+var say_what_data = {"replacements":{"rafflepress-pro|Log In to Enter this Giveaway:|":"Enter with your email:"}};
+//# sourceURL=say-what-js-js-extra
+</script>
+<script id="say-what-js-js" src="https://wpln.org/wp-content/plugins/say-what/assets/build/frontend.js?ver=fd31684c45e4d85aeb4e"></script>
+<script id="jquery-easy-ticker-js" src="https://wpln.org/wp-content/plugins/super-rss-reader/public/js/jquery.easy-ticker.min.js?ver=5.7"></script>
+<script id="super-rss-reader-js" src="https://wpln.org/wp-content/plugins/super-rss-reader/public/js/script.min.js?ver=5.7"></script>
+<script id="ppress-flatpickr-js" src="https://wpln.org/wp-content/plugins/wp-user-avatar/assets/flatpickr/flatpickr.min.js?ver=4.18.3"></script>
+<script id="ppress-select2-js" src="https://wpln.org/wp-content/plugins/wp-user-avatar/assets/select2/select2.min.js?ver=4.18.3"></script>
+<script id="jplayer-js" src="https://wpln.org/wp-content/themes/wpln-genesis-child/js/jquery.jplayer.min.js?ver=1797613041"></script>
+<script id="flickety-js" src="https://wpln.org/wp-content/themes/wpln-genesis-child/js/flickity.pkgd.min.js?ver=1797613041"></script>
+<script id="probublica-js-js" src="https://wpln.org/wp-content/themes/wpln-genesis-child/js/formrenderer.js?ver=1797613041"></script>
+<script id="boxzilla-js-before">
+var boxzilla_options = {"testMode":false,"boxes":[{"id":200998,"icon":"&times;","content":"","css":{"background_color":"#f7e362","width":550,"border_color":"#1a1ea3","border_width":2,"border_style":"solid","position":"center"},"trigger":{"method":"time_on_page","value":"1"},"animation":"slide","cookie":{"triggered":2,"dismissed":4},"rehide":false,"position":"center","screenWidthCondition":null,"closable":true,"post":{"id":200998,"title":"2026 Year-End - Week of December 21","slug":"2026-year-end-week-of-december-21"}}]};
+//# sourceURL=boxzilla-js-before
+</script>
+<script data-wp-strategy="defer" id="boxzilla-js" src="https://wpln.org/wp-content/plugins/boxzilla/assets/js/script.js?ver=3.4.11"></script>
+<script id="boxzilla-stats-js-before">
+var boxzilla_stats_config = {"ajaxurl":"https:\/\/wpln.org\/wp-admin\/admin-ajax.php?action=boxzilla_stats_track"};
+//# sourceURL=boxzilla-stats-js-before
+</script>
+<script data-wp-strategy="defer" defer id="boxzilla-stats-js" src="https://wpln.org/wp-content/plugins/boxzilla-stats/assets/js/tracking.min.js?ver=1.1.10"></script>
+<script data-wp-strategy="defer" defer id="wpln-player-js" src="https://wpln.org/wp-content/plugins/wpln-core-functionality/inc/js/wpln-player.js?ver=1797613041"></script>
+		<meta name="datePublished" content="2019-01-14T07:27:27-06:00" />
+		<meta name="story_id" content="787025755" />
+		<meta name="has_audio" content="0" />
+		<meta name="org_id" content="s577" />
+		<meta name="category" content="WPLN News" />
+		<meta name="author" content="" />
+		<meta name="programs" content="none" />
+		<meta name="wordCount" content="411" />
+		<meta name="keywords" content="WPLN News" />
+<link rel="https://api.w.org/" href="https://wpln.org/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://wpln.org/wp-json/wp/v2/posts/88693" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://wpln.org/xmlrpc.php?rsd" />
+<link rel='shortlink' href='https://wpln.org/?p=88693' />
+<!-- Facebook Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '325496971591614');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=325496971591614&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Facebook Pixel Code -->
+<script>
+jQuery(document).ready(function() {
+    jQuery('#close').on('click', function(e) { 
+        jQuery('#header-alert-widget').hide(); 
+    });
+});
+</script>
+<!--mail chimp -->
+
+<script id="mcjs">!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/86abcef4e6ad227d069e9bd8e/b4c5b1ce2502c4cfb62ef3369.js");</script><script>(()=>{var o=[],i={};["on","off","toggle","show"].forEach(l=>{i[l]=function(){o.push([l,arguments])}}),window.Boxzilla=i,window.boxzilla_queue=o})();</script><link rel="icon" href="https://wpln.org/wp-content/uploads/sites/7/2021/12/wpln-fav-122321i-75x75.png" sizes="32x32" />
+<link rel="icon" href="https://wpln.org/wp-content/uploads/sites/7/2021/12/wpln-fav-122321i.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://wpln.org/wp-content/uploads/sites/7/2021/12/wpln-fav-122321i.png" />
+<meta name="msapplication-TileImage" content="https://wpln.org/wp-content/uploads/sites/7/2021/12/wpln-fav-122321i.png" />
+<style id="wp-custom-css">
+.ds-home-link a,.ds-featured-venue-events{font-size:14px;line-height:1.5;color:#808080;background:#f0f0f0;-webkit-font-smoothing:antialiased;font-family:'Open Sans',sans-serif;font-weight:bold}.ds-events-widget{max-width:none;position:relative;overflow:visible}.ds-events-widget::-webkit-scrollbar{display:none}.ds-home-link{position:relative;width:100%;display:block;z-index:9;margin-top:1px}.ds-events-widget a{color:#fff !important}.ds-events-widget ol, .ds-events-widget ul{list-style:none !important;padding:0;margin:0}ol.ds-featured-venue-events{display:flex;flex-direction:row;flex-wrap:wrap}li.ds-featured-venue-event{width:50%;flex-direction:column;align-content:center;justify-content:flex-end;display:flex;margin:0;padding-bottom:3px;padding-right:3px;min-height:220px;z-index:2;position:relative;box-sizing:border-box}.ds-featured-venue-event .ds-cover-image{position:absolute;top:0;left:0;bottom:3px;right:3px;z-index:-1;overflow:hidden;background-repeat:no-repeat;background-size:cover;background-color:#282828;background-position:50% 50%;filter:progid:DXImageTransform.Microsoft.Alpha(Opacity=60);opacity:1 !important}.ds-featured-venue-event .ds-cover-image:after{background:-moz-linear-gradient(top, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.7) 100%);background:-webkit-gradient(linear, left top, left bottom, color-stop(0%, rgba(0, 0, 0, 0)), color-stop(100%, rgba(0, 0, 0, 0.7)));background:-webkit-linear-gradient(top, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.7) 100%);background:-o-linear-gradient(top, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.7) 100%);background:-ms-linear-gradient(top, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.7) 100%);background:linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.7) 100%);filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#00000000', endColorstr='#b3000000', GradientType=0);opacity:1 !important;bottom:0;content:"";left:0;position:absolute;right:0;top:0}.ds-featured-venue-event:hover .ds-cover-image:after{opacity:1 !important}.ds-home-link a{font-family:'Work Sans',sans-serif !important;line-height:20px !important;display:inline-block;padding:7px 12px 4px;background-color:#fff;color:#000 !important;font-weight:bold;text-transform:uppercase;letter-spacing:0;padding:10px 10px 10px 0;text-decoration:none;font-size:17px;display:inline-block}.ds-home-link a:hover{color:#2263b1 !important}.ds-featured-venue-event a{position:absolute;bottom:0;padding:0 17px;margin-bottom:17px;z-index:1;display:flex;width:100%;height:100%;flex-direction:column;align-items:flex-start;justify-content:flex-end;color:#fff;text-decoration:none;font-family:'Work Sans',sans-serif !important;text-transform:uppercase}.ds-featured-venue-event .ds-event-date{position:absolute;top:15px;left:15px;font-size:10px}.ds-featured-venue-event .ds-event-date .ds-day, .ds-featured-venue-event .ds-event-date .ds-month{margin-bottom:5px;display:block;text-align:center}.ds-featured-venue-event .ds-event-date .ds-day{vertical-align:text-top;font-family:inherit;font-style:normal;font-weight:700;font-size:11px;line-height:17px;-webkit-font-smoothing:antialiased}.ds-featured-venue-event .ds-event-meta{font-size:11px;line-height:1rem}.ds-featured-venue-event .ds-event-meta .ds-title{vertical-align:text-top;font-family:'Work Sans',sans-serif !important;font-size:17px !important;line-height:1.2 !important;text-transform:uppercase !important;display:block;margin-bottom:5px}.ds-featured-venue-event .ds-event-meta .ds-time, .ds-featured-venue-event .ds-event-meta .ds-extra{font-size:11px;line-height:11px}.ds-featured-venue-event .ds-event-date{DISPLAY:INLINE-BLOCK;FLOAT:LEFT;POSITION:RELATIVE;LEFT:AUTO;MAX-WIDTH:NONE;TOP:AUTO;WIDTH:100%;TEXT-ALIGN:LEFT;font-size:11px;margin-bottom:3px}.ds-featured-venue-event a{PADDING-LEFT:15PX}.ds-event-meta{DISPLAY:INLINE-BLOCK;FLOAT:LEFT}.ds-featured-venue-event .ds-event-date .ds-day{DISPLAY:INLINE-BLOCK;FLOAT:LEFT;WIDTH:AUTO;FONT-SIZE:11px}.ds-featured-venue-event .ds-event-date .ds-day, .ds-featured-venue-event .ds-event-date .ds-month{TEXT-ALIGN:LEFT;MARGIN:10px 0 0px;FONT-SIZE:11px;LINE-HEIGHT:10px}.ds-featured-venue-event .ds-event-date .ds-month{PADDING-LEFT:5PX !IMPORTANT;DISPLAY:INLINE-BLOCK}
+/*to limit the number of events to 8, you would uncomment the following css
+li.ds-featured-venue-event{display:none}
+li.ds-featured-venue-event:nth-child(1),
+li.ds-featured-venue-event:nth-child(2),
+li.ds-featured-venue-event:nth-child(3),
+li.ds-featured-venue-event:nth-child(4),
+li.ds-featured-venue-event:nth-child(5),
+li.ds-featured-venue-event:nth-child(6),
+li.ds-featured-venue-event:nth-child(7),
+li.ds-featured-venue-event:nth-child(8){display:block} */
+@media (max-width:767px){ol.ds-featured-venue-events{flex-direction:column}li.ds-featured-venue-event{padding-right:0 !important}.ds-featured-venue-event .ds-cover-image{right:0}}
+
+/* =========================================================
+   Nashvillager pop-ups (Boxzilla + MC4WP) — wpln.org
+   Paste into: Appearance → Customize → Additional CSS (at the end)
+
+   ONE RULE: any Boxzilla box whose content is wrapped in
+   <div class="wpln-popup"> gets this look. Other boxes are untouched.
+   Change colors and sizes in SETTINGS only.
+   ========================================================= */
+
+/* ---------- SETTINGS ---------- */
+:root {
+	--wpln-popup-bg: #ffffff;
+	--wpln-popup-text: #1d1d1f;
+	--wpln-popup-muted: #5a5a5f;
+	--wpln-popup-accent: #1c4e8a;        /* button + top stripe (placeholder until brand colors) */
+	--wpln-popup-accent-hover: #143a68;
+	--wpln-popup-button-text: #ffffff;
+	--wpln-popup-border: #d6d6da;
+	--wpln-popup-error: #b3261e;
+	--wpln-popup-width: 380px;           /* desktop width */
+	--wpln-popup-edge: 20px;             /* gap from screen edge, desktop */
+	--wpln-popup-bottom-offset: 0px;     /* raise the box if a player bar sits at the bottom */
+	--wpln-popup-serif: Georgia, "Times New Roman", serif;
+}
+
+/* ---------- Box position and frame ---------- */
+.boxzilla-container:has(.wpln-popup) {
+	bottom: calc(var(--wpln-popup-edge) + var(--wpln-popup-bottom-offset)) !important;
+	right: var(--wpln-popup-edge) !important;
+	left: auto !important;
+}
+
+.boxzilla:has(.wpln-popup) {
+	box-sizing: border-box;
+	width: var(--wpln-popup-width) !important;
+	max-width: calc(100vw - (2 * var(--wpln-popup-edge)));
+	margin: 0 !important;
+	padding: 22px 24px 18px !important;
+	background: var(--wpln-popup-bg) !important;
+	color: var(--wpln-popup-text) !important;
+	border: 1px solid var(--wpln-popup-border) !important;
+	border-top: 5px solid var(--wpln-popup-accent) !important;
+	border-radius: 4px;
+	box-shadow: 0 10px 30px rgba(20, 30, 50, 0.18);
+}
+
+/* Close button: bigger tap target */
+.boxzilla:has(.wpln-popup) .boxzilla-close-icon {
+	top: 4px !important;
+	right: 6px !important;
+	padding: 6px 8px !important;
+	font-size: 26px !important;
+	line-height: 1 !important;
+	color: var(--wpln-popup-muted) !important;
+	opacity: 1 !important;
+}
+.boxzilla:has(.wpln-popup) .boxzilla-close-icon:hover {
+	color: var(--wpln-popup-text) !important;
+}
+
+/* ---------- Text ---------- */
+.wpln-popup p {
+	margin: 0;
+}
+
+.wpln-popup__headline {
+	padding-right: 28px; /* keeps clear of the close button */
+	margin-bottom: 8px !important;
+	font-family: var(--wpln-popup-serif);
+	font-size: 22px;
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.wpln-popup__text {
+	margin-bottom: 14px !important;
+	font-size: 15px;
+	line-height: 1.45;
+}
+
+.wpln-popup__fine {
+	margin-top: 10px !important;
+	font-size: 12px;
+	line-height: 1.4;
+	color: var(--wpln-popup-muted);
+}
+
+/* ---------- Form (email + button on one line) ---------- */
+.wpln-popup .wpln-popup-form {
+	display: flex;
+	gap: 8px;
+	margin: 0;
+}
+
+.wpln-popup .wpln-popup-form input[type="email"] {
+	flex: 1 1 auto;
+	min-width: 0;
+	width: auto;
+	margin: 0;
+	padding: 10px 12px;
+	font-size: 16px; /* 16px stops iPhones from zooming in */
+	color: var(--wpln-popup-text);
+	background: #fff;
+	border: 1px solid #9a9aa0;
+	border-radius: 3px;
+}
+
+.wpln-popup .wpln-popup-form input[type="submit"] {
+	flex: 0 0 auto;
+	width: auto;
+	margin: 0;
+	padding: 10px 16px;
+	font-size: 15px;
+	font-weight: 700;
+	white-space: nowrap;
+	color: var(--wpln-popup-button-text);
+	background: var(--wpln-popup-accent);
+	border: 0;
+	border-radius: 3px;
+	cursor: pointer;
+}
+
+.wpln-popup .wpln-popup-form input[type="submit"]:hover {
+	background: var(--wpln-popup-accent-hover);
+}
+
+.wpln-popup .wpln-popup-form input:focus-visible {
+	outline: 2px solid var(--wpln-popup-accent);
+	outline-offset: 2px;
+}
+
+/* Success and error messages */
+.wpln-popup .mc4wp-response p {
+	margin-top: 10px;
+	font-size: 15px;
+	line-height: 1.4;
+}
+.wpln-popup .mc4wp-error p {
+	color: var(--wpln-popup-error);
+}
+
+/* ---------- Phones: full-width bar along the bottom ---------- */
+@media (max-width: 600px) {
+	.boxzilla-container:has(.wpln-popup) {
+		left: 0 !important;
+		right: 0 !important;
+		bottom: var(--wpln-popup-bottom-offset) !important;
+	}
+
+	.boxzilla:has(.wpln-popup) {
+		width: 100% !important;
+		max-width: 100%;
+		padding: 16px 18px calc(14px + env(safe-area-inset-bottom)) !important;
+		border-left: 0 !important;
+		border-right: 0 !important;
+		border-bottom: 0 !important;
+		border-radius: 10px 10px 0 0;
+	}
+
+	.wpln-popup__headline {
+		font-size: 19px;
+	}
+
+	.wpln-popup__text {
+		margin-bottom: 12px !important;
+		font-size: 14px;
+	}
+}
+</style>
+<link rel='stylesheet' id='jetpack-swiper-library-css' href='https://wpln.org/wp-content/plugins/jetpack/_inc/blocks/swiper.css?ver=16.5' media='all' />
+<link rel='stylesheet' id='jetpack-carousel-css' href='https://wpln.org/wp-content/plugins/jetpack/modules/carousel/jetpack-carousel.css?ver=16.5' media='all' />
+
+</head>
+<body class="wp-singular post-template-default single single-post postid-88693 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-genesis wp-child-theme-wpln-genesis-child content-sidebar genesis-breadcrumbs-hidden genesis-singular-image-hidden genesis-footer-widgets-visible no-js has-no-blocks"><script>
+window.dataLayer = window.dataLayer || [];
+
+
+function pushPostMetadata() {
+  window.dataLayer.push({
+    event: 'post_metadata',
+    post_primary_category: "WPLN News",
+    post_categories: "WPLN News",
+    post_tags: "",
+	post_author: "Tony Gonzalez",
+  	post_publish_date: "2019-01-14"
+  });
+}
+
+pushPostMetadata();
+
+document.addEventListener("turbo:load", function() {
+  pushPostMetadata();
+});
+
+</script>
+
+<!-- GTM should NOT be inside turbo:load -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({
+'gtm.start': new Date().getTime(),
+event:'gtm.js'
+});
+var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),
+dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;
+j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PH2X6PJ');
+</script>
+<!-- /End G4 code -->
+
+<!-- <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script> -->
+<!-- <script> 
+
+
+	</script> -->
+
+
+<script defer data-turbo-eval="false">
+
+
+	var googletag = googletag || {};
+	googletag.cmd = googletag.cmd || [];
+</script>
+
+
+
+	
+	<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PH2X6PJ"
+		height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+		<script>
+	//<![CDATA[
+	(function(){
+		var c = document.body.classList;
+		c.remove( 'no-js' );
+		c.add( 'js' );
+	})();
+	//]]>
+	</script>
+	<div class="site-container"><div id="header-wrap" ><ul class="genesis-skip-link"><li><a href="#genesis-nav-primary" class="screen-reader-shortcut"> Skip to primary navigation</a></li><li><a href="#genesis-content" class="screen-reader-shortcut"> Skip to main content</a></li><li><a href="#genesis-sidebar-primary" class="screen-reader-shortcut"> Skip to primary sidebar</a></li><li><a href="#genesis-footer-widgets" class="screen-reader-shortcut"> Skip to footer</a></li></ul><header class="site-header"><div class="title-area"><a href="https://wpln.org/" class="custom-logo-link" rel="home"><img width="200" height="143" src="https://wpln.org/wp-content/uploads/sites/7/2026/10/wpln-logo-plain-200x143-1.png" class="custom-logo" alt="90.3 WPLN News" decoding="async" srcset="https://wpln.org/wp-content/uploads/sites/7/2026/10/wpln-logo-plain-200x143-1.png 200w, https://wpln.org/wp-content/uploads/sites/7/2026/10/wpln-logo-plain-200x143-1-150x107.png 150w" sizes="(max-width: 200px) 100vw, 200px" data-attachment-id="197487" data-permalink="https://wpln.org/wpln-logo-plain-200x143/" data-orig-file="https://wpln.org/wp-content/uploads/sites/7/2026/10/wpln-logo-plain-200x143-1.png" data-orig-size="200,143" data-comments-opened="0" data-image-title="wpln-logo-plain-200&amp;#215;143" data-image-description="" data-image-caption="" data-large-file="https://wpln.org/wp-content/uploads/sites/7/2026/10/wpln-logo-plain-200x143-1.png" /></a><p class="site-title">WPLN News</p><p class="site-description">Nashville&#039;s local news and NPR station</p></div><div class="widget-area header-widget-area"><div id="give-listen" class="wpln-live-buttons" data-turbo-permanent>
+	<div id="newsletter"><a href="https://wpln.org/nashvillager/">Newsletter</a>
+	</div>
+	<!-- <div id="search"><a href="https://wpln.org/search"></a>
+	</div> -->
+	<div id="listen" class="wpln-live-header" data-wpln-state="ready">
+		<button type="button" class="wpln-live-header-btn" data-wpln-live="toggle" data-wpln-location="header" aria-label="Listen live to 90.3 WPLN-FM">
+			<span class="wpln-live-header-icon" aria-hidden="true">
+				<span class="wpln-live-spin"></span>
+				<i class="fa fa-play wpln-live-i-play"></i>
+				<i class="fa fa-pause wpln-live-i-pause"></i>
+				<i class="fas fa-redo wpln-live-i-retry"></i>
+			</span>
+			<span class="wpln-live-header-lines" aria-hidden="true">
+				<span class="wpln-live-header-text">Listen live</span>
+				<span class="wpln-live-header-now" data-wpln-station="90.3 WPLN-FM">90.3 WPLN-FM</span>
+			</span>
+		</button>
+	</div>
+	<div id="give">
+		<a href="https://donate.nashvillepublicradio.org/campaign/832569/donate?c_src=wpln&c_src2=web_header_button"><span class="heart"><i class="fa fa-heart fa-1x"></i></span>Donate</a>
+	</div>
+</div></div></header><div class="navSocial" data-turbo-permanent><div class="nav-wrap"><nav class="nav-primary" aria-label="Main" id="genesis-nav-primary"><ul id="menu-wpln-main" class="menu genesis-nav-menu menu-primary js-superfish"><li id="menu-item-89982" class="menu-item-search menu-item menu-item-type-post_type menu-item-object-page menu-item-89982"><a href="https://wpln.org/search/"><span >Search</span></a></li>
+<li id="menu-item-80043" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-has-children menu-item-80043"><a href="https://wpln.org/wpln-news/"><span >News</span></a>
+<ul class="sub-menu">
+	<li id="menu-item-178829" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-178829"><a href="https://wpln.org/tag/appalachia-mid-south-newsroom/"><span >Appalachia + Mid-South Newsroom</span></a></li>
+	<li id="menu-item-8691" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-8691"><a href="https://wpln.org/wpln-news/arts-and-culture/"><span >Arts, Culture &amp; Music</span></a></li>
+	<li id="menu-item-95809" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-95809"><a href="https://wpln.org/wpln-news/criminal-justice/"><span >Criminal Justice</span></a></li>
+	<li id="menu-item-183166" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-183166"><a href="https://wpln.org/curious-nashville/"><span >Curious Nashville</span></a></li>
+	<li id="menu-item-8692" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-8692"><a href="https://wpln.org/wpln-news/education/"><span >Education</span></a></li>
+	<li id="menu-item-115722" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-115722"><a href="https://wpln.org/wpln-news/environment/"><span >Environment</span></a></li>
+	<li id="menu-item-8693" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-8693"><a href="https://wpln.org/wpln-news/health-care/"><span >Health Care</span></a></li>
+	<li id="menu-item-135622" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-135622"><a href="https://wpln.org/tag/housing/"><span >Housing</span></a></li>
+	<li id="menu-item-107422" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-107422"><a href="https://wpln.org/wpln-news/metro/"><span >Metro Government</span></a></li>
+	<li id="menu-item-114888" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-114888"><a href="https://wpln.org/wpln-news/race-and-equity/"><span >Race &amp; Equity</span></a></li>
+	<li id="menu-item-85962" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-85962"><a href="https://wpln.org/wpln-news/politics/"><span >State Politics</span></a></li>
+</ul>
+</li>
+<li id="menu-item-87783" class="unclickable menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-87783"><a href="#"><span >Schedule</span></a>
+<ul class="sub-menu">
+	<li id="menu-item-8695" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8695"><a href="https://wpln.org/wpln-fm-schedule/"><span >WPLN-FM</span></a></li>
+	<li id="menu-item-87784" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-87784"><a href="https://wpln.org/wpln-am-schedule/"><span >WPLN International</span></a></li>
+</ul>
+</li>
+<li id="menu-item-8696" class="megamenu unclickable menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8696"><a href="https://nashvillepublicradio.org/support/"><span >Support</span></a>
+<ul class="sub-menu">
+	<li id="menu-item-85856" class="menu-donate menu-item menu-item-type-custom menu-item-object-custom menu-item-85856"><a target="_blank" href="https://donate.nashvillepublicradio.org/campaign/832569/donate?c_src=wpln&#038;c_src2=web_menu_support"><span >Give Now</span></a></li>
+	<li id="menu-item-85851" class="menu-membership menu-item menu-item-type-custom menu-item-object-custom menu-item-85851"><a target="_blank" href="https://nashvillepublicradio.org/support/"><span >Ways to Support</span></a></li>
+	<li id="menu-item-85852" class="menu-producers menu-item menu-item-type-custom menu-item-object-custom menu-item-85852"><a target="_blank" href="http://nashvillepublicradio.org/producers-circle/"><span >Producers&#8217; Circle</span></a></li>
+	<li id="menu-item-85853" class="menu-member-acct menu-item menu-item-type-custom menu-item-object-custom menu-item-85853"><a target="_blank" href="https://nashvillepublicradio.org/donorhub/"><span >Donor Hub</span></a></li>
+	<li id="menu-item-85855" class="menu-car menu-item menu-item-type-custom menu-item-object-custom menu-item-85855"><a target="_blank" href="https://nashvillepublicradio.org/vehicle-donation/"><span >Donate A Car</span></a></li>
+	<li id="menu-item-145985" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-145985"><a href="https://nashvillepublicradio.org/make-a-gift-of-stock/"><span >Give Stock</span></a></li>
+	<li id="menu-item-85854" class="menu-biz menu-item menu-item-type-custom menu-item-object-custom menu-item-85854"><a target="_blank" href="https://www.sponsornashvillepublicradio.org/"><span >Business Support</span></a></li>
+	<li id="menu-item-89369" class="menu-legacy menu-item menu-item-type-custom menu-item-object-custom menu-item-89369"><a href="https://nashvillepublicradio.org/the-nashville-public-radio-legacy-society/"><span >Planned Giving</span></a></li>
+</ul>
+</li>
+<li id="menu-item-85849" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-85849"><a href="https://wpln.org/shows-and-podcasts/"><span >Podcasts</span></a>
+<ul class="sub-menu">
+	<li id="menu-item-161340" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-161340"><a href="https://wpln.org/programs/nashvillager-podcast/"><span >NashVillager</span></a></li>
+	<li id="menu-item-135623" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-135623"><a href="https://wpln.org/shows-and-podcasts/this-is-nashville/"><span >This Is Nashville</span></a></li>
+	<li id="menu-item-135625" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-135625"><a href="https://wpln.org/programs/the-promise/"><span >The Promise</span></a></li>
+	<li id="menu-item-183173" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-183173"><a href="https://wpln.org/curious-nashville/"><span >Curious Nashville</span></a></li>
+	<li id="menu-item-135628" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-135628"><a href="https://wpln.org/shows-and-podcasts/"><span >See All</span></a></li>
+</ul>
+</li>
+<li id="menu-item-195829" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-195829"><a href="https://wpln.org/station-events/"><span >Station Events</span></a></li>
+<li id="menu-item-161707" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-161707"><a href="https://wpln.org/giveaways-wpln/"><span >Giveaways</span></a></li>
+<li id="menu-item-153279" class="donor-login menu-item menu-item-type-custom menu-item-object-custom menu-item-153279"><a href="https://nashvillepublicradio.org/donorhub/"><span >Donor Hub</span></a></li>
+<li id="menu-item-191817" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-191817"><a href="https://wpln.org/search/"><span >Search</span></a></li>
+<li id="menu-item-191822" class="newsletter menu-item menu-item-type-post_type menu-item-object-page menu-item-191822"><a href="https://wpln.org/nashvillager/"><span >Newsletter</span></a></li>
+</ul></nav></div></div><!--end navSocial-->
+	</div><!--end header wrap--><div class="site-inner">
+	<!-- leadeboard -->
+<div class="leaderboard" data-turbo-cache="false">
+	<div id="div-gpt-ad-1594914631652-0">
+		<script async="async" src="https://www.googletagservices.com/tag/js/gpt.js"></script>
+		<script>
+			 window.googletag = window.googletag || {cmd: []};
+		</script>
+		<script>
+		googletag.cmd.push(function() {
+			googletag.defineSlot('/1204512/wpln_leaderboard_1', [[970, 50], [728, 90], [970, 90]], 'div-gpt-ad-1594914631652-0')
+			.addService(googletag.pubads())
+			.setTargeting('category', ['wpln-news'] )
+		.setTargeting('tags', [''] );
+			googletag.enableServices();
+			googletag.display('div-gpt-ad-1594914631652-0');
+		});
+		</script>
+
+	</div>
+</div>
+<div class="mobile-ad" data-turbo-cache="false">
+    <div id='div-gpt-ad-1677796002159-0'>
+	<script async="async" src="https://www.googletagservices.com/tag/js/gpt.js"></script>
+	<script>
+			window.googletag = window.googletag || {cmd: []};
+	</script>
+        <script>
+			googletag.cmd.push(function() {
+				googletag.defineSlot('/1204512/wpln_mobile_1', [[300, 250], [320, 50]], 'div-gpt-ad-1677796002159-0')
+				.addService(googletag.pubads())
+				.setTargeting('category', ['wpln-news'] ).setTargeting('tags', [''] );
+				googletag.enableServices();
+            	googletag.display('div-gpt-ad-1677796002159-0');
+			});
+        </script>
+    </div>
+</div>
+<!-- /leadeboard -->
+<h1 class="entry-title">From Trash Problems To Potholes, City Data Reveal Nashville’s Common Complaints</h1>
+<header class="entry-header wpln-single-post"></header><div class="npr_author">
+	By <a href="https://wpln.org/post/author/tgonzalez/" title="Posts by Tony Gonzalez" class="author url fn" rel="author">Tony Gonzalez</a></div><p class="entry-meta"><time class="entry-time">January 14, 2019</time> </p><div class="content-sidebar-wrap"><main class="content wpln-single-post" id="genesis-content"><article class="post-88693 post type-post status-publish format-standard has-post-thumbnail category-wpln-news entry" aria-label="From Trash Problems To Potholes, City Data Reveal Nashville’s Common Complaints"><div class="entry-content"><div class="featured-image-class"><img width="1024" height="753" src="https://wpln.org/wp-content/uploads/sites/7/2019/01/Nashville_garbage_0601-1024x753.jpg" class="aligncenter" alt="" decoding="async" srcset="https://wpln.org/wp-content/uploads/sites/7/2019/01/Nashville_garbage_0601-1024x753.jpg 1024w, https://wpln.org/wp-content/uploads/sites/7/2019/01/Nashville_garbage_0601-300x221.jpg 300w, https://wpln.org/wp-content/uploads/sites/7/2019/01/Nashville_garbage_0601-150x110.jpg 150w, https://wpln.org/wp-content/uploads/sites/7/2019/01/Nashville_garbage_0601-768x565.jpg 768w, https://wpln.org/wp-content/uploads/sites/7/2019/01/Nashville_garbage_0601.jpg 1400w" sizes="(max-width: 1024px) 100vw, 1024px" data-attachment-id="88694" data-permalink="https://wpln.org/post/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints/attachment/88694/" data-orig-file="https://wpln.org/wp-content/uploads/sites/7/2019/01/Nashville_garbage_0601.jpg" data-orig-size="1400,1030" data-comments-opened="0" data-image-meta="{&quot;aperture&quot;:&quot;4&quot;,&quot;camera&quot;:&quot;Canon EOS DIGITAL REBEL XSi&quot;,&quot;created_timestamp&quot;:&quot;1544188836&quot;,&quot;focal_length&quot;:&quot;18&quot;,&quot;iso&quot;:&quot;200&quot;,&quot;shutter_speed&quot;:&quot;0.0333333333333&quot;,&quot;orientation&quot;:&quot;1&quot;}" data-image-title="" data-image-description="" data-image-caption="" data-large-file="https://wpln.org/wp-content/uploads/sites/7/2019/01/Nashville_garbage_0601-1024x753.jpg" /></div><span class="credit-agency"><span class="npr-image-credit"></span><span class="npr-image-agency"></span></span><div class="npr_caption"></div><div class="addtoany_share_save_container addtoany_content addtoany_content_top"><div class="addtoany_header">Share:</div><div class="a2a_kit a2a_kit_size_28 addtoany_list" data-a2a-url="https://wpln.org/post/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints/" data-a2a-title="From Trash Problems To Potholes, City Data Reveal Nashville’s Common Complaints"><a class="a2a_button_facebook" href="https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwpln.org%2Fpost%2Ffrom-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints%2F&amp;linkname=From%20Trash%20Problems%20To%20Potholes%2C%20City%20Data%20Reveal%20Nashville%E2%80%99s%20Common%20Complaints" title="Facebook" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_threads" href="https://www.addtoany.com/add_to/threads?linkurl=https%3A%2F%2Fwpln.org%2Fpost%2Ffrom-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints%2F&amp;linkname=From%20Trash%20Problems%20To%20Potholes%2C%20City%20Data%20Reveal%20Nashville%E2%80%99s%20Common%20Complaints" title="Threads" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_x" href="https://www.addtoany.com/add_to/x?linkurl=https%3A%2F%2Fwpln.org%2Fpost%2Ffrom-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints%2F&amp;linkname=From%20Trash%20Problems%20To%20Potholes%2C%20City%20Data%20Reveal%20Nashville%E2%80%99s%20Common%20Complaints" title="X" rel="nofollow noopener" target="_blank"></a></div></div><span class="wpln-story-audio"><button type="button" class="wpln-story-btn" data-wpln-story="toggle" data-wpln-state="ready" data-src="https://cpa.ds.npr.org/wpln/audio/2019/12/190114_hubNashville.mp3?source=jplayer-post" data-title="From Trash Problems To Potholes, City Data Reveal Nashville’s Common Complaints" data-link="https://wpln.org/post/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints/" data-art="https://wpln.org/wp-content/uploads/sites/7/2019/01/Nashville_garbage_0601-768x565.jpg" data-location="story_body" data-length="1:59" aria-label="Listen: From Trash Problems To Potholes, City Data Reveal Nashville’s Common Complaints, 1:59"><span class="wpln-story-btn-icon" aria-hidden="true"><span class="wpln-story-spin"></span><i class="fas fa-play wpln-story-i-play"></i><i class="fas fa-pause wpln-story-i-pause"></i><i class="fas fa-redo wpln-story-i-retry"></i></span><span class="wpln-story-btn-text" aria-hidden="true">Listen</span><span class="wpln-story-btn-time" aria-hidden="true">1:59</span></button></span>
+<p>The city of Nashville now knows better than ever what bothers its residents.</p>
+<p><span id="more-88693"></span></p>
+<p>That&#8217;s possible because Metro overhauled its 3-1-1 helpline in 2017, making it easier for residents to use and far more informative for officials.</p>
+<p>Now known as &#8220;<a href="https://hub.nashville.gov/">hubNashville</a>,&#8221; the system allows complaints and requests to be more easily sorted, and for residents and officials to track when issues are resolved. The system also gives officials insightful trend data, and it allows anyone to see where issues are cropping up (<a href="https://nashview.nashville.gov/">see map</a>).</p>
+<p>By far, trash and recycling generate the most calls &#8211; more than 33,000 last year for missed pickups, requests for new &#8220;carts,&#8221; and reports of illegal dumping.</p>
+<p>Also common: thousands of reports of malfunctioning traffic lights, almost as many about potholes and nearly 2,000 reports of dead animals in need of cleanup last year. The system also logs less common queries, about leaky fire hydrants, cars parked on lawns (more than 500 in 2018) and nearly 200 noise violations.</p>
+<p>Big or small, common or odd, all the requests funnel into a single database. And at her desk in city hall, Erin Williams monitors what&#8217;s coming in.</p>
+<p>&#8220;If you need to know where to go in Metro to get something done, my job is to help you find the right folks,&#8221; said Williams, the mayor&#8217;s director of constituent services.</p>
+<p>Williams says hubNashville was created to consolidate all of Metro&#8217;s various helplines into one. Before that &#8211; for years &#8211; residents with needs or questions could end making multiple calls.</p>
+<p>&#8220;The whole idea is to make it simple for people to access Metro government without needing to know who to call or what department does what,&#8221; Williams said.</p>
+<figure id="attachment_88695" class="wp-caption alignleft" style="width: 310px;"><a href="https://wpln.org/wp-content/uploads/sites/7/2019/01/hubNashville_6061.jpg" data-lbwps-width="1400" data-lbwps-height="1050" data-lbwps-srcsmall="https://wpln.org/wp-content/uploads/sites/7/2019/01/hubNashville_6061.jpg" data-lbwps-caption="From a single &amp;#8220;dashboard,&amp;#8221; Metro officials can see how many hubNashville requests are coming in."><img decoding="async" data-attachment-id="88695" data-permalink="https://wpln.org/post/from-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints/attachment/88695/" data-orig-file="https://wpln.org/wp-content/uploads/sites/7/2019/01/hubNashville_6061.jpg" data-orig-size="1400,1050" data-comments-opened="0" data-image-meta="{&quot;aperture&quot;:&quot;2.2&quot;,&quot;camera&quot;:&quot;iPhone 6&quot;,&quot;created_timestamp&quot;:&quot;1546257276&quot;,&quot;focal_length&quot;:&quot;4.15&quot;,&quot;iso&quot;:&quot;50&quot;,&quot;shutter_speed&quot;:&quot;0.0333333333333&quot;,&quot;orientation&quot;:&quot;1&quot;}" data-image-title="hubNashville_6061" data-image-description="" data-image-caption="&lt;p&gt;From a single &amp;#8220;dashboard,&amp;#8221; Metro officials can see how many hubNashville requests are coming in.&lt;/p&gt;
+" data-large-file="https://wpln.org/wp-content/uploads/sites/7/2019/01/hubNashville_6061-1024x768.jpg" class="size-medium wp-image-88695" src="https://wpln.org/wp-content/uploads/sites/7/2019/01/hubNashville_6061-300x225.jpg" alt="" width="300" height="225" srcset="https://wpln.org/wp-content/uploads/sites/7/2019/01/hubNashville_6061-300x225.jpg 300w, https://wpln.org/wp-content/uploads/sites/7/2019/01/hubNashville_6061-1024x768.jpg 1024w, https://wpln.org/wp-content/uploads/sites/7/2019/01/hubNashville_6061-150x113.jpg 150w, https://wpln.org/wp-content/uploads/sites/7/2019/01/hubNashville_6061-768x576.jpg 768w, https://wpln.org/wp-content/uploads/sites/7/2019/01/hubNashville_6061.jpg 1400w" sizes="(max-width: 300px) 100vw, 300px" /></a><span class="credit-agency"><span class="npr-image-credit">Tony Gonzalez</span> <span class="npr-image-agency">WPLN</span></span><p class="wp-caption-text">From a single &#8220;dashboard,&#8221; Metro officials can see how many hubNashville requests are coming in.</figure>
+<p>The change has made it so easy to seek help that Metro is now seeing a higher volume &#8211; about 7,000 requests per month, or more than 200 per day.</p>
+<p>But hubNashville is supposed to benefit Metro in the long run. The new software allows call center staffers to quickly create help tickets and follow-up to make sure they are complete. And Metro leaders can learn what people need, and where.</p>
+<p>And in the coming months, the hub data could be put to use in another way: informing how tax dollars are divided among Metro departments.</p>
+<p>&#8220;This budget cycle, you&#8217;ll definitely see that data being put to use,&#8221; Williams said.</p>
+<div class="fullattribution"><img decoding="async" src="https://www.google-analytics.com/__utm.gif?utmac=UA-5828686-4&amp;utmdt=From+Trash+Problems+To+Potholes%2C+City+Data+Reveal+Nashville%E2%80%99s+Common+Complaints&amp;utme=8(APIKey)9(mda2nzqwotg1mdeyotc4nzi2mzjmnmzlza001)" /></div>
+</div><footer class="entry-footer"><p class="entry-meta"><span class="entry-categories">Filed Under: <a href="https://wpln.org/wpln-news/" rel="category tag">WPLN News</a></span> </p><script>(function() {
+	window.mc4wp = window.mc4wp || {
+		listeners: [],
+		forms: {
+			on: function(evt, cb) {
+				window.mc4wp.listeners.push(
+					{
+						event   : evt,
+						callback: cb
+					}
+				);
+			}
+		}
+	}
+})();
+</script><!-- Mailchimp for WordPress v4.15.1 - https://wordpress.org/plugins/mailchimp-for-wp/ --><form id="mc4wp-form-1" class="mc4wp-form mc4wp-form-89817 mc4wp-ajax" method="post" data-id="89817" data-name="Nashvillager Signup" ><div class="mc4wp-form-fields"><h3>
+Nashville Public Radio in your inbox
+</h3>
+<p> Sign up to get the <strong><em>Nashvillager</em></strong> each weekday morning.</p>
+<p>
+<label>
+  <input type="checkbox" name="INTERESTS[2f038d9c70][]" value="65388b6c03"
+         checked="true" style="display:none"> 
+</label>
+<label>
+	<input type="email" name="EMAIL" placeholder="Your email address" required />
+</label>
+</p>
+
+<p>
+	<input type="submit" value="Sign up" />
+</p>
+</div><label style="display: none !important;">Leave this field empty if you&#039;re human: <input type="text" name="_mc4wp_honeypot" value="" tabindex="-1" autocomplete="off" /></label><input type="hidden" name="_mc4wp_timestamp" value="1798117789" /><input type="hidden" name="_mc4wp_form_id" value="89817" /><input type="hidden" name="_mc4wp_form_element_id" value="mc4wp-form-1" /><div class="mc4wp-response"></div></form><!-- / Mailchimp for WordPress Plugin --></footer></article></main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" id="genesis-sidebar-primary"><h2 class="genesis-sidebar-title screen-reader-text">Primary Sidebar</h2><div class="topright-sidebar-widget"><div class="wrap"><section id="custom_html-3" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><!-- /1204512/wpln_medium_1 -->
+<div id='div-gpt-ad-1575927416967-0' style='width: 300px; height: 250px;'>
+	<script async="async" src="https://www.googletagservices.com/tag/js/gpt.js"></script>
+
+<script>
+    googletag.cmd.push(function() { 
+		googletag.defineSlot('/1204512/wpln_medium_1', [300, 250], 'div-gpt-ad-1575927416967-0')
+		.addService(googletag.pubads())
+		.setTargeting('category', ['wpln-news'] )
+		.setTargeting('tags', [''] );
+		
+		googletag.enableServices();		
+		googletag.display('div-gpt-ad-1575927416967-0');
+	});
+</script>
+</div>
+<a class="sponsor-link" href="https://www.sponsornashvillepublicradio.org/" target="_blank">Become a sponsor<span class="sponsor-info">?</span></a>
+<!-- end wpln_medium_1 --></div></div></section>
+</div></div><section id="custom_html-4" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><!-- /1204512/wpln_medium_2 -->
+<div id='div-gpt-ad-1575927530108-0' style='width: 300px; height: 250px;'>
+	<script async="async" src="https://www.googletagservices.com/tag/js/gpt.js"></script>
+
+<script>
+    googletag.cmd.push(function() { 
+		googletag.defineSlot('/1204512/wpln_medium_2', [300, 250], 'div-gpt-ad-1575927530108-0')
+		.addService(googletag.pubads())
+		.setTargeting('category', ['wpln-news'] )
+		.setTargeting('tags', [''] );
+		
+		googletag.enableServices();		
+		googletag.display('div-gpt-ad-1575927530108-0');
+	});
+</script>
+</div>
+<a class="sponsor-link" href="https://www.sponsornashvillepublicradio.org/" target="_blank">Become a sponsor<span class="sponsor-info">?</span></a>
+<!-- end wpln_medium_2 --></div></div></section>
+<section id="custom_html-5" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><!-- /1204512/wpln_medium_3 -->
+<div id='div-gpt-ad-1577388300904-0' style='width: 300px; height: 250px;'>
+	<script async="async" src="https://www.googletagservices.com/tag/js/gpt.js"></script>
+
+<script>
+    googletag.cmd.push(function() { 
+		googletag.defineSlot('/1204512/wpln_medium_3', [300, 250], 'div-gpt-ad-1577388300904-0')
+		.addService(googletag.pubads())
+		.setTargeting('category', ['wpln-news'] )
+		.setTargeting('tags', [''] );
+		
+		googletag.enableServices();		
+		googletag.display('div-gpt-ad-1577388300904-0');
+	});
+</script>
+</div>
+<a class="sponsor-link" href="https://www.sponsornashvillepublicradio.org/" target="_blank">Become a sponsor<span class="sponsor-info">?</span></a>
+<!-- end wpln_medium_3 --></div></div></section>
+</aside></div></div><div class="footer-widgets" id="genesis-footer-widgets"><h2 class="genesis-sidebar-title screen-reader-text">Footer</h2><div class="wrap"><div class="widget-area footer-widgets-1 footer-widget-area"><section id="nav_menu-3" class="widget widget_nav_menu"><div class="widget-wrap"><h3 class="widgettitle widget-title">About</h3>
+<nav class="menu-footer-column-1-container" aria-label="About"><ul id="menu-footer-column-1" class="menu"><li id="menu-item-85837" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-85837"><a target="_blank" href="https://nashvillepublicradio.org/about-us">About Us</a></li>
+<li id="menu-item-8698" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8698"><a target="_blank" href="https://nashvillepublicradio.org/contact-us/">Contact</a></li>
+<li id="menu-item-89348" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-89348"><a href="https://nashvillepublicradio.org/nashville-public-radio-staff/">Staff</a></li>
+<li id="menu-item-85839" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-85839"><a target="_blank" href="https://recruiting.paylocity.com/recruiting/jobs/All/df808766-ee16-48b6-a760-8f00bd54e480/Nashville-Public-Radio">Employment Opportunities</a></li>
+<li id="menu-item-113916" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-113916"><a href="https://nashvillepublicradio.org/nashville-public-radio-impact-report/">Impact Report</a></li>
+<li id="menu-item-85838" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-85838"><a target="_blank" href="https://nashvillepublicradio.org/cpb-transparency-report/">Financial, FCC and CPB Reports</a></li>
+<li id="menu-item-131336" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-131336"><a href="https://wpln.org/wpln-news-transparency/">WPLN News Transparency Report</a></li>
+<li id="menu-item-87976" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-87976"><a target="_blank" href="https://nashvillepublicradio.org/cpb-transparency-report/">FCC Public File</a></li>
+<li id="menu-item-99425" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-99425"><a href="https://nashvillepublicradio.org/board-of-directors/">Board of Directors</a></li>
+<li id="menu-item-111402" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-111402"><a href="https://nashvillepublicradio.org/privacy-policy/">Privacy Policy</a></li>
+<li id="menu-item-191682" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-191682"><a href="https://wpln.org/accessibility-statement-for-wpln-org/">Accessibility</a></li>
+</ul></nav></div></section>
+</div><div class="widget-area footer-widgets-2 footer-widget-area"><section id="nav_menu-4" class="widget widget_nav_menu"><div class="widget-wrap"><h3 class="widgettitle widget-title">Listen</h3>
+<nav class="menu-footer-column-2-container" aria-label="Listen"><ul id="menu-footer-column-2" class="menu"><li id="menu-item-85840" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-85840"><a href="https://nashvillepublicradio.org/ways-to-listen/">Ways To Listen</a></li>
+<li id="menu-item-87713" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-87713"><a href="https://wpln.org/shows-and-podcasts/">Shows &amp; Podcasts</a></li>
+<li id="menu-item-85842" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-85842"><a href="https://apps.apple.com/app/wpln-nashville-public-radio/id389021584">iPhone App</a></li>
+<li id="menu-item-85843" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-85843"><a href="https://play.google.com/store/apps/details?id=com.jacobsmedia.wpln&#038;feature=search_result#?t=W251bGwsMSwyLDEsImNvbS5qYWNvYnNtZWRpYS53cGxuIl0">Android App</a></li>
+<li id="menu-item-85844" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-85844"><a href="http://nashvillepublicradio.org/alexa/">Alexa Smart Speakers</a></li>
+</ul></nav></div></section>
+<section id="nav_menu-6" class="widget widget_nav_menu"><div class="widget-wrap"><h3 class="widgettitle widget-title">Sister Stations</h3>
+<nav class="menu-sister-stations-footer-container" aria-label="Sister Stations"><ul id="menu-sister-stations-footer" class="menu"><li id="menu-item-123263" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-123263"><a href="https://wpln.org/wpln-am-schedule/">WPLN International</a></li>
+<li id="menu-item-123264" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-123264"><a href="https://wnxp.org/">91.ONE, WNXP</a></li>
+<li id="menu-item-123265" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-123265"><a href="https://nashvilleclassicalradio.org/">Nashville Classical Radio</a></li>
+</ul></nav></div></section>
+</div><div class="widget-area footer-widgets-3 footer-widget-area"><section id="nav_menu-5" class="widget widget_nav_menu"><div class="widget-wrap"><h3 class="widgettitle widget-title">Stay Connected</h3>
+<nav class="menu-footer-column-3-container" aria-label="Stay Connected"><ul id="menu-footer-column-3" class="menu"><li id="menu-item-85847" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-85847"><a href="http://nashvillepublicradio.org/contact-our-news-department/">Contact News Department</a></li>
+<li id="menu-item-85850" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-85850"><a target="_blank" href="https://nashvillepublicradio.org/get-our-newsletters/">Receive Our Newsletters</a></li>
+<li id="menu-item-89942" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-89942"><a target="_blank" href="https://www.facebook.com/NashvillePublicRadio">Facebook</a></li>
+<li id="menu-item-89943" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-89943"><a target="_blank" href="https://twitter.com/wpln">Twitter</a></li>
+<li id="menu-item-89944" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-89944"><a target="_blank" href="https://www.instagram.com/wpln/">Instagram</a></li>
+</ul></nav></div></section>
+<section id="custom_html-50" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div style="line-height:1.8; color: #e8e6dd;">
+		 WPLN News, Nashville Public Radio<br/>
+630 Mainstream Drive<br />
+Nashville, TN 37228<br />
+	<br />
+	Phone: (615) 760-2903
+	
+</div></div></div></section>
+</div></div></div><footer class="site-footer">&copy2026 Nashville Public Radio</footer>
+	<div id="nash-player-wrap" class="wpln-live wpln-bar-story" data-turbo-permanent data-wpln-state="ready" data-wpln-stream="https://wpln.streamguys1.com/wplnfm.aac" data-wpln-station="90.3 WPLN-FM" data-wpln-artist="90.3 WPLN News" data-wpln-artwork="https://wpln.org/wp-content/uploads/sites/7/2021/12/wpln-fav-122321i.png">
+		<div class="nash-player">
+			<audio id="wpln-live-audio" preload="none"></audio>
+			<div class="wpln-live-control">
+				<button type="button" class="wpln-live-btn" data-wpln-live="toggle" data-wpln-location="persistent_bar" aria-label="Play 90.3 WPLN-FM live">
+					<span class="wpln-live-ring" aria-hidden="true"></span>
+					<i class="fas fa-play wpln-live-i-play" aria-hidden="true"></i>
+					<i class="fas fa-pause wpln-live-i-pause" aria-hidden="true"></i>
+					<i class="fas fa-redo wpln-live-i-retry" aria-hidden="true"></i>
+				</button>
+			</div>
+			<div id="now-playing-persist">
+				<h3><img src="/wp-content/themes/wpln-genesis-child/images/onair-light-01.svg" height="8" width="8" alt="" class="onair"/> <span class="wpln-live-label" data-wpln-ready="ON AIR · 90.3 WPLN-FM">ON AIR · 90.3 WPLN-FM</span></h3>
+		<div class="now-playing whatson-wrap">
+			<div class="whatson-block wpln-whatson-block">
+				Loading schedule...
+			</div>
+		</div>
+	
+				<div class="wpln-live-error" hidden>
+					<p class="wpln-live-error-msg"><span class="wpln-live-msg-long">The stream isn't responding. Check your connection, or try again.</span><span class="wpln-live-msg-short">Tap to try again</span></p>
+					<button type="button" class="wpln-live-retry" data-wpln-live="retry" data-wpln-location="persistent_bar">Try again</button>
+				</div>
+
+				<div class="wpln-story-panel" data-wpln-story-artist="WPLN News" hidden>
+					<p class="wpln-story-label">Now playing · Story</p>
+					<a class="wpln-story-title" href="#"></a>
+					<div class="wpln-story-progress">
+						<span class="wpln-story-elapsed" aria-hidden="true">0:00</span>
+						<div class="wpln-story-track" role="slider" tabindex="0" aria-label="Story position" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0" aria-valuetext="0:00">
+							<div class="wpln-story-fill"></div>
+						</div>
+						<span class="wpln-story-remaining" aria-hidden="true">-0:00</span>
+					</div>
+				</div>
+				<span class="screen-reader-text wpln-live-status" role="status" aria-live="polite"></span>
+			</div>
+			<div class="wpln-back-live" hidden>
+				<button type="button" class="wpln-back-live-btn" data-wpln-live="back" data-wpln-location="bar" aria-label="Back to live: 90.3 WPLN-FM">
+					<span class="wpln-back-live-dot" aria-hidden="true"></span><span class="wpln-back-live-long">Back to live</span><span class="wpln-back-live-short">Live</span>
+				</button>
+			</div>
+			<div id="sg-button">
+				<a class="sgplayer-link" target="_blank" width="500" height="600" href="/player.php" aria-label="Pop-up player: all channels (opens in a new window)">
+					<span class="sgplayer-label">
+						<i class="fas fa-external-link-alt" aria-hidden="true"></i>
+						<span class="allstreams">Pop-Up Player : All Channels</span>
+						<span class="allstreams-mobile"><br />Launch Streaming Player</span>
+					</span>
+				</a>
+			</div>
+		</div>
+	</div></div><div style="display: none;"><div id="boxzilla-box-200998-content"><h4 style="text-align: center"><strong>Your support powers public radio for our community!</strong></h4>
+<p style="text-align: center">Ensure Middle Tennessee has trusted, local reporting in 2027 and beyond by making a gift today.</p>
+<h1 style="text-align: center"><a style="display: inline-block;text-align: center;background-color: #0f206c;padding: 20px 40px;margin: 4px auto;font-size: 20px;font-weight: bold;color: #fff;border-radius: 8px;text-decoration: none" href="https://donate.nashvillepublicradio.org/campaign/832569/donate?c_src=wpln&amp;c_src2=web_popup " target="_blank" rel="noopener">DONATE NOW</a></h1>
+</div></div><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/sites/7/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/wpln-genesis-child/*","/wp-content/themes/genesis/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+	<script>
+	(function () {
+		window.addEventListener('message', function (event) {
+			var data = event.data;
+			if (!data || typeof data !== 'object') return;
+
+			// Datawrapper: { 'datawrapper-height': { chartId: height } }
+			if (data['datawrapper-height']) {
+				var heights = data['datawrapper-height'];
+				for (var id in heights) {
+					if (!Object.prototype.hasOwnProperty.call(heights, id)) continue;
+					var frames = document.querySelectorAll('iframe[src*="' + id + '"]');
+					for (var i = 0; i < frames.length; i++) {
+						frames[i].style.height = parseInt(heights[id], 10) + 'px';
+					}
+				}
+				return;
+			}
+
+			// Generic: { type: 'resize', height: 400 } from the sending frame.
+			if (data.type === 'resize' && data.height) {
+				var all = document.querySelectorAll('iframe');
+				for (var j = 0; j < all.length; j++) {
+					if (all[j].contentWindow === event.source) {
+						all[j].style.height = parseInt(data.height, 10) + 'px';
+						break;
+					}
+				}
+			}
+		});
+	})();
+	</script>
+	<script>
+(function() {
+    /** CONFIGURATION START **/
+    var _sf_async_config = window._sf_async_config = (window._sf_async_config || {});
+
+    _sf_async_config.uid = 33583; 
+    _sf_async_config.domain = 'wpln.org';
+    _sf_async_config.flickerControl = false;
+    _sf_async_config.useCanonical = true;
+    _sf_async_config.useCanonicalDomain = true;
+    _sf_async_config.sections = 'wpln-news';
+    _sf_async_config.authors = 'Tony Gonzalez';
+    /** CONFIGURATION END **/
+    function loadChartbeat() {
+        var e = document.createElement('script');
+        var n = document.getElementsByTagName('script')[0];
+        e.type = 'text/javascript';
+        e.async = true;
+        e.src = '//static.chartbeat.com/js/chartbeat.js';
+        n.parentNode.insertBefore(e, n);
+    }
+    loadChartbeat();
+	/*pSUPERFLY.virtualPage({
+      sections: "New Section 1, New Section 2",
+      authors: "New Author",
+      path: "/newpath",
+      title: "New Title"
+    });*/
+
+})();
+</script>
+<script>(function() {function maybePrefixUrlField () {
+  const value = this.value.trim()
+  if (value !== '' && value.indexOf('http') !== 0) {
+    this.value = 'http://' + value
+  }
+}
+
+const urlFields = document.querySelectorAll('.mc4wp-form input[type="url"]')
+for (let j = 0; j < urlFields.length; j++) {
+  urlFields[j].addEventListener('blur', maybePrefixUrlField)
+}
+})();</script>	<script type="text/javascript">
+		function genesisBlocksShare( url, title, w, h ){
+			var left = ( window.innerWidth / 2 )-( w / 2 );
+			var top  = ( window.innerHeight / 2 )-( h / 2 );
+			return window.open(url, title, 'toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=600, height=600, top='+top+', left='+left);
+		}
+		// Open share popup via data attributes; never reads executable context from the DOM.
+		document.addEventListener( 'click', function( e ) {
+			var el = e.target && e.target.closest( '[data-gb-share-url]' );
+			if ( ! el ) { return; }
+			e.preventDefault();
+			genesisBlocksShare( el.getAttribute( 'data-gb-share-url' ), el.getAttribute( 'data-gb-share-label' ) || '', '600', '600' );
+		} );
+	</script>
+	<script id="lbwps-photoswipe5-js-module" src="https://wpln.org/wp-content/plugins/lightbox-photoswipe/assets/ps5/frontend.min.js?ver=5.25.3" type="module"></script>
+<style type="text/css" media="screen"></style><!-- YouTube Feeds JS -->
+<script type="text/javascript">
+
+</script>
+<!-- Custom Feeds for Instagram JS -->
+<script type="text/javascript">
+var sbiajaxurl = "https://wpln.org/wp-admin/admin-ajax.php";
+
+</script>
+<link rel="prefetch" href="https://wpln.org/wp-content/plugins/jetpack/_inc/blocks/swiper.js" as="script" />
+		<div id="jp-carousel-loading-overlay" style="display: none;">
+			<div id="jp-carousel-loading-wrapper">
+				<span id="jp-carousel-library-loading"><svg class="jetpack-spinner" width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="46" fill="none" stroke="#ddd" stroke-width="8"/><path d="M 50 4 A 46 46 0 0 1 96 50" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" dur="1.4s" from="0 50 50" to="360 50 50" repeatCount="indefinite"/></path></svg></span>
+			</div>
+		</div>
+		<div class="jp-carousel-overlay jp-carousel-light" style="display: none;">
+
+		<div class="jp-carousel-container jp-carousel-light">
+			<!-- The Carousel Swiper -->
+			<div
+				class="jp-carousel-wrap swiper jp-carousel-swiper-container jp-carousel-transitions"
+				itemscope
+				itemtype="https://schema.org/ImageGallery">
+				<div class="jp-carousel swiper-wrapper"></div>
+				<div class="jp-swiper-button-prev swiper-button-prev">
+					<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+						<mask id="maskPrev" mask-type="alpha" maskUnits="userSpaceOnUse" x="8" y="6" width="9" height="12">
+							<path d="M16.2072 16.59L11.6496 12L16.2072 7.41L14.8041 6L8.8335 12L14.8041 18L16.2072 16.59Z" fill="white"/>
+						</mask>
+						<g mask="url(#maskPrev)">
+							<rect x="0.579102" width="23.8823" height="24" fill="#FFFFFF"/>
+						</g>
+					</svg>
+				</div>
+				<div class="jp-swiper-button-next swiper-button-next">
+					<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+						<mask id="maskNext" mask-type="alpha" maskUnits="userSpaceOnUse" x="8" y="6" width="8" height="12">
+							<path d="M8.59814 16.59L13.1557 12L8.59814 7.41L10.0012 6L15.9718 12L10.0012 18L8.59814 16.59Z" fill="white"/>
+						</mask>
+						<g mask="url(#maskNext)">
+							<rect x="0.34375" width="23.8822" height="24" fill="#FFFFFF"/>
+						</g>
+					</svg>
+				</div>
+			</div>
+			<!-- The main close buton -->
+			<div class="jp-carousel-close-hint">
+				<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+					<mask id="maskClose" mask-type="alpha" maskUnits="userSpaceOnUse" x="5" y="5" width="15" height="14">
+						<path d="M19.3166 6.41L17.9135 5L12.3509 10.59L6.78834 5L5.38525 6.41L10.9478 12L5.38525 17.59L6.78834 19L12.3509 13.41L17.9135 19L19.3166 17.59L13.754 12L19.3166 6.41Z" fill="white"/>
+					</mask>
+					<g mask="url(#maskClose)">
+						<rect x="0.409668" width="23.8823" height="24" fill="#FFFFFF"/>
+					</g>
+				</svg>
+			</div>
+			<!-- Image info, comments and meta -->
+			<div class="jp-carousel-info">
+				<div class="jp-carousel-info-footer">
+					<div class="jp-carousel-pagination-container">
+						<div class="jp-swiper-pagination swiper-pagination"></div>
+						<div class="jp-carousel-pagination"></div>
+					</div>
+					<div class="jp-carousel-photo-title-container">
+						<div class="jp-carousel-photo-caption"></div>
+					</div>
+					<div class="jp-carousel-photo-icons-container">
+						<a href="#" class="jp-carousel-icon-btn jp-carousel-icon-info" aria-label="Toggle photo metadata visibility">
+							<span class="jp-carousel-icon">
+								<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+									<mask id="maskInfo" mask-type="alpha" maskUnits="userSpaceOnUse" x="2" y="2" width="21" height="20">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M12.7537 2C7.26076 2 2.80273 6.48 2.80273 12C2.80273 17.52 7.26076 22 12.7537 22C18.2466 22 22.7046 17.52 22.7046 12C22.7046 6.48 18.2466 2 12.7537 2ZM11.7586 7V9H13.7488V7H11.7586ZM11.7586 11V17H13.7488V11H11.7586ZM4.79292 12C4.79292 16.41 8.36531 20 12.7537 20C17.142 20 20.7144 16.41 20.7144 12C20.7144 7.59 17.142 4 12.7537 4C8.36531 4 4.79292 7.59 4.79292 12Z" fill="white"/>
+									</mask>
+									<g mask="url(#maskInfo)">
+										<rect x="0.8125" width="23.8823" height="24" fill="#FFFFFF"/>
+									</g>
+								</svg>
+							</span>
+						</a>
+												<a href="#" class="jp-carousel-icon-btn jp-carousel-icon-comments" aria-label="Toggle photo comments visibility">
+							<span class="jp-carousel-icon">
+								<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+									<mask id="maskComments" mask-type="alpha" maskUnits="userSpaceOnUse" x="2" y="2" width="21" height="20">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M4.3271 2H20.2486C21.3432 2 22.2388 2.9 22.2388 4V16C22.2388 17.1 21.3432 18 20.2486 18H6.31729L2.33691 22V4C2.33691 2.9 3.2325 2 4.3271 2ZM6.31729 16H20.2486V4H4.3271V18L6.31729 16Z" fill="white"/>
+									</mask>
+									<g mask="url(#maskComments)">
+										<rect x="0.34668" width="23.8823" height="24" fill="#FFFFFF"/>
+									</g>
+								</svg>
+
+								<span class="jp-carousel-has-comments-indicator" aria-label="This image has comments."></span>
+							</span>
+						</a>
+											</div>
+				</div>
+				<div class="jp-carousel-info-extra">
+					<div class="jp-carousel-info-content-wrapper">
+						<div class="jp-carousel-photo-title-container">
+							<div class="jp-carousel-photo-title"></div>
+						</div>
+						<div class="jp-carousel-comments-wrapper">
+															<div id="jp-carousel-comments-loading">
+									<span>Loading Comments...</span>
+								</div>
+								<div class="jp-carousel-comments"></div>
+								<div id="jp-carousel-comment-form-container">
+									<span id="jp-carousel-comment-form-spinner"><svg class="jetpack-spinner" width="20" height="20" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="46" fill="none" stroke="#ddd" stroke-width="8"/><path d="M 50 4 A 46 46 0 0 1 96 50" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" dur="1.4s" from="0 50 50" to="360 50 50" repeatCount="indefinite"/></path></svg></span>
+									<div id="jp-carousel-comment-post-results"></div>
+																														<form id="jp-carousel-comment-form">
+												<label for="jp-carousel-comment-form-comment-field" class="screen-reader-text">Write a Comment...</label>
+												<textarea
+													name="comment"
+													class="jp-carousel-comment-form-field jp-carousel-comment-form-textarea"
+													id="jp-carousel-comment-form-comment-field"
+													placeholder="Write a Comment..."
+												></textarea>
+												<div id="jp-carousel-comment-form-submit-and-info-wrapper">
+													<div id="jp-carousel-comment-form-commenting-as">
+																													<fieldset>
+																<label for="jp-carousel-comment-form-email-field">Email</label>
+																<input type="text" name="email" class="jp-carousel-comment-form-field jp-carousel-comment-form-text-field" id="jp-carousel-comment-form-email-field" />
+															</fieldset>
+															<fieldset>
+																<label for="jp-carousel-comment-form-author-field">Name</label>
+																<input type="text" name="author" class="jp-carousel-comment-form-field jp-carousel-comment-form-text-field" id="jp-carousel-comment-form-author-field" />
+															</fieldset>
+															<fieldset>
+																<label for="jp-carousel-comment-form-url-field">Website</label>
+																<input type="text" name="url" class="jp-carousel-comment-form-field jp-carousel-comment-form-text-field" id="jp-carousel-comment-form-url-field" />
+															</fieldset>
+																											</div>
+													<input
+														type="submit"
+														name="submit"
+														class="jp-carousel-comment-form-button"
+														id="jp-carousel-comment-form-button-submit"
+														value="Post Comment" />
+												</div>
+											</form>
+																											</div>
+													</div>
+						<div class="jp-carousel-image-meta">
+							<div class="jp-carousel-title-and-caption">
+								<div class="jp-carousel-photo-info">
+									<div class="jp-carousel-caption" itemprop="caption description"></div>
+								</div>
+
+								<div class="jp-carousel-photo-description"></div>
+							</div>
+							<a class="jp-carousel-image-download" href="#" aria-label="Download image" target="_blank" style="display: none;">
+								<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+									<mask id="mask0" mask-type="alpha" maskUnits="userSpaceOnUse" x="3" y="3" width="19" height="18">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M5.84615 5V19H19.7775V12H21.7677V19C21.7677 20.1 20.8721 21 19.7775 21H5.84615C4.74159 21 3.85596 20.1 3.85596 19V5C3.85596 3.9 4.74159 3 5.84615 3H12.8118V5H5.84615ZM14.802 5V3H21.7677V10H19.7775V6.41L9.99569 16.24L8.59261 14.83L18.3744 5H14.802Z" fill="white"/>
+									</mask>
+									<g mask="url(#mask0)">
+										<rect x="0.870605" width="23.8823" height="24" fill="#FFFFFF"/>
+									</g>
+								</svg>
+								<span class="jp-carousel-download-text"></span>
+							</a>
+							<div class="jp-carousel-image-map" style="display: none;"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		</div>
+		<script id="wp-i18n-js" src="https://wpln.org/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="swv-js" src="https://wpln.org/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.2.6"></script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/wpln.org\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    },
+    "cached": 1
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script id="contact-form-7-js" src="https://wpln.org/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.2.6"></script>
+<script id="ultimeter-js-extra">
+var ultimeter = {"ajaxurl":"https://wpln.org/wp-admin/admin-ajax.php","nonce":"69f58260bc","dynamic_update_global_toggle":"1","dynamic_update_duration":"60000"};
+//# sourceURL=ultimeter-js-extra
+</script>
+<script id="ultimeter-js" src="https://wpln.org/wp-content/plugins/ultimeter-premium/assets/js/pro/ultimeter-public.js?ver=3.0.8"></script>
+<script id="ppress-frontend-script-js-extra">
+var pp_ajax_form = {"ajaxurl":"https://wpln.org/wp-admin/admin-ajax.php","confirm_delete":"Are you sure?","deleting_text":"Deleting...","deleting_error":"An error occurred. Please try again.","nonce":"b9f3de720d","disable_ajax_form":"false","is_checkout":"0","is_checkout_tax_enabled":"0","is_checkout_autoscroll_enabled":"true","is_user_logged_in":"0","twofa_step":null};
+//# sourceURL=ppress-frontend-script-js-extra
+</script>
+<script id="ppress-frontend-script-js" src="https://wpln.org/wp-content/plugins/wp-user-avatar/assets/js/frontend.min.js?ver=4.18.3"></script>
+<script id="ajax-load-more-js-extra">
+var alm_localize = {"pluginurl":"https://wpln.org/wp-content/plugins/ajax-load-more","version":"8.0.4","adminurl":"https://wpln.org/wp-admin/","ajaxurl":"https://wpln.org/wp-admin/admin-ajax.php","alm_nonce":"0a143f2c25","rest_api_url":"","rest_api":"https://wpln.org/wp-json/","rest_nonce":"76c93a4e72","trailing_slash":"true","is_front_page":"false","retain_querystring":"1","speed":"250","results_text":"Viewing {post_count} of {total_posts} results.","no_results_text":"No results found.","alm_debug":"","a11y_focus":"1","site_title":"WPLN News","site_tagline":"Nashville's local news and NPR station","button_label":"Load More"};
+//# sourceURL=ajax-load-more-js-extra
+</script>
+<script id="ajax-load-more-js" src="https://wpln.org/wp-content/plugins/ajax-load-more/build/frontend/ajax-load-more.min.js?ver=8.0.4"></script>
+<script id="speakpipe-js" src="https://www.speakpipe.com/widget/loader.js?ver=7.1.5"></script>
+<script id="smooth-scroll-js" src="https://wpln.org/wp-content/themes/wpln-genesis-child/js/jquery.smooth-scroll.js?ver=1797613041"></script>
+<script id="wpln-whatson-js" src="https://wpln.org/wp-content/plugins/wpln-core-functionality/inc/js/wpln-whatson.js?ver=1797613041"></script>
+<script id="wpln-ondemand-audio-tracking-js" src="https://wpln.org/wp-content/plugins/wpln-core-functionality/inc/js/wpln-ondemand-audio-tracking.js?ver=1797613041"></script>
+<script id="genesis-blocks-dismiss-js-js" src="https://wpln.org/wp-content/plugins/genesis-blocks/dist/assets/js/dismiss.js?ver=1788679050"></script>
+<script id="hoverIntent-js" src="https://wpln.org/wp-includes/js/hoverIntent.min.js?ver=1.10.2"></script>
+<script id="superfish-js" src="https://wpln.org/wp-content/themes/genesis/lib/js/menu/superfish.min.js?ver=1.7.10"></script>
+<script id="superfish-args-js" src="https://wpln.org/wp-content/themes/genesis/lib/js/menu/superfish.args.min.js?ver=3.6.2"></script>
+<script id="skip-links-js" src="https://wpln.org/wp-content/themes/genesis/lib/js/skip-links.min.js?ver=3.6.2"></script>
+<script id="layout-scripts-js" src="https://wpln.org/wp-content/themes/wpln-genesis-child/js/layout-scripts.js?ver=1797613041"></script>
+<script id="wpln-genesis-child-responsive-menu-js-extra">
+var genesis_responsive_menu = {"mainMenu":"Menu","menuIconClass":"dashicons-before dashicons-menu","subMenu":"Submenu","subMenuIconClass":"dashicons-before dashicons-arrow-down-alt2","menuClasses":{"others":[".nav-primary"]}};
+//# sourceURL=wpln-genesis-child-responsive-menu-js-extra
+</script>
+<script id="wpln-genesis-child-responsive-menu-js" src="https://wpln.org/wp-content/themes/genesis/lib/js/menu/responsive-menus.min.js?ver=1.1.3"></script>
+<script id="sbi_quickscroll-js-extra">
+var sbiQuickScroll = {"enabled":"1","debug":""};
+//# sourceURL=sbi_quickscroll-js-extra
+</script>
+<script id="sbi_quickscroll-js" src="https://wpln.org/wp-content/plugins/instagram-feed-pro/js/sbi-quickscroll.js?ver=6.18.0"></script>
+<script id="boxzilla-google-analytics-js" defer src="https://wpln.org/wp-content/plugins/boxzilla-google-analytics/assets/js/tracking.min.js?ver=1.1.11"></script>
+<script id="jetpack-stats-js-before">
+_stq = window._stq || [];
+_stq.push([ "view", {"v":"ext","blog":"2526762","post":"88693","tz":"-6","srv":"wpln.org","j":"1:16.5"} ]);
+_stq.push([ "clickTrackerInit", "2526762", "88693" ]);
+//# sourceURL=jetpack-stats-js-before
+</script>
+<script data-wp-strategy="defer" defer fetchpriority="low" id="jetpack-stats-js" src="https://stats.wp.com/e-202652.js"></script>
+<script id="wpforms-user-journey-js-extra">
+var wpforms_user_journey = {"is_ssl":"1","is_debug":"","storage_name":"_wpfuj","cleanup_cookie_name":"_wpfuj_cleanup","max_data_size":"10240","max_data_items":"100","page_id":"88693"};
+//# sourceURL=wpforms-user-journey-js-extra
+</script>
+<script id="wpforms-user-journey-js" src="https://wpln.org/wp-content/plugins/wpforms-user-journey/assets/js/wpforms-user-journey.min.js?ver=1.8.1"></script>
+<script id="jetpack-carousel-js-extra">
+var jetpackSwiperLibraryPath = {"url":"https://wpln.org/wp-content/plugins/jetpack/_inc/blocks/swiper.js"};
+var jetpackCarouselStrings = {"widths":[370,700,1000,1200,1400,2000],"is_logged_in":"","lang":"en","ajaxurl":"https://wpln.org/wp-admin/admin-ajax.php","nonce":"fd591fe069","display_exif":"1","display_comments":"1","single_image_gallery":"1","single_image_gallery_media_file":"","background_color":"white","comment":"Comment","post_comment":"Post Comment","write_comment":"Write a Comment...","image_label":"Open image in full-screen.","download_original":"View full size \u003Cspan class=\"photo-size\"\u003E{0}\u003Cspan class=\"photo-size-times\"\u003E\u00d7\u003C/span\u003E{1}\u003C/span\u003E","no_comment_text":"Please be sure to submit some text with your comment.","no_comment_email":"Please provide an email address to comment.","no_comment_author":"Please provide your name to comment.","comment_post_error":"Sorry, but there was an error posting your comment. Please try again later.","comment_approved":"Your comment was approved.","comment_unapproved":"Your comment is in moderation.","camera":"Camera","aperture":"Aperture","shutter_speed":"Shutter Speed","focal_length":"Focal Length","copyright":"Copyright","comment_registration":"0","require_name_email":"0","login_url":"https://wpln.org/wp-login.php?redirect_to=https%3A%2F%2Fwpln.org%2Fpost%2Ffrom-trash-problems-to-potholes-city-data-reveal-nashvilles-common-complaints%2F","blog_id":"7","meta_data":["camera","aperture","shutter_speed","focal_length","copyright"],"loading_comments":"Loading Comments..."};
+//# sourceURL=jetpack-carousel-js-extra
+</script>
+<script id="jetpack-carousel-js" src="https://wpln.org/wp-content/plugins/jetpack/_inc/build/carousel/jetpack-carousel.min.js?ver=16.5"></script>
+<script id="mc4wp-forms-api-js" defer src="https://wpln.org/wp-content/plugins/mailchimp-for-wp/assets/js/forms.js?ver=4.15.1"></script>
+<script id="mc4wp-ajax-forms-js-before">
+var mc4wp_ajax_vars = {"loading_character":"\u2022","ajax_url":"https:\/\/wpln.org\/wp-admin\/admin-ajax.php?action=mc4wp-form","error_text":"Oops. Something went wrong. Please try again later."};
+//# sourceURL=mc4wp-ajax-forms-js-before
+</script>
+<script data-wp-strategy="defer" defer id="mc4wp-ajax-forms-js" src="https://wpln.org/wp-content/plugins/mc4wp-premium/ajax-forms/assets/js/ajax-forms.js?ver=4.11.10"></script>
+<script id="sgplayer-js" src="https://wpln.org/wp-content/themes/wpln-genesis-child/js/sg-player-popup.js?ver=1797613041"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://wpln.org/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://wpln.org/wp-includes/js/wp-emoji-loader.min.js
+</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6f14dfbcdf3b6f4',t:'MTc5ODEzMzExOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6f14dfbcdf3b6f4',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
