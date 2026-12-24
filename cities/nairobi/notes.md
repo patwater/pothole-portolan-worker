@@ -57,3 +57,7 @@ Two claims written by `scripts/extract_nairobi.py`, both from Nairobi City Count
 ## Assess result (2026-12-24)
 
 `scripts/assess_nairobi.py` re-derived both claims from the budget's `pdftotext -raw` lines and recomputed each share from the row's shilling figures and the county total row; both agree to two decimals. Both kept provisional: shares of a submitted budget for a vote that covers more than roads.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written around what is missing, citing the two budget-share claims. The Mobility and Works development share is the largest of any vote in the summary table (checked by reading the column). The held shilling figures, the unretrieved Kenya Roads Board and Auditor-General documents, the Kenya Roads Board value-for-money audit named in press coverage, and the missing complaints and repair data are each listed under what could not be found.
