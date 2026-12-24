@@ -1,49 +1,85 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: vie-strassen-erhalten
   name: Strassen erhalten (keeping streets in repair)
   publisher: Stadt Wien
   source_type: agency_page
   url: https://www.wien.gv.at/verkehr/strassen/erhalten/
-  status: listed
-  notes: 'The city''s page on street upkeep; may describe the condition survey. Kinds: policy, measured_condition. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The city''s page on street upkeep; may describe the condition survey. Kinds: policy, measured_condition.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html,
+    39060 bytes, final URL https://www.wien.gv.at/verkehr/strassen-erhaltung-sanierung.'
+  retrieved: '2026-12-24'
+  archive: sources/5a6af76b38c1bf2d69e5a376faaa554f8d705bdace52020dd1abfe370f4085d2.html
+  robots_checked: true
 - id: vie-schlagloch-folder
   name: Schlagloch folder (pothole leaflet)
   publisher: Stadt Wien
   source_type: agency_page
   url: https://www.wien.gv.at/verkehr/strassen/pdf/schlaglochfolder.pdf
-  status: listed
-  notes: 'The city''s leaflet on potholes and their repair. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The city''s leaflet on potholes and their repair. Kinds: policy. Listed by Discover 2026-12-15
+    from web search; not opened. Fetch 2026-12-24: HTTP 200, application/pdf, 6208176 bytes, final URL
+    https://www.wien.gv.at/pdf/ma28/schlaglochfolder.pdf.'
+  retrieved: '2026-12-24'
+  archive: sources/34c670a14c9d241e9c33ff91d25b10320f674916492f6919bd8949415d2e56af.pdf
+  robots_checked: true
 - id: vie-ma28-leistungsbericht
   name: Leistungsbericht, Magistratsabteilung 28 (Strassenverwaltung und Strassenbau)
   publisher: Stadt Wien
   source_type: budget
   url: https://www.wien.gv.at/spezial/leistungsberichte/leistungsberichte-der-magistratsdienststellen/magistratsabteilung-28-strassenverwaltung-und-strassenbau/
-  status: listed
-  notes: 'The roads department''s performance report; may give area repaired and spending. Kinds: program_output, spending. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The roads department''s performance report; may give area repaired and spending. Kinds: program_output,
+    spending. Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html,
+    16941 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/d74d072d6b4d4e974691456afad553d79f29dea242de3e8cb54817dc31e0eb6a.html
+  robots_checked: true
 - id: vie-sagswien
   name: Sag's Wien
   publisher: Stadt Wien
   source_type: open311
   url: https://www.wien.gv.at/sagswien/
-  status: listed
-  notes: 'The city''s reporting app for problems in public space, including potholes. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The city''s reporting app for problems in public space, including potholes. Kinds: reported_demand.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html,
+    46260 bytes, final URL https://www.wien.gv.at/inhalt/sagswien-app.'
+  retrieved: '2026-12-24'
+  archive: sources/a10db55ed202ecd9386bd0d6c3168ebf9ef76700a41e9d218c82e5ef7936af9b.html
+  robots_checked: true
 - id: vie-sagswien-inquiry-2025
   name: Council inquiry on reports through Sag's Wien (June 2025)
   publisher: Bezirksvertretung 15
   source_type: council_document
   url: https://www.wien.gv.at/pdf/bv15/sitzungen/20250626-anfrage-2-meldungen-ueber-plattform-sags-wien-s-822973-25-11.pdf
-  status: listed
-  notes: 'A district inquiry and answer on Sag''s Wien reports; may give counts by type. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'A district inquiry and answer on Sag''s Wien reports; may give counts by type. Kinds: reported_demand.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, application/pdf,
+    588609 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/22e73a1e25bb295a8f6e98ae88b229e907c00c6498381d7819b3f75144dbf43d.pdf
+  robots_checked: true
 - id: vie-data-europa-sagswien
   name: Sag's Wien use case
   publisher: data.europa.eu
   source_type: other
   url: https://data.europa.eu/en/publications/use-cases/sags-wien
-  status: listed
-  notes: 'The EU open data portal''s case study; may say whether report data are published. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The EU open data portal''s case study; may say whether report data are published. Kinds: policy.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html,
+    66953 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/4abe18c4bf9746f7dbeb3dfaecc46e955b64739c6f09414d478d907d143034da.html
+  robots_checked: true
 - id: vie-orf-strassenschaeden
   name: ORF Wien story on street damage
   publisher: ORF Wien
   source_type: other
   url: https://wien.orf.at/v2/news/stories/2579438/
-  status: listed
-  notes: 'Journalism: a lead only. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'Journalism: a lead only. Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24:
+    HTTP 200, text/html, 17930 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/eed185ec704cc40dfbc0081fe75a0a944af34f3ae786d26bd7ef150256db5618.html
+  robots_checked: true
