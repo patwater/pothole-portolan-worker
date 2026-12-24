@@ -15,3 +15,327 @@
   confidence: provisional
   caveats: A target, not a result. The page does not show the share actually achieved, and the 311 data that would
     show it could not be fetched. A closed 311 case is not always a repaired pothole.
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22pci%22%2C%22outStatisticFieldName%22%3A%22pci_avg%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=inspyear&orderByFields=inspyear
+  retrieved: '2026-12-17'
+  archive: sources/981837d1bf534a443a09e7d61c8e41c75f354b981d9ea72ed7ed95e1c72200a1.json
+  id: bos-pci-layer-segments
+  statement: Boston's Public Works pavement condition layer holds 5,223 street segments, each with an inspection
+    year from 2016 to 2024.
+  value: 5223
+  unit: street segments
+  period: inspections 2016-2024, retrieved 2026-12-17
+  kind: policy
+  method: Sum of segment counts over the inspection-year groups of an aggregate statistics query on the Boston Public
+    Works pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3); the functional-class
+    query gives the same total.
+  confidence: provisional
+  caveats: A count of mapped segments, not of miles; the layer's segment lengths have no stated unit. Whether the
+    layer covers every city-maintained street is not stated.
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22pci%22%2C%22outStatisticFieldName%22%3A%22pci_avg%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=inspyear&orderByFields=inspyear
+  retrieved: '2026-12-17'
+  archive: sources/981837d1bf534a443a09e7d61c8e41c75f354b981d9ea72ed7ed95e1c72200a1.json
+  id: bos-pci-mean-inspected-2019
+  statement: The 230 street segments inspected in 2019 have a mean PCI of 58.1 in Boston's pavement condition layer.
+  value: 58.1
+  unit: PCI (mean of segments)
+  period: '2019'
+  kind: measured_condition
+  method: The pci_avg field for inspection year 2019 in an aggregate statistics query on the Boston Public Works
+    pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3), rounded to one decimal; the
+    network share is that year's segment length over the layer's total length (a ratio, so the unit of length cancels).
+  confidence: provisional
+  caveats: An unweighted mean over 230 segments, not weighted by length or area. Each segment carries one inspection
+    year in the layer, so this is the condition recorded for the streets inspected in 2019, not a citywide figure
+    for that year, and years with few segments may not be representative.
+  condition_index:
+    name: Pavement Condition Index (PCI) as recorded in the Public Works pavement condition layer
+    scale: recorded values run from 0 to about 100; the layer's map legend uses 100, 75, 50 and 25 or less. The
+      layer does not define the index or say which PCI standard it follows.
+    survey_year: 2019
+    network_share_surveyed: 3.2
+    survey_method: not stated
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22pci%22%2C%22outStatisticFieldName%22%3A%22pci_avg%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=inspyear&orderByFields=inspyear
+  retrieved: '2026-12-17'
+  archive: sources/981837d1bf534a443a09e7d61c8e41c75f354b981d9ea72ed7ed95e1c72200a1.json
+  id: bos-pci-mean-inspected-2020
+  statement: The 736 street segments inspected in 2020 have a mean PCI of 64.7 in Boston's pavement condition layer.
+  value: 64.7
+  unit: PCI (mean of segments)
+  period: '2020'
+  kind: measured_condition
+  method: The pci_avg field for inspection year 2020 in an aggregate statistics query on the Boston Public Works
+    pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3), rounded to one decimal; the
+    network share is that year's segment length over the layer's total length (a ratio, so the unit of length cancels).
+  confidence: provisional
+  caveats: An unweighted mean over 736 segments, not weighted by length or area. Each segment carries one inspection
+    year in the layer, so this is the condition recorded for the streets inspected in 2020, not a citywide figure
+    for that year, and years with few segments may not be representative.
+  condition_index:
+    name: Pavement Condition Index (PCI) as recorded in the Public Works pavement condition layer
+    scale: recorded values run from 0 to about 100; the layer's map legend uses 100, 75, 50 and 25 or less. The
+      layer does not define the index or say which PCI standard it follows.
+    survey_year: 2020
+    network_share_surveyed: 13.0
+    survey_method: not stated
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22pci%22%2C%22outStatisticFieldName%22%3A%22pci_avg%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=inspyear&orderByFields=inspyear
+  retrieved: '2026-12-17'
+  archive: sources/981837d1bf534a443a09e7d61c8e41c75f354b981d9ea72ed7ed95e1c72200a1.json
+  id: bos-pci-mean-inspected-2021
+  statement: The 912 street segments inspected in 2021 have a mean PCI of 66.3 in Boston's pavement condition layer.
+  value: 66.3
+  unit: PCI (mean of segments)
+  period: '2021'
+  kind: measured_condition
+  method: The pci_avg field for inspection year 2021 in an aggregate statistics query on the Boston Public Works
+    pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3), rounded to one decimal; the
+    network share is that year's segment length over the layer's total length (a ratio, so the unit of length cancels).
+  confidence: provisional
+  caveats: An unweighted mean over 912 segments, not weighted by length or area. Each segment carries one inspection
+    year in the layer, so this is the condition recorded for the streets inspected in 2021, not a citywide figure
+    for that year, and years with few segments may not be representative.
+  condition_index:
+    name: Pavement Condition Index (PCI) as recorded in the Public Works pavement condition layer
+    scale: recorded values run from 0 to about 100; the layer's map legend uses 100, 75, 50 and 25 or less. The
+      layer does not define the index or say which PCI standard it follows.
+    survey_year: 2021
+    network_share_surveyed: 18.3
+    survey_method: not stated
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22pci%22%2C%22outStatisticFieldName%22%3A%22pci_avg%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=inspyear&orderByFields=inspyear
+  retrieved: '2026-12-17'
+  archive: sources/981837d1bf534a443a09e7d61c8e41c75f354b981d9ea72ed7ed95e1c72200a1.json
+  id: bos-pci-mean-inspected-2022
+  statement: The 1,622 street segments inspected in 2022 have a mean PCI of 59.2 in Boston's pavement condition
+    layer.
+  value: 59.2
+  unit: PCI (mean of segments)
+  period: '2022'
+  kind: measured_condition
+  method: The pci_avg field for inspection year 2022 in an aggregate statistics query on the Boston Public Works
+    pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3), rounded to one decimal; the
+    network share is that year's segment length over the layer's total length (a ratio, so the unit of length cancels).
+  confidence: provisional
+  caveats: An unweighted mean over 1,622 segments, not weighted by length or area. Each segment carries one inspection
+    year in the layer, so this is the condition recorded for the streets inspected in 2022, not a citywide figure
+    for that year, and years with few segments may not be representative.
+  condition_index:
+    name: Pavement Condition Index (PCI) as recorded in the Public Works pavement condition layer
+    scale: recorded values run from 0 to about 100; the layer's map legend uses 100, 75, 50 and 25 or less. The
+      layer does not define the index or say which PCI standard it follows.
+    survey_year: 2022
+    network_share_surveyed: 34.4
+    survey_method: not stated
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22pci%22%2C%22outStatisticFieldName%22%3A%22pci_avg%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=inspyear&orderByFields=inspyear
+  retrieved: '2026-12-17'
+  archive: sources/981837d1bf534a443a09e7d61c8e41c75f354b981d9ea72ed7ed95e1c72200a1.json
+  id: bos-pci-mean-inspected-2023
+  statement: The 1,532 street segments inspected in 2023 have a mean PCI of 65.8 in Boston's pavement condition
+    layer.
+  value: 65.8
+  unit: PCI (mean of segments)
+  period: '2023'
+  kind: measured_condition
+  method: The pci_avg field for inspection year 2023 in an aggregate statistics query on the Boston Public Works
+    pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3), rounded to one decimal; the
+    network share is that year's segment length over the layer's total length (a ratio, so the unit of length cancels).
+  confidence: provisional
+  caveats: An unweighted mean over 1,532 segments, not weighted by length or area. Each segment carries one inspection
+    year in the layer, so this is the condition recorded for the streets inspected in 2023, not a citywide figure
+    for that year, and years with few segments may not be representative.
+  condition_index:
+    name: Pavement Condition Index (PCI) as recorded in the Public Works pavement condition layer
+    scale: recorded values run from 0 to about 100; the layer's map legend uses 100, 75, 50 and 25 or less. The
+      layer does not define the index or say which PCI standard it follows.
+    survey_year: 2023
+    network_share_surveyed: 28.3
+    survey_method: not stated
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22pci%22%2C%22outStatisticFieldName%22%3A%22pci_avg%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=inspyear&orderByFields=inspyear
+  retrieved: '2026-12-17'
+  archive: sources/981837d1bf534a443a09e7d61c8e41c75f354b981d9ea72ed7ed95e1c72200a1.json
+  id: bos-pci-mean-inspected-2024
+  statement: The 105 street segments inspected in 2024 have a mean PCI of 58.5 in Boston's pavement condition layer.
+  value: 58.5
+  unit: PCI (mean of segments)
+  period: '2024'
+  kind: measured_condition
+  method: The pci_avg field for inspection year 2024 in an aggregate statistics query on the Boston Public Works
+    pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3), rounded to one decimal; the
+    network share is that year's segment length over the layer's total length (a ratio, so the unit of length cancels).
+  confidence: provisional
+  caveats: An unweighted mean over 105 segments, not weighted by length or area. Each segment carries one inspection
+    year in the layer, so this is the condition recorded for the streets inspected in 2024, not a citywide figure
+    for that year, and years with few segments may not be representative.
+  condition_index:
+    name: Pavement Condition Index (PCI) as recorded in the Public Works pavement condition layer
+    scale: recorded values run from 0 to about 100; the layer's map legend uses 100, 75, 50 and 25 or less. The
+      layer does not define the index or say which PCI standard it follows.
+    survey_year: 2024
+    network_share_surveyed: 1.4
+    survey_method: not stated
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=functional&orderByFields=functional
+  retrieved: '2026-12-17'
+  archive: sources/ae87e328d5a41594d7dc4f39f9d1cc497fde32fb7f79f1f5bcfb8da1cf7315f6.json
+  id: bos-todays-pci-mean-arterial
+  statement: Boston's 384 arterial street segments have a mean TodaysPCI of 59.6 in the Public Works pavement condition
+    layer.
+  value: 59.6
+  unit: TodaysPCI (mean of segments)
+  period: as retrieved 2026-12-17
+  kind: measured_condition
+  method: The todayspci_avg field for functional class AR - Arterial in an aggregate statistics query on the Boston
+    Public Works pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3), rounded to one
+    decimal.
+  confidence: provisional
+  caveats: TodaysPCI is not defined in the layer; it may be a modelled current value projected from the inspected
+    PCI, and for most inspection years its mean is close to the inspected PCI's. An unweighted mean over segments
+    inspected between 2016 and 2024.
+  condition_index:
+    name: Pavement Condition Index (PCI) as recorded in the Public Works pavement condition layer
+    scale: recorded values run from 0 to about 100; the layer's map legend uses 100, 75, 50 and 25 or less. The
+      layer does not define the index or say which PCI standard it follows.
+    survey_year: inspections 2016-2024, as current in the layer
+    network_share_surveyed: not stated
+    survey_method: not stated
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=functional&orderByFields=functional
+  retrieved: '2026-12-17'
+  archive: sources/ae87e328d5a41594d7dc4f39f9d1cc497fde32fb7f79f1f5bcfb8da1cf7315f6.json
+  id: bos-todays-pci-mean-collector
+  statement: Boston's 771 collector street segments have a mean TodaysPCI of 60.4 in the Public Works pavement condition
+    layer.
+  value: 60.4
+  unit: TodaysPCI (mean of segments)
+  period: as retrieved 2026-12-17
+  kind: measured_condition
+  method: The todayspci_avg field for functional class CO - Collector in an aggregate statistics query on the Boston
+    Public Works pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3), rounded to one
+    decimal.
+  confidence: provisional
+  caveats: TodaysPCI is not defined in the layer; it may be a modelled current value projected from the inspected
+    PCI, and for most inspection years its mean is close to the inspected PCI's. An unweighted mean over segments
+    inspected between 2016 and 2024.
+  condition_index:
+    name: Pavement Condition Index (PCI) as recorded in the Public Works pavement condition layer
+    scale: recorded values run from 0 to about 100; the layer's map legend uses 100, 75, 50 and 25 or less. The
+      layer does not define the index or say which PCI standard it follows.
+    survey_year: inspections 2016-2024, as current in the layer
+    network_share_surveyed: not stated
+    survey_method: not stated
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=functional&orderByFields=functional
+  retrieved: '2026-12-17'
+  archive: sources/ae87e328d5a41594d7dc4f39f9d1cc497fde32fb7f79f1f5bcfb8da1cf7315f6.json
+  id: bos-todays-pci-mean-residential-local
+  statement: Boston's 3,350 residential local street segments have a mean TodaysPCI of 64.0 in the Public Works
+    pavement condition layer.
+  value: 64.0
+  unit: TodaysPCI (mean of segments)
+  period: as retrieved 2026-12-17
+  kind: measured_condition
+  method: The todayspci_avg field for functional class RT - Residential Local in an aggregate statistics query on
+    the Boston Public Works pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3), rounded
+    to one decimal.
+  confidence: provisional
+  caveats: TodaysPCI is not defined in the layer; it may be a modelled current value projected from the inspected
+    PCI, and for most inspection years its mean is close to the inspected PCI's. An unweighted mean over segments
+    inspected between 2016 and 2024.
+  condition_index:
+    name: Pavement Condition Index (PCI) as recorded in the Public Works pavement condition layer
+    scale: recorded values run from 0 to about 100; the layer's map legend uses 100, 75, 50 and 25 or less. The
+      layer does not define the index or say which PCI standard it follows.
+    survey_year: inspections 2016-2024, as current in the layer
+    network_share_surveyed: not stated
+    survey_method: not stated
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%2C%7B%22statisticType%22%3A%22avg%22%2C%22onStatisticField%22%3A%22todayspci%22%2C%22outStatisticFieldName%22%3A%22todayspci_avg%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=functional&orderByFields=functional
+  retrieved: '2026-12-17'
+  archive: sources/ae87e328d5a41594d7dc4f39f9d1cc497fde32fb7f79f1f5bcfb8da1cf7315f6.json
+  id: bos-todays-pci-mean-residential-dead-end
+  statement: Boston's 705 residential dead end street segments have a mean TodaysPCI of 63.0 in the Public Works
+    pavement condition layer.
+  value: 63.0
+  unit: TodaysPCI (mean of segments)
+  period: as retrieved 2026-12-17
+  kind: measured_condition
+  method: The todayspci_avg field for functional class RE - Residential Dead End in an aggregate statistics query
+    on the Boston Public Works pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3),
+    rounded to one decimal.
+  confidence: provisional
+  caveats: TodaysPCI is not defined in the layer; it may be a modelled current value projected from the inspected
+    PCI, and for most inspection years its mean is close to the inspected PCI's. An unweighted mean over segments
+    inspected between 2016 and 2024.
+  condition_index:
+    name: Pavement Condition Index (PCI) as recorded in the Public Works pavement condition layer
+    scale: recorded values run from 0 to about 100; the layer's map legend uses 100, 75, 50 and 25 or less. The
+      layer does not define the index or say which PCI standard it follows.
+    survey_year: inspections 2016-2024, as current in the layer
+    network_share_surveyed: not stated
+    survey_method: not stated
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=pci&orderByFields=pci
+  retrieved: '2026-12-17'
+  archive: sources/349b0f7f880654d11fd6cdeec9887c0684daffa61dcdf4c07045abf519557d9a.json
+  id: bos-pci-segments-25-or-less
+  statement: 252 street segments in Boston's pavement condition layer have a recorded PCI of 25 or less.
+  value: 252
+  unit: street segments
+  period: inspections 2016-2024, retrieved 2026-12-17
+  kind: measured_condition
+  method: Sum of segment counts over the PCI values of 25 or less in an aggregate statistics query on the Boston
+    Public Works pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3) that groups segments
+    by PCI. The query stopped at its 2,000-row limit, but it is ordered by PCI and its last row is above 75, so
+    every value up to 75 is present.
+  confidence: provisional
+  caveats: A count of segments, not of length; segments differ in length. The segments were inspected in different
+    years from 2016 to 2024. The bands follow the layer's map legend; the city's own definition of good, fair or
+    poor is not stated.
+  condition_index:
+    name: Pavement Condition Index (PCI) as recorded in the Public Works pavement condition layer
+    scale: recorded values run from 0 to about 100; the layer's map legend uses 100, 75, 50 and 25 or less. The
+      layer does not define the index or say which PCI standard it follows.
+    survey_year: 2016-2024
+    network_share_surveyed: not stated
+    survey_method: not stated
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=pci&orderByFields=pci
+  retrieved: '2026-12-17'
+  archive: sources/349b0f7f880654d11fd6cdeec9887c0684daffa61dcdf4c07045abf519557d9a.json
+  id: bos-pci-segments-over-25-to-50
+  statement: 1,402 street segments in Boston's pavement condition layer have a recorded PCI above 25 and up to 50.
+  value: 1402
+  unit: street segments
+  period: inspections 2016-2024, retrieved 2026-12-17
+  kind: measured_condition
+  method: Sum of segment counts over the PCI values above 25 and up to 50 in an aggregate statistics query on the
+    Boston Public Works pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3) that groups
+    segments by PCI. The query stopped at its 2,000-row limit, but it is ordered by PCI and its last row is above
+    75, so every value up to 75 is present.
+  confidence: provisional
+  caveats: A count of segments, not of length; segments differ in length. The segments were inspected in different
+    years from 2016 to 2024. The bands follow the layer's map legend; the city's own definition of good, fair or
+    poor is not stated.
+  condition_index:
+    name: Pavement Condition Index (PCI) as recorded in the Public Works pavement condition layer
+    scale: recorded values run from 0 to about 100; the layer's map legend uses 100, 75, 50 and 25 or less. The
+      layer does not define the index or say which PCI standard it follows.
+    survey_year: 2016-2024
+    network_share_surveyed: not stated
+    survey_method: not stated
+- source_url: https://gis.boston.gov/arcgis/rest/services/PWD/Pavement_sidewalk_condition/FeatureServer/3/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22objectid%22%2C%22outStatisticFieldName%22%3A%22segments%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22length%22%2C%22outStatisticFieldName%22%3A%22length_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22pavementar%22%2C%22outStatisticFieldName%22%3A%22area_sum%22%7D%5D&returnGeometry=false&f=json&groupByFieldsForStatistics=pci&orderByFields=pci
+  retrieved: '2026-12-17'
+  archive: sources/349b0f7f880654d11fd6cdeec9887c0684daffa61dcdf4c07045abf519557d9a.json
+  id: bos-pci-segments-over-50-to-75
+  statement: 1,626 street segments in Boston's pavement condition layer have a recorded PCI above 50 and up to 75.
+  value: 1626
+  unit: street segments
+  period: inspections 2016-2024, retrieved 2026-12-17
+  kind: measured_condition
+  method: Sum of segment counts over the PCI values above 50 and up to 75 in an aggregate statistics query on the
+    Boston Public Works pavement condition layer (PWD.Pavement_condition, ArcGIS FeatureServer layer 3) that groups
+    segments by PCI. The query stopped at its 2,000-row limit, but it is ordered by PCI and its last row is above
+    75, so every value up to 75 is present.
+  confidence: provisional
+  caveats: A count of segments, not of length; segments differ in length. The segments were inspected in different
+    years from 2016 to 2024. The bands follow the layer's map legend; the city's own definition of good, fair or
+    poor is not stated.
+  condition_index:
+    name: Pavement Condition Index (PCI) as recorded in the Public Works pavement condition layer
+    scale: recorded values run from 0 to about 100; the layer's map legend uses 100, 75, 50 and 25 or less. The
+      layer does not define the index or say which PCI standard it follows.
+    survey_year: 2016-2024
+    network_share_surveyed: not stated
+    survey_method: not stated
