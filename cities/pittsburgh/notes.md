@@ -35,3 +35,14 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Discover result (2026-12-14)
 
 4 sources listed, found by web search only; no page was opened. Pittsburgh's request data sits with the Western Pennsylvania Regional Data Center, found here through the federal catalog. The paving programme and street maintenance pages are the city's own. Press reports say the Controller audited the Department of Mobility and Infrastructure; the audit itself should be on the Controller's list. No condition index turned up. Open after this run: the 311 resource's address on the regional data center and its pothole type; whether paving choices rest on a rating.
+
+## Extract result (2026-12-24)
+
+Three claims written, all provisional and all `policy`, by `scripts/extract_pittsburgh.py`. Pittsburgh's archive holds no measured figure.
+
+- **311 data.** The federal catalog record answered HTTP 404, so no request count, request type or response time is available. The regional data center's own 311 resource was never listed.
+- **Paving Program page** (updated 13 April 2026): the yearly paving list uses each street's Overall Condition Index (OCI), three street use categories (Primary, Secondary, Tertiary) and an equity adjustment that raises the OCI score used for streets in higher-need neighborhoods. The page gives no OCI value, scale, threshold or survey year, so no condition claim was written. The 2026 rotation covers all nine Council Districts, from May 4 (District 8) to September 4 (District 9). A five-year paving map (2021 to 2025) is an embedded ArcGIS dashboard with no figures in the archived page.
+- **Street Maintenance page**: bureau duties and five DPW division maps; no figures.
+- **Controller's performance audit list**: names a 2020 audit of the DPW Snow and Ice Removal and Street Pothole Maintenance Program, a 2022 audit of the Department of Mobility and Infrastructure and a DPW Street Maintenance audit from 2009. None of the PDFs was archived.
+
+**Sources wished for:** the 2020 Controller audit of the street pothole maintenance program and the 2022 DOMI audit (both linked from the Controller's list); the Western Pennsylvania Regional Data Center's 311 dataset (aggregate potholes requests by year); any DOMI pavement condition or OCI report, or the paving map's underlying data (miles paved per year); the capital budget's street resurfacing line.
