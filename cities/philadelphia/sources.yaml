@@ -93,16 +93,27 @@
   archive: sources/98427883734b9b8d7576b3bf0bb38ed68b44dd4bc7bbe4057fb16804aa313569.html
   robots_checked: true
 - id: philly311-pothole-service-names-by-year
-  name: '311 requests: counts by year and service name for pothole and street defect names, groups of 10 or more'
+  name: '311 requests: counts by year and service name for pothole and street defect names, groups of
+    10 or more'
   publisher: City of Philadelphia
   source_type: open_data_portal
   url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20cases%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
-  status: listed
-  notes: 'Aggregate query, no records. Column names follow the Open311 standard and are confirmed by the schema query. Kind: reported_demand. Listed by Extract 2026-12-13.'
+  status: fetched
+  notes: 'Aggregate query, no records. Column names follow the Open311 standard and are confirmed by the
+    schema query. Kind: reported_demand. Listed by Extract 2026-12-13. Fetch 2026-12-24: HTTP 200, application/json,
+    657 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/80988c9ec7650e52c19f75aec4f6a04104a5431e9b0115be3d2fd89f249f0d4a.json
+  robots_checked: true
 - id: philly311-pothole-close-days-by-year
-  name: '311 requests: closed pothole and street defect cases by year with median and 90th percentile days to close, groups of 10 or more'
+  name: '311 requests: closed pothole and street defect cases by year with median and 90th percentile
+    days to close, groups of 10 or more'
   publisher: City of Philadelphia
   source_type: open_data_portal
   url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
-  status: listed
-  notes: 'Aggregate query, no records. A closed case is not always a repaired pothole. Kind: response_time. Listed by Extract 2026-12-13.'
+  status: fetched
+  notes: 'Aggregate query, no records. A closed case is not always a repaired pothole. Kind: response_time.
+    Listed by Extract 2026-12-13. Fetch 2026-12-24: HTTP 200, application/json, 1310 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  robots_checked: true
