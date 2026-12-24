@@ -46,3 +46,7 @@ Three claims written, all provisional and all `policy`, by `scripts/extract_pitt
 - **Controller's performance audit list**: names a 2020 audit of the DPW Snow and Ice Removal and Street Pothole Maintenance Program, a 2022 audit of the Department of Mobility and Infrastructure and a DPW Street Maintenance audit from 2009. None of the PDFs was archived.
 
 **Sources wished for:** the 2020 Controller audit of the street pothole maintenance program and the 2022 DOMI audit (both linked from the Controller's list); the Western Pennsylvania Regional Data Center's 311 dataset (aggregate potholes requests by year); any DOMI pavement condition or OCI report, or the paving map's underlying data (miles paved per year); the capital budget's street resurfacing line.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_pittsburgh.py` re-derived all three claims through html.parser text: 2 supported, 1 kept provisional (the rotation dates, which are planned). The rotation was rebuilt as nine dated rows, one per district, and the window taken as the earliest start and latest end, which matches Extract's first and last rows.

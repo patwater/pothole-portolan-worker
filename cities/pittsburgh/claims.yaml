@@ -12,7 +12,7 @@
   kind: policy
   method: Read from the City of Pittsburgh Department of Mobility and Infrastructure page Pittsburgh Paving Program
     (last updated 13 April 2026) (the text says three).
-  confidence: provisional
+  confidence: supported
   caveats: One of three selection criteria, beside each street's Overall Condition Index and an equity adjustment
     that raises the OCI score used for streets in neighborhoods of higher need. The page gives no OCI values, scale
     or threshold.
@@ -27,7 +27,7 @@
   kind: policy
   method: Count of distinct Council Districts in the 2026 paving rotation schedule on the City of Pittsburgh Department
     of Mobility and Infrastructure page Pittsburgh Paving Program (last updated 13 April 2026).
-  confidence: provisional
+  confidence: supported
   caveats: A schedule of when crews work in each district, not a count of streets or miles to be paved.
 - source_url: https://www.pittsburghpa.gov/Resident-Services/Road-Maintenance/Paving-Schedule/Pittsburgh-Paving-Program
   retrieved: '2026-12-21'
