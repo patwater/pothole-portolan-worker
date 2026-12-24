@@ -1,35 +1,59 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: scl-chao-baches
   name: Minister Poduje launches the Chao Baches plan (October 2026)
   publisher: Ministerio de Vivienda y Urbanismo
   source_type: agency_page
   url: https://www.minvu.gob.cl/noticia/ministro-poduje-lanza-plan-chao-baches/
-  status: listed
-  notes: 'The national housing and urban ministry''s pothole plan; may give targets, comunas and budget. Kinds: policy, spending. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The national housing and urban ministry''s pothole plan; may give targets, comunas and budget.
+    Kinds: policy, spending. Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24:
+    HTTP 200, text/html, 53281 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/d0cdb323ba0574e583549b910184633953ef58412d3ae551518071435273779d.html
+  robots_checked: true
 - id: scl-minvu-ley-2018
   name: MINVU presents a new law to speed emergency repair of holes in streets and sidewalks (2018)
   publisher: Ministerio de Vivienda y Urbanismo
   source_type: agency_page
   url: https://www.minvu.gob.cl/noticia/minvu-presenta-nueva-ley-que-permite-acelerar-reparacion-de-hoyos-de-emergencia-en-calles-y-veredas/
-  status: listed
-  notes: 'The 2018 law on emergency repairs. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The 2018 law on emergency repairs. Kinds: policy. Listed by Discover 2026-12-15 from web search;
+    not opened. Fetch 2026-12-24: HTTP 200, text/html, 53471 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/f573733f1d3baabe92a9f5bcfec137b05717f639ea7fae513baa53ca4bf271a0.html
+  robots_checked: true
 - id: scl-serviu-manual-2018
   name: Paving manual (2018)
   publisher: SERVIU Metropolitano
   source_type: pavement_report
   url: https://pavimentacion.metropolitana.minvu.cl/doc/MPALL/MOV_SERVIU_2018v1.pdf
-  status: listed
-  notes: 'The regional paving authority''s manual; may define condition ratings. Kinds: policy, measured_condition. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'The regional paving authority''s manual; may define condition ratings. Kinds: policy, measured_condition.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, application/pdf,
+    21394289 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/ec2aa257a65d1221cf9c84647942a6412c7e882f00c48269e815aed58d710ded.pdf
+  robots_checked: true
 - id: scl-vlex-comunas
   name: Only eight comunas have pavement data
   publisher: vLex
   source_type: other
   url: https://vlex.cl/vid/solo-ocho-comunas-cuentan-780186529
-  status: listed
-  notes: 'Journalism: a lead only. Points to which comunas keep pavement records. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'Journalism: a lead only. Points to which comunas keep pavement records. Listed by Discover 2026-12-15
+    from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html, 165461 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/e1d0617765aecc7b9a0ee0f71049c01d29cc40c43e7d4e0f7921455627c09fae.html
+  robots_checked: true
 - id: scl-mega-chao-baches
   name: 'Chao Baches plan: five comunas to have priority (October 2026)'
   publisher: Meganoticias
   source_type: other
   url: https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html
-  status: listed
-  notes: 'Journalism: a lead only. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'Journalism: a lead only. Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24:
+    HTTP 200, text/html, 186784 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/f065e8d3857a456d4975da0fef5e50eb8228777e1d535f738a3b4c8c39eaa582.html
+  robots_checked: true
