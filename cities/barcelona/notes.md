@@ -52,3 +52,7 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Assess result (2026-12-24)
 
 `scripts/assess_barcelona.py` re-derived all 14 claims by a second path (`pdftotext -raw` lines for the two PDFs; html.parser nodes for the catalog record). 10 supported, 4 kept provisional, none speculative. The charter prints the pavement row and the Level 1 achievement row twice each, and both copies agree. Kept provisional: the two 2020 figures (the charter says the pandemic depressed that year's indicators) and the two figures from the redacted transparency resolution.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all 14 claims (10 supported, 4 provisional). It says plainly that no pavement condition survey and no aggregate of pavement requests were found. Repair performance carries the charter's square metres renewed and repaired and the Level 1 45-day objective, 2018 to 2022, with the caveat that the objective covers programmed priority works, not reported potholes. The transparency answer's court-case figures are reported with the redaction caveat, and no personal names from the document appear.
