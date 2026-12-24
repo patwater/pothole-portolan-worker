@@ -48,3 +48,7 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 - **Not extracted:** the 2022 plan's roads condition chart (an image with no text layer), and both plans' all-asset figures.
 
 **Sources wished for:** Ottawa's 311 service request data on its own open data portal (pothole requests by year); the road maintenance page with the Ontario Minimum Maintenance Standards repair times for potholes; the city's pothole repair counts (often in news releases); the roadmap-to-resurfacing release (lane-km resurfaced and the resurfacing budget); the PQI share of the network surveyed each year; the plans' definition of areas of strong equity concern.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_ottawa.py` re-derived all 27 claims by a second path: table rows from `pdftotext -raw` lines, and, for the two charts whose labels raw mode scrambles (the roads condition profile and the average age), word positions from `pdftotext -bbox`, taking the figures on the Roads bar's line left to right. 16 supported, 11 kept provisional, none speculative. The roads gap equals need less funding, and the 2022 plan's three class differences add up to its cost less its planned investment. Kept provisional: the chart-read average age, the 2033 expected and target PQI, the modelled renewal need and gap, the 2022 plan's preliminary cost estimates, and the two equity-area PQI figures (the areas are not defined in the archived text).

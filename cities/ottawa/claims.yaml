@@ -12,7 +12,7 @@
   kind: measured_condition
   method: Read from the levels of service table of the City of Ottawa's Transportation Services Asset Management
     Plan, version 2.0 (May 2025), current performance (2023) column.
-  confidence: provisional
+  confidence: supported
   caveats: A network average over all paved roads, Fair on the plan's bands. Road classes are surveyed on cycles
     of two to five years, so the figure mixes surveys of different years. The plan does not say how the average
     is weighted or what share of the network was surveyed for it.
@@ -38,7 +38,7 @@
   kind: measured_condition
   method: Read from the levels of service table of the City of Ottawa's Transportation Services Asset Management
     Plan, version 2.0 (May 2025), historical performance (2019) column.
-  confidence: provisional
+  confidence: supported
   caveats: A network average over all paved roads, Fair on the plan's bands. Road classes are surveyed on cycles
     of two to five years, so the figure mixes surveys of different years. The plan does not say how the average
     is weighted or what share of the network was surveyed for it. The 2022 plan reported the same figure as its
@@ -65,7 +65,7 @@
   kind: measured_condition
   method: Read from the condition profile of transportation services assets in the City of Ottawa's Transportation
     Services Asset Management Plan, version 2.0 (May 2025) (Roads bar).
-  confidence: provisional
+  confidence: supported
   caveats: Shares are weighted by replacement cost, not by length or area. The plan says ratings combine condition
     data with expert judgment; for paved roads the rating follows the PQI bands. Read from a chart's printed labels.
   condition_index:
@@ -90,7 +90,7 @@
   kind: measured_condition
   method: Read from the condition profile of transportation services assets in the City of Ottawa's Transportation
     Services Asset Management Plan, version 2.0 (May 2025) (Roads bar).
-  confidence: provisional
+  confidence: supported
   caveats: Shares are weighted by replacement cost, not by length or area. The plan says ratings combine condition
     data with expert judgment; for paved roads the rating follows the PQI bands. Read from a chart's printed labels.
   condition_index:
@@ -115,7 +115,7 @@
   kind: measured_condition
   method: Read from the condition profile of transportation services assets in the City of Ottawa's Transportation
     Services Asset Management Plan, version 2.0 (May 2025) (Roads bar).
-  confidence: provisional
+  confidence: supported
   caveats: Shares are weighted by replacement cost, not by length or area. The plan says ratings combine condition
     data with expert judgment; for paved roads the rating follows the PQI bands. Read from a chart's printed labels.
   condition_index:
@@ -140,7 +140,7 @@
   kind: measured_condition
   method: Read from the condition profile of transportation services assets in the City of Ottawa's Transportation
     Services Asset Management Plan, version 2.0 (May 2025) (Roads bar).
-  confidence: provisional
+  confidence: supported
   caveats: Shares are weighted by replacement cost, not by length or area. The plan says ratings combine condition
     data with expert judgment; for paved roads the rating follows the PQI bands. Read from a chart's printed labels.
   condition_index:
@@ -165,7 +165,7 @@
   kind: measured_condition
   method: Read from the condition profile of transportation services assets in the City of Ottawa's Transportation
     Services Asset Management Plan, version 2.0 (May 2025) (Roads bar).
-  confidence: provisional
+  confidence: supported
   caveats: Shares are weighted by replacement cost, not by length or area. The plan says ratings combine condition
     data with expert judgment; for paved roads the rating follows the PQI bands. Read from a chart's printed labels.
   condition_index:
@@ -269,7 +269,7 @@
   kind: policy
   method: Read from the transportation asset inventory and replacement cost table of the City of Ottawa's Transportation
     Services Asset Management Plan, version 2.0 (May 2025).
-  confidence: provisional
+  confidence: supported
   caveats: Paved and gravel roads together, as the plan's roads asset class.
 - source_url: https://documents.ottawa.ca/sites/default/files/2025_transportation_amp_en.pdf
   retrieved: '2026-12-21'
@@ -283,7 +283,7 @@
   kind: policy
   method: Read from the transportation asset inventory and replacement cost table of the City of Ottawa's Transportation
     Services Asset Management Plan, version 2.0 (May 2025).
-  confidence: provisional
+  confidence: supported
   caveats: A valuation of the asset, not spending or need.
 - source_url: https://documents.ottawa.ca/sites/default/files/2025_transportation_amp_en.pdf
   retrieved: '2026-12-21'
@@ -327,7 +327,7 @@
   kind: spending
   method: Read from the capital service area gap table of the City of Ottawa's Transportation Services Asset Management
     Plan, version 2.0 (May 2025).
-  confidence: provisional
+  confidence: supported
   caveats: Planned funding from the 2024 ten-year capital budget forecast, not money spent. Over the ten years 2024
     to 2033, in 2024 dollars. Excludes the integrated renewal program, which the plan counts separately as Renewal
     - Other and funds in full.
@@ -359,7 +359,7 @@
   kind: spending
   method: Read from the Renewal - Other rows of the capital service area gap table of the City of Ottawa's Transportation
     Services Asset Management Plan, version 2.0 (May 2025).
-  confidence: provisional
+  confidence: supported
   caveats: Opportunistic renewal coordinated with other projects; the plan assumes need equals the planned budget,
     so it shows no gap. Planned, not spent.
 - source_url: https://documents.ottawa.ca/sites/default/files/2025_transportation_amp_en.pdf
@@ -374,7 +374,7 @@
   kind: policy
   method: Read from the levels of service tables of the City of Ottawa's Transportation Services Asset Management
     Plan, version 2.0 (May 2025).
-  confidence: provisional
+  confidence: supported
   caveats: Renewal funding as a share of replacement cost; the plan does not say over what period it is counted.
 - source_url: https://documents.ottawa.ca/sites/default/files/2025_transportation_amp_en.pdf
   retrieved: '2026-12-21'
@@ -388,7 +388,7 @@
   kind: policy
   method: Read from the levels of service tables of the City of Ottawa's Transportation Services Asset Management
     Plan, version 2.0 (May 2025).
-  confidence: provisional
+  confidence: supported
   caveats: A target from lifecycle modelling, not a budget.
 - source_url: https://documents.ottawa.ca/sites/default/files/2022_transportation_amp_en.pdf
   retrieved: '2026-12-21'
@@ -401,7 +401,7 @@
   kind: policy
   method: Read from the inventory and valuation summary of the City of Ottawa's Transportation Asset Management
     Plan, version 1.1 (March 2022).
-  confidence: provisional
+  confidence: supported
   caveats: The 2025 plan counts more lane-kilometres on asset data from March 2024.
 - source_url: https://documents.ottawa.ca/sites/default/files/2022_transportation_amp_en.pdf
   retrieved: '2026-12-21'
@@ -415,7 +415,7 @@
   kind: policy
   method: Read from the inventory and valuation summary of the City of Ottawa's Transportation Asset Management
     Plan, version 1.1 (March 2022).
-  confidence: provisional
+  confidence: supported
   caveats: A valuation, not spending; the price year is not stated, so it is not comparable with the 2025 plan's
     figure in 2024 dollars.
 - source_url: https://documents.ottawa.ca/sites/default/files/2022_transportation_amp_en.pdf
@@ -430,7 +430,7 @@
   kind: spending
   method: Read from the ten-year planned investments table of the City of Ottawa's Transportation Asset Management
     Plan, version 1.1 (March 2022).
-  confidence: provisional
+  confidence: supported
   caveats: Planned, not spent. Ten-year figures from the city's first plan under the provincial regulation; the
     price year is not stated. The planned investment follows the 2017 Long Range Financial Plan, which prioritizes
     critical roads such as the freeway and arterials, while the provincial basis costs holding every road at its
