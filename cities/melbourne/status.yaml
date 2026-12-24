@@ -1,6 +1,6 @@
-stage: fetched
+stage: extracted
 blocked_on: null
 last_run:
-  behavior: fetch
-  date: '2026-12-17'
-  workflow_run: '50103894897'
+  behavior: extract
+  date: '2026-12-24'
+  workflow_run: duet-20261224

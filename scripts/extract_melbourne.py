@@ -19,6 +19,13 @@ percentage of expected costs rather than money and so is kept in notes, not the 
 
 The VAGO dashboard page carries only the report's summary text and yields no claim.
 
+A second fetch (2026-12-17) archived two dataset pages from the Victorian government data directory:
+the performance reporting framework dataset and the City of Melbourne's customer service requests
+dataset. Both are catalogue pages that describe a downloadable file (an XLSX of the framework's
+2021-26 data; a CSV, JSON and XLS of the council's requests); neither holds a figure, and the files
+themselves were not archived. They are read here only to confirm what they describe, and they inform
+the dossier's account of the data regime.
+
 Run with: python3 -I scripts/extract_melbourne.py [--root DIR]
 """
 import sys
@@ -102,7 +109,7 @@ def build(root):
     pav = int(total.replace(" ", "")) / 1000
     claims.append(led.base(
         "vago-state-roadways", id="vicroads-pavement-maintenance-2015-16",
-        statement=f"VicRoads spent about {pav:.1f} million Australian dollars maintaining road pavements statewide "
+        statement=f"VicRoads spent about {round(pav, 3)} million Australian dollars maintaining road pavements statewide "
                   "in 2015-16, 56 per cent of its road maintenance spending.",
         value=round(pav, 3), unit=AUD, period="2015-16", kind="spending",
         method="Read from the audit's table of VicRoads maintenance expenditure by category, 2015-16, row "
@@ -118,7 +125,7 @@ def build(root):
         v = int(raw.replace(" ", "")) / 1000
         claims.append(led.base(
             "vago-state-roadways", id=f"vic-{slugify(region)}-pavement-funding-2015-16",
-            statement=f"VicRoads funded about {v:.1f} million Australian dollars of pavement maintenance in its "
+            statement=f"VicRoads funded about {round(v, 3)} million Australian dollars of pavement maintenance in its "
                       f"{region} region in 2015-16.",
             value=round(v, 3), unit=AUD, period="2015-16", kind="spending",
             method="Read from the audit's table of value of road pavement by region, 2015-16, column \"Funding "
@@ -151,6 +158,16 @@ def build(root):
         confidence="provisional",
         caveats="An average across all Victorian councils, not the City of Melbourne's figure. Each council sets its "
                 "own intervention level, so shares are not comparable between councils."))
+
+    # ---- Data directory pages (2026-12-17): catalogue entries only, no figures ---------------------
+    kyc = led.arc("lgprf-dataset-data-vic")
+    kyc.require(r"The Local Government Performance Reporting Framework \(LGPRF\) is a mandatory system of performance "
+                r"reporting for all Victorian councils", "framework description")
+    kyc.require(r"Local Government Performance Reporting - Full Data Set 2021-26", "framework data file")
+    csr = led.arc("com-customer-service-requests")
+    csr.require(r"Organisation City of Melbourne", "requests dataset publisher")
+    csr.require(r"This dataset only contains a subset of the received requests as it is extracted from one of several "
+                r"customer requests systems", "requests dataset scope")
 
     if not lr.match(r"Melbourne City Council, which spent 492 per cent more than total expected network costs",
                     "City of Melbourne spending note"):
