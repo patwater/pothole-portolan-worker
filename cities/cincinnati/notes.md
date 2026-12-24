@@ -34,3 +34,16 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Discover result (2026-12-14)
 
 9 sources listed, found by web search only; no page was opened. Cincinnati publishes a consultant's 2025 pavement condition survey and a PCI search, has an internal audit of pothole repair operations from 2023, and runs CincyInsights dashboards on top of its open data. The search did not return the 311 dataset's own address on the city portal. Open after this run: that dataset and its pothole code; the PCI's scale and share of network surveyed.
+
+## Extract result (2026-12-24)
+
+66 claims written, all provisional, by `scripts/extract_cincinnati.py`.
+
+- **2025 pavement evaluation report** (Roadway Asset Services, dated March 2026; data collected August 10 to September 18, 2025). Network average PCI 61 (ASTM D6433-11, 0 to 100), the share of rated centerline miles in each of the seven bands, the backlog share (PCI below 40, about 21.6 percent), 984.43 of 1,012.07 centerline miles rated (97.27 percent, the share surveyed), the share of asphalt segments with low and moderate potholes in the distress inventory, and three budget-model figures: the fix-all need, the steady-state budget of about 21 million dollars a year, and the 20.35 million dollar annual budget the scenarios used. Internal tensions recorded as caveats: the scenarios start from a PCI of 60.3, not 61; the backlog sentence cuts at 40 and names a Serious band the band table does not have.
+- **Street Rehabilitation Program page.** 2,935 lane miles managed, an approximate 25 million dollar annual program, the stated 50 to 100 lane miles a year, an undated overall PCI of 67, and the cost-of-street-rehab table for FY2018 to FY2025 (capital budgets, the Capital Acceleration Plan through FY2021, rehab and preventive cost per lane mile, lane miles rehabilitated and given preventive maintenance). FY2024 and FY2025 are estimates; the page's notes also say FY2025 data is not yet available.
+- **311 pothole page.** Crews respond within two weeks, often within a few days.
+- **February 2023 release.** 643 pothole requests received (excluding duplicates), 691 closed and 2,039 potholes repaired, January 1 to February 9, 2023.
+- **Internal Audit, July 2023.** All 16 sampled repair logs incomplete; crews of two to four may get up to 30 requests a day. The audit's main findings (no SOP, paper process, no systematic street inspection, the only metric "a reasonable amount of time") are qualitative and go in prose.
+- **Not used for figures:** the WCPO story (February 2024; journalism, a lead to a DOTE report to council giving a PCI of 70) and the 2017 CincyInsights launch release (no figure).
+
+**Sources wished for:** the CincyInsights pothole dashboard or its open data dataset (yearly pothole request counts and days to close, aggregated); the DOTE report to council that WCPO cites; the city's approved capital budget for street rehabilitation; the 311 condition-rating page (HTTP 404 at fetch).
