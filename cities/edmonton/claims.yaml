@@ -59,7 +59,7 @@
   kind: reported_demand
   method: Read from the City of Edmonton story 'New tool in the battle against Edmonton's potholes' (posted May
     21, 2025), which says twenty per cent were duplicates and repeats it as 20 per cent in a quote.
-  confidence: provisional
+  confidence: supported
   caveats: The story says the city's new Repair app filters out duplicate reports automatically. It counts what
     residents reported, which depends on 311 use, trust and demographics; it does not measure road condition and
     must not be used to compare cities.
@@ -151,7 +151,7 @@
   period: '2026'
   kind: policy
   method: Read from the criteria list on the City of Edmonton pothole damage claims page.
-  confidence: provisional
+  confidence: supported
   caveats: One of five criteria that must all be met under provincial law. Provincial highways within the city,
     such as Anthony Henday Drive, are the province's responsibility.
 - source_url: https://edmonton.ca/transportation/on_your_streets/roadway-repairs-types

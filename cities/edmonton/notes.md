@@ -55,3 +55,7 @@ The one spending figure is in Canadian dollars, which the kind_units check accep
 Note: the 2024 count of potholes filled (537,265) dwarfs the 7,544 resident reports, which suggests most filling is found by crews and inspectors rather than reported; the dossier should state both and let the difference stand, without reading either as condition.
 
 **Sources wished for:** a pavement condition index for Edmonton's roads (none was found by Discover; the city's Open Performance measures or the asset management plan may hold one); the 311 pothole request type counted by year and its close times from the 311 Requests dataset; the city's pothole repair standard for paved roads; the Open Budget lines for road maintenance and rehabilitation; any City Auditor report on road maintenance.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_edmonton.py` re-derived all twelve claims from html.parser lines: 2 supported (the 20 percent duplicate share, read from the quote that repeats it, and the 30-day notice period), 10 kept provisional for the reasons in the script (years read from the story's posting date, figures quoted from staff, bounds and ranges, undated round figures).
