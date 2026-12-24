@@ -1,49 +1,77 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: mpls-pci-collection
   name: Pavement condition data collection
   publisher: City of Minneapolis Public Works
   source_type: agency_page
   url: https://www.minneapolismn.gov/government/projects/pavement-condition-data-collection
-  status: listed
-  notes: 'Describes the survey that measures pavement condition; may give method and year. Kinds: measured_condition, policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'Describes the survey that measures pavement condition; may give method and year. Kinds: measured_condition,
+    policy. Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html,
+    186602 bytes, final URL https://www.minneapolismn.gov/government/projects/pavement-condition-data-collection/.'
+  retrieved: '2026-12-24'
+  archive: sources/8e5017cf29d8b4505f47f180f1f1450c7e6601637105f502b14237f792db11f5.html
+  robots_checked: true
 - id: mpls-pci-resources
   name: Pavement condition data collection resources
   publisher: City of Minneapolis Public Works
   source_type: pavement_report
   url: https://www.minneapolismn.gov/government/projects/pavement-condition-data-collection/pavement-condition-data-collection-resources
-  status: listed
-  notes: 'Resources for the survey; may link the condition results. Kinds: measured_condition. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'Resources for the survey; may link the condition results. Kinds: measured_condition. Listed
+    by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html, 179962
+    bytes, final URL https://www.minneapolismn.gov/government/projects/pavement-condition-data-collection/pavement-condition-data-collection-resources/.'
+  retrieved: '2026-12-24'
+  archive: sources/4b9eb36dbce9eab67b15f359cc583695c0823a2738ba24ca07baa8b5528fecc7.html
+  robots_checked: true
 - id: mpls-pothole
   name: Potholes
   publisher: City of Minneapolis
   source_type: agency_page
   url: https://www.minneapolismn.gov/getting-around/parking-driving/pothole/
-  status: listed
-  notes: 'How potholes are reported and repaired. Kinds: policy. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'How potholes are reported and repaired. Kinds: policy. Listed by Discover 2026-12-15 from web
+    search; not opened. Fetch 2026-12-24: HTTP 200, text/html, 194596 bytes.'
+  retrieved: '2026-12-24'
+  archive: sources/7a94f33ea96771b057546cbff80f7d9629b6206817200884ca888e2e2a3c7b7a.html
+  robots_checked: true
 - id: mpls-open-data
   name: Open data
   publisher: City of Minneapolis
   source_type: open_data_portal
   url: https://www.minneapolismn.gov/government/government-data/open-data/
-  status: listed
-  notes: 'The city''s open data entry point; may host 311 request data. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: unavailable
+  notes: 'The city''s open data entry point; may host 311 request data. Kinds: reported_demand. Listed
+    by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: not retrieved, redirect to http://www.minneapolismn.gov/government/government-data/minneapolis-data:
+    robots.txt returned HTTP 301.'
+  retrieved: '2026-12-24'
 - id: mpls-311-2019
   name: Public 311, 2019 (catalog record)
   publisher: Big Ten Academic Alliance geoportal
   source_type: open_data_portal
   url: https://geo.btaa.org/catalog/8d885bc0bdcb44748c35f25a2ac710ca_0
-  status: listed
-  notes: 'A catalog record of the city''s 2019 311 dataset; points to the source table. Kinds: reported_demand. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: fetched
+  notes: 'A catalog record of the city''s 2019 311 dataset; points to the source table. Kinds: reported_demand.
+    Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: HTTP 200, text/html,
+    78389 bytes, final URL https://geo.btaa.org/resources/8d885bc0bdcb44748c35f25a2ac710ca_0.'
+  retrieved: '2026-12-24'
+  archive: sources/04cb7f50740261bcc22cc2bdfe299521deffb9fe9def6ddf9165307e9d6edca1.html
+  robots_checked: true
 - id: mpls-strib-record-potholes-2023
   name: Minneapolis sets record for potholes following snowy 2023
   publisher: Star Tribune
   source_type: other
   url: https://www.startribune.com/minneapolis-sets-record-for-potholes-following-snowy-2023/600338572
-  status: listed
-  notes: 'Journalism: a lead only. Points to the city''s yearly patch count. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: unavailable
+  notes: 'Journalism: a lead only. Points to the city''s yearly patch count. Listed by Discover 2026-12-15
+    from web search; not opened. Fetch 2026-12-24: not retrieved, robots.txt returned HTTP 429.'
+  retrieved: '2026-12-24'
 - id: mpls-strib-where-you-live
   name: Where you live in Minneapolis matters for pothole fixes
   publisher: Star Tribune
   source_type: other
   url: https://www.startribune.com/where-you-live-in-minneapolis-matters-for-pothole-fixes/253991331
-  status: listed
-  notes: 'Journalism: a lead only. Points to repair times by area from city data. Listed by Discover 2026-12-15 from web search; not opened.'
+  status: unavailable
+  notes: 'Journalism: a lead only. Points to repair times by area from city data. Listed by Discover 2026-12-15
+    from web search; not opened. Fetch 2026-12-24: not retrieved, robots.txt returned HTTP 429.'
+  retrieved: '2026-12-24'
