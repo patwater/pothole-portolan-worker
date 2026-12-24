@@ -55,3 +55,7 @@ Seven claims, from `scripts/extract_los_angeles.py`, all provisional.
 ## Assess result (2026-12-24)
 
 `scripts/assess_los_angeles.py` re-derived all seven claims through html.parser: the storm table's pothole row cell by cell (the mobile view agrees), the cycles and the mayor's figures from the joined text. 3 supported (the storm figures), 4 kept provisional: the two average cycles (no period stated), the rounded lower bound of potholes repaired, and the repaving goal.
+
+## Draft result (2026-12-24)
+
+`dossier.md` written from all seven claims. It says plainly that no Los Angeles condition figure, request count, repair time, miles-repaved series or spending figure was archived, names the San Francisco page archived by mistake, and keeps the storm-response counts as crew work for one period, not annual totals. The Crosstown analysis is mentioned only as a lead to StreetsLA's miles-paved series, with no figure from it.
