@@ -142,7 +142,7 @@
   method: Read from the Seoul Metropolitan Government safety portal release of 15 August 2019 from its road management
     division, 과학적 도로포장 관리로 포트홀 43% 감소 (potholes down 43% through scientific pavement management) (포장 수명도 기존 6.3년에서
     10년으로 연장).
-  confidence: provisional
+  confidence: supported
   caveats: The release puts the existing pavement life at 6.3 years. A plan target, not a result.
 - source_url: https://news.seoul.go.kr/safe/archives/517228
   retrieved: '2026-12-21'
@@ -156,7 +156,7 @@
   method: Read from the Seoul Metropolitan Government safety portal release of 2 January 2026 from its road management
     division, 포트홀 27% 감소 (potholes down 27%), on the Seoul standard pavement model; an Etoday article of 1 January
     2026 reports the same figures.
-  confidence: provisional
+  confidence: supported
   caveats: Precipitation over the same months was 1,541 mm against a five-year average of 1,481 mm. The release
     does not say how potholes are counted; the city's open dataset on potholes (OA-15385) counts pothole repairs
     (보수 개소수), so these are best read as potholes the city found and repaired. A count of potholes is not an engineering
@@ -190,7 +190,7 @@
   method: Read from the Seoul Metropolitan Government safety portal release of 2 January 2026 from its road management
     division, 포트홀 27% 감소 (potholes down 27%), on the Seoul standard pavement model; the two counts it gives reproduce
     the percentage.
-  confidence: provisional
+  confidence: supported
   caveats: The city attributes the fall to its Seoul standard pavement model (서울형 도로포장 표준모델); the release gives
     no test of that cause. Precipitation over the same months was 1,541 mm against a five-year average of 1,481
     mm. The release does not say how potholes are counted; the city's open dataset on potholes (OA-15385) counts
@@ -239,7 +239,7 @@
   kind: program_output
   method: Read from the Seoul Metropolitan Government safety portal release of 2 January 2026 from its road management
     division, 포트홀 27% 감소 (potholes down 27%), on the Seoul standard pavement model (버스정류장 403곳 중 136곳에 설치).
-  confidence: provisional
+  confidence: supported
   caveats: The city plans to finish replacing the rest by 2032. The release says the concrete pavement was first
     used at central bus stops in 2010.
 - source_url: https://news.seoul.go.kr/safe/archives/517228
@@ -254,7 +254,7 @@
   kind: policy
   method: Read from the Seoul Metropolitan Government safety portal release of 2 January 2026 from its road management
     division, 포트홀 27% 감소 (potholes down 27%), on the Seoul standard pavement model (유지관리 주기를 기존 8년에서 10년으로 연장할 계획).
-  confidence: provisional
+  confidence: supported
   caveats: The current cycle is given as 8 years. A plan, using heat- and moisture-resistant pavement materials,
     not a result.
 - source_url: https://data.seoul.go.kr/dataList/OA-15385/S/1/datasetView.do

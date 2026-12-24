@@ -48,3 +48,7 @@ Sixteen claims written, all provisional, by `scripts/extract_seoul.py`; one held
 - **Not found:** the SPI range, method and a recent survey; yearly pothole repair counts (in the unarchived OA-15385 file); repair times; road maintenance spending in a usable currency.
 
 **Sources wished for, for a later Discover:** the OA-15385 xlsx (yearly pothole repair counts, aggregate already); the city's pavement management system annual report with SPI by year and its scale; the Seoul road maintenance budget; Seoul's 120 Dasan call centre or 응답소 complaint statistics for road damage.
+
+## Assess result (2026-12-24)
+
+`scripts/assess_seoul.py` re-derived all 16 claims from html.parser text nodes, taking the other statement of a figure where the release gives two (the 2026 bullet summary for the pothole counts and maintenance cycle, the 2019 subtitle for the aged share): 5 supported (the 2025 pothole count and its fall, the plan's pavement-life target, the bus-stop count, the maintenance-cycle target), 11 kept provisional (undefined aged pavement, SPI range and earlier survey year, unnamed averaging years, unstated pothole counting method for the 2019 figures, complaint channels, and the open data page's contradictory description). None speculative.
