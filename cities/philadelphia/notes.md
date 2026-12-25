@@ -58,3 +58,7 @@ No new sources were listed in this run.
 - A 311 query that splits Street Defect cases by status or by closing note, to separate potholes from cave-ins and ditches and to count open cases at retrieval (a backlog).
 - The Controller's 2019 paving and potholes data release in full; the archived page's download link is empty. PhillyVoice says it found an 83-mile paving shortfall.
 - Any current Streets Department paving plan or condition survey; none was found.
+
+## Assess result (2026-12-25)
+
+Script: `scripts/assess_philadelphia.py`. All 32 claims re-derived by a second path and set supported. The Controller's review was re-read as `pdftotext -raw` lines, where the response table is one band per line and was re-summed; the late count was re-derived as total minus on time. The service page was re-read through html.parser. The two Carto responses were re-read as text by regex rather than by the json module, and closed counts were checked again not to exceed requests. One wording fix in Extract: the statement for the 78,032 street defects in the Controller's data now says they were repair requests, as the review calls them, so the mechanical check that a demand statement counts requests passes. No figure is secondhand: the review is the City Controller's own, and the 311 figures are aggregates of the city's own table.

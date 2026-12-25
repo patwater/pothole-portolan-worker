@@ -11,7 +11,7 @@
   period: stated December 2026
   kind: policy
   method: Read from the Pothole entry of the city's report-a-pothole service page.
-  confidence: provisional
+  confidence: supported
   caveats: A standard, not a result. The Controller's 2016 review gives the same standard, counted from reports
     made by 2 p.m. on a weekday. Potholes on state roads are PennDOT's and those near trolley tracks involve SEPTA.
 - source_url: https://controller.phila.gov/wp-content/uploads/2018/06/PotholeResponse_Repair_November2016.pdf
@@ -26,7 +26,7 @@
   kind: response_time
   method: Read from the response-time table in the executive summary of the Controller's November 2016 review; the
     four bands were checked to sum to the total examined.
-  confidence: provisional
+  confidence: supported
   caveats: Covers potholes the Streets Department repaired; state roads (PennDOT), SEPTA track areas, cave-ins and
     ditches are excluded. One Cityworks case can include several potholes, and the Controller found duplicate entries
     that may skew response times. The Controller converted calendar days to business days for this count.
@@ -42,7 +42,7 @@
   kind: response_time
   method: Read from the executive summary of the Controller's November 2016 review and checked against the sum of
     the three late bands of its table.
-  confidence: provisional
+  confidence: supported
   caveats: Covers potholes the Streets Department repaired; state roads (PennDOT), SEPTA track areas, cave-ins and
     ditches are excluded. One Cityworks case can include several potholes, and the Controller found duplicate entries
     that may skew response times. Of these, 4,723 took four to 49 days, averaging about 6.6 business days.
@@ -57,7 +57,7 @@
   period: January 2015 to June 2016
   kind: response_time
   method: Read from the executive summary table and the "Response time not met" section of the review.
-  confidence: provisional
+  confidence: supported
   caveats: Covers potholes the Streets Department repaired; state roads (PennDOT), SEPTA track areas, cave-ins and
     ditches are excluded. One Cityworks case can include several potholes, and the Controller found duplicate entries
     that may skew response times. The longest, 474 calendar days for 11 potholes on a Fairmount Park road, followed
@@ -74,7 +74,7 @@
   kind: program_output
   method: Read from the Discussion section of the Controller's November 2016 review, which gives figures the Streets
     Department supplied.
-  confidence: provisional
+  confidence: supported
   caveats: A count of potholes the Streets Department filled, as it reported them to the Controller. It measures
     repair work, not road condition or residents' requests. The yearly average for FY2008 to FY2011 was 12,712;
     the review links the rise to snowy winters and the age of road surfaces. Fiscal years run July to June.
@@ -90,7 +90,7 @@
   kind: program_output
   method: Read from the Discussion section of the Controller's November 2016 review, which gives figures the Streets
     Department supplied.
-  confidence: provisional
+  confidence: supported
   caveats: A count of potholes the Streets Department filled, as it reported them to the Controller. It measures
     repair work, not road condition or residents' requests. The yearly average for FY2008 to FY2011 was 12,712;
     the review links the rise to snowy winters and the age of road surfaces. Fiscal years run July to June.
@@ -106,7 +106,7 @@
   kind: program_output
   method: Read from the Discussion section of the Controller's November 2016 review, which gives figures the Streets
     Department supplied.
-  confidence: provisional
+  confidence: supported
   caveats: A count of potholes the Streets Department filled, as it reported them to the Controller. It measures
     repair work, not road condition or residents' requests. The yearly average for FY2008 to FY2011 was 12,712;
     the review links the rise to snowy winters and the age of road surfaces. Fiscal years run July to June.
@@ -121,7 +121,7 @@
   period: stated November 2016
   kind: policy
   method: Read from the Discussion section of the Controller's November 2016 review.
-  confidence: provisional
+  confidence: supported
   caveats: The review attributes the shortfall to a smaller workforce and budget cuts.
 - source_url: https://controller.phila.gov/wp-content/uploads/2018/06/PotholeResponse_Repair_November2016.pdf
   retrieved: '2026-12-13'
@@ -134,7 +134,7 @@
   period: FY2016
   kind: program_output
   method: Read from the Discussion section of the Controller's November 2016 review.
-  confidence: provisional
+  confidence: supported
   caveats: The review gives 40 miles for the year before, 119 in FY2009 (the closest to the goal) and 22 in FY2013,
     the lowest it reports.
 - source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20cases%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
@@ -149,7 +149,7 @@
   kind: reported_demand
   method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
     contains pothole or street defect, groups of ten or more; only Street Defect was returned.
-  confidence: provisional
+  confidence: supported
   caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
     depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
@@ -166,7 +166,7 @@
   kind: reported_demand
   method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
     contains pothole or street defect, groups of ten or more; only Street Defect was returned.
-  confidence: provisional
+  confidence: supported
   caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
     depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
@@ -183,7 +183,7 @@
   kind: reported_demand
   method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
     contains pothole or street defect, groups of ten or more; only Street Defect was returned.
-  confidence: provisional
+  confidence: supported
   caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
     depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
@@ -200,7 +200,7 @@
   kind: reported_demand
   method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
     contains pothole or street defect, groups of ten or more; only Street Defect was returned.
-  confidence: provisional
+  confidence: supported
   caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
     depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
@@ -217,7 +217,7 @@
   kind: reported_demand
   method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
     contains pothole or street defect, groups of ten or more; only Street Defect was returned.
-  confidence: provisional
+  confidence: supported
   caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
     depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
@@ -234,7 +234,7 @@
   kind: reported_demand
   method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
     contains pothole or street defect, groups of ten or more; only Street Defect was returned.
-  confidence: provisional
+  confidence: supported
   caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
     depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
@@ -251,7 +251,7 @@
   kind: reported_demand
   method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
     contains pothole or street defect, groups of ten or more; only Street Defect was returned.
-  confidence: provisional
+  confidence: supported
   caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
     depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
@@ -268,7 +268,7 @@
   kind: reported_demand
   method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
     contains pothole or street defect, groups of ten or more; only Street Defect was returned.
-  confidence: provisional
+  confidence: supported
   caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
     depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
@@ -285,7 +285,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2019 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 19,845 of 19,845 requests made in 2019
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -303,7 +303,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2019 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 19,845 of 19,845 requests made in 2019
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -321,7 +321,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2020 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 9,606 of 9,606 requests made in 2020
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -339,7 +339,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2020 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 9,606 of 9,606 requests made in 2020
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -357,7 +357,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2021 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 14,545 of 14,552 requests made in 2021
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -375,7 +375,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2021 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 14,545 of 14,552 requests made in 2021
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -393,7 +393,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2022 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 18,264 of 18,308 requests made in 2022
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -411,7 +411,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2022 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 18,264 of 18,308 requests made in 2022
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -429,7 +429,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2023 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 13,642 of 13,672 requests made in 2023
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -447,7 +447,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2023 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 13,642 of 13,672 requests made in 2023
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -465,7 +465,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2024 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 14,805 of 14,833 requests made in 2024
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -483,7 +483,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2024 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 14,805 of 14,833 requests made in 2024
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -501,7 +501,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2025 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 15,947 of 16,140 requests made in 2025
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -519,7 +519,7 @@
   kind: response_time
   method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
     made in 2025 with a closed date; rounded to one decimal.
-  confidence: provisional
+  confidence: supported
   caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
     and ditches, so the count is wider than potholes alone. Counts only the 15,947 of 16,140 requests made in 2025
     that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
@@ -529,14 +529,14 @@
   retrieved: '2026-12-13'
   archive: sources/974131d1682df46dc752722bb198b78954a275c2a323989dde380ae1342f4947.pdf
   id: philly-street-defects-reported-2015-2016
-  statement: 78,032 street defect reports reached the Streets Department's Cityworks system for the period the City
-    Controller reviewed, January 2015 to June 2016.
+  statement: The Streets Department's Cityworks system held 78,032 street defect repair requests for the period
+    the City Controller reviewed, January 2015 to June 2016.
   value: 78032
-  unit: street defect reports
+  unit: requests (street defects)
   period: January 2015 to June 2016
   kind: reported_demand
   method: Read from the Methodology and Scope of Work section of the Controller's November 2016 review.
-  confidence: provisional
+  confidence: supported
   caveats: Reports of potholes, cave-ins and ditches through 311, the Streets Department and other channels, before
     the Controller narrowed them to the 21,397 pothole repairs it examined. It counts what residents reported to
     Philly311, which depends on 311 use, trust and demographics; it does not measure road condition and must not

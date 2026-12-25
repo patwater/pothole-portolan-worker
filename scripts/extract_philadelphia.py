@@ -227,13 +227,14 @@ def street_defect_311(led, a):
                       "calendar days from request to close, according to an aggregate query on the city's 311 table.",
             value=p90, unit="days (90th percentile, request to close)", period=str(y), kind="response_time",
             method=how, confidence="provisional", caveats=common))
-    reported = num(a.get(r"The initial data was made up of ([\d,]+) street defects reported to the Streets Department",
+    reported = num(a.get(r"The initial data was made up of ([\d,]+) street defects reported to the Streets Department\. Of "
+                         r"these repair requests",
                          "street defects reported 2015-2016"))
     out.append(led.base(
         AUD, id="philly-street-defects-reported-2015-2016",
-        statement=f"{reported:,} street defect reports reached the Streets Department's Cityworks system for the "
+        statement=f"The Streets Department's Cityworks system held {reported:,} street defect repair requests for the "
                   "period the City Controller reviewed, January 2015 to June 2016.",
-        value=reported, unit="street defect reports", period="January 2015 to June 2016", kind="reported_demand",
+        value=reported, unit="requests (street defects)", period="January 2015 to June 2016", kind="reported_demand",
         method="Read from the Methodology and Scope of Work section of the Controller's November 2016 review.",
         confidence="provisional",
         caveats="Reports of potholes, cave-ins and ditches through 311, the Streets Department and other channels, "
