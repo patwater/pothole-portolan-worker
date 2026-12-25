@@ -56,3 +56,7 @@ Not written: no count of pothole requests and no repair time was found in the ar
 ## Assess result (2026-12-25)
 
 Script: `scripts/assess_sacramento.py`. All 30 claims re-derive from `pdftotext -raw` lines and the parsed news page, by a second statement wherever the report has one (scenario headings, conclusions, the 2025 report's look back at 2022, the complement of the better-condition share, the sum of district blitz totals). 23 supported, 7 provisional: the 2020 PCI (secondhand), the projected 2034 backlog (a projection), the two rounded pothole-filling averages and the lane mile average since 2011 (no years given), and the district high and low (stated once; the map boxes do not extract cleanly). Units and periods checked: PCI on the stated 0 to 100 scale, money in USD millions or billions, needs and funding per year over 2025 to 2034.
+
+## Draft result (2026-12-25)
+
+`dossier.md` written from 30 claims (23 supported, 7 provisional). The projected 2034 index is left out as a model output. The dossier says plainly that no 311 pothole count and no repair target or time were archived.
