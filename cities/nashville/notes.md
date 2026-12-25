@@ -58,3 +58,7 @@ These are not listed sources; a later Discover run should list them so Fetch can
 - The hubNashville request data on Metro's open data portal, for yearly pothole request counts and close dates. Grouped counts only, never rows.
 - The Mayor's Office of Performance Management dashboards named on the release page (hubNashville average days to close, total open requests), which may give measured close times.
 - Metro's capital spending plan, for the paving and pothole repair budget.
+
+## Assess result (2026-12-25)
+
+Script: `scripts/assess_nashville.py`. Each figure was re-read from the page parsed by the HTML parser, as the word next to a fixed neighbour on its own line, rather than by Extract's sentence patterns. Eight claims are supported: the centerline miles, the one-half re-evaluated each year, the milling expectation, the seven-year pothole request count, both all-request totals, the crews and the potholes repaired from January to March 2025. Three stay provisional: the usual 48-hour fill and the more than 40,000 filled in 2024 are the mayor's words quoted in a release, with no dataset behind them, and the January to mid-August 2024 count is a news report of the mayor's figure. The first run of the script read the wrong "than" and "filled" on two long lines; the derivations were narrowed to the right sentence before the run that set confidence.

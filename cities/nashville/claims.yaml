@@ -12,7 +12,7 @@
   kind: policy
   method: 'Read from the road paving page: ''NDOT maintains 2,457 centerline miles of roadway within Metro Nashville
     and Davidson County.'''
-  confidence: provisional
+  confidence: supported
   caveats: The size of the network NDOT maintains, not a measure of its condition. Centerline miles count each road
     once whatever its number of lanes; state routes and interstates maintained by TDOT are not described here.
 - source_url: https://www.nashville.gov/departments/transportation/projects/road-paving
@@ -29,7 +29,7 @@
   method: 'Read from the road paving page''s questions: ''one-half of the roadway network is re-evaluated each year
     to keep our data current''; one-half is written here as 50 percent. The same page says roughness, rutting and
     distress are collected on all Metro streets and used to generate the OCI.'
-  confidence: provisional
+  confidence: supported
   caveats: 'Describes how condition is surveyed, not what the survey found: the page gives no OCI value, scale,
     distribution or survey year. It refers to Chapter 3 of a Long Range Strategic Plan for detail; that plan was
     not archived.'
@@ -45,7 +45,7 @@
   kind: policy
   method: 'Read from the road paving page: ''In most cases, the surface should not remain milled for more than 14
     days.'''
-  confidence: provisional
+  confidence: supported
   caveats: A stated expectation with an 'in most cases' qualifier, not a measured result. It concerns resurfacing,
     not pothole repair.
 - source_url: https://www.nashville.gov/departments/mayor/news/hubnashville-celebrates-seven-years-service-surpasses-16-million-requests
@@ -60,7 +60,7 @@
   kind: reported_demand
   method: 'Read from the release''s list ''Seven Years of hubNashville by the numbers'': ''24,875 pothole requests''.
     The same release puts all requests since 2017 at more than 1.6 million.'
-  confidence: provisional
+  confidence: supported
   caveats: Counts requests residents submitted, not potholes and not road condition; it depends on how readily people
     use hubNashville. The release does not say whether duplicates are removed or how a request is classed as a pothole
     request. A cumulative count over seven years, not a yearly figure.
@@ -76,7 +76,7 @@
   kind: reported_demand
   method: Read from 'In total, people have submitted more than 1.6 million requests since 2017.'; 1.6 million is
     written here as 1,600,000.
-  confidence: provisional
+  confidence: supported
   caveats: A rounded lower bound for requests of every type, not pothole requests alone and not a measure of any
     service's condition.
 - source_url: https://www.nashville.gov/departments/emergency-communications/news/hubnashville-marks-8-years-service
@@ -92,7 +92,7 @@
   method: 'Read from the release''s list ''hubNashville by the Numbers'': ''1,969,000+ requests received since hub
     implementation''. The release''s text says nearly 2 million, and the figure is above the more than 1.6 million
     given a year earlier.'
-  confidence: provisional
+  confidence: supported
   caveats: Requests of every type; the release gives no pothole count. A lower bound, rounded to the thousand.
 - source_url: https://nashville.gov/departments/transportation/news/ndot-working-repair-potholes-across-county
   retrieved: '2026-12-24'
@@ -107,7 +107,7 @@
   method: 'Read from the release: ''NDOT inspectors are out identifying potholes and 4 repair crews are working
     at least 5 days per week.'' A NewsChannel 5 report of August 19, 2024 says the city''s capital spending plan
     funds at least four crews filling potholes at all times.'
-  confidence: provisional
+  confidence: supported
   caveats: Staffing at one moment, not a count of work done. The capital funding behind the crews is from a news
     report, not a budget document.
 - source_url: https://nashville.gov/departments/transportation/news/ndot-working-repair-potholes-across-county
@@ -121,7 +121,7 @@
   period: January 1 to March 5, 2025
   kind: program_output
   method: 'Read from the release: ''Since January 1 of this year, crews have repaired over 6,700 potholes.'''
-  confidence: provisional
+  confidence: supported
   caveats: A count of crew work, not of requests or road condition. The release links the rise in potholes to fluctuating
     temperatures, heavy rain and winter storms, so a winter count is not a yearly rate.
 - source_url: https://nashville.gov/departments/transportation/news/ndot-working-repair-potholes-across-county
