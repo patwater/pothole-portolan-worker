@@ -59,3 +59,7 @@ These are leads only; none was listed or fetched in this run.
 - The pavement maintenance page's interactive dashboard and the accelerated program's work-plan story maps may give miles treated by year.
 - The pavement page links an Automated Road Analyzer page, which may give the survey cycle and share of the network surveyed.
 - A current address for the City Auditor's street maintenance audit, and the city's service request data for pothole reports.
+
+## Assess result (2026-12-25)
+
+Script: `scripts/assess_phoenix.py`. All 7 claims re-derived through the HTML parser, each from the line that carries it, and each repeated figure read on the page the claim does not cite and checked against the cited page. Five supported: the network size, the FY2027 to FY2031 budget, the accelerated program, the PCI scale and the asphalt life aim. Two provisional: the typical budget before Transportation 2050, a range given with no years or budget documents, and the Transportation 2050 allocation, a rounded "nearly" figure over the life of the tax. None demoted.
