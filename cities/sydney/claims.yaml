@@ -19,7 +19,7 @@
       the strategy
   method: Read from the Road Pavements row of the strategy's table of current asset condition assessments (average
     condition, latest year of assessment, next proposed assessment, share satisfactory).
-  confidence: provisional
+  confidence: supported
   caveats: The City of Sydney council's own roads inside its local government area, not metropolitan Sydney; state
     roads are managed by the state. The table gives 2024 as the next proposed assessment. The plan's road section
     in the same document says a survey of road surface condition was completed in 2022 and gives an overall road
@@ -43,7 +43,7 @@
       the strategy
   method: Read from the Road Pavements row of the table of current asset condition assessments, column "% of Assets
     rated as Satisfactory".
-  confidence: provisional
+  confidence: supported
   caveats: The City of Sydney council's own roads inside its local government area, not metropolitan Sydney; state
     roads are managed by the state. The strategy does not say whether the share is by length, area or value.
 - source_url: https://meetings.cityofsydney.nsw.gov.au/documents/s84254/Attachment%20B%20-%20Resourcing%20Strategy%202024.pdf
@@ -139,7 +139,7 @@
   period: '2024'
   kind: policy
   method: Read from the plan's table of technical levels of service and intervention levels, row Road.
-  confidence: provisional
+  confidence: supported
   caveats: A planning standard, not a measured outcome. The plan says a review of service levels, inspection frequency,
     intervention levels and response times is continuing.
 - source_url: https://meetings.cityofsydney.nsw.gov.au/documents/s84254/Attachment%20B%20-%20Resourcing%20Strategy%202024.pdf
@@ -155,7 +155,7 @@
   method: Read from the plan's table of road network expenditure over five years, 2022/23 row, operating and maintenance
     column, given in thousands of dollars. The renewal column's five-year average equals the mean of its rows; the
     operating column's printed average does not (see caveats).
-  confidence: provisional
+  confidence: supported
   caveats: The City of Sydney council's own roads inside its local government area, not metropolitan Sydney; state
     roads are managed by the state. The plan says operating and maintenance figures are business unit actuals and
     renewal figures come from the financial reports. The road network here includes footpaths, kerbs and bridges
@@ -174,7 +174,7 @@
   method: Read from the plan's table of road network expenditure over five years, 2022/23 row, renewal column, given
     in thousands of dollars. The renewal column's five-year average equals the mean of its rows; the operating column's
     printed average does not (see caveats).
-  confidence: provisional
+  confidence: supported
   caveats: The City of Sydney council's own roads inside its local government area, not metropolitan Sydney; state
     roads are managed by the state. The plan says operating and maintenance figures are business unit actuals and
     renewal figures come from the financial reports. The road network here includes footpaths, kerbs and bridges
@@ -193,7 +193,7 @@
   kind: backlog
   method: Read from the plan's excerpt of the Report on Infrastructure Assets as at 30 June 2023, row Sealed Roads,
     surface course, first column, given in thousands of dollars.
-  confidence: provisional
+  confidence: supported
   caveats: The City of Sydney council's own roads inside its local government area, not metropolitan Sydney; state
     roads are managed by the state. The NSW Office of Local Government definition is the cost to restore all assets
     to condition 3 or better. The cost to reach the council's own agreed service level was 4.3 million; base structure
@@ -210,7 +210,7 @@
   kind: spending
   method: Read from the plan's excerpt of the Report on Infrastructure Assets as at 30 June 2023, row Sealed Roads,
     surface course, columns 2022/23 required and actual maintenance, in thousands of dollars.
-  confidence: provisional
+  confidence: supported
   caveats: The City of Sydney council's own roads inside its local government area, not metropolitan Sydney; state
     roads are managed by the state. Covers the surface course of sealed roads only; nominal dollars.
 - source_url: https://meetings.cityofsydney.nsw.gov.au/documents/s84254/Attachment%20B%20-%20Resourcing%20Strategy%202024.pdf
@@ -224,7 +224,7 @@
   period: '2024'
   kind: policy
   method: Read from the plan's asset inventory, row Roads, Road Surface.
-  confidence: provisional
+  confidence: supported
   caveats: The City of Sydney council's own roads inside its local government area, not metropolitan Sydney; state
     roads are managed by the state. The draft 2026 plan gives the same length.
 - source_url: https://meetings.cityofsydney.nsw.gov.au/documents/s105374/Attachment%20B%20Draft%20Resourcing%20Strategy%202026.pdf
@@ -284,7 +284,7 @@
   unit: percent of roads
   period: '2025'
   kind: measured_condition
-  condition_index: &id001
+  condition_index:
     name: City of Sydney road condition rating (IPWEA / IIMM)
     scale: share of roads in the given condition on the IIMM 1 to 5 scale
     survey_year: '2025'
@@ -310,7 +310,13 @@
   unit: percent of roads
   period: '2025'
   kind: measured_condition
-  condition_index: *id001
+  condition_index:
+    name: City of Sydney road condition rating (IPWEA / IIMM)
+    scale: share of roads in the given condition on the IIMM 1 to 5 scale
+    survey_year: '2025'
+    network_share_surveyed: not stated
+    survey_method: 2025 condition assessment; method not described. The draft plan gives a full condition audit
+      of the road network every 4 to 5 years.
   method: Read from the Renewal row of the draft plan's streets technical levels of service table ("Percentage of
     roads in condition 4 & 5", 2025 condition assessment).
   confidence: provisional
