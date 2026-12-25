@@ -137,3 +137,407 @@
   confidence: provisional
   caveats: The review gives 40 miles for the year before, 119 in FY2009 (the closest to the goal) and 22 in FY2013,
     the lowest it reports.
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20cases%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/80988c9ec7650e52c19f75aec4f6a04104a5431e9b0115be3d2fd89f249f0d4a.json
+  id: philly-311-street-defect-requests-2019
+  statement: Philly311 received 19,845 Street Defect service requests in 2019 according to an aggregate query on
+    the city's 311 table.
+  value: 19845
+  unit: requests
+  period: '2019'
+  kind: reported_demand
+  method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
+    contains pothole or street defect, groups of ten or more; only Street Defect was returned.
+  confidence: provisional
+  caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
+    depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
+    cities. Duplicates are not stated to be removed.
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20cases%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/80988c9ec7650e52c19f75aec4f6a04104a5431e9b0115be3d2fd89f249f0d4a.json
+  id: philly-311-street-defect-requests-2020
+  statement: Philly311 received 9,606 Street Defect service requests in 2020 according to an aggregate query on
+    the city's 311 table.
+  value: 9606
+  unit: requests
+  period: '2020'
+  kind: reported_demand
+  method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
+    contains pothole or street defect, groups of ten or more; only Street Defect was returned.
+  confidence: provisional
+  caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
+    depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
+    cities. Duplicates are not stated to be removed.
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20cases%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/80988c9ec7650e52c19f75aec4f6a04104a5431e9b0115be3d2fd89f249f0d4a.json
+  id: philly-311-street-defect-requests-2021
+  statement: Philly311 received 14,552 Street Defect service requests in 2021 according to an aggregate query on
+    the city's 311 table.
+  value: 14552
+  unit: requests
+  period: '2021'
+  kind: reported_demand
+  method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
+    contains pothole or street defect, groups of ten or more; only Street Defect was returned.
+  confidence: provisional
+  caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
+    depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
+    cities. Duplicates are not stated to be removed.
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20cases%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/80988c9ec7650e52c19f75aec4f6a04104a5431e9b0115be3d2fd89f249f0d4a.json
+  id: philly-311-street-defect-requests-2022
+  statement: Philly311 received 18,308 Street Defect service requests in 2022 according to an aggregate query on
+    the city's 311 table.
+  value: 18308
+  unit: requests
+  period: '2022'
+  kind: reported_demand
+  method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
+    contains pothole or street defect, groups of ten or more; only Street Defect was returned.
+  confidence: provisional
+  caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
+    depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
+    cities. Duplicates are not stated to be removed.
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20cases%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/80988c9ec7650e52c19f75aec4f6a04104a5431e9b0115be3d2fd89f249f0d4a.json
+  id: philly-311-street-defect-requests-2023
+  statement: Philly311 received 13,672 Street Defect service requests in 2023 according to an aggregate query on
+    the city's 311 table.
+  value: 13672
+  unit: requests
+  period: '2023'
+  kind: reported_demand
+  method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
+    contains pothole or street defect, groups of ten or more; only Street Defect was returned.
+  confidence: provisional
+  caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
+    depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
+    cities. Duplicates are not stated to be removed.
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20cases%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/80988c9ec7650e52c19f75aec4f6a04104a5431e9b0115be3d2fd89f249f0d4a.json
+  id: philly-311-street-defect-requests-2024
+  statement: Philly311 received 14,833 Street Defect service requests in 2024 according to an aggregate query on
+    the city's 311 table.
+  value: 14833
+  unit: requests
+  period: '2024'
+  kind: reported_demand
+  method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
+    contains pothole or street defect, groups of ten or more; only Street Defect was returned.
+  confidence: provisional
+  caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
+    depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
+    cities. Duplicates are not stated to be removed.
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20cases%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/80988c9ec7650e52c19f75aec4f6a04104a5431e9b0115be3d2fd89f249f0d4a.json
+  id: philly-311-street-defect-requests-2025
+  statement: Philly311 received 16,140 Street Defect service requests in 2025 according to an aggregate query on
+    the city's 311 table.
+  value: 16140
+  unit: requests
+  period: '2025'
+  kind: reported_demand
+  method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
+    contains pothole or street defect, groups of ten or more; only Street Defect was returned.
+  confidence: provisional
+  caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
+    depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
+    cities. Duplicates are not stated to be removed.
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20cases%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/80988c9ec7650e52c19f75aec4f6a04104a5431e9b0115be3d2fd89f249f0d4a.json
+  id: philly-311-street-defect-requests-2026-to-date
+  statement: Philly311 received 10,478 Street Defect service requests from 1 January 2026 to the query date, 2026-12-24,
+    according to an aggregate query on the city's 311 table.
+  value: 10478
+  unit: requests
+  period: 2026-01-01 to 2026-12-24
+  kind: reported_demand
+  method: Carto SQL count of rows in public_cases_fc by calendar year of requested_datetime, where the service name
+    contains pothole or street defect, groups of ten or more; only Street Defect was returned.
+  confidence: provisional
+  caveats: The 311 service name is Street Defect, which the Controller's 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. It counts what residents reported to Philly311, which
+    depends on 311 use, trust and demographics; it does not measure road condition and must not be used to compare
+    cities. Duplicates are not stated to be removed. A partial year.
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-median-days-to-close-2019
+  statement: Street Defect requests made to Philly311 in 2019 took a median of 12.7 calendar days from request to
+    close, among those closed, according to an aggregate query on the city's 311 table.
+  value: 12.7
+  unit: days (median, request to close)
+  period: '2019'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2019 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 19,845 of 19,845 requests made in 2019
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-p90-days-to-close-2019
+  statement: One in ten closed Street Defect requests made to Philly311 in 2019 took more than 134.2 calendar days
+    from request to close, according to an aggregate query on the city's 311 table.
+  value: 134.2
+  unit: days (90th percentile, request to close)
+  period: '2019'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2019 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 19,845 of 19,845 requests made in 2019
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-median-days-to-close-2020
+  statement: Street Defect requests made to Philly311 in 2020 took a median of 21.6 calendar days from request to
+    close, among those closed, according to an aggregate query on the city's 311 table.
+  value: 21.6
+  unit: days (median, request to close)
+  period: '2020'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2020 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 9,606 of 9,606 requests made in 2020
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-p90-days-to-close-2020
+  statement: One in ten closed Street Defect requests made to Philly311 in 2020 took more than 201.6 calendar days
+    from request to close, according to an aggregate query on the city's 311 table.
+  value: 201.6
+  unit: days (90th percentile, request to close)
+  period: '2020'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2020 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 9,606 of 9,606 requests made in 2020
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-median-days-to-close-2021
+  statement: Street Defect requests made to Philly311 in 2021 took a median of 34.9 calendar days from request to
+    close, among those closed, according to an aggregate query on the city's 311 table.
+  value: 34.9
+  unit: days (median, request to close)
+  period: '2021'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2021 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 14,545 of 14,552 requests made in 2021
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-p90-days-to-close-2021
+  statement: One in ten closed Street Defect requests made to Philly311 in 2021 took more than 315.6 calendar days
+    from request to close, according to an aggregate query on the city's 311 table.
+  value: 315.6
+  unit: days (90th percentile, request to close)
+  period: '2021'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2021 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 14,545 of 14,552 requests made in 2021
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-median-days-to-close-2022
+  statement: Street Defect requests made to Philly311 in 2022 took a median of 31.7 calendar days from request to
+    close, among those closed, according to an aggregate query on the city's 311 table.
+  value: 31.7
+  unit: days (median, request to close)
+  period: '2022'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2022 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 18,264 of 18,308 requests made in 2022
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-p90-days-to-close-2022
+  statement: One in ten closed Street Defect requests made to Philly311 in 2022 took more than 283.9 calendar days
+    from request to close, according to an aggregate query on the city's 311 table.
+  value: 283.9
+  unit: days (90th percentile, request to close)
+  period: '2022'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2022 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 18,264 of 18,308 requests made in 2022
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-median-days-to-close-2023
+  statement: Street Defect requests made to Philly311 in 2023 took a median of 25.9 calendar days from request to
+    close, among those closed, according to an aggregate query on the city's 311 table.
+  value: 25.9
+  unit: days (median, request to close)
+  period: '2023'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2023 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 13,642 of 13,672 requests made in 2023
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-p90-days-to-close-2023
+  statement: One in ten closed Street Defect requests made to Philly311 in 2023 took more than 232.7 calendar days
+    from request to close, according to an aggregate query on the city's 311 table.
+  value: 232.7
+  unit: days (90th percentile, request to close)
+  period: '2023'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2023 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 13,642 of 13,672 requests made in 2023
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-median-days-to-close-2024
+  statement: Street Defect requests made to Philly311 in 2024 took a median of 25.4 calendar days from request to
+    close, among those closed, according to an aggregate query on the city's 311 table.
+  value: 25.4
+  unit: days (median, request to close)
+  period: '2024'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2024 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 14,805 of 14,833 requests made in 2024
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-p90-days-to-close-2024
+  statement: One in ten closed Street Defect requests made to Philly311 in 2024 took more than 329.4 calendar days
+    from request to close, according to an aggregate query on the city's 311 table.
+  value: 329.4
+  unit: days (90th percentile, request to close)
+  period: '2024'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2024 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 14,805 of 14,833 requests made in 2024
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-median-days-to-close-2025
+  statement: Street Defect requests made to Philly311 in 2025 took a median of 33.0 calendar days from request to
+    close, among those closed, according to an aggregate query on the city's 311 table.
+  value: 33.0
+  unit: days (median, request to close)
+  period: '2025'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2025 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 15,947 of 16,140 requests made in 2025
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://phl.carto.com/api/v2/sql?q=SELECT%20date_part%28%27year%27%2C%20requested_datetime%29%20AS%20year%2C%20service_name%2C%20count%28%2A%29%20AS%20closed_cases%2C%20percentile_cont%280.5%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20median_days%2C%20percentile_cont%280.9%29%20WITHIN%20GROUP%20%28ORDER%20BY%20extract%28epoch%20FROM%20closed_datetime%20-%20requested_datetime%29%20%2F%2086400%29%20AS%20p90_days%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E%3D%20%272019-01-01%27%20AND%20closed_datetime%20IS%20NOT%20NULL%20AND%20%28service_name%20ILIKE%20%27%25pothole%25%27%20OR%20service_name%20ILIKE%20%27%25street%20defect%25%27%29%20GROUP%20BY%201%2C%202%20HAVING%20count%28%2A%29%20%3E%3D%2010%20ORDER%20BY%201%2C%202
+  retrieved: '2026-12-24'
+  archive: sources/aba2c9093e7ec6d546e2fe985a63170e69949af8842ea73faf3bebc9ed54a82f.json
+  id: philly-311-street-defect-p90-days-to-close-2025
+  statement: One in ten closed Street Defect requests made to Philly311 in 2025 took more than 216.5 calendar days
+    from request to close, according to an aggregate query on the city's 311 table.
+  value: 216.5
+  unit: days (90th percentile, request to close)
+  period: '2025'
+  kind: response_time
+  method: Carto SQL percentile_cont over closed_datetime minus requested_datetime, in days, for Street Defect requests
+    made in 2025 with a closed date; rounded to one decimal.
+  confidence: provisional
+  caveats: 'The 311 service name is Street Defect, which the Controller''s 2016 review says covers potholes, cave-ins
+    and ditches, so the count is wider than potholes alone. Counts only the 15,947 of 16,140 requests made in 2025
+    that had a closed date when queried on 2026-12-24. A close date records when a case was marked closed, not when
+    a hole was filled: the Controller found state-road cases closed in batches long after repair, and one case can
+    hold several potholes. Calendar days, not business days, so not directly comparable with the three-day standard.'
+- source_url: https://controller.phila.gov/wp-content/uploads/2018/06/PotholeResponse_Repair_November2016.pdf
+  retrieved: '2026-12-13'
+  archive: sources/974131d1682df46dc752722bb198b78954a275c2a323989dde380ae1342f4947.pdf
+  id: philly-street-defects-reported-2015-2016
+  statement: 78,032 street defect reports reached the Streets Department's Cityworks system for the period the City
+    Controller reviewed, January 2015 to June 2016.
+  value: 78032
+  unit: street defect reports
+  period: January 2015 to June 2016
+  kind: reported_demand
+  method: Read from the Methodology and Scope of Work section of the Controller's November 2016 review.
+  confidence: provisional
+  caveats: Reports of potholes, cave-ins and ditches through 311, the Streets Department and other channels, before
+    the Controller narrowed them to the 21,397 pothole repairs it examined. It counts what residents reported to
+    Philly311, which depends on 311 use, trust and demographics; it does not measure road condition and must not
+    be used to compare cities. Duplicates are not stated to be removed.

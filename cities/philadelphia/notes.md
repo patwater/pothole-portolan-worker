@@ -46,3 +46,15 @@ Nine provisional claims (`scripts/extract_philadelphia.py`). The city's service 
 Not written: the Controller's 2019 data release page is archived but its download link is empty, so its paving and pothole figures are not held (PhillyVoice reports it found an 83-mile paving shortfall; a lead only). The 2008 "Hole Truth" copy is a web-archive frame with no text. The 311 dataset page confirms the Carto SQL API and the table public_cases_fc; three queries on it are now listed (a schema query that returns no rows, counts by year and service name for pothole and street defect names, and median and 90th percentile days to close), all aggregate with groups of ten or more. Column names other than requested_datetime are the Open311 standard ones and are a guess until the schema query confirms them. The stage is back at discovered for Fetch.
 
 **2026-12-24, fetch unblocked.** The schema query `philly311-schema` (SELECT * with no rows) was removed. It returns every column name of the 311 table, including `address`, and the personal-data check fails any archive with such a column, so the Dec 17 Fetch failed and blocked the city (run 50103894897). The two aggregate queries stay listed; they return only year, service name, counts and day figures.
+
+## Extract result (2026-12-25)
+
+32 claims (`scripts/extract_philadelphia.py`), all provisional until Assess. The nine claims from the Controller's 2016 review and the city's service page are unchanged. New from the two 311 aggregate queries archived 2026-12-24: Street Defect requests by calendar year for 2019 to 2025 and for 2026 to the query date, and for 2019 to 2025 the median and 90th percentile calendar days from request to close among closed cases. The only service name the pothole and street defect filter returned is Street Defect, which the Controller's review says covers potholes, cave-ins and ditches. Also new from the review: the 78,032 street defect reports in Cityworks for January 2015 to June 2016, before the Controller narrowed them to pothole repairs. The two queries were cross-checked: closed cases never exceed requests in a year, and the median never exceeds the 90th percentile.
+
+No new sources were listed in this run.
+
+### Leads for version 2
+
+- A 311 query that splits Street Defect cases by status or by closing note, to separate potholes from cave-ins and ditches and to count open cases at retrieval (a backlog).
+- The Controller's 2019 paving and potholes data release in full; the archived page's download link is empty. PhillyVoice says it found an 83-mile paving shortfall.
+- Any current Streets Department paving plan or condition survey; none was found.
