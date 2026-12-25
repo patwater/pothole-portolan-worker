@@ -56,3 +56,7 @@ Not written: no condition index, survey, report count, repair time, target or kr
 ## Assess result (2026-12-25)
 
 Script: `scripts/assess_copenhagen.py`. All 3 claims re-derive from `pdftotext -raw` text. The map window matches both the answer and the council member's question. 2 supported; the permit count stays provisional because the paper gives no period and counts several kinds of permit together.
+
+## Draft result (2026-12-25)
+
+`dossier.md` written from 3 claims (2 supported, 1 provisional). Most of the dossier is prose from the council paper and the 2024 answer; it says plainly that no condition index, report count, repair time or spending figure was archived, and that the journalism sources are leads only.
