@@ -56,3 +56,7 @@ Not listed in sources.yaml in this run, so the city can go on to a draft; each i
 1. The commission's 1999 hotline statistics (its menu has 1999市民熱線 and 公文檢核與統計分析), for counts of pothole reports by type and the share handled within the time limits.
 2. data.taipei datasets on 1999 cases or road repairs (道路坑洞), if published with a road category.
 3. The New Construction Office (新建工程處) for road pavement inspection, smoothness or repaving figures and its maintenance budget.
+
+## Assess result (2026-12-25)
+
+Script: `scripts/assess_taipei.py`, which reads content.xml as a tag-stripped string and finds each limit by position after the request type's name, unlike Extract's ElementTree rows. All five re-derive. The current table's two first-stage limits (reach the site, emergency repair) are supported. The two second-stage limits stay provisional because 回復 can mean a reply or a restoration, and the earlier table's narrow-road limit stays provisional as an earlier, undated version. Units (hours, days) and periods match the tables.

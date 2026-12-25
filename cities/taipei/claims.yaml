@@ -10,7 +10,7 @@
   unit: hours (time limit to reach the site)
   period: undated table, current version (file 0000172469)
   kind: policy
-  confidence: provisional
+  confidence: supported
   method: 'Read from the Taipei City Government''s table of dispatch items and processing time limits for the 1999
     citizen hotline (「1999臺北市民當家熱線」派工項目及處理時限表), laws.gov.taipei file 0000172469: the row 市區道路坑洞處理 (urban road pothole),
     department 工務局, office 新工處, first stage 1小時內到達現場、4小時內完成緊急修復處理及登錄. The earlier version''s row for roads over
@@ -29,7 +29,7 @@
   unit: hours (time limit to complete an emergency repair)
   period: undated table, current version (file 0000172469)
   kind: policy
-  confidence: provisional
+  confidence: supported
   method: 'Read from the Taipei City Government''s table of dispatch items and processing time limits for the 1999
     citizen hotline (「1999臺北市民當家熱線」派工項目及處理時限表), laws.gov.taipei file 0000172469: the same row, first stage 1小時內到達現場、4小時內完成緊急修復處理及登錄
     (緊急修復, emergency repair). The earlier version''s row for roads over 8 metres gives the same.'
