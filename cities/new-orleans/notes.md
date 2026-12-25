@@ -53,3 +53,7 @@ No new sources were listed in this run.
 - An aggregate query on the 311 OPCD calls dataset (2jgv-pqrq on data.nola.gov, per the catalog record): pothole requests by year and days to close, groups of ten or more.
 - The City's 2016 pavement analysis itself, for the index, scale and method.
 - RoadworkNola and the Recovery Roads programme pages, for miles repaired and federal and city spending kept apart.
+
+## Assess result (2026-12-25)
+
+Script: `scripts/assess_new_orleans.py`. Both pages were re-read through html.parser, where each yearly figure is its own line. The six yearly counts of potholes filled re-derive and are supported. The running total since May 2010 re-derives, and the yearly sum is not below it, but it stays provisional: it is stated as "over" and the page does not say when it was counted. The 2016 share of streets in poor or very poor condition re-derives and stays provisional because it is the Inspector General's secondhand account of a city analysis that was not fetched.

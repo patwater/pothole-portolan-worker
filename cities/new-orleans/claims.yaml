@@ -11,7 +11,7 @@
   period: '2011'
   kind: program_output
   method: Read from the line for 2011 in the list of yearly totals on the department's potholes page.
-  confidence: provisional
+  confidence: supported
   caveats: A count of potholes the Department of Public Works filled, as the department states it. It measures repair
     work, not road condition or residents' requests. The page does not say whether the years are calendar or fiscal
     years, nor whether potholes on state roads or those referred to utilities are included. It was last updated
@@ -27,7 +27,7 @@
   period: '2012'
   kind: program_output
   method: Read from the line for 2012 in the list of yearly totals on the department's potholes page.
-  confidence: provisional
+  confidence: supported
   caveats: A count of potholes the Department of Public Works filled, as the department states it. It measures repair
     work, not road condition or residents' requests. The page does not say whether the years are calendar or fiscal
     years, nor whether potholes on state roads or those referred to utilities are included. It was last updated
@@ -43,7 +43,7 @@
   period: '2013'
   kind: program_output
   method: Read from the line for 2013 in the list of yearly totals on the department's potholes page.
-  confidence: provisional
+  confidence: supported
   caveats: A count of potholes the Department of Public Works filled, as the department states it. It measures repair
     work, not road condition or residents' requests. The page does not say whether the years are calendar or fiscal
     years, nor whether potholes on state roads or those referred to utilities are included. It was last updated
@@ -59,7 +59,7 @@
   period: '2014'
   kind: program_output
   method: Read from the line for 2014 in the list of yearly totals on the department's potholes page.
-  confidence: provisional
+  confidence: supported
   caveats: A count of potholes the Department of Public Works filled, as the department states it. It measures repair
     work, not road condition or residents' requests. The page does not say whether the years are calendar or fiscal
     years, nor whether potholes on state roads or those referred to utilities are included. It was last updated
@@ -75,7 +75,7 @@
   period: '2015'
   kind: program_output
   method: Read from the line for 2015 in the list of yearly totals on the department's potholes page.
-  confidence: provisional
+  confidence: supported
   caveats: A count of potholes the Department of Public Works filled, as the department states it. It measures repair
     work, not road condition or residents' requests. The page does not say whether the years are calendar or fiscal
     years, nor whether potholes on state roads or those referred to utilities are included. It was last updated
@@ -91,7 +91,7 @@
   period: '2016'
   kind: program_output
   method: Read from the line for 2016 in the list of yearly totals on the department's potholes page.
-  confidence: provisional
+  confidence: supported
   caveats: A count of potholes the Department of Public Works filled, as the department states it. It measures repair
     work, not road condition or residents' requests. The page does not say whether the years are calendar or fiscal
     years, nor whether potholes on state roads or those referred to utilities are included. It was last updated
