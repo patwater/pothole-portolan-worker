@@ -52,3 +52,7 @@ Not written: no count of pothole requests and no repair time was found in the ar
 - The 311 incident map page says the current 311 incident dataset, from April 15, 2020 onward, is on the city's open data portal; an aggregate count of pothole requests by year, with close dates if published, would give reported demand and response times.
 - The 2020 Pavement Condition Report PDF itself, at its current address on the city's site.
 - The Sacramento Transportation Authority's 2023 Regional Pavement Analysis, cited by the 2025 report, and the California Statewide Local Streets and Roads Needs Assessment, which the report uses for comparisons.
+
+## Assess result (2026-12-25)
+
+Script: `scripts/assess_sacramento.py`. All 30 claims re-derive from `pdftotext -raw` lines and the parsed news page, by a second statement wherever the report has one (scenario headings, conclusions, the 2025 report's look back at 2022, the complement of the better-condition share, the sum of district blitz totals). 23 supported, 7 provisional: the 2020 PCI (secondhand), the projected 2034 backlog (a projection), the two rounded pothole-filling averages and the lane mile average since 2011 (no years given), and the district high and low (stated once; the map boxes do not extract cleanly). Units and periods checked: PCI on the stated 0 to 100 scale, money in USD millions or billions, needs and funding per year over 2025 to 2034.
