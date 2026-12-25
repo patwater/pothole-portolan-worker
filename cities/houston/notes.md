@@ -61,3 +61,7 @@ These are leads only; none was listed or fetched in this run.
 ## Assess result (2026-12-25)
 
 Script: `scripts/assess_houston.py`. All 29 claims re-derived from a second reading: the summary as `pdftotext -raw` lines, each table row split into tokens, each total rebuilt from the proactive and next-business-day lines and compared with the stated sum; the 311 page through the HTML parser. One supported (the 311 launch year). Twenty-eight provisional: the 27 from the summary because the copy is a station's release of a department document, not a city publication, and the document leaves its "X (or X%)" placeholder unfilled (the 2018 reports, not-fitting and 311-fill claims also because that row is three requests out); and the yearly service request figure because it is an undated, rounded lower bound across all request types. None demoted.
+
+## Draft result (2026-12-25)
+
+`dossier.md` written from 28 of the 29 claims. The 311 launch year is not cited, since the renderer would print it as a quantity; the prose says only that Houston has long run 311. The definition claim's unit was reworded in `scripts/extract_houston.py` so that it reads in a sentence, and Extract and Assess were re-run (no value changed). Content checks pass. The personal-data warnings are the 311 helpline's own public phone number and email on the archived city pages; the PDF was reviewed by hand and holds yearly aggregates only.

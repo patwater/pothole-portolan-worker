@@ -139,7 +139,7 @@ def build(root):
         statement=f"Since 2016 Houston Public Works has defined a pothole as an area of missing or severely deteriorated "
                   f"pavement up to {d16[0]} feet by {d16[1]} feet, up from {d15[0]} feet by {d15[1]} feet in 2015, according to the summary released "
                   "through KTRK-TV in February 2019.",
-        value=f"{d16[0]} feet by {d16[1]} feet", unit="largest pothole by definition", period="2016",
+        value=f"{d16[0]} feet by {d16[1]} feet", unit="(the largest area that counts as a pothole)", period="2016",
         kind="policy",
         method="Read from the summary's two footnotes on the definition of a pothole in 2015 and in 2016.",
         confidence="provisional",

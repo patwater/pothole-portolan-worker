@@ -413,7 +413,7 @@
     pavement up to 5 feet by 5 feet, up from 2.2 feet by 5.5 feet in 2015, according to the summary released through
     KTRK-TV in February 2019.
   value: 5 feet by 5 feet
-  unit: largest pothole by definition
+  unit: (the largest area that counts as a pothole)
   period: '2016'
   kind: policy
   method: Read from the summary's two footnotes on the definition of a pothole in 2015 and in 2016.
