@@ -61,3 +61,7 @@ These are not listed sources; a later Discover run should list them so Fetch can
 ## Assess result (2026-12-25)
 
 Script: `scripts/assess_minneapolis.py`. The survey cycle claim is supported: re-read from the parsed project page, where the word after "take" and the word before "phases" agree, and the resources page still names the quadrants. It is the only claim, and it describes how the survey is organized, not what it found.
+
+## Draft result (2026-12-25)
+
+`dossier.md` written from the one supported claim. It says plainly that the survey's results, request counts, repair times, patch counts and spending were not archived, and describes the repair practice from the potholes page in words only.
