@@ -36,3 +36,26 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Discover result (2026-12-15)
 
 3 sources listed, found by web search only; no page was opened. Sydney reports road condition through New South Wales' standard asset schedules, set out in the council's resourcing strategy. No request dataset turned up in this search.
+
+## Extract result (2026-12-25)
+
+Twenty-two claims written by `scripts/extract_sydney.py`, all provisional until Assess, from the two council attachments setting out the Resourcing Strategy (2024, and the draft 2026). Every figure is the City of Sydney council's, for the roads it manages, never metropolitan Sydney. Amounts are in "million Australian dollars", which the currency check accepts.
+
+- **Condition, IPWEA / IIMM 1 to 5 scale.** From each strategy's asset condition table: road pavements' average condition (2.6 in both) with the latest assessment year (2019 in the 2024 table, 2022 in the 2026 draft) and the share satisfactory (condition 1 to 3; 95 and 91 percent). From the 2024 plan's road section (dated 30 June 2023): overall road surface condition 2.7 and approximately 5 percent in condition 4 or 5. From the 2026 draft: the 2025 condition assessment's 15.1 percent in condition 4 and 0.7 percent in condition 5, with targets of less than 4 percent and 0 percent.
+- **Inconsistencies kept open, not resolved.** The 2024 document gives a 2019 latest assessment in one table and a 2022 survey in its road section; the 2026 draft's condition table still says 2022 while its technical levels of service cite a 2025 assessment; and the share in condition 4 or 5 rises from about 5 percent to about 16 percent between the two documents with no explanation. Each is named in the claims' caveats.
+- **Defects.** Road defects identified each year, 2017/18 to 2022/23 (916 to 1,399); two endpoints written, the full series in the method. Kept as `program_output`: the plan does not say how defects are identified.
+- **Reported demand.** 1,627 road-related customer requests in FY2024 (2026 draft). Kept apart from condition.
+- **Spending and backlog.** Road network operating and renewal spend for 2022/23 (2024 plan, in thousands) and streets and structures spend for 2024/25 (2026 draft, in millions); the 2022/23 operating figure matches across the two plans. Sealed road surface course: cost to bring to satisfactory (condition 3 or better) at 30 June 2023 and 2025, and required against actual maintenance. The 2024 table's printed five-year operating average (10,978 thousand) is not the mean of its rows (10,987.4); recorded in the caveat.
+- **Network.** 330 km of road surface in both documents.
+
+Not written: the council-wide infrastructure backlog ratio (all asset classes, not roads); the condition distribution charts (bar labels in the extracted text cannot be tied to their grades with certainty); the full condition audit interval of every 4 to 5 years is given in a condition_index method note rather than as a claim. The NSW Office of Local Government source redirected to the office's home page and holds no guidance.
+
+## Leads for version 2
+
+Not added to sources.yaml in this run, so that the draft can go ahead; each needs Discover to confirm an address.
+
+1. The City of Sydney's audited financial statements with Special Schedule 7 (Report on Infrastructure Assets), which the draft plan says its condition figures reflect, for a primary reading of the 2025 shares.
+2. The NSW Office of Local Government special schedules guidance at a working address (the listed one redirected), for the definition of the condition grades and of "satisfactory".
+3. The class-level streets and structures asset management plan that the draft says holds the detailed road pavement condition definitions and survey method.
+4. Any customer request or pothole dataset on the City of Sydney's open data hub, for counts by year.
+5. The adopted (not draft) 2026 Resourcing Strategy once council adopts it.
