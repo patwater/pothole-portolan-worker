@@ -63,3 +63,7 @@ These are leads only; none was listed or fetched in this run.
 ## Assess result (2026-12-25)
 
 Script: `scripts/assess_phoenix.py`. All 7 claims re-derived through the HTML parser, each from the line that carries it, and each repeated figure read on the page the claim does not cite and checked against the cited page. Five supported: the network size, the FY2027 to FY2031 budget, the accelerated program, the PCI scale and the asphalt life aim. Two provisional: the typical budget before Transportation 2050, a range given with no years or budget documents, and the Transportation 2050 allocation, a rounded "nearly" figure over the life of the tax. None demoted.
+
+## Draft result (2026-12-25)
+
+`dossier.md` written from all 7 claims. It says plainly that Phoenix describes its index (0 to 100, from the ARAN van) but that no network reading, resident report count, repair target or work completed was found, and that the condition report, fact sheet and audit returned 404. Content checks pass. The personal-data warnings are the department's public program phone number and email on the archived pages.
