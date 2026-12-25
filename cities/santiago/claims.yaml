@@ -10,7 +10,7 @@
   unit: square metres of roadway (first-stage aim, a lower bound)
   period: announced 28 October 2026
   kind: policy
-  confidence: provisional
+  confidence: supported
   method: 'Read from Minvu''s release of 28 October 2026, Ministro Poduje lanza plan "Chao Baches": busca reparar
     más de 10.000 m² de calzadas, repeated in the body as intervenir 10.000 m² de pavimentos. Meganoticias'' report
     of 29 October 2026 gives the same figure.'
@@ -27,7 +27,7 @@
   unit: comunas
   period: announced 28 October 2026
   kind: policy
-  confidence: provisional
+  confidence: supported
   method: 'Read from Minvu''s release of 28 October 2026, Ministro Poduje lanza plan "Chao Baches" (en cinco comunas
     de la región Metropolitana); the body names five: San Miguel, Estación Central, San Joaquín, Independencia and
     Quinta Normal. Meganoticias'' report of 29 October 2026 gives the same figure.'
@@ -44,7 +44,7 @@
   unit: months (planned execution period)
   period: announced 28 October 2026
   kind: policy
-  confidence: provisional
+  confidence: supported
   method: 'Read from Minvu''s release of 28 October 2026, Ministro Poduje lanza plan "Chao Baches": con un plazo
     de ejecución de dos meses; the body adds de no mediar retrasos vinculados al clima. Meganoticias'' report of
     29 October 2026 gives the same figure.'
@@ -93,7 +93,7 @@
   unit: hours (recommended period from the order to finished patching)
   period: '2018'
   kind: policy
-  confidence: provisional
+  confidence: supported
   method: 'Read from SERVIU Metropolitano''s Manual de Vialidad Urbana, Pavimentación y Aguas Lluvias (2018), chapter
     12, section 12.2.1 (bacheo superficial), under bacheo mecanizado: el trabajo se termine dentro de un plazo de
     24 horas desde el momento que se dé la orden de ejecución, for stockpile mix used in emergencies or when rain
@@ -110,7 +110,7 @@
   unit: metres (length of works above which a laser profilometer is used)
   period: '2018'
   kind: policy
-  confidence: provisional
+  confidence: supported
   method: 'Read from SERVIU Metropolitano''s Manual de Vialidad Urbana, Pavimentación y Aguas Lluvias (2018), chapter
     1, section 1.7.4: the laser profilometer (1.7.4.3) podrá ser usado solo para las obras que tengan una longitud
     superior a 500m, and the Hi-Lo (1.7.4.2) for works inferior a 500m; IRI is given in m/km.'

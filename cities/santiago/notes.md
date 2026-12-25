@@ -57,3 +57,7 @@ Not listed in sources.yaml in this run, so the city can go on to a draft; each i
 2. SERVIU Metropolitano or Minvu on what the Chao Baches first stage achieved, and its second ring of comunas for 2027 and 2028.
 3. The Comptroller General's 2017 ruling on unauthorised municipal pothole repairs, and the text of the 2018 amendment to the communal paving law.
 4. Municipal request data (the Municipality of Santiago or another comuna) with a pothole category, if any is published.
+
+## Assess result (2026-12-25)
+
+Script: `scripts/assess_santiago.py`, which reads the pages through html.parser lines and the manual as `pdftotext -raw` lines, taking each figure from a different sentence where the source repeats it (the plan's comunas by counting its five numbered intervention zones). All eight re-derive. Supported: the plan's area, comunas and period, and the manual's two figures. Provisional: the 2018 repair cap and the 2017 sanctions (the ministry's account of a law and a ruling not fetched) and the SIEDU figure (a newspaper's partial report of a national indicator). Units and periods match the sources.
