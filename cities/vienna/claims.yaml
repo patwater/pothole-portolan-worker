@@ -35,7 +35,7 @@
   statement: Vienna's roads department coordinated 8,872 excavations in the street by utility and other operators
     in 2025, according to its performance report.
   value: 8872
-  unit: excavations coordinated
+  unit: excavations
   period: '2025'
   kind: program_output
   method: Read from the 2025 performance report ("8.872 Aufgrabungen diverser Einbautenträger*innen im öffentlichen
@@ -202,7 +202,7 @@
   statement: Vienna's roads department aims to close potholes provisionally within 24 hours, according to its 2021
     leaflet on potholes.
   value: 24
-  unit: hours (goal for provisional closure)
+  unit: hours
   period: '2021'
   kind: policy
   method: Read from the leaflet's section "Schlaglöcher werden binnen 24 Stunden repariert"; an ORF Wien story of

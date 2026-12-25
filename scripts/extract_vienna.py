@@ -93,7 +93,7 @@ def build(root):
         LB, id="vie-utility-excavations-2025",
         statement=f"Vienna's roads department coordinated {digs:,} excavations in the street by utility and "
                   "other operators in 2025, according to its performance report.",
-        value=digs, unit="excavations coordinated", period="2025", kind="program_output",
+        value=digs, unit="excavations", period="2025", kind="program_output",
         method="Read from the 2025 performance report (\"8.872 Aufgrabungen diverser Einbautenträger*innen im "
                "öffentlichen Straßenraum koordiniert\").",
         confidence="provisional",
@@ -180,7 +180,7 @@ def build(root):
         FOLDER, id="vie-pothole-provisional-repair-goal",
         statement=f"Vienna's roads department aims to close potholes provisionally within {hours} hours, "
                   "according to its 2021 leaflet on potholes.",
-        value=hours, unit="hours (goal for provisional closure)", period="2021", kind="policy",
+        value=hours, unit="hours", period="2021", kind="policy",
         method="Read from the leaflet's section \"Schlaglöcher werden binnen 24 Stunden repariert\"; an ORF Wien "
                "story of April 2013 gives the same 24-hour goal, quoting the department.",
         confidence="provisional",
