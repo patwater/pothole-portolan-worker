@@ -60,3 +60,7 @@ Not listed in sources.yaml in this run, so the city can go on to a draft; each i
 ## Assess result (2026-12-25)
 
 Script: `scripts/assess_taipei.py`, which reads content.xml as a tag-stripped string and finds each limit by position after the request type's name, unlike Extract's ElementTree rows. All five re-derive. The current table's two first-stage limits (reach the site, emergency repair) are supported. The two second-stage limits stay provisional because 回復 can mean a reply or a restoration, and the earlier table's narrow-road limit stays provisional as an earlier, undated version. Units (hours, days) and periods match the tables.
+
+## Draft result (2026-12-25)
+
+`dossier.md` written from the two supported and three provisional claims. It says plainly that no condition measure, report count, achieved repair time, repair output or spending was found. The two ODT archives were reviewed by hand for the personal-data check: they hold only the table of request types, offices and time limits; their file properties carry editor account names, which are not quoted anywhere. The commission's page carries the commission's public contact details only.
