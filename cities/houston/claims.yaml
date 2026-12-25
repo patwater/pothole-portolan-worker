@@ -458,7 +458,7 @@
   kind: policy
   method: 'Read from the About Houston 311 page: ''In August 2001, the City of Houston launched its 311 Houston
     Service Helpline''.'
-  confidence: provisional
+  confidence: supported
   caveats: The page says each request is assigned to a department with a deadline for resolution, but it gives no
     deadline for potholes.
 - source_url: https://www.houstontx.gov/311/about.html

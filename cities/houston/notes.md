@@ -57,3 +57,7 @@ These are leads only; none was listed or fetched in this run.
 - The three map services and the service request directory listed by Discover returned 404 on 2026-12-24; their current addresses need to be found again.
 - The summary points to the city's pothole initiative page at houstontx.gov/potholes.
 - A pavement condition survey and a street maintenance budget from Houston Public Works or the city budget book.
+
+## Assess result (2026-12-25)
+
+Script: `scripts/assess_houston.py`. All 29 claims re-derived from a second reading: the summary as `pdftotext -raw` lines, each table row split into tokens, each total rebuilt from the proactive and next-business-day lines and compared with the stated sum; the 311 page through the HTML parser. One supported (the 311 launch year). Twenty-eight provisional: the 27 from the summary because the copy is a station's release of a department document, not a city publication, and the document leaves its "X (or X%)" placeholder unfilled (the 2018 reports, not-fitting and 311-fill claims also because that row is three requests out); and the yearly service request figure because it is an undated, rounded lower bound across all request types. None demoted.
