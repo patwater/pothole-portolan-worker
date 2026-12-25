@@ -35,3 +35,26 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Discover result (2026-12-15)
 
 7 sources listed, found by web search only; no page was opened. Nashville has a 311 system (hubNashville) with a performance data site and a paving program. The request table's address and a condition index are the open questions.
+
+## Extract result (2026-12-25)
+
+Eleven claims. Script: `scripts/extract_nashville.py`. Metro Nashville is a consolidated city and county government; the Metro figures cover Davidson County's Metro roads, and none of the sources splits out the urban services district.
+
+- **Network and survey (road paving page, last updated June 23, 2026).** NDOT maintains a stated number of centerline miles; its pavement management system generates an Overall Condition Index (OCI) for every road section from roughness, rutting and cracking collected on all Metro streets; one-half of the network is re-evaluated each year; a milled street should not stay milled for more than a stated number of days in most cases. All policy claims. No OCI value, scale, distribution or survey year is on the page.
+- **hubNashville requests.** The Mayor's Office release of October 4, 2024 gives pothole requests over the first seven years and all requests since 2017; the Department of Emergency Communications release of October 3, 2025 gives a later all-request total, checked to sit between the earlier total and 2 million.
+- **Repair work (NDOT release of March 5, 2025).** Potholes repaired since January 1, 2025; the number of repair crews (checked against the four crews NewsChannel 5 says the capital spending plan funds); and two statements by the mayor, a usual 48-hour fill and more than a stated number filled in 2024. The NewsChannel 5 report of August 19, 2024 gives potholes filled through mid-August 2024, checked to be below the 2024 total, and repeats the 48-hour statement.
+
+Not written:
+
+- **NashView page.** A map viewer built on hubNashville and the open data portal; no figures.
+- **WPLN, January 14, 2019.** All-request volume (about 7,000 a month) and pothole reports described only as "almost as many" as traffic light reports, with no number.
+- **Release figures off topic.** Requests resolved on the first call, other request types, contact center staffing.
+
+## Leads for version 2
+
+These are not listed sources; a later Discover run should list them so Fetch can try them.
+
+- NDOT's Long Range Paving Plan (the road paving page links it and points to its Chapter 3 for data collection), which may publish OCI results: scale, average, distribution and survey years.
+- The hubNashville request data on Metro's open data portal, for yearly pothole request counts and close dates. Grouped counts only, never rows.
+- The Mayor's Office of Performance Management dashboards named on the release page (hubNashville average days to close, total open requests), which may give measured close times.
+- Metro's capital spending plan, for the paving and pothole repair budget.
