@@ -52,3 +52,7 @@ Not written: no condition index, survey, report count, repair time, target or kr
 - The council's published list of members' questions to the Technical and Environmental Administration, which the 2024 answer names, may hold other answers on potholes, with counts or repair times.
 - The city budget's road renewal allocation (genopretning), once krone units are accepted under proposal 2026-12-13-001.
 - Giv et praj report counts by category, if the city or the app's supplier publishes them.
+
+## Assess result (2026-12-25)
+
+Script: `scripts/assess_copenhagen.py`. All 3 claims re-derive from `pdftotext -raw` text. The map window matches both the answer and the council member's question. 2 supported; the permit count stays provisional because the paper gives no period and counts several kinds of permit together.

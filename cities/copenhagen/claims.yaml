@@ -16,7 +16,7 @@
   caveats: A display setting of the app, not a repair time or a target. The answer says a report also leaves the
     map when it is closed or rejected, for example because it concerns a private road, and stays while it is accepted
     or untreated.
-  confidence: provisional
+  confidence: supported
 - source_url: https://borgerrep.kk.dk/sites/default/files/2025-12/7.%20Genopretning%2C%20byvedligehold%20og%20tilsyn%20p%C3%A5%20vejomr%C3%A5det.pdf
   retrieved: '2026-12-24'
   archive: sources/75866dae1e64ba118467260bad41a43208c0c45072be8aff76664031124bda78.pdf
@@ -47,4 +47,4 @@
     and Technical Administration (9 December 2025).
   caveats: Most road digging is done by others, such as utilities and private developers, whose works the administration
     coordinates. A share of permits, not a measure of the pavement.
-  confidence: provisional
+  confidence: supported
