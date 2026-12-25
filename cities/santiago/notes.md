@@ -61,3 +61,7 @@ Not listed in sources.yaml in this run, so the city can go on to a draft; each i
 ## Assess result (2026-12-25)
 
 Script: `scripts/assess_santiago.py`, which reads the pages through html.parser lines and the manual as `pdftotext -raw` lines, taking each figure from a different sentence where the source repeats it (the plan's comunas by counting its five numbered intervention zones). All eight re-derive. Supported: the plan's area, comunas and period, and the manual's two figures. Provisional: the 2018 repair cap and the 2017 sanctions (the ministry's account of a law and a ruling not fetched) and the SIEDU figure (a newspaper's partial report of a national indicator). Units and periods match the sources.
+
+## Draft result (2026-12-25)
+
+`dossier.md` written from five supported and three provisional claims. It keeps the boundary plain (no figure is for the comuna of Santiago alone), places the SIEDU figure under condition as national and secondhand, and says that no request counts, repairs completed, achieved repair times or recordable spending were found; the peso investment is mentioned only as not recorded. The manual PDF was reviewed by hand for the personal-data check: it is a technical manual whose only names are the SERVIU professionals credited as chapter authors, none quoted.
