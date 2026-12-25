@@ -12,7 +12,7 @@
   kind: policy
   method: Read from the opening paragraph of the department's 2025 performance report ("6.950 Straßen, die insgesamt
     eine Länge von rund 2.800 Kilometern ergeben").
-  confidence: provisional
+  confidence: supported
   caveats: A rounded figure. Motorways and expressways are run by ASFINAG, the national motorway company, and are
     not included.
 - source_url: https://www.wien.gv.at/spezial/leistungsberichte/leistungsberichte-der-magistratsdienststellen/magistratsabteilung-28-strassenverwaltung-und-strassenbau/
@@ -25,7 +25,7 @@
   period: '2025'
   kind: program_output
   method: Read from the 2025 performance report ("726 Straßenbaustellen abgewickelt").
-  confidence: provisional
+  confidence: supported
   caveats: Counts every street works site the department handled, redesigns and cycle paths as well as repairs;
     it is not a count of pothole repairs.
 - source_url: https://www.wien.gv.at/spezial/leistungsberichte/leistungsberichte-der-magistratsdienststellen/magistratsabteilung-28-strassenverwaltung-und-strassenbau/
@@ -40,7 +40,7 @@
   kind: program_output
   method: Read from the 2025 performance report ("8.872 Aufgrabungen diverser Einbautenträger*innen im öffentlichen
     Straßenraum koordiniert").
-  confidence: provisional
+  confidence: supported
   caveats: Excavations by utilities and other operators that the department coordinated, not work it did itself.
     The street upkeep page lists reinstatement after excavations among the damage that causes the most repair work.
 - source_url: https://www.wien.gv.at/verkehr/strassen/erhalten/
@@ -55,7 +55,7 @@
   kind: program_output
   method: Read from the page's section on depots ("insgesamt 7 Stützpunkte mit 13 Reparaturzügen betrieben"); the
     page was last updated 20 October 2026.
-  confidence: provisional
+  confidence: supported
   caveats: The page says the crews make provisional repairs of frost damage and of damage that cannot wait for traffic
     reasons, alongside the 24-hour standby service of the waste and street cleaning department. The 2021 pothole
     leaflet gives ten crews for the pothole season.
@@ -207,7 +207,7 @@
   kind: policy
   method: Read from the leaflet's section "Schlaglöcher werden binnen 24 Stunden repariert"; an ORF Wien story of
     April 2013 gives the same 24-hour goal, quoting the department.
-  confidence: provisional
+  confidence: supported
   caveats: A goal for a provisional repair, usually with cold mix, not a measured repair time. No figure on how
     often the goal is met was found.
 - source_url: https://www.wien.gv.at/verkehr/strassen/pdf/schlaglochfolder.pdf
@@ -222,7 +222,7 @@
   kind: program_output
   method: Read from the leaflet ("organisieren 40 WerkmeisterInnen ... Dazu sind insgesamt 35 MitarbeiterInnen in
     zehn Reparaturzügen im Einsatz"); the leaflet writes ten as a word.
-  confidence: provisional
+  confidence: supported
   caveats: Describes the department's arrangement as of the 2021 leaflet. The city's street upkeep page, updated
     in 2026, gives 13 repair crews at 7 depots for all urgent repairs.
 - source_url: https://wien.orf.at/v2/news/stories/2579438/

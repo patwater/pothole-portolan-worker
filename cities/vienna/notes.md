@@ -57,3 +57,7 @@ Not added to sources.yaml in this run, so that the draft can go ahead; each need
 3. A later edition of the pothole leaflet or a city statement with pothole counts after 2021, and the full monthly series.
 4. Any road condition survey the roads department keeps for municipal streets; none is mentioned in the archived pages.
 5. Reports of the city's audit office (Stadtrechnungshof Wien) on street maintenance, and the "Finanzierung von Straßenbauvorhaben" page linked from the street upkeep page.
+
+## Assess result (2026-12-25)
+
+`scripts/assess_vienna.py` re-derived all 15 claims by a second path: the roads department's pages through html.parser line by line, the leaflet as `pdftotext -raw` lines, where each month of the pothole statistics is one line of five cells that the script splits and sums itself with its own parser for the Austrian thousands separator. Six claims are supported (network length, street works, excavations, the 13 crews, the 24-hour goal, which the 2013 ORF story repeats, and the ten pothole-season crews). Nine stay provisional: the eight pothole season totals, because the leaflet does not say what is counted, and the 2013 winter figure, because it is journalism.
