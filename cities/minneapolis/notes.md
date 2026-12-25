@@ -57,3 +57,7 @@ These are not listed sources; a later Discover run should list them so Fetch can
 - The city's open data site, where the open data page redirected, for the 311 service request tables with a pothole type and close dates. A grouped count by year is what is wanted, never rows.
 - Any Public Works report that publishes the survey's results: the index name and scale, a citywide average or a distribution by band.
 - The city's capital budget for street paving, and any yearly count of potholes patched, which the Star Tribune lead suggests the city keeps.
+
+## Assess result (2026-12-25)
+
+Script: `scripts/assess_minneapolis.py`. The survey cycle claim is supported: re-read from the parsed project page, where the word after "take" and the word before "phases" agree, and the resources page still names the quadrants. It is the only claim, and it describes how the survey is organized, not what it found.
