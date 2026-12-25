@@ -36,3 +36,24 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Discover result (2026-12-15)
 
 5 sources listed, found by web search only; no page was opened. Santiago is a region of many comunas; street paving is shared between the comunas and the national ministry through SERVIU, which just launched a pothole plan. No comuna-level request dataset or condition index turned up in this search.
+
+## Extract result (2026-12-25)
+
+Eight claims written and one held. Script: `scripts/extract_santiago.py`.
+
+- **Chao Baches plan** (Minvu release, 28 October 2026). First-stage aim of more than a stated number of square metres of roadway, the number of comunas (five, all named: San Miguel, Estación Central, San Joaquín, Independencia, Quinta Normal), and a planned execution period in months, all `policy`. The works are milling and resurfacing by SERVIU Metropolitano's own crews and asphalt plant. Meganoticias' report of 29 October 2026 cross-checks every figure and adds none.
+- **Held:** the plan's investment of $1.000 millones is in Chilean pesos and is held by extract_common under proposal 2026-12-13-001.
+- **Communal paving law change** (Minvu release, 4 October 2018). The largest emergency repair a municipality may make without a SERVIU project, and the number of Metropolitan Region municipalities the Comptroller General sanctioned in January 2017 for repairing without SERVIU approval, both `policy`, both the ministry's account.
+- **SERVIU Metropolitano manual** (2018, 471 pages). The recommended period from order to finished emergency mechanized patching, and the length of works above which IRI is measured with a laser profilometer (below it, a Hi-Lo straightedge on local roads), both `policy`. The manual sets methods (deflectometry, IRI by MERLIN, laser or Hi-Lo, visual inspection of cracking) but publishes no survey of the network.
+- **SIEDU, as reported by El Mercurio** (29 April 2019, via vLex, opening paragraph only). The number of comunas with more than 65 percent of pavement in good condition out of the number analysed nationally, `measured_condition` with the index fields not stated. Journalism and national, so provisional.
+
+Boundary: none of these figures is for the comuna of Santiago alone. The plan covers five other comunas, the law and the 2017 sanctions the region's municipalities, the manual SERVIU's works in the region, and SIEDU urban comunas across Chile.
+
+## Leads for version 2
+
+Not listed in sources.yaml in this run, so the city can go on to a draft; each is a lead for a later Discover.
+
+1. SIEDU itself (the CNDU and INE indicator system): the pavement indicator by comuna, its definition of good condition and its survey year.
+2. SERVIU Metropolitano or Minvu on what the Chao Baches first stage achieved, and its second ring of comunas for 2027 and 2028.
+3. The Comptroller General's 2017 ruling on unauthorised municipal pothole repairs, and the text of the 2018 amendment to the communal paving law.
+4. Municipal request data (the Municipality of Santiago or another comuna) with a pothole category, if any is published.
