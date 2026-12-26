@@ -35,3 +35,18 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Discover result (2026-12-15)
 
 3 sources listed, found by web search only; no page was opened. San Jose runs a large paving program and reports condition to the regional body, but this search returned the department's page and untitled city documents only. A request dataset and the regional condition report are the open questions.
+
+## Extract result (2026-12-26)
+
+No claims written; `claims.yaml` stays empty. Nothing was archived: all three sources Discover listed on 2026-12-15 are on sanjoseca.gov, and Fetch on 2026-12-24 recorded each as unavailable because the host's robots.txt answered HTTP 403. Those three entries are kept as they are. Since the data needed is not archived, twelve new candidate sources were listed by web search under the Discover rules and the stage is back at discovered for Fetch.
+
+Every search for the city's own pavement reports, City Auditor audits, council memos and budget documents returned only sanjoseca.gov document links (`showpublisheddocument`), both with and without `www`. Those were not listed, since the host refused the robots.txt request last time; that is noted here and not worked around. If the city's documents matter, a supervisor may want to check whether the 403 is a bot block or a passing fault before another Discover lists them.
+
+Listed, all `listed`, none opened:
+
+- Condition, regional (6): the Metropolitan Transportation Commission's PCI page, its jurisdiction tables for 2022 and 2021 data, its latest release (apparently 2025), the Vital Signs pavement indicator, and VTA's 2025 monitoring report section on street pavement. These are the strongest leads for a `measured_condition` claim: the regional tables are the same index San Francisco's dossier uses.
+- City open data portal, landing pages only (3): the Pavement Conditions Index, 311 Service Request Data and Paving Projects Archive dataset pages on data.sanjoseca.gov. The CSV, resource and map links were left out on purpose: the 311 yearly resources are row-level records (rule 7), and data.sanjoseca.gov is not an aggregate-only host in `fetch_source.py`. The portal is CKAN, not Socrata, so the existing grouped-query guard would not cover it either. A dataset page may show a maintainer contact; if the personal-data check trips on one, drop that entry.
+- State (1): the CSAC Local Streets and Roads Needs Assessment page.
+- Press (2): two San Jose Spotlight articles, on the worst roads and the maintenance backlog. Leads only.
+
+Open questions: whether data.sanjoseca.gov shares the main site's robots.txt answer (it is a separate host, so it may not); San Jose's index and averaging window in the MTC tables; whether the 311 dataset has a pothole request type, which an aggregate query would need a new registered guard to count; whether any audit or budget figure can be reached from a host other than sanjoseca.gov (sanjose.legistar.com did not appear in search results).
