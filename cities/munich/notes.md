@@ -36,3 +36,13 @@ A German municipal regime with council papers at its centre. Munich is a city wi
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+Ten sources listed, found by web search only; no page was opened. By type: 3 council_document, 3 agency_page, 1 budget, 1 statistics_body, 2 other (an annual report of unconfirmed department, and press). Munich is thin in search: no road condition report, condition grade or backlog figure turned up by name. The city council information system (risi.muenchen.de) and its mirror muenchen-transparent.de dominated every German search, but the search returned no titles for their documents, so the three council documents listed (5157024, 5783698, 5646831) were chosen because they came up for more than one road condition, backlog or pothole search; their subjects are guesses until Fetch archives them. The other leads are a 2025 annual review PDF (probably the Baureferat's), a 2025 annual report whose department is unknown, the 2025 annual accounts report, the damage reporting service page, the audit office's page, the national KfW municipal panel (a survey of what municipalities said, context only), and one Abendzeitung article of unknown date.
+
+Passed over: a budget volume whose URL ended in stray characters from the search index; the city council mirror muenchen-transparent.de copies, in favour of the city's own risi.muenchen.de; a Bavarian Landtag written question of 2013 to 2018 whose subject was not shown; daily Rathaus Umschau press bulletins, which may mention potholes but would each need reading.
+
+Notes for Fetch: two PDFs are on lhm.muenchen.swm.de, a mirror of the city site; its robots policy is unknown. Two stadt.muenchen.de URLs carry jcr%3A as the search returned them.
+
+Open questions: whether the Baureferat has reported a road condition survey to the council at all (a search of the RIS by subject is the lead for version 2); whether the budget's Baureferat section carries road maintenance indicators; whether the Revisionsamt has audited road maintenance.

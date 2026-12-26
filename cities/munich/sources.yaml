@@ -1,1 +1,89 @@
-[]
+- id: munich-ris-5157024
+  name: City council information system document 5157024 (title not shown in search)
+  publisher: Landeshauptstadt München (Ratsinformationssystem)
+  source_type: council_document
+  url: https://risi.muenchen.de/risi/dokument/v/5157024
+  status: listed
+  notes: 'The top result for searches on road condition survey (Straßenzustandserfassung), road maintenance
+    budget indicators and road condition backlog; the search gave no title, so its subject is a guess.
+    Possibly a Baureferat paper to the council on road condition or maintenance. Read the title first.
+    Kinds: measured_condition, backlog, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: munich-ris-5783698
+  name: City council information system document 5783698 (title not shown in search)
+  publisher: Landeshauptstadt München (Ratsinformationssystem)
+  source_type: council_document
+  url: https://risi.muenchen.de/risi/dokument/v/5783698
+  status: listed
+  notes: 'Came up for both the road condition and the pothole and backlog searches; no title shown. Possibly
+    a council motion or the Baureferat''s answer to one. Read the title first. Kinds: measured_condition,
+    backlog, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: munich-ris-5646831
+  name: City council information system document 5646831 (title not shown in search)
+  publisher: Landeshauptstadt München (Ratsinformationssystem)
+  source_type: council_document
+  url: https://risi.muenchen.de/risi/dokument/v/5646831
+  status: listed
+  notes: 'The top result for a search on potholes, backlog and council motions, and again for road condition
+    and repair need; no title shown. Read the title first. Kinds: program_output, backlog, policy. Listed
+    by Discover 2026-12-26 from web search; not opened.'
+- id: munich-baureferat-review-2025
+  name: Jahresrückblick 2025 (annual review)
+  publisher: Landeshauptstadt München, probably the Baureferat
+  source_type: agency_page
+  url: https://stadt.muenchen.de/dam/jcr%3A2af78ea3-ec68-443c-9749-201a410defa4/Jahresrueckblick%202025.pdf
+  status: listed
+  notes: 'An annual review PDF that came up for Baureferat road construction and pothole searches; may give
+    road works and repairs carried out in 2025. Publisher not confirmed. Kinds: program_output, spending.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: munich-jahresbericht-2025
+  name: Jahresbericht 2025 (annual report)
+  publisher: Landeshauptstadt München (department not confirmed)
+  source_type: other
+  url: https://stadt.muenchen.de/dam/jcr%3Aafcbf2d0-c64c-4f20-a906-a8a67e0da460/Jahresbericht25_barrierefrei_komp.pdf
+  status: listed
+  notes: 'An annual report that came up for both Baureferat pothole spending and Revisionsamt searches;
+    the department is unknown and it may not concern roads. Read the title page first. Kinds: other. Listed
+    by Discover 2026-12-26 from web search; not opened.'
+- id: munich-annual-accounts-2025
+  name: Jahresabschluss 2025, Rechenschaftsbericht (annual accounts report)
+  publisher: Landeshauptstadt München, Stadtkämmerei
+  source_type: budget
+  url: https://lhm.muenchen.swm.de/dam/jcr:d3b76a26-8511-4261-9413-9f20cb84016c/Jahresabschluss_2025_Rechenschaftsbericht_Broschuere.pdf
+  status: listed
+  notes: 'The city''s 2025 annual accounts report; may give road infrastructure investment and maintenance
+    spending, and the book value of roads. Hosted on a city mirror domain (lhm.muenchen.swm.de). Kinds:
+    spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: munich-damage-reporting
+  name: Melden von Gehweg-, Radweg- oder Fahrbahnschäden (reporting damage to pavements, cycle paths or carriageways)
+  publisher: Landeshauptstadt München, Baureferat (Tiefbau)
+  source_type: agency_page
+  url: https://stadt.muenchen.de/service/info/tiefbau/1072690/
+  status: listed
+  notes: 'The city service page for reporting road damage; may state who repairs what and how fast. Kinds:
+    policy, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: munich-revisionsamt
+  name: Das Revisionsamt
+  publisher: Landeshauptstadt München, Revisionsamt
+  source_type: agency_page
+  url: https://stadt.muenchen.de/infos/revisionsamt.html
+  status: listed
+  notes: 'The city audit office''s page; may link its annual reports and any audit of road maintenance.
+    Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: munich-kfw-kommunalpanel-2026
+  name: KfW-Kommunalpanel 2026
+  publisher: KfW Research
+  source_type: statistics_body
+  url: https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-KfW-Kommunalpanel/KfW-Kommunalpanel-2026.pdf
+  status: listed
+  notes: 'National survey of German municipalities on the investment backlog, with roads as a category.
+    It reports what municipalities said, not a measurement, and is not Munich-specific; context only.
+    Kinds: backlog. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: munich-az-morsch
+  name: 'Straßen, Brücken und Schienen: München ist morsch'
+  publisher: Abendzeitung München
+  source_type: other
+  url: https://www.abendzeitung-muenchen.de/muenchen/strassen-bruecken-und-schienen-muenchen-ist-morsch-art-239153
+  status: listed
+  notes: 'Press on the condition of Munich''s roads, bridges and rail; date unknown and possibly old. A
+    lead to primary sources only. Kinds: backlog, measured_condition. Listed by Discover 2026-12-26 from
+    web search; not opened.'
