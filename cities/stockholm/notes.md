@@ -36,3 +36,13 @@ A Swedish municipal regime with national bodies behind it. The city's traffic of
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+Nine sources listed, found by web search only; no page was opened. By type: 6 audit, 2 budget, 1 agency_page. The audit office (Stadsrevisionen) publishes an annual report on each committee, and its reports on the city's traffic committee for 2021, 2022 and 2023 are the strongest leads, with the auditors' 2024 statement on the committee, the city-wide audit report for 2025 and the audit office's own account of 2025. Spending comes from the city's 2025 annual report and the executive board's proposed 2026 budget. No street condition survey, backlog figure or pothole repair count for the city turned up, and no traffic committee operating report (verksamhetsberättelse) for the city surfaced in search.
+
+Passed over: Region Stockholm also has a trafiknämnd, for public transport, and its annual report for 2025 came up first for the city committee's name; it is not the street authority and was not listed. Trafikverket's Stockholm news on state road resurfacing was not listed, since state roads are outside scope. Documents on insynsverige.se, a third-party mirror of municipal papers, were not listed because the search did not say which municipality they come from. Party budget proposals other than the executive board's were not listed.
+
+Notes for Fetch: the audit reports sit on both start.stockholm.se and start.stockholm, as the search returned them.
+
+Open questions: whether the traffic office reports street condition or a backlog at all; where the city traffic committee's own operating report is published (meetingspublic.stockholm.se is the likely place); whether the 2024 audit annual report on the committee exists.
