@@ -37,3 +37,9 @@ An English national statistics and capital programme regime. Manchester City Cou
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+Twelve sources listed, found by web search only; no page was opened. Manchester's council papers are well indexed on democracy.manchester.gov.uk. The strongest leads are the annual highways reports to scrutiny: Highways Condition of the City 2022/23 and Highways State of the City 2021/22, with an addendum. Also the signed 2025/26 planned maintenance delegated decision, the highways asset management policy and strategy, a reactive maintenance programme paper (date unconfirmed), a 2017 internal audit follow-up to the Audit Committee, a customer report annex that may be a satisfaction survey, three council pages (road maintenance summary, planned maintenance, reporting a dangerous defect) and the Department for Transport's road condition data tables landing page. Spaces in the democracy site's URLs were written as %20, the same address as the search result.
+
+Open questions: whether a 2023/24 or 2024/25 Highways Condition of the City report exists (none came up); whether the council has published a local highways maintenance transparency report (neighbouring Trafford and Cheshire West have; Manchester's did not surface by that name); what the customer report annex is. Older scrutiny papers from 2016 to 2018 were found and passed over for now. A Local Government Ombudsman decision on a Manchester highway repair came up and was not listed (it concerns an individual complaint).
