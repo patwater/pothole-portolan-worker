@@ -34,3 +34,11 @@ A Colombian municipal regime of development-plan indicators and oversight bodies
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+10 sources listed, found by web search only; no page was opened. The strongest strand looks like the development plan's indicative plan: its 2024 formulation and two follow-ups (to 31 December 2025 and 31 October 2026), which should give road maintenance targets and results. The city's press room supplies pothole counts and spending figures across two administrations (six news pages), and a seventh news page describes a technology-based diagnosis of the road network, the only lead for a condition measure.
+
+Not found: no Contraloría General de Medellín audit of road maintenance turned up in two searches (results were the city's own internal control reports and the departmental Contraloría of Antioquia), and no Medellín Cómo Vamos report page with road figures; press coverage of its 2025 survey exists but was not listed. No open data portal dataset on road requests was found or listed.
+
+Open after this run: whether the road diagnosis produced a published condition index and where; which indicative plan indicators cover road maintenance and their units; whether the press room counts reconcile with the plan follow-ups. City news pages are output claims at best and should be checked against the plan follow-ups. The press room's slug addresses were listed rather than the `?p=` short links.
