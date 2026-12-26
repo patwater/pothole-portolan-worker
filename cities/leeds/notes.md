@@ -37,3 +37,11 @@ An English national statistics and council papers regime, like Manchester's. Lee
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+Eleven sources listed, found by web search only; no page was opened. Leeds's council papers are well indexed on democracy.leeds.gov.uk. The strongest leads are the highways maintenance transparency report, which Leeds publishes as a council web page, and the 2024 scrutiny board review of the highway maintenance strategy. Also the Highways Infrastructure Asset Management Strategy 2022-2027 with its decision report and plan page, the February 2025 capital programme and the 2025/26 budget book for spending, a 2026 council news release on pothole repair speed, a Data Mill North dataset page titled potholes and expenditure, and the Department for Transport's road condition tables and its release for the year to March 2026. Spaces in the democracy site's URLs were written as %20, the same address as the search result; two URLs keep the + the search result had.
+
+Passed over: several democracy.leeds.gov.uk results came only with a session segment in the path (the September 2024 scrutiny board pack, the board's statement on highways maintenance, its 2023/24 end of year statement, a cover report appendix of October 2024, quarterly capital updates), and a preview-link copy of the transparency report; none was listed with that segment. Data Mill North also lists historic pothole and pothole claims datasets, which are probably record-level and were not listed.
+
+Open questions: which year the transparency report covers; whether the scrutiny statement and the October 2024 strategy appendix can be found at a clean address; whether the Data Mill North resource is aggregate and current. Not known whether Data Mill North blocks bots.
