@@ -36,3 +36,9 @@ A Scottish national survey and benchmarking regime. Glasgow City Council appears
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+Twelve sources listed, found by web search only; no page was opened. Four council pages (roads maintenance, road fault reporting, a news release on first time permanent repairs, and an infrastructure page), the council's Local Government Benchmarking Framework page, Transport Scotland's 2023 statistics chapter on the road network, a 2026 Transport Scotland environmental information release on deteriorating road conditions (scope unconfirmed, may be trunk roads only), two Audit Scotland and Accounts Commission national audits of road maintenance (2011 and 2016), and three STV News reports with figures on a funding shortfall, pothole complaints and a 119m investment programme.
+
+Open questions: no Glasgow Roads Asset Management Plan or annual status and options report turned up, though neighbouring councils (Argyll and Bute, East Lothian) publish theirs, and the STV shortfall story suggests one exists; Glasgow's committee papers did not appear in search results, so the council's own report is the main gap. Whether the LGBF page holds Glasgow's road condition figures or only links to the Improvement Service. FixMyStreet report pages came up and were not listed (record level). inkl.com reposts of Glasgow Times stories were passed over as secondhand.
