@@ -34,3 +34,9 @@ A voter-funded programme regime. Tucson appears to have run street repair on a d
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+Eleven sources listed, found by web search only; no page was opened. No city pavement condition report turned up as a standalone PDF; condition looks likely to sit inside programme material instead: the 2017 Better Streets presentation, two Bond Oversight Commission reports on the 2012 road bond (2016 and 2018), and two 2024 city presentations hosted by WTS International (State of the Streets and a Proposition 411 update). A board and commission PDF (`assets.tucsonaz.gov/share/bcc/42049.pdf`) came up in several searches but its subject is unconfirmed. The FY 2026 budget book landing page, the Street Maintenance and Report a Concern pages, the University of Arizona MAP Dashboard road conditions indicator (secondhand, major roads) and one KOLD press report round it out. No open 311 dataset was found; reports go through 311 and a reporting app, and no aggregate count surfaced.
+
+Open questions: whether the city publishes a network condition index and on what scale; whether a current Proposition 411 oversight report exists on the city's own site; whether the WTS-hosted slides match a city-hosted copy. The 2022 election pamphlet was found but not listed, since it carries signed arguments from residents. No search result suggested a bot block, but tucson.com (press) was passed over as a likely paywall.
