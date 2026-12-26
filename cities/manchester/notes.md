@@ -1,0 +1,39 @@
+# Manchester: working notes
+
+Behavior: Scout, 2026-12-26. Nothing here is a claim. Every statement below is a hypothesis drawn from background knowledge, not from a fetched page, and no search or fetch was made in this run. No figure below may be used until Fetch archives its source and Extract writes a claim. Names of agencies, statistics series and reports are leads for Discover to confirm, not facts.
+
+The supervisor asked on 2026-12-26 for another dozen cities; Manchester is one of them. Scope: the network for which Manchester City Council is the highway authority, not Greater Manchester as a whole. Transport for Greater Manchester (TfGM) and the Greater Manchester Combined Authority hold some roles and some funding across ten councils; their figures count here only where they give Manchester City Council's own network.
+
+## Data regime (appears to be)
+
+An English national statistics and capital programme regime. Manchester City Council appears to be the local highway authority, reporting road condition to the Department for Transport's road condition statistics (shares of principal and non-principal classified roads where maintenance should be considered, from machine surveys), with a multi-year highways investment programme approved in council executive papers, delegated decisions on planned maintenance, and, since the Department for Transport's funding conditions, a local highways maintenance transparency report. Pothole reports go through the council's online form. If that holds, Manchester tests an English metropolitan council whose condition figures are national and comparable, and whose programme figures sit in committee papers.
+
+| Strand | What appears to exist | Kind when extracted |
+|--------|-----------------------|---------------------|
+| Condition | DfT road condition indicators for Manchester by road class | `measured_condition` |
+| Transparency | A local highways maintenance transparency report required by DfT funding | `measured_condition`, `spending`, `program_output` |
+| Programme | The highways investment programme, planned maintenance and resurfacing schemes in executive and delegated papers | `spending`, `program_output` |
+| Oversight | Scrutiny committee reports on highways; national audit or industry surveys | depends on content |
+| Demand | Pothole reports to the council and FixMyStreet | `reported_demand` |
+| Output | Potholes repaired and repair times in council performance reports | `program_output`, `response_time` |
+
+## Things to watch for in later behaviors
+
+- **City council, not the conurbation.** Keep Manchester City Council's network apart from Greater Manchester totals; never add or substitute TfGM or GMCA figures.
+- **Condition indicators are not PCI.** The national indicators are shares of road length in a band, by road class, from machine surveys with their own methods; unclassified roads may use a different survey. Record indicator, class, year and method; do not convert.
+- **Industry surveys are surveys.** The annual ALARM survey reports what authorities said, not a measurement; label it plainly if used.
+- **Financial year.** April to March; keep the year as stated.
+- **Demand is not condition.** Any count of reports stays `reported_demand`, is never placed beside a condition figure as a measure of the road, and is never used to rank Manchester against another council.
+- **Record-level data.** FixMyStreet and council systems publish individual reports with locations and free text. Rule 7 applies: aggregates only.
+- **Currency.** Pounds sterling; no conversion without a cited rate.
+- **Identifiers.** Any table or dataset id in this file is a guess until Discover confirms it; Fetch must not build a URL from one.
+
+## Open questions for Discover and Fetch
+
+1. Does Manchester publish a local highways maintenance transparency report, and which year?
+2. What did the highways investment programme commit and deliver, by year?
+3. Is there a scrutiny report with pothole repair times against a target?
+
+## Scout result (2026-12-26)
+
+No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
