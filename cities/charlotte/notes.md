@@ -34,3 +34,11 @@ A published-rating and open-portal regime. The Charlotte Department of Transport
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+11 sources listed, found by web search only; no page was opened. City: CDOT's street and sidewalk maintenance page, the current streets resurfacing list (street segments, not residents), the FY2024 adopted budget book, the FY2027 adopted budget release, the mobility investment blueprint and Internal Audit's 2023-2024 plan status. History: two CDOT Strategic Operating Plans (2008-09 and 2013), held by UNC Charlotte's local documents library, which likely carry the condition rating goal and repair targets. State: NCDOT's 2025 Powell Bill allocation (city-maintained street miles) and NCDOT's pothole page for state roads in the city. Press as a lead: a syndicated report on a $31 million resurfacing contract.
+
+Thin spots. The city's 311 requests are on its open data portal only as an ArcGIS map service of individual requests (ServiceRequests311); it was not listed (rule 7), and no aggregate view or dashboard turned up. No current budget book PDF (FY2026 or FY2027) turned up; the FY2024 book is the newest found. No audit report on street maintenance turned up. The Powell Bill PDF's address had spaces in the search result; they are encoded as %20 with nothing else changed. Yahoo may refuse bots.
+
+Open after this run: the current pavement condition rating, its scale and survey year; whether the rating covers only city-maintained streets; whether CDOT states a pothole repair time today, as the older operating plans may.
