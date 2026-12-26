@@ -1,1 +1,94 @@
-[]
+- id: kl-dbkl-annual-report-2022
+  name: DBKL Annual Report 2022 (Laporan Tahunan DBKL 2022)
+  publisher: Dewan Bandaraya Kuala Lumpur
+  source_type: council_document
+  url: https://www.dbkl.gov.my/files/Laporan-Tahunan-DBKL-2022-FINAL.pdf
+  status: listed
+  notes: 'City Hall''s annual report, in Malay; may give road length maintained, potholes patched, roads
+    resurfaced, complaints handled and road spending. Kinds: program_output, reported_demand, spending.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: kl-dbkl-annual-report-2021
+  name: DBKL Annual Report 2021 (Laporan Tahunan DBKL 2021)
+  publisher: Dewan Bandaraya Kuala Lumpur
+  source_type: council_document
+  url: https://www.dbkl.gov.my/files/lt-dbkl-2021_full.pdf.1.3.23.pdf
+  status: listed
+  notes: 'The previous annual report, for a second year of the same measures. Kinds: program_output, spending.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: kl-dbkl-client-charter-2023
+  name: DBKL client charter achievement 2023 (Pencapaian Piagam Pelanggan)
+  publisher: Dewan Bandaraya Kuala Lumpur
+  source_type: council_document
+  url: https://www.dbkl.gov.my/files/pencapaian-piagam-pelanggan/pencapaian-piagam-pelanggan-tahun-2023_latest.pdf
+  status: listed
+  notes: 'City Hall''s report against its client charter; may state the target time to repair reported
+    road damage and the share met. Kinds: response_time, policy. Listed by Discover 2026-12-26 from web
+    search; not opened.'
+- id: kl-dbkl-client-charter-h1-2024
+  name: DBKL client charter achievement, first half of 2024
+  publisher: Dewan Bandaraya Kuala Lumpur
+  source_type: council_document
+  url: https://www.dbkl.gov.my/files/pencapaian-piagam-pelanggan/pencapaian-setengah-tahun-2024.pdf
+  status: listed
+  notes: 'The half-year client charter report, for a later period of the same measures. Kinds: response_time.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: kl-dbkl-budget-speech-2025
+  name: DBKL 2025 budget speech (Ucapan Belanjawan 2025)
+  publisher: Dewan Bandaraya Kuala Lumpur
+  source_type: budget
+  url: https://www.dbkl.gov.my/files/arkib-ucapan-belanjawan-dbkl/ucapan-belanjawan-2025.pdf
+  status: listed
+  notes: 'The mayor''s budget speech; may give allocations for road maintenance and resurfacing. Kinds:
+    spending, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: kl-dbkl-budget-speech-2024
+  name: DBKL 2024 budget speech (Ucapan Belanjawan 2024)
+  publisher: Dewan Bandaraya Kuala Lumpur
+  source_type: budget
+  url: https://www.dbkl.gov.my/files/arkib-ucapan-belanjawan-dbkl/ucapan-belanjawan-2024.pdf
+  status: listed
+  notes: 'The previous year''s budget speech, for a second year of allocations. Kinds: spending. Listed
+    by Discover 2026-12-26 from web search; not opened.'
+- id: kl-dbkl-strategic-plan-2021-2030
+  name: DBKL Strategic Plan 2021 to 2030, 2024 revision
+  publisher: Dewan Bandaraya Kuala Lumpur
+  source_type: other
+  url: https://www.dbkl.gov.my/files/buku-psdbkl-2021-2030-(pindaan-tahun-2024).pdf
+  status: listed
+  notes: 'City Hall''s strategic plan; may set key performance indicators for road maintenance and complaint
+    handling. Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: kl-bernama-myjalan-14000
+  name: Over 14,000 complaints received via MyJalan app so far
+  publisher: Bernama
+  source_type: other
+  url: https://www.bernama.com/en/general/news.php?id=2291206
+  status: listed
+  notes: 'The national news agency''s report of the Works Ministry''s road damage app counts; national,
+    not Kuala Lumpur, unless it breaks figures down. Journalism: a lead only. Kinds: reported_demand. Listed
+    by Discover 2026-12-26 from web search; not opened.'
+- id: kl-star-myjalan-24-hours
+  name: Authorities must fix potholes reported via MyJalan app in 24 hours
+  publisher: The Star
+  source_type: other
+  url: https://www.thestar.com.my/news/nation/2025/08/06/authorities-must-fix-potholes-reported-via-myjalan-app-in-24-hours-says-ahmad-maslan
+  status: listed
+  notes: 'Press report of the Works Ministry''s 24-hour repair target for potholes reported on the app,
+    in August 2025. Journalism: a lead to an official statement. Kinds: policy, response_time. Listed
+    by Discover 2026-12-26 from web search; not opened.'
+- id: kl-sun-dbkl-whatsapp-complaints
+  name: DBKL receives 1,224 complaints via potholes complaint WhatsApp
+  publisher: The Sun
+  source_type: other
+  url: https://www.thesundaily.my/home/dbkl-receives-1224-complaints-via-potholes-complaint-whatsapp-YE6897166
+  status: listed
+  notes: 'Press report of complaints to City Hall''s pothole WhatsApp channel; the period is to be read
+    from the article. Journalism: a lead only. Kinds: reported_demand. Listed by Discover 2026-12-26 from
+    web search; not opened.'
+- id: kl-malaymail-resurface-59km
+  name: DBKL to resurface 59km of KL roads in RM100m project
+  publisher: Malay Mail
+  source_type: other
+  url: https://www.malaymail.com/amp/news/malaysia/2026/08/20/dbkl-to-resurface-59km-of-kl-roads-in-rm100m-project/231974
+  status: listed
+  notes: 'Press report of a City Hall resurfacing programme from 2026; a lead to the official announcement.
+    Journalism: a lead only. Kinds: program_output, spending. Listed by Discover 2026-12-26 from web search;
+    not opened.'

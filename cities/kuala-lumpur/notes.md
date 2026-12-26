@@ -34,3 +34,15 @@ An app and audit regime in a federal territory. Kuala Lumpur City Hall (Dewan Ba
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+11 sources listed, found by web search only; no page was opened. By type: 4 council_document, 2 budget, 5 other. City Hall's own site (dbkl.gov.my) is the core: annual reports for 2021 and 2022, client charter achievement reports for 2023 and the first half of 2024 (the likeliest place for a road repair time target and the share met), budget speeches for 2024 and 2025, and the 2021 to 2030 strategic plan as revised in 2024. Press gives the leads for the other strands: the Works Ministry's MyJalan app counts (national) and its 24-hour repair target, complaints to City Hall's pothole WhatsApp channel, and a 2026 resurfacing programme.
+
+Open after this run:
+- No Auditor General's Report chapter on DBKL road maintenance turned up; the search found only its flood mitigation audit (2022). The National Audit Department's reports are mirrored on a civic archive (govdocs.sinarproject.org), which was not listed; the department's own copies would be better.
+- No annual report later than 2022 turned up; the publications page may hold 2023 and 2024.
+- Whether MyJalan figures are ever given for Kuala Lumpur alone; the ministry's app covers federal roads, which are not City Hall's.
+- No road condition survey of city roads was found.
+
+The city's own documents are in Malay. Condition is likely to be missing; response time and program output look like the strongest strands.
