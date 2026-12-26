@@ -34,3 +34,15 @@ A split, audit-led Latin American regime. Metropolitan Lima is governed by the M
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+10 sources listed, found by web search only; no page was opened. By type: 2 budget, 1 council_document, 7 other. No pavement condition report, road asset inventory or open data on street reports turned up for the Metropolitan Municipality or EMAPE; the search found no MML pothole or bacheo page with figures. The strongest leads are oversight: a Defensoría del Pueblo press note on metropolitan roads in Lima Norte (2025), a Congress oversight session on the MML bond issue (2024), and press coverage of Contraloría findings on EMAPE works. Spending comes from the Congress budget committee's Lima Metropolitana summary and the Mesa de Concertación's 2020 to 2023 spending analysis. Two Lima Cómo Vamos surveys give resident perception, which is never a measure of condition. PLANMET may hold a road network diagnosis. Three press items are leads only.
+
+Open after this run:
+- Whether any body publishes a condition survey (for example IRI) of the metropolitan network; the JICA transport studies for Lima turned up in search and may hold older survey figures.
+- The Contraloría control reports themselves: the search found them only on a third-party legal database (vlex.com.pe), which was not listed. Their own copies on the Contraloría's report search would be better.
+- Whether the MML's transparency portal or Peru's spending portal (Consulta Amigable) gives road maintenance lines in a form Fetch can archive.
+- The Gerencia de Movilidad Urbana resolutions on gob.pe that the search returned look like traffic permits naming companies; none were listed.
+
+This city will likely be thin: no condition index, no request counts, and most figures will be spending or oversight.
