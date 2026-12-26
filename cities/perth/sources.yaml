@@ -1,1 +1,85 @@
-[]
+- id: perth-annual-report-2024-25
+  name: City of Perth Annual Report 2024/25
+  publisher: City of Perth
+  source_type: council_document
+  url: https://www.perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Annual-Reports/25-576-Annual-Report-2025---A4---04-FINAL2-WEB.pdf
+  status: listed
+  notes: 'The latest annual report; may give road works delivered, service performance results and the
+    statutory asset sustainability, consumption and renewal funding ratios. Kinds: program_output, backlog,
+    spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: perth-budget-2025-26
+  name: City of Perth Annual Budget 2025/26
+  publisher: City of Perth
+  source_type: budget
+  url: https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Reports-and-Important-Documents/Annual-Budgets/Budget-2025-26/Budget-2025-26-V6.pdf
+  status: listed
+  notes: 'The adopted budget; may give road renewal and maintenance capital and operating lines. Kinds:
+    spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: perth-ltfp-2025-26
+  name: City of Perth Long Term Financial Plan 2025/26 to 2034/35
+  publisher: City of Perth
+  source_type: budget
+  url: https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Reports-and-Important-Documents/Annual-Budgets/Budget-2025-26/LTFP-2025-26-to-2034-35-Narrative-Final.pdf
+  status: listed
+  notes: 'The ten-year financial plan narrative; may give planned asset renewal spending and forecast asset
+    ratios. Kinds: spending, backlog. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: perth-corporate-amp-2016
+  name: City of Perth Corporate Asset Management Plan 2016 to 2029
+  publisher: City of Perth
+  source_type: pavement_report
+  url: https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Plans/Corporate-Asset-Management-Plan-2016-17.pdf?la=en
+  status: listed
+  notes: 'The corporate asset management plan; may give road network length, condition ratings by class,
+    the survey method and a renewal gap. Old, so any condition figure is a 2016 baseline. Kinds: measured_condition,
+    backlog, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: perth-scm-minutes-2026-07-22
+  name: Minutes of the Special Council Meeting of 22 July 2026
+  publisher: City of Perth
+  source_type: council_document
+  url: https://www.perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Council-Meetings/Agendas-and-minutes/2026/07---July/Minutes---Special-Council-Meeting---22-July-2026.pdf
+  status: listed
+  notes: 'A July special meeting, which in WA is usually when the annual budget is adopted; may hold the
+    2026/27 budget and its capital works. Kinds: spending. Listed by Discover 2026-12-26 from web search;
+    not opened.'
+- id: perth-street-maintenance
+  name: Street maintenance
+  publisher: City of Perth
+  source_type: agency_page
+  url: https://perth.wa.gov.au/community/community-services-and-facilities/street-maintenance
+  status: listed
+  notes: 'The city''s street maintenance service page; may state repair standards or response times for
+    road defects. Kinds: policy, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: perth-report-card-2024-25
+  name: Our 2024/25 Report Card
+  publisher: City of Perth
+  source_type: agency_page
+  url: https://perth.wa.gov.au/news-and-updates/all-news/our-2024-25-report-card
+  status: listed
+  notes: 'The city''s summary of the year''s delivery; may give road resurfacing or repair counts. Kinds:
+    program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: perth-walga-road-assets-2024-25
+  name: Local Government Road Assets and Expenditure Report 2024/25
+  publisher: Western Australian Local Government Association (WALGA)
+  source_type: statistics_body
+  url: https://walga.asn.au/awcontent/Web/Documents/Infrastructure/202606-LG-Road-Assets-and-Expenditure-Report-2024-2025-website.pdf
+  status: listed
+  notes: 'The statewide report on local government roads; may give road length, condition and expenditure
+    by region or council, with the metropolitan figures that hold the City of Perth. Kinds: measured_condition,
+    spending, backlog. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: perth-walga-road-assets-2023-24
+  name: Local Government Road Assets and Expenditure Report 2023/24
+  publisher: Western Australian Local Government Association (WALGA)
+  source_type: statistics_body
+  url: https://walga.asn.au/awcontent/web/documents/infrastructure/202506-lg-road-assets-and-expenditure-report-2023-2024-spread.pdf
+  status: listed
+  notes: 'The previous year''s edition, for a second year of the same measures. Kinds: measured_condition,
+    spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: perth-wa-financial-ratios
+  name: Local government financial ratios
+  publisher: Government of Western Australia
+  source_type: statistics_body
+  url: https://www.wa.gov.au/government/publications/financial-ratios
+  status: listed
+  notes: 'The state publication page for local government financial ratios, including the asset sustainability,
+    consumption and renewal funding ratios by council. Kinds: backlog. Listed by Discover 2026-12-26 from
+    web search; not opened.'

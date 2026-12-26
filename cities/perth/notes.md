@@ -35,3 +35,15 @@ An Australian local government regime with a small council. The City of Perth co
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+10 sources listed, found by web search only; no page was opened. By type: 3 budget, 2 council_document, 1 pavement_report, 2 agency_page, 2 statistics_body. The City of Perth's own documents are the core: the 2024/25 annual report, the 2025/26 budget and long term financial plan, the minutes of the July 2026 special meeting (likely the 2026/27 budget) and a 2016 corporate asset management plan, the only plan of its kind the search found. WALGA's annual Local Government Road Assets and Expenditure Report (two editions) is the statewide statistics strand, and the state's financial ratios page gives asset ratios by council. Two city pages may give repair standards and resurfacing counts.
+
+Open after this run:
+- Whether the City of Perth has a current transport or road asset management plan with condition ratings; only the 2016 corporate plan turned up. Other WA councils (Bayswater, Wanneroo) publish one, so a current Perth plan may exist on its reports page.
+- Whether the WALGA reports break figures down by council or only by region.
+- The Office of the Auditor General's report on maintaining local roads concerns regional councils, so it was not listed; a metropolitan audit was not found.
+- The financial ratios page may link to a spreadsheet; Fetch takes only the listed page.
+
+No pothole request counts were found; the city's report-an-issue service publishes none in search. Condition may rest on a 2016 baseline and WALGA aggregates.
