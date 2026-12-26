@@ -36,3 +36,11 @@ A Scottish national survey and benchmarking regime, as for Glasgow. The City of 
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+12 sources listed, found by web search only; no page was opened. Council: the current Transport Asset Management Plan and the 2018 Road Asset Management Plan, the capital delivery priorities report for 2024-25 and an earlier roads investment report, the council's release on the year-ahead roads programme, the 2026-36 capital strategy, the 2022-23 annual performance report, the council's LGBF environment indicators for 2024-25 and the road problem reporting page. National: Audit Scotland and the Accounts Commission's 2016 follow-up report on maintaining Scotland's roads, its supplement and the 2018 impact report.
+
+Thin spots. The 2025-26 capital delivery priorities report turned up only as a copy on a local news site (nen.press), not on the council's site, and was not listed. Five council committee PDFs had spaces in the search result's address; they are encoded as %20 with nothing else changed. The TAMP's committee date is not in its address. No dashboard of pothole reports turned up; FixMyStreet holds individual reports and none were listed (rule 7). A Scottish Government EIR release on potholes reported and repair times turned up but appears to cover trunk roads, not the council network, and was not listed.
+
+Open after this run: which SRMCS years and road classes the TAMP and LGBF figures cover; whether the council reports pothole repair times against its own targets after 2022-23; a council-by-council table in the Audit Scotland supplement.
