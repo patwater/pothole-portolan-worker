@@ -1,0 +1,84 @@
+- id: bengaluru-cag-report-121112
+  name: Comptroller and Auditor General of India, Karnataka audit report (details page 121112)
+  publisher: Comptroller and Auditor General of India
+  source_type: audit
+  url: https://cag.gov.in/en/audit-report/details/121112
+  status: listed
+  notes: 'An audit report page that came up first on searches for CAG audits of BBMP road maintenance; its title and year are not confirmed. The page should name the report and link its chapters. Kinds: policy, spending, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: bengaluru-cag-local-bodies-2012-ch4
+  name: CAG Report on Local Bodies, Karnataka, Report 5 of 2012, Chapter 4
+  publisher: Comptroller and Auditor General of India
+  source_type: audit
+  url: https://cag.gov.in/uploads/download_audit_report/2012/Karnataka_Local_Bodies_5_2012_Chap_4.pdf
+  status: listed
+  notes: 'A local bodies audit chapter that came up on searches for CAG audits of BBMP roads; may cover road works in Bengaluru. Subject not confirmed; old. Kinds: policy, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: bengaluru-cag-local-bodies-2013-ch4
+  name: CAG Report on Local Bodies, Karnataka, Report 6 of 2013, Chapter 4
+  publisher: Comptroller and Auditor General of India
+  source_type: audit
+  url: https://cag.gov.in/uploads/download_audit_report/2013/Karnataka_Local_Bodies_6_2013_Chap_4.pdf
+  status: listed
+  notes: 'A later local bodies audit chapter from the same search; subject not confirmed. Kinds: policy, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: bengaluru-kslsa-report-2021-02-05
+  name: Karnataka State Legal Services Authority report of 5 February 2021
+  publisher: Karnataka State Legal Services Authority
+  source_type: council_document
+  url: https://kslsa.kar.nic.in/pdfs/Report_5th_feb_2021.pdf
+  status: listed
+  notes: 'A report on the legal services authority''s site that came up on searches for Bengaluru pothole data; possibly a court-ordered inspection of roads and potholes in the pothole litigation before the Karnataka High Court. Subject not confirmed; Extract should use only aggregate figures and skip any names. Kinds: measured_condition, backlog, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: bengaluru-bbmp-budget-speech-2025-26
+  name: BBMP Budget Speech 2025-26 (English)
+  publisher: Bruhat Bengaluru Mahanagara Palike, copy hosted by OpenCity
+  source_type: budget
+  url: https://data.opencity.in/dataset/5b443fd0-2773-40d2-8f50-1c223f529f05/resource/ee7dc84d-c7a0-4a0b-a5c3-8f91ec8c0932/download/budget-speech-2025-26-english-final.pdf
+  status: listed
+  notes: 'The corporation''s 2025-26 budget speech as a PDF document (not a data table); likely gives road maintenance, pothole and white-topping allocations in rupees crore. Hosted on the OpenCity civic data portal, not the corporation''s own site. Kinds: spending, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: bengaluru-opencity-budget-analysis-2025-26
+  name: BBMP's Budget 2025-26 Analysis, Part 1 (OpenCity)
+  publisher: OpenCity
+  source_type: other
+  url: https://opencity.in/bbmps-budget-2025-26-analysis-part-1
+  status: listed
+  notes: 'A civic data group''s reading of the 2025-26 budget; may break out road and maintenance lines. A secondary source; prefer the budget speech. Kinds: spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: bengaluru-dh-cag-roads-hazardous
+  name: Bengaluru roads most hazardous in Karnataka, says CAG report (Deccan Herald)
+  publisher: Deccan Herald
+  source_type: other
+  url: https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-roads-most-hazardous-in-karnataka-says-cag-report-1092056.html
+  status: listed
+  notes: 'Press report on a CAG finding about Bengaluru roads; a lead to identify which CAG report to cite. Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: bengaluru-citizenmatters-cag-roadworks
+  name: CAG exposes roadworks mess up by BBMP (Citizen Matters)
+  publisher: Citizen Matters
+  source_type: other
+  url: https://citizenmatters.in/articles/cag-exposes-roadworks-mess-up-by-bbmp
+  status: listed
+  notes: 'Civic news report summarising a CAG audit of BBMP road works; a lead to the audit and its figures. Kinds: policy, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: bengaluru-dh-12cr-63-rise-potholes
+  name: BBMP spends Rs 12 cr but Bengaluru sees 63% rise in potholes (Deccan Herald)
+  publisher: Deccan Herald
+  source_type: other
+  url: https://www.deccanherald.com/india/karnataka/bengaluru/bbmp-spends-rs-12-cr-but-bengaluru-sees-63-rise-in-potholes-3696898
+  status: listed
+  notes: 'Press report giving pothole filling spending and a change in the corporation''s pothole count, probably from corporation figures. Kinds: spending, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: bengaluru-dh-outer-bengaluru-pothole-dataset
+  name: Outer Bengaluru in worst shape as dataset shows reality of pothole conditions (Deccan Herald)
+  publisher: Deccan Herald
+  source_type: other
+  url: https://www.deccanherald.com/india/karnataka/bengaluru/outer-bengaluru-in-worst-shape-as-dataset-showsreality-of-pothole-conditions-3739487
+  status: listed
+  notes: 'Press report on a pothole dataset broken down by area, probably the corporations'' 2025 pothole counts; a lead to the dataset''s publisher and method. Kinds: program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: bengaluru-livelaw-hc-pothole-crisis
+  name: Karnataka High Court on the pothole crisis, BBMP claims on potholes (LiveLaw)
+  publisher: LiveLaw
+  source_type: other
+  url: https://www.livelaw.in/amp/high-court/karnataka-high-court/karnataka-high-court-pothole-crisis-bbmp-claims-potholes-545776
+  status: listed
+  notes: 'Legal news on the High Court''s pothole hearing and the corporation''s stated pothole figures. Kinds: policy, backlog. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: bengaluru-citizenmatters-reporting-apps
+  name: 'Bengaluru''s pothole reporting apps: Do they actually get roads fixed? (Citizen Matters)'
+  publisher: Citizen Matters
+  source_type: other
+  url: https://citizenmatters.in/bengalurus-pothole-reporting-apps-do-they-actually-get-roads-fixed/
+  status: listed
+  notes: 'Civic news on the corporation''s pothole complaint apps; may give complaint and resolution counts. Kinds: reported_demand, response_time. Listed by Discover 2026-12-26 from web search; not opened.'

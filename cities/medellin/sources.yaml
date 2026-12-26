@@ -1,0 +1,70 @@
+- id: medellin-plan-indicativo-sgto-2025-12
+  name: Seguimiento Plan Indicativo 2024-2027, corte 31 de diciembre de 2025
+  publisher: Distrito de Medellín, Departamento Administrativo de Planeación
+  source_type: council_document
+  url: https://www.medellin.gov.co/es/wp-content/uploads/2026/02/Sgto_PI_31Dic2025.pdf
+  status: listed
+  notes: 'Year-end follow-up of the development plan''s indicative plan; likely gives road maintenance indicators (square metres or kilometres of road intervened) with targets and results for 2024 and 2025. Kinds: program_output, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: medellin-plan-indicativo-sgto-2026-10
+  name: Seguimiento Plan Indicativo 2024-2027, corte 31 de octubre de 2026
+  publisher: Distrito de Medellín, Departamento Administrativo de Planeación
+  source_type: council_document
+  url: https://www.medellin.gov.co/es/wp-content/uploads/2026/12/Sgto_PI_31Oct2026.pdf
+  status: listed
+  notes: 'The latest follow-up of the indicative plan, for progress in 2026 on the same indicators. Kinds: program_output, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: medellin-plan-indicativo-formulacion
+  name: Formulación Plan Indicativo 2024-2027
+  publisher: Distrito de Medellín, Departamento Administrativo de Planeación
+  source_type: council_document
+  url: https://www.medellin.gov.co/es/wp-content/uploads/2024/07/Formulacion-Plan-Indicativo-2024-2027.pdf
+  status: listed
+  notes: 'The indicative plan as formulated; likely gives each indicator''s baseline, four-year target and unit, which the follow-ups report against. Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: medellin-diagnostico-malla-vial
+  name: Con tecnología y datos para el beneficio ciudadano en Medellín se hace el diagnóstico de la malla vial
+  publisher: Alcaldía de Medellín, Sala de Prensa
+  source_type: agency_page
+  url: https://www.medellin.gov.co/es/sala-de-prensa/noticias/con-tecnologia-y-datos-para-el-beneficio-ciudadano-en-medellin-se-hace-el-diagnostico-de-la-malla-vial/
+  status: listed
+  notes: 'City news on a technology-based diagnosis of the road network; the main lead for a condition survey, its method, coverage and perhaps a share of roads in poor state. Kinds: measured_condition, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: medellin-23000-huecos
+  name: El Distrito ya ha tapado 23.000 huecos y recuperado puntos críticos en la malla vial de Medellín
+  publisher: Alcaldía de Medellín, Sala de Prensa
+  source_type: agency_page
+  url: https://www.medellin.gov.co/es/sala-de-prensa/noticias/el-distrito-ya-ha-tapado-23-000-huecos-y-recuperado-puntos-criticos-en-la-malla-vial-de-medellin/
+  status: listed
+  notes: 'City news giving a cumulative count of potholes filled under the current administration. Kinds: program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: medellin-2180-huecos-2024
+  name: La Alcaldía de Medellín ha intervenido más de 2.180 huecos en 2024
+  publisher: Alcaldía de Medellín, Sala de Prensa
+  source_type: agency_page
+  url: https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-alcaldia-de-medellin-ha-intervenido-mas-de-2-180-huecos-en-2024/
+  status: listed
+  notes: 'City news with a 2024 count of potholes intervened to its date. Kinds: program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: medellin-14970-huecos-30km
+  name: 'Avanza el mejoramiento de la malla vial de Medellín: 14.970 huecos tapados y mantenimiento a 30,69 kilómetros'
+  publisher: Alcaldía de Medellín, Sala de Prensa
+  source_type: agency_page
+  url: https://www.medellin.gov.co/es/sala-de-prensa/noticias/avanza-el-mejoramiento-de-la-malla-vial-de-medellin-14-970-huecos-tapados-y-mantenimiento-a-30-69-kilometros/
+  status: listed
+  notes: 'City news with potholes filled and kilometres maintained to its date. Kinds: program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: medellin-20000-huecos-tres-anos
+  name: Medellín mejoró su malla vial con la intervención de más de 20.000 huecos en los últimos tres años
+  publisher: Alcaldía de Medellín, Sala de Prensa
+  source_type: agency_page
+  url: https://www.medellin.gov.co/es/sala-de-prensa/noticias/medellin-mejoro-su-malla-vial-con-la-intervencion-de-mas-de-20-000-huecos-en-los-ultimos-tres-anos/
+  status: listed
+  notes: 'City news from an earlier administration with a three-year pothole count, for comparison across administrations. Kinds: program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: medellin-inversion-malla-vial-diez-anos
+  name: Medellín realiza la inversión más grande en diez años para renovar la malla vial
+  publisher: Alcaldía de Medellín, Sala de Prensa
+  source_type: agency_page
+  url: https://www.medellin.gov.co/es/sala-de-prensa/noticias/medellin-realiza-la-inversion-mas-grande-en-diez-anos-para-renovar-la-malla-vial/
+  status: listed
+  notes: 'City news on road renewal investment; likely gives an amount in COP and kilometres or square metres to be treated. Kinds: spending, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: medellin-inversion-2021-98422
+  name: La Alcaldía de Medellín invierte 98.422 millones en la recuperación de la malla vial durante 2021
+  publisher: Alcaldía de Medellín, Sala de Prensa
+  source_type: agency_page
+  url: https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-alcaldia-de-medellin-invierte-98-422-millones-en-la-recuperacion-de-la-malla-vial-durante-2021/
+  status: listed
+  notes: 'City news on 2021 road recovery spending in COP millions. Kinds: spending. Listed by Discover 2026-12-26 from web search; not opened.'
