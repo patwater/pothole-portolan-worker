@@ -35,3 +35,11 @@ An app-and-court regime. Roads in Bengaluru appear to sit with the municipal cor
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+12 sources listed, found by web search only; no page was opened. Official sources are few: three Comptroller and Auditor General items (one report page whose title is unconfirmed and two old local bodies chapters, 2012 and 2013), a Karnataka State Legal Services Authority report of February 2021 that may be a court-ordered road inspection, and the 2025-26 budget speech, hosted on the OpenCity portal rather than the corporation's site. The rest is press and civic media (Deccan Herald, Citizen Matters, LiveLaw, OpenCity's budget analysis), which carries the corporation's pothole counts, spending on pothole filling, High Court hearings and complaint apps.
+
+Not listed on purpose: an OpenCity dataset of the Bengaluru Central City Corporation's pothole filling updates (September 2025); its resource page may preview location rows, so a later run should confirm what it holds and list only an aggregate or a landing page. Several AI pothole surveys reported in press (one says about 14,000 potholes on north Bengaluru roads) are private or pilot efforts and were not listed. No page on bbmp.gov.in or a Greater Bengaluru Authority site turned up with pothole figures.
+
+Thin-city warning: this city may yield program output counts from press restating the corporation, and little that is primary. Open after this run: the CAG report behind the press coverage; whether the KSLSA report is a road inspection and what it counts; whether the corporations publish their pothole counts themselves. LiveLaw was listed by its AMP address, the only one the search gave; news sites may limit bots.
