@@ -1,0 +1,90 @@
+- id: lima-defensoria-np-086-2025
+  name: Defensoría del Pueblo press note 086-2025 on metropolitan roads in Lima Norte
+  publisher: Defensoría del Pueblo
+  source_type: other
+  url: https://www.defensoria.gob.pe/wp-content/uploads/2025/04/NP-086-2025.pdf
+  status: listed
+  notes: 'The national ombudsman''s note on the state of metropolitan roads in northern Lima, which press
+    coverage describes as a supervision calling on the Metropolitan Municipality to repair them; may give
+    counts of damaged sections inspected. Oversight, not a survey. Kinds: measured_condition, policy.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: lima-congreso-bonos-mml-2024
+  name: Congress oversight committee session on the Metropolitan Municipality's bond issue, May 2024
+  publisher: Congreso de la República, Comisión de Fiscalización y Contraloría
+  source_type: council_document
+  url: https://www.congreso.gob.pe/Docs/comisiones2023/Fiscalizacion/files/se020bonosmml.06.05.2024.pdf
+  status: listed
+  notes: 'A session document on the bonds the Metropolitan Municipality issued for works, which press
+    coverage links to Contraloría observations; may list road works and amounts. Kinds: spending, policy.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: lima-congreso-presupuesto-lima-metropolitana
+  name: Congress budget committee summary for Lima Metropolitana
+  publisher: Congreso de la República, Comisión de Presupuesto
+  source_type: budget
+  url: https://www.congreso.gob.pe/Docs/comisiones2024/Presupuesto/files/pagina_web/regiones/lima_metropolitana/lima_metropolitana_-_16.01.pdf
+  status: listed
+  notes: 'The budget committee''s regional summary for Lima Metropolitana; may give the Metropolitan Municipality''s
+    budget by function, including transport and road maintenance. Kinds: spending. Listed by Discover
+    2026-12-26 from web search; not opened.'
+- id: lima-mclcp-gasto-publico-2020-2023
+  name: Public spending in Lima Metropolitana 2020 to 2023
+  publisher: Mesa de Concertación para la Lucha contra la Pobreza, Lima Metropolitana
+  source_type: budget
+  url: https://intranet.mesadeconcertacion.org.pe/storage/documentos/2025-01-17/doc-gasto-publico-2020-2023-mclcp-lm-vf2024.pdf
+  status: listed
+  notes: 'An analysis of public spending in Lima Metropolitana from the national spending data; may give
+    transport and road spending by year and by level of government. Secondary to the budget itself. Kinds:
+    spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: lima-lcv-encuesta-2024
+  name: Lima Cómo Vamos 2024 survey
+  publisher: Lima Cómo Vamos
+  source_type: other
+  url: https://www.limacomovamos.org/wp-content/uploads/2025/01/EncuestaLCV2024.pdf
+  status: listed
+  notes: 'The citizen observatory''s annual perception survey; may give the share of residents rating
+    streets and pavements poorly or naming them as a problem. Perception, never a measure of pavement
+    condition. Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: lima-lcv-encuesta-2023
+  name: Lima Cómo Vamos 2023 survey
+  publisher: Lima Cómo Vamos
+  source_type: other
+  url: https://www.limacomovamos.org/wp-content/uploads/2024/01/EncuestaLCV2023.pdf
+  status: listed
+  notes: 'The previous year''s survey, for a second year of the same questions. Perception only. Kinds:
+    policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: lima-planmet
+  name: Metropolitan Urban Development Plan for Lima (PLANMET), as filed with Congress
+  publisher: Municipalidad Metropolitana de Lima
+  source_type: other
+  url: https://www.congreso.gob.pe/Docs/comisiones2022/Descentralizacion/files/planmet_1910-comprimido.pdf
+  status: listed
+  notes: 'The metropolitan plan; may hold a diagnosis of the road network with length by road class and
+    any condition figures. Large compressed PDF. Kinds: measured_condition, policy. Listed by Discover
+    2026-12-26 from web search; not opened.'
+- id: lima-andina-emape-contraloria
+  name: Contraloría finds loss of more than S/ 1.5 million in works contracted by EMAPE
+  publisher: Andina, Agencia Peruana de Noticias
+  source_type: other
+  url: https://andina.pe/agencia/noticia-detectan-perjuicio-mas-s-15-mllns-obras-contratadas-emape-774035.aspx
+  status: listed
+  notes: 'The state news agency''s report of a Contraloría control finding on EMAPE works; a lead to the
+    control report itself. Journalism: a lead only. Kinds: spending. Listed by Discover 2026-12-26 from
+    web search; not opened.'
+- id: lima-caretas-emape-134m
+  name: Lima transfers S/ 134 million to EMAPE for road maintenance
+  publisher: Caretas
+  source_type: other
+  url: https://caretas.pe/?p=791116
+  status: listed
+  notes: 'Press report of a transfer from the Metropolitan Municipality to EMAPE for road maintenance;
+    a lead to the transfer resolution. Journalism: a lead only. Kinds: spending. Listed by Discover 2026-12-26
+    from web search; not opened.'
+- id: lima-expreso-mantenimiento-mtc
+  name: Streets in Lima and Callao have had no maintenance for years
+  publisher: Expreso
+  source_type: other
+  url: https://www.expreso.com.pe/actualidad/pistas-y-veredas-en-lima-y-callao-no-reciben-mantenimiento-desde-hace-anos-ademas-de-estar-abandonadas-ocasionan-accidentes-y-deterioro-de-vehiculos-mtc-noticia/1229238/
+  status: listed
+  notes: 'Press report that its address ties to the transport ministry (MTC); may cite official figures
+    on unmaintained streets. Journalism: a lead only. Kinds: measured_condition. Listed by Discover 2026-12-26
+    from web search; not opened.'
