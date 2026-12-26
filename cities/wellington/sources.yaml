@@ -1,1 +1,90 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+- id: wellington-ar-2023-24-vol1
+  name: Annual Report 2023/24, Volume 1
+  publisher: Wellington City Council
+  source_type: council_document
+  url: https://wellington.govt.nz/-/media/your-council/plans-policies-and-bylaws/plans-and-policies/annualreport/2023-24/annual-report-2023-24-volume-1.pdf
+  status: listed
+  notes: 'The latest annual report found; its statement of service performance likely gives the mandatory
+    road measures (smooth travel exposure, share of sealed network resurfaced, share of service requests
+    responded to in time) with targets and results. Kinds: measured_condition, program_output, response_time,
+    spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: wellington-ar-2022-23-vol1
+  name: Annual Report 2022/23, Volume 1
+  publisher: Wellington City Council
+  source_type: council_document
+  url: https://wellington.govt.nz:443/-/media/your-council/plans-policies-and-bylaws/plans-and-policies/annualreport/2022-23/annual-report-2022-23-volume-1.pdf
+  status: listed
+  notes: 'Prior year''s annual report, for a second year of the same measures. Kinds: measured_condition,
+    program_output, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: wellington-ar-2021-22-vol1
+  name: Annual Report 2021/22, Volume 1
+  publisher: Wellington City Council
+  source_type: council_document
+  url: https://wellington.govt.nz:443/-/media/your-council/plans-policies-and-bylaws/plans-and-policies/annualreport/2021-22/annual-report-2021-2022-volume-1.pdf
+  status: listed
+  notes: 'A third year of the mandatory road measures, for the trend. Kinds: measured_condition, program_output,
+    response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: wellington-ltp-2024-34
+  name: Long-term Plan 2024-34
+  publisher: Wellington City Council
+  source_type: budget
+  url: https://wellington.govt.nz/your-council/plans-policies-and-bylaws/plans-and-reports/long-term-plan/long-term-plan-2024-34
+  status: listed
+  notes: 'Landing page for the ten-year plan; likely links the volumes with transport levels of service,
+    targets for the road measures and road renewal budgets. Kinds: policy, spending. Listed by Discover
+    2026-12-26 from web search; not opened.'
+- id: wellington-road-maintenance
+  name: Road maintenance
+  publisher: Wellington City Council
+  source_type: agency_page
+  url: https://wellington.govt.nz/parking-roads-and-transport/roads/road-works/road-maintenance
+  status: listed
+  notes: 'Council road maintenance page; may say how potholes are reported and the repair standard. Kinds:
+    policy, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: wellington-why-we-resurface
+  name: Why we resurface roads
+  publisher: Wellington City Council
+  source_type: agency_page
+  url: https://wellington.govt.nz/parking-roads-and-transport/roads/road-works/road-maintenance/why-we-resurface-roads
+  status: listed
+  notes: 'Explains the resurfacing programme; may give network length, kilometres resurfaced a year and
+    how roads are selected. Kinds: program_output, policy. Listed by Discover 2026-12-26 from web search;
+    not opened.'
+- id: wellington-onrc-report-2020
+  name: Wellington CC final combined report 2020
+  publisher: Unconfirmed (transportprojects.org.nz; likely the national road efficiency programme)
+  source_type: pavement_report
+  url: https://www.transportprojects.org.nz/assets/Modules/DocumentGrid/Wellington-CC-FINAL-combined-report-2020.pdf
+  status: listed
+  notes: 'A council-level road network performance report that came up for Wellington road condition;
+    may give condition and roughness measures under the national classification. Publisher and content
+    unconfirmed. Kinds: measured_condition, spending. Listed by Discover 2026-12-26 from web search; not
+    opened.'
+- id: wellington-oag-insights-local-govt-2023
+  name: Insights into local government 2023
+  publisher: Office of the Auditor-General New Zealand
+  source_type: audit
+  url: https://oag.parliament.nz/2024/local-govt/docs/insights-into-local-government-2023.pdf
+  status: listed
+  notes: 'National audit overview of councils; may compare renewals with depreciation for roading and
+    note audit issues with council performance measures. National, may name Wellington. Kinds: spending,
+    backlog. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: wellington-oag-water-and-roads-2014
+  name: 'Water and roads: Funding and management challenges'
+  publisher: Office of the Auditor-General New Zealand
+  source_type: audit
+  url: https://www.oag.parliament.nz/2014/assets/docs/water-and-roads.pdf
+  status: listed
+  notes: 'Older national audit on council road and water asset management; context for renewals and condition
+    data quality. Kinds: backlog, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: wellington-figurenz-roading
+  name: Income and expenditure on roading by Wellington City Council
+  publisher: Figure.NZ
+  source_type: other
+  url: https://figure.nz/chart/WltFQOK08buwxX0v-CFo6wyL828n8nwMt
+  status: listed
+  notes: 'Aggregate chart of the council''s roading income and expenditure, likely from national transport
+    agency data; check its stated source before use. Kinds: spending. Listed by Discover 2026-12-26 from
+    web search; not opened.'

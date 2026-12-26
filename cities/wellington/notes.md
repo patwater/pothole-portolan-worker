@@ -35,3 +35,12 @@ A New Zealand council regime. Wellington City Council appears to report against 
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+10 sources listed, found by web search only; no page was opened. By type: 3 council_document, 1 budget, 2 agency_page, 1 pavement_report, 2 audit, 1 other. The backbone is three years of annual reports (2021/22 to 2023/24), whose statements of service performance should carry New Zealand's mandatory road measures with targets and results. The long-term plan sets the targets and renewal budgets. The 2020 combined report on transportprojects.org.nz may give condition measures under the national classification, but its publisher is not confirmed. The Auditor-General items are national context. No pothole count or council pothole repair standard turned up in the search.
+
+Open questions after this run:
+1. Is the 2024/25 annual report published on wellington.govt.nz? The search found only the 2023/24 edition and other councils' 2024/25 reports.
+2. Which body publishes the 2020 combined report, and is there a later edition?
+3. Does the council publish a transport asset management plan with condition data separate from the long-term plan?
