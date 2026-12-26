@@ -1,1 +1,108 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+- id: raleigh-annual-street-resurfacing
+  name: Annual street resurfacing
+  publisher: City of Raleigh Transportation Department
+  source_type: agency_page
+  url: https://raleighnc.gov/transportation/services/annual-street-resurfacing
+  status: listed
+  notes: 'The resurfacing programme page; may give how streets are rated and chosen, the survey cycle,
+    the condition goal and miles resurfaced a year. Kinds: measured_condition, policy, program_output.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: raleigh-resurfacing-2024-news
+  name: City of Raleigh concludes 2024 street resurfacing program
+  publisher: City of Raleigh Transportation Department
+  source_type: agency_page
+  url: https://raleighnc.gov/transportation/news/city-raleigh-concludes-2024-street-resurfacing-program
+  status: listed
+  notes: 'The city''s release at the close of the 2024 season; likely gives lane miles resurfaced and the
+    cost. Kinds: program_output, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: raleigh-rejuvenation-2025-news
+  name: Raleigh extends street life with 2025 rejuvenation program
+  publisher: City of Raleigh Transportation Department
+  source_type: agency_page
+  url: https://raleighnc.gov/transportation/news/raleigh-extends-street-life-2025-rejuvenation-program
+  status: listed
+  notes: 'The city''s release on its pavement preservation (rejuvenator) programme; may give miles treated
+    and the condition rationale. Kinds: program_output, policy. Listed by Discover 2026-12-26 from web search;
+    not opened.'
+- id: raleigh-streets-maintenance-repairs
+  name: Streets maintenance and repairs
+  publisher: City of Raleigh
+  source_type: agency_page
+  url: https://raleighnc.gov/fix-it-report-it-request-it/streets-maintenance-and-repairs
+  status: listed
+  notes: 'How to report a pothole and which roads the city or the state maintains; may state a repair time
+    target. Kinds: policy, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: raleigh-budget-fy2027-proposed
+  name: City of Raleigh proposed budget FY2027
+  publisher: City of Raleigh Budget and Management Services
+  source_type: budget
+  url: https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR11/city-of-raleigh-proposed-budget-fy2027.pdf
+  status: listed
+  notes: 'The proposed operating and capital budget book; the transportation section and the CIP likely
+    carry street resurfacing funding and performance measures such as the pavement rating. Proposed, not
+    adopted. Kinds: spending, measured_condition, program_output. Listed by Discover 2026-12-26 from web search;
+    not opened.'
+- id: raleigh-budget-fy2027-in-brief
+  name: City of Raleigh FY27 budget in brief
+  publisher: City of Raleigh Budget and Management Services
+  source_type: budget
+  url: https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR11/city-0f-raleigh-fy27-budget-in-brief.pdf
+  status: listed
+  notes: 'The short budget summary; may give the resurfacing line in one figure. Kinds: spending. Listed
+    by Discover 2026-12-26 from web search; not opened.'
+- id: raleigh-budget-fy2026-managers-message
+  name: FY26 budget, manager's message
+  publisher: City of Raleigh
+  source_type: budget
+  url: https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR11/fy26-budget-managers-message.pdf
+  status: listed
+  notes: 'The city manager''s message for FY2026; may state street resurfacing funding and the condition
+    goal. Kinds: spending, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: raleigh-2026-bond-referendum
+  name: 2026 bond referendum
+  publisher: City of Raleigh
+  source_type: agency_page
+  url: https://raleighnc.gov/government/2026-bond-referendum
+  status: listed
+  notes: 'The city''s page on the 2026 bond; may state how much is for street resurfacing and maintenance.
+    Kinds: spending, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: raleigh-internal-audit-reports
+  name: Internal audit reports
+  publisher: City of Raleigh Internal Audit
+  source_type: audit
+  url: https://raleighnc.gov/government/internal-audit-reports
+  status: listed
+  notes: 'The list of internal audit reports; a lead to any audit of street paving or maintenance. A lead,
+    not likely to hold figures itself. Kinds: policy. Listed by Discover 2026-12-26 from web search; not
+    opened.'
+- id: raleigh-ncsu-pavement-mapping
+  name: Raleigh and NC State smart cities pavement condition mapping
+  publisher: North Carolina State University (research presentation)
+  source_type: other
+  url: https://research.ncsu.edu/docs/dsi/Raleigh-NCState-SmartCities-Pavement-Condition-Mapping-KevinHan.pdf
+  status: listed
+  notes: 'A university research presentation on mapping pavement condition with the city; may describe the
+    city''s rating method and survey practice. Research, not an official report. Kinds: measured_condition,
+    policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: raleigh-ncdot-street-aid-2025
+  name: Powell Bill state street-aid allocation to municipalities (January 2025, revised)
+  publisher: North Carolina Department of Transportation
+  source_type: statistics_body
+  url: https://connect.ncdot.gov/municipalities/State-Street-Aid/Powell%20Bill/2025%20State%20Street-Aid%20Allocation%20-%20January_rev04.26.pdf
+  status: listed
+  notes: 'State street aid by municipality; likely gives Raleigh''s certified miles of city-maintained streets
+    and its allocation. The search returned the address with literal spaces; they are written here as %20,
+    the same address, and nothing else was changed. Kinds: spending. Listed by Discover 2026-12-26 from web
+    search; not opened.'
+- id: raleigh-sog-benchmarking-asphalt
+  name: 'North Carolina Benchmarking Project: asphalt maintenance and repair'
+  publisher: UNC School of Government
+  source_type: statistics_body
+  url: https://benchmarking.sog.unc.edu/reports/asphalt-maintenance-and-repair/
+  status: listed
+  notes: 'Comparative measures for participating North Carolina cities, possibly including pothole response
+    times and the share of streets rated good; whether Raleigh takes part is unconfirmed. Secondhand where
+    a city figure is restated. Kinds: response_time, measured_condition, spending. Listed by Discover 2026-12-26
+    from web search; not opened.'

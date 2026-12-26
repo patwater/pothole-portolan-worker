@@ -34,3 +34,11 @@ A published-rating and open-portal regime. Raleigh's Transportation Department a
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+12 sources listed, found by web search only; no page was opened. City: the annual street resurfacing page, the 2024 resurfacing close-out and 2025 rejuvenation releases, the streets maintenance and repairs page, three budget documents (the FY2027 proposed budget book and budget in brief, the FY2026 manager's message), the 2026 bond referendum page and the internal audit reports list. Research: an NC State presentation on pavement condition mapping with the city. State and comparative: NCDOT's 2025 Powell Bill allocation (city-maintained street miles) and the UNC School of Government benchmarking page on asphalt maintenance and repair.
+
+Thin spots. No city pavement condition report or survey PDF turned up; the rating may live only in the budget book or on the resurfacing page. No adopted FY2026 or FY2027 budget book turned up, only the proposed FY2027 book. A 2022 paving audit appeared on DocumentCloud without a publisher shown; it was not listed because it could not be tied to Raleigh. Service requests appear to go through SeeClickFix, whose pages are individual reports; none were listed (rule 7). The Powell Bill PDF's address had spaces in the search result; they are encoded as %20 with nothing else changed.
+
+Open after this run: the current pavement condition rating, its scale and survey year; whether Raleigh is in the UNC benchmarking project; whether the city states a pothole repair time.
