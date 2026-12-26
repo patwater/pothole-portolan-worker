@@ -1,0 +1,36 @@
+# Indianapolis, Indiana: working notes
+
+Behavior: Scout, 2026-12-26. Nothing here is a claim. Every statement below is a hypothesis drawn from background knowledge, not from a fetched page, and no search or fetch was made in this run. No figure below may be used until Fetch archives its source and Extract writes a claim. Names of agencies, datasets, programmes and reports are leads for Discover to confirm, not facts.
+
+The supervisor asked on 2026-12-26 for about a dozen more cities; Indianapolis is one of them.
+
+## Data regime (appears to be)
+
+A consolidated city-county regime with a capital plan and a request tracker. Indianapolis and Marion County appear to share one government (Unigov), with the Department of Public Works maintaining streets across most of the county. The Mayor's Action Center appears to take pothole requests by phone and through an app, and a public request tracker or dashboard may report counts and closure times. DPW appears to publish a multi-year capital or infrastructure plan with resurfacing lines, and may rate pavement condition with a pavement management system that feeds the state's asset management reporting. Indiana requires local road agencies to file asset management plans to receive state Community Crossings matching grants, which may give a condition figure on a state scale. If that holds, Indianapolis tests a freeze-thaw consolidated government whose condition figure may come from a state grant requirement rather than a stand-alone city report.
+
+| Strand | What appears to exist | Kind when extracted |
+|--------|-----------------------|---------------------|
+| Demand | Mayor's Action Center pothole requests | `reported_demand` |
+| Output | Potholes filled, lane miles resurfaced | `program_output` |
+| Spending | Resurfacing lines in the DPW capital plan and budget | `spending` |
+| Condition | A pavement rating from DPW or an Indiana asset management plan | `measured_condition` |
+| Oversight | City-County Council or state audit reports on streets | `policy`, `response_time` |
+
+## Things to watch for in later behaviors
+
+- **City or county.** Figures may cover Marion County, the consolidated city, or DPW-maintained lane miles only; the excluded towns and state routes differ. Record the network each figure covers.
+- **Index.** Indiana local agencies may rate roads on a PASER scale of 1 to 10, not a 0 to 100 PCI. Record the index name, scale, survey year, share of the network surveyed and method as the source gives them, and never convert between scales.
+- **Outputs are not condition.** Potholes filled and miles resurfaced are `program_output`.
+- **Demand is not condition.** Any count of reports stays `reported_demand`, is never placed beside a condition figure as a measure of the road, and is never used to rank this city against another.
+- **Record-level data.** Request trackers can hold addresses and free text. Rule 7 applies: aggregates only, and no feature layer or row download of requests may be listed.
+- **Identifiers.** Any page or dataset name in this file is a guess until Discover confirms it.
+
+## Open questions for Discover and Fetch
+
+1. Does DPW publish a pavement condition figure, and on which scale?
+2. Does the Mayor's Action Center publish pothole counts or closure times in aggregate?
+3. Is there an audit or council report on street maintenance or pothole response?
+
+## Scout result (2026-12-26)
+
+No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
