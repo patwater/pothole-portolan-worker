@@ -36,3 +36,11 @@ An Ontario asset management and council report regime. Hamilton appears to be bo
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+12 sources listed, found by web search only; no page was opened. Condition and asset management: the 2022 transportation asset management plan, the corporate asset management overview and a 2025 summary of assets. Audits: the City Auditor's releases on the roads value for money audit and the roads quality assurance supplementary audit, and the audit reports list (a lead to the full PDFs). Budget: the 2026 adopted budget book and the 2025 budget and financing plan. City pages: road and sidewalk maintenance, and two freeze-thaw repair releases. Comparative: the 2021 MBNCanada annual performance report, in a copy published by the City of Windsor.
+
+Thin spots. The full roads audit PDFs did not turn up in search, only the city's releases. The 2022 asset management plan appears twice (2022-09 and 2022-12 uploads); only the later one is listed. No dashboard or open data view of pothole service requests turned up, and none was listed. The second audit's release and the freeze-thaw releases carry no year in their addresses; Extract must read the date from the page.
+
+Open after this run: the pavement index, scale and survey year; whether the audit reports give repair times against the Minimum Maintenance Standards; whether a newer (2024 or 2025) roads asset management plan exists.
