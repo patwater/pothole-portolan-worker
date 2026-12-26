@@ -35,3 +35,14 @@ A German city-state regime. Hamburg is both a city and a Land, so its road condi
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+12 sources listed, found by web search only; no page was opened. By type: 2 audit, 1 budget, 3 agency_page, 1 statistics_body, 5 other (2 LSBG business reports, 3 press). No published road condition survey or Straßenzustandsbericht for Hamburg turned up, unlike Bremen, whose deputation papers on road condition dominated the results. The strongest leads are the road agency's annual business reports (LSBG Geschäftsbericht 2022 and 2023) and the transport authority's budget section with its performance indicators. The state audit office's 2025 report and 2026 press page are listed because they came up for road maintenance, but whether either covers roads is unknown. The KfW municipal panel is national context only. Press items are listed only to point to primary sources.
+
+Notes for Fetch: several PDFs sit on epub.sub.uni-hamburg.de, the state library's deposit server, rather than hamburg.de; its robots policy is unknown. The 2025 audit report URL carries an encoded leading space (%20) in its file name, exactly as the search returned it.
+
+Open questions after this run:
+1. Does Hamburg publish condition grades for main roads or district roads at all? Bürgerschaft written questions (Schriftliche Kleine Anfragen) are the likely place, but the search found no specific Drucksache on road condition or potholes; a search of the Parlamentsdatenbank is a lead for version 2.
+2. Is Einzelplan 6.2 the BVM section, and does it carry Kennzahlen for road surfaces?
+3. Do the district offices (Bezirksämter) report local street maintenance separately?

@@ -1,1 +1,109 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+- id: hamburg-lsbg-gb-2023
+  name: Geschäftsbericht des LSBG 2023
+  publisher: Landesbetrieb Straßen, Brücken und Gewässer (LSBG), Hamburg
+  source_type: other
+  url: https://epub.sub.uni-hamburg.de/epub/volltexte/2025/194133/pdf/geschaeftsbericht_des_lsbg_2023_data_ppn_1753285488.pdf
+  status: listed
+  notes: 'Annual business report of the state road agency, deposited with the state library. May give
+    main road network length, square metres of road surface renewed, maintenance spending and any condition
+    grades. Kinds: program_output, spending, measured_condition. Listed by Discover 2026-12-26 from web search;
+    not opened.'
+- id: hamburg-lsbg-gb-2022
+  name: Geschäftsbericht des LSBG 2022
+  publisher: Landesbetrieb Straßen, Brücken und Gewässer (LSBG), Hamburg
+  source_type: other
+  url: https://epub.sub.uni-hamburg.de/epub/volltexte/2024/172304/pdf/geschaeftsbericht_des_lsbg_2022_data.pdf
+  status: listed
+  notes: 'The prior year''s business report, for a second year of the same figures. Kinds: program_output,
+    spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hamburg-rechnungshof-jb-2025
+  name: Rechnungshof Hamburg Jahresbericht 2025
+  publisher: Rechnungshof der Freien und Hansestadt Hamburg
+  source_type: audit
+  url: https://www.hamburg.de/resource/blob/1014440/53428c1587d263b4aeb16f6a8d4c92b5/%20jahresbericht-2025-pdf-data.pdf
+  status: listed
+  notes: 'State audit office annual report. Whether it has a chapter on road maintenance is not known;
+    it appeared in a search for road maintenance and backlog. Kinds: depends on content (backlog, spending).
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hamburg-rechnungshof-jb-2026-press
+  name: Rechnungshof veröffentlicht Jahresbericht 2026
+  publisher: Rechnungshof der Freien und Hansestadt Hamburg
+  source_type: audit
+  url: https://www.hamburg.de/politik-und-verwaltung/behoerden/rechnungshof/pressemitteilungen/rechnungshof-veroeffentlicht-jahresbericht-2026-1137152
+  status: listed
+  notes: 'Press page for the 2026 annual report; its chapter list would show whether roads were audited,
+    and may link the report PDF. Kinds: depends on content. Listed by Discover 2026-12-26 from web search;
+    not opened.'
+- id: hamburg-haushalt-2025-26-epl-6-2
+  name: Haushaltsplan 2025/2026, Einzelplan 6.2
+  publisher: Freie und Hansestadt Hamburg, Finanzbehörde
+  source_type: budget
+  url: https://www.hamburg.de/resource/blob/1024400/b429ec9306bcd5cd519d0bbd3542b420/25-26-ep-6-2-data.pdf
+  status: listed
+  notes: 'Double budget section that is likely the transport authority''s (BVM); unconfirmed. May give
+    road maintenance appropriations and performance indicators (Kennzahlen) for road surfaces. Kinds:
+    spending, program_output, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hamburg-bvm-reform-tiefbau
+  name: Reform des Tiefbaus (press release)
+  publisher: Behörde für Verkehr und Mobilitätswende (BVM), Hamburg
+  source_type: agency_page
+  url: https://www.hamburg.de/politik-und-verwaltung/behoerden/bvm/aktuelles/pressemeldungen/reform-tiefbau-mehr-bauvolumen-mit-weniger-auswirkungen-durch-buerokratieabbau-beschleunigung-der-verfahren-und-digitalisierung-1098720
+  status: listed
+  notes: 'Transport authority release on reforming road construction to raise build volume. May state
+    renewal volumes, budgets or targets. Kinds: policy, program_output, spending. Listed by Discover 2026-12-26
+    from web search; not opened.'
+- id: hamburg-hauptverkehrsstrassen
+  name: Hauptverkehrsstraßen (HVS)
+  publisher: Behörde für Verkehr und Mobilitätswende (BVM), Hamburg
+  source_type: agency_page
+  url: https://www.hamburg.de/politik-und-verwaltung/behoerden/bvm/hauptverkehrsstrassen-193350
+  status: listed
+  notes: 'Page on the main road network; may give its length and say who maintains main roads versus
+    district roads. Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hamburg-melde-michel
+  name: Melde-Michel
+  publisher: Freie und Hansestadt Hamburg
+  source_type: agency_page
+  url: https://www.hamburg.de/verkehr/melde-michel
+  status: listed
+  notes: 'The city''s defect reporting service for road damage. May describe categories and handling,
+    and possibly report totals. Kinds: reported_demand, policy. Listed by Discover 2026-12-26 from web
+    search; not opened.'
+- id: hamburg-kfw-kommunalpanel-2026
+  name: KfW-Kommunalpanel 2026
+  publisher: KfW Research
+  source_type: statistics_body
+  url: https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-KfW-Kommunalpanel/KfW-Kommunalpanel-2026.pdf
+  status: listed
+  notes: 'National survey of municipal finance with the perceived investment backlog for roads and transport
+    infrastructure. National figure, not Hamburg''s; city-states may be excluded or pooled. Kinds: backlog.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hamburg-press-strassen-verfall
+  name: Hamburger Senat will weiteren Straßen-Verfall stoppen
+  publisher: VerkehrsRundschau
+  source_type: other
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/hamburger-senat-will-weiteren-strassen-verfall-stoppen-2991246
+  status: listed
+  notes: 'Trade press on the Senate''s road renewal plans; may cite condition shares or budget figures
+    with their official source. Use only to find the primary source. Kinds: measured_condition, spending.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hamburg-press-masterplan-sanierung
+  name: 'Hamburg: Masterplan für Straßensanierung'
+  publisher: VerkehrsRundschau
+  source_type: other
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/hamburg-masterplan-fuer-strassensanierung-3002480
+  status: listed
+  notes: 'Trade press on a road renovation masterplan; may name the plan and its targets. Use only to
+    find the primary source. Kinds: policy, spending. Listed by Discover 2026-12-26 from web search; not
+    opened.'
+- id: hamburg-press-schlagloecher
+  name: 'Hamburg: Jetzt geht''s den Schlaglöchern an den Kragen'
+  publisher: transport-online.de
+  source_type: other
+  url: https://transport-online.de/news/hamburg-jetzt-geht-s-den-schlagloechern-den-kragen-187327.html
+  status: listed
+  notes: 'Press report on a Hamburg pothole programme; may give pothole counts or repair volumes. Use
+    only to find the primary source. Kinds: program_output. Listed by Discover 2026-12-26 from web search;
+    not opened.'
