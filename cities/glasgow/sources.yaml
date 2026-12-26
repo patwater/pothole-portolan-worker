@@ -1,0 +1,97 @@
+- id: gla-roads-maintenance
+  name: Roads Maintenance
+  publisher: Glasgow City Council
+  source_type: agency_page
+  url: https://www.glasgow.gov.uk/article/18855/Roads-Maintenance
+  status: listed
+  notes: 'The council''s roads maintenance page; may describe the repair policy, response categories and
+    the resurfacing programme. Kinds: policy, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: gla-road-fault
+  name: Road Fault
+  publisher: Glasgow City Council
+  source_type: agency_page
+  url: https://www.glasgow.gov.uk/article/1412/Road-Fault
+  status: listed
+  notes: 'How to report a pothole or road defect; may state inspection and repair timescales. Kinds:
+    policy, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: gla-permanent-repairs-policy
+  name: First time permanent repairs to be focus of new roads maintenance policy
+  publisher: Glasgow City Council
+  source_type: agency_page
+  url: https://www.glasgow.gov.uk/article/3189/First-time-permanent-repairs-to-be-focus-of-new-roads-maintenance-policy
+  status: listed
+  notes: 'Council news release on a change of repair policy; may give the date, the policy and figures
+    behind it. Kinds: policy, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: gla-infrastructure
+  name: Infrastructure
+  publisher: Glasgow City Council
+  source_type: agency_page
+  url: https://glasgow.gov.uk:443/article/1079/Infrastructure
+  status: listed
+  notes: 'Council infrastructure page that came up for roads asset management; may link the roads asset
+    management plan or status report. Kinds: backlog, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: gla-lgbf
+  name: Local Government Benchmarking Framework
+  publisher: Glasgow City Council
+  source_type: agency_page
+  url: https://glasgow.gov.uk/lgbf
+  status: listed
+  notes: 'The council''s page for the national benchmarking indicators, which include the share of roads
+    that should be considered for maintenance by road class and road maintenance cost per kilometre.
+    Kinds: measured_condition, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: gla-scottish-transport-statistics-2023-ch4
+  name: Scottish Transport Statistics 2023, Chapter 4 Road network
+  publisher: Transport Scotland
+  source_type: statistics_body
+  url: https://www.transport.gov.scot/publication/scottish-transport-statistics-2023/chapter-4-road-network
+  status: listed
+  notes: 'National statistics chapter; likely holds road lengths and the Road Condition Indicator by council
+    from the Scottish Road Maintenance Condition Survey. Kinds: measured_condition. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: gla-transport-scotland-eir-2026
+  name: Information regarding deteriorating road conditions, EIR release
+  publisher: Transport Scotland (gov.scot)
+  source_type: other
+  url: https://www.gov.scot/publications/foi-202600506797/
+  status: listed
+  notes: 'An environmental information release on road condition; may cover only trunk roads, not the
+    council network. Read the scope first. Kinds: measured_condition, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: gla-audit-scotland-2016
+  name: Maintaining Scotland's roads, a follow-up report (2016)
+  publisher: Audit Scotland and the Accounts Commission
+  source_type: audit
+  url: https://audit.scot/uploads/docs/report/2016/nr_160804_maintaining_roads.pdf
+  status: listed
+  notes: 'National audit of council and trunk road maintenance; likely gives condition, backlog and spending
+    by council, possibly with Glasgow in an exhibit. Kinds: measured_condition, backlog, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: gla-audit-scotland-2011
+  name: Maintaining Scotland's roads (2011)
+  publisher: Audit Scotland and the Accounts Commission
+  source_type: audit
+  url: https://audit.scot/uploads/docs/report/2011/nr_110216_road_maintenance_bw.pdf
+  status: listed
+  notes: 'The earlier national audit, for a baseline of the same measures. Kinds: measured_condition, backlog,
+    spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: gla-stv-investment-shortfall
+  name: Investment in Glasgow's roads falls short by 11m, report finds
+  publisher: STV News
+  source_type: other
+  url: https://news.stv.tv/west-central/investment-in-glasgows-roads-falls-short-by-11m-report-finds
+  status: listed
+  notes: 'Press report on a council roads report, with a funding gap figure. Press, last resort; a lead
+    to the council''s own report. Kinds: backlog, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: gla-stv-17000-complaints
+  name: Council receives over 17,000 pothole complaints in less than a year
+  publisher: STV News
+  source_type: other
+  url: https://news.stv.tv/west-central/glasgow-city-council-receives-over-17000-pothole-complaints-in-less-than-a-year
+  status: listed
+  notes: 'Press report with a count of pothole complaints, probably from a freedom of information request.
+    Press, last resort. Kinds: reported_demand. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: gla-stv-119m-investment
+  name: Glasgow invests 119m to significantly upgrade road network
+  publisher: STV News
+  source_type: other
+  url: https://news.stv.tv/west-central/glasgow-city-council-invests-119m-to-significantly-upgrade-road-network
+  status: listed
+  notes: 'Press report on the council''s multi-year roads investment programme. Press, last resort; a
+    lead to the council''s budget paper. Kinds: spending. Listed by Discover 2026-12-26 from web search; not opened.'

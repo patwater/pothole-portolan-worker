@@ -1,0 +1,42 @@
+# Tucson: working notes
+
+Behavior: Scout, 2026-12-26. Nothing here is a claim. Every statement below is a hypothesis drawn from background knowledge, not from a fetched page, and no search or fetch was made in this run. No figure below may be used until Fetch archives its source and Extract writes a claim. Names of agencies, datasets, programmes and reports are leads for Discover to confirm, not facts.
+
+The supervisor asked on 2026-12-26 for another dozen cities; Tucson is one of them.
+
+## Data regime (appears to be)
+
+A voter-funded programme regime. Tucson appears to have run street repair on a dedicated sales tax approved by voters (Proposition 101 in 2017, and a renewal under Proposition 411 in 2022), with programme reporting through the Department of Transportation and Mobility, a pavement condition rating from a pavement management system, and a 311-style service request line (Tucson 311 / SeeClickFix-type app) for potholes. If that holds, Tucson tests a desert, heat-driven pavement regime where condition is reported mainly as part of a voter-approved programme's accountability, rather than through an open 311 dataset.
+
+| Strand | What appears to exist | Kind when extracted |
+|--------|-----------------------|---------------------|
+| Condition | A pavement condition rating or index from the city's pavement management system | `measured_condition` |
+| Programme | Miles repaired or resurfaced under the voter-approved street sales tax | `program_output` |
+| Spending | Sales tax revenue and street repair spending by year | `spending` |
+| Oversight | A citizen oversight committee or city auditor reports on the programme | depends on content |
+| Demand | Pothole service requests through Tucson 311 | `reported_demand` |
+
+## Things to watch for in later behaviors
+
+- **Programme versus network.** Miles treated under a ballot programme are `program_output`, not a measure of the whole network's condition.
+- **Fiscal year.** Arizona cities use a July to June fiscal year; keep each source's year as it states it.
+- **Demand is not condition.** Any count of reports stays `reported_demand`, is never placed beside a condition figure as a measure of the road, and is never used to rank this city against another.
+- **Record-level data.** Request and repair datasets can hold addresses and free text. Rule 7 applies: aggregates only, never rows that point to a person or a private address.
+- **Index.** Do not assume a PCI. Record the index name, scale, survey year, share of the network surveyed and method as the source gives them, and never convert without a cited crosswalk.
+- **Identifiers.** Any dataset id or page name in this file is a guess until Discover confirms it; Fetch must not build a URL from one.
+
+## Open questions for Discover and Fetch
+
+1. Does the city publish a network condition index, and on what scale?
+2. Is there a programme report or oversight committee report with miles and dollars by year?
+3. Does Tucson publish 311 pothole requests on an open data portal, and in what form?
+
+## Scout result (2026-12-26)
+
+No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+Eleven sources listed, found by web search only; no page was opened. No city pavement condition report turned up as a standalone PDF; condition looks likely to sit inside programme material instead: the 2017 Better Streets presentation, two Bond Oversight Commission reports on the 2012 road bond (2016 and 2018), and two 2024 city presentations hosted by WTS International (State of the Streets and a Proposition 411 update). A board and commission PDF (`assets.tucsonaz.gov/share/bcc/42049.pdf`) came up in several searches but its subject is unconfirmed. The FY 2026 budget book landing page, the Street Maintenance and Report a Concern pages, the University of Arizona MAP Dashboard road conditions indicator (secondhand, major roads) and one KOLD press report round it out. No open 311 dataset was found; reports go through 311 and a reporting app, and no aggregate count surfaced.
+
+Open questions: whether the city publishes a network condition index and on what scale; whether a current Proposition 411 oversight report exists on the city's own site; whether the WTS-hosted slides match a city-hosted copy. The 2022 election pamphlet was found but not listed, since it carries signed arguments from residents. No search result suggested a bot block, but tucson.com (press) was passed over as a likely paywall.
