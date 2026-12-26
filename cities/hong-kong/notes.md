@@ -36,3 +36,9 @@ A performance-pledge regime under a single territory-wide highway authority. The
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+11 sources listed, found by web search only; no page was opened. The regime looks like the scouted one: the Highways Department's performance pledge, two department fact sheets on road and high-speed road maintenance, the 2025-26 Head 60 estimates (Controlling Officer's Report), a March 2024 Legislative Council reply on road surface repairs, a May 2025 transport panel paper, one of the department's replies to LegCo budget questions, two Audit Commission chapters and the Commission's index of Highways Department chapters, and one press report giving a 2023 count of road defect reports as a lead.
+
+Open after this run: the subjects of Audit Report No. 86 Chapter 2 and No. 57 Chapter 5 (the index page should confirm them); whether the pledge gives the share of potholes repaired on time; whether the high-speed road fact sheet or the panel paper describes any condition survey and its index. Most sources are on hyd.gov.hk, aud.gov.hk, info.gov.hk, legco.gov.hk and budget.gov.hk; none is known to block bots. Several sources may have Chinese versions; only English addresses were listed.

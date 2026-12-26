@@ -1,1 +1,77 @@
-[]
+- id: hk-hyd-performance-pledge
+  name: Highways Department performance pledge
+  publisher: Highways Department, HKSAR Government
+  source_type: agency_page
+  url: https://www.hyd.gov.hk/en/about_us/performance_pledge/performance_pledge.pdf
+  status: listed
+  notes: 'The department''s service pledges; likely states the target time for repairing potholes or road defects after report, and may give the share achieved. Kinds: response_time, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hk-hyd-factsheet-road-maintenance
+  name: Highways Department fact sheet, Road Maintenance
+  publisher: Highways Department, HKSAR Government
+  source_type: agency_page
+  url: https://www.hyd.gov.hk/en/information_corner/hyd_factsheets/doc/e_Road_Maintenance.pdf
+  status: listed
+  notes: 'Fact sheet on how public roads are maintained; may give network length, inspection frequency and repair practice. Kinds: policy, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hk-hyd-factsheet-high-speed-roads
+  name: Highways Department fact sheet, Maintenance of High Speed Roads
+  publisher: Highways Department, HKSAR Government
+  source_type: agency_page
+  url: https://www.hyd.gov.hk/en/information_corner/hyd_factsheets/doc/e_Maint_of_High_Speed_Road.pdf
+  status: listed
+  notes: 'Fact sheet on expressway maintenance; may describe a riding quality or surface condition survey. Kinds: policy, measured_condition. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hk-lcq4-2024-road-surface-repair
+  name: 'LCQ4: Repair works for road surfaces (Legislative Council reply, 27 March 2024)'
+  publisher: HKSAR Government Information Services Department
+  source_type: council_document
+  url: https://www.info.gov.hk/gia/general/202403/27/P2024032600772p.htm
+  status: listed
+  notes: 'A government reply to a Legislative Council question on road surface repairs; likely gives counts of road defects or potholes reported and repaired, and repair times, for recent years. Kinds: reported_demand, program_output, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hk-legco-tp-20250516
+  name: Legislative Council Panel on Transport paper, 16 May 2025 (CB(3)690/2025(03))
+  publisher: Legislative Council of the HKSAR
+  source_type: council_document
+  url: https://www.legco.gov.hk/yr2025/english/panels/tp/papers/tp20250516cb3-690-3-e.pdf
+  status: listed
+  notes: 'A transport panel paper that came up on searches for road maintenance and road condition; topic not confirmed, may be a government paper on road maintenance or road surface quality. Kinds: policy, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hk-budget-2025-head-60
+  name: 2025-26 Estimates, Head 60 Highways Department (Controlling Officer's Report)
+  publisher: HKSAR Government, The Budget
+  source_type: budget
+  url: https://www.budget.gov.hk/2025/eng/pdf/head060.pdf
+  status: listed
+  notes: 'The department''s estimates and Controlling Officer''s Report; likely gives road maintenance spending, targets and indicators such as defects repaired and the share repaired within the pledged time. Kinds: spending, response_time, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hk-legco-reply-3451
+  name: Highways Department reply to a Legislative Council question (reply 3451, latest series)
+  publisher: Highways Department, HKSAR Government
+  source_type: council_document
+  url: https://www.hyd.gov.hk/en/information_corner/replies_to_legco/latest/doc/3451.pdf
+  status: listed
+  notes: 'A reply in the department''s latest series of Legislative Council replies, likely to a budget special finance committee question; came up on searches for the pothole repair pledge. Topic not confirmed. Kinds: response_time, program_output, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hk-audit-report-86-ch02
+  name: Director of Audit's Report No. 86, Chapter 2
+  publisher: Audit Commission, HKSAR
+  source_type: audit
+  url: https://www.aud.gov.hk/pdf_e/e86ch02.pdf
+  status: listed
+  notes: 'A recent value-for-money chapter that came up first on searches for audits of Highways Department road maintenance; its subject is not confirmed. Kinds: policy, backlog, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hk-audit-report-57-ch05
+  name: Director of Audit's Report No. 57, Chapter 5
+  publisher: Audit Commission, HKSAR
+  source_type: audit
+  url: https://www.aud.gov.hk/pdf_e/e57ch05.pdf
+  status: listed
+  notes: 'An older value-for-money chapter that came up on searches for audits of road maintenance by the Highways Department; subject not confirmed. Kinds: policy, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hk-audit-highways-index
+  name: Audit Commission publications on the Highways Department
+  publisher: Audit Commission, HKSAR
+  source_type: audit
+  url: https://www.aud.gov.hk/eng/pubpr_arpt/aud_HigDep.htm
+  status: listed
+  notes: 'Index of audit report chapters on the Highways Department, with titles; would confirm the subjects of the two chapters listed above and show others. Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: hk-standard-road-defects-2023
+  name: 3,400 cases of road damage or defects reported in 2023 (The Standard)
+  publisher: The Standard (Hong Kong)
+  source_type: other
+  url: https://www.thestandard.com.hk/news/article/214795/3400-cases-of-road-damage-or-defects-reported-in-2023
+  status: listed
+  notes: 'Press report with a count of road damage or defect reports for 2023, probably restating a government reply; a lead to the primary source. Kinds: reported_demand. Listed by Discover 2026-12-26 from web search; not opened.'
