@@ -1,0 +1,36 @@
+# Raleigh, North Carolina: working notes
+
+Behavior: Scout, 2026-12-26. Nothing here is a claim. Every statement below is a hypothesis drawn from background knowledge, not from a fetched page, and no search or fetch was made in this run. No figure below may be used until Fetch archives its source and Extract writes a claim. Names of agencies, datasets, programmes and reports are leads for Discover to confirm, not facts.
+
+The supervisor asked on 2026-12-26 for about a dozen more cities; Raleigh is one of them.
+
+## Data regime (appears to be)
+
+A published-rating and open-portal regime. Raleigh's Transportation Department appears to survey city-maintained streets on a cycle and report a pavement condition rating, with resurfacing funded partly by transportation bonds and the state's Powell Bill street aid. The city's open data portal may publish SeeClickFix or 311 service requests, and the budget book or a performance dashboard may carry street maintenance measures. As in Charlotte, the state (NCDOT) maintains many roads inside the city, so the city network is only part of the street system. If that holds, Raleigh tests a second North Carolina capital-region city beside Charlotte, with bond-funded resurfacing and a split city and state network.
+
+| Strand | What appears to exist | Kind when extracted |
+|--------|-----------------------|---------------------|
+| Condition | A pavement condition rating for city streets | `measured_condition` |
+| Policy | A condition goal and a resurfacing cycle | `policy` |
+| Spending | Street resurfacing in the budget and capital programme, bond funds | `spending` |
+| Output | Lane miles resurfaced, potholes repaired | `program_output` |
+| Demand | Service requests for potholes | `reported_demand` |
+| Response | A repair time target for potholes | `response_time` |
+
+## Things to watch for in later behaviors
+
+- **Which network.** City-maintained streets and state-maintained roads inside the city are separate; record which network every figure covers.
+- **Index.** A pavement condition rating is not assumed to be a PCI. Record the index name, scale, survey year, share of the network surveyed and method as the source gives them, and never convert without a cited crosswalk.
+- **Demand is not condition.** Any count of reports stays `reported_demand`, is never placed beside a condition figure as a measure of the road, and is never used to rank this city against another.
+- **Record-level data.** Service request tables can hold addresses and free text. Rule 7 applies: aggregates only, and no feature layer or row download is listed.
+- **Identifiers.** Any page or dataset name in this file is a guess until Discover confirms it.
+
+## Open questions for Discover and Fetch
+
+1. Which year's survey does the current rating come from, and what share of the network was rated?
+2. How much of the resurfacing budget comes from bonds, and does a bond report state miles delivered?
+3. Does the city state a pothole repair time and report results against it?
+
+## Scout result (2026-12-26)
+
+No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
