@@ -33,3 +33,11 @@ A 311 and press-release regime with possible portal data. The Department of Publ
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+11 sources listed, found by web search only; no page was opened. City pages: street selection for resurfacing, the resurfacing programme, report-a-pothole and the department FAQ. Budget: the 2025-2030 Capital Improvements Program, the 2025 capital budget and the FY2026 proposed operating budget. An old city news release on a pothole push. Press as leads: Axios on a 2023 high-tech street survey and on 2024 pothole counts, and WOSU on 87,000 potholes fixed in 2014.
+
+Thin spots. No published pavement condition report or index turned up; the 2023 survey that Axios describes is the main lead. No audit of street maintenance by the City Auditor or the Auditor of State turned up; the state's performance audits found were of ODOT and other cities. A 311 service request map service exists on the city's ArcGIS server, but it serves individual requests as map features and was not listed (rule 7); no aggregate or dashboard view turned up. Several city addresses are on the old site (Templates/Detail.aspx, /publicservice/) and may redirect or be gone. Axios may refuse bots.
+
+Open after this run: what the 2023 survey measured and whether the city published its result; whether the operating budget's Public Service section reports pothole or resurfacing measures; whether any repair target for potholes is stated.
