@@ -1,0 +1,107 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+- id: oslo-krev-2019-10-vinterdrift
+  name: Rapport 10/2019 Vinterdrift av veinettet
+  publisher: Kommunerevisjonen, Oslo kommune
+  source_type: audit
+  url: https://www.oslo.kommune.no/politikk/budsjett-regnskap-og-rapportering/rapporter-fra-kommunerevisjonen/rapport-10-2019-vinterdrift-av-veinettet/
+  status: listed
+  notes: 'Municipal audit of winter operation of the road network; winter salting, ploughing and studded
+    tyres bear on surface wear. May give contract standards and compliance. Kinds: policy, spending. Listed
+    by Discover 2026-12-26 from web search; not opened.'
+- id: oslo-krev-2020-4-gravearbeider
+  name: Rapport 4/2020 Saksbehandling og koordinering av gravearbeider
+  publisher: Kommunerevisjonen, Oslo kommune
+  source_type: audit
+  url: https://www.oslo.kommune.no/politikk/budsjett-regnskap-og-rapportering/rapporter-fra-kommunerevisjonen/rapport-4-2020-saksbehandling-og-koordinering-av-gravearbeider/
+  status: listed
+  notes: 'Municipal audit of permits and coordination of excavation in streets; reinstatement after digging
+    is a pavement condition question. May give counts of permits or inspections. Kinds: policy, program_output.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: oslo-krev-2026-8-fremkommelighet
+  name: Rapport 8/2026 Oppfølging etter rapport 15/2023, Fremkommelighet for personer med funksjonsnedsettelser
+  publisher: Kommunerevisjonen, Oslo kommune
+  source_type: audit
+  url: https://www.oslo.kommune.no/politikk/budsjett-regnskap-og-rapportering/rapporter-fra-kommunerevisjonen/rapport-8-2026-oppfolging-etter-rapport-15-2023-fremkommelighet-for-personer-med-funksjonsnedsettelser/
+  status: listed
+  notes: 'Follow-up audit on accessibility of streets for people with disabilities; may touch surface
+    condition of footways and crossings. Low priority. Kinds: policy. Listed by Discover 2026-12-26 from
+    web search; not opened.'
+- id: oslo-asfaltering
+  name: Planlagt asfaltering
+  publisher: Bymiljøetaten, Oslo kommune
+  source_type: agency_page
+  url: https://www.oslo.kommune.no/gate-transport-og-parkering/veiarbeid-og-vedlikehold/asfaltering/
+  status: listed
+  notes: 'The city''s planned resurfacing page; may give the season''s streets or square metres and the
+    resurfacing cycle. Kinds: program_output, policy. Listed by Discover 2026-12-26 from web search; not
+    opened.'
+- id: oslo-veiarbeid-vedlikehold
+  name: Veiarbeid og vedlikehold
+  publisher: Oslo kommune
+  source_type: agency_page
+  url: https://www.oslo.kommune.no/gate-transport-og-parkering/veiarbeid-og-vedlikehold/
+  status: listed
+  notes: 'Road works and maintenance hub; may say how to report road damage and who maintains municipal
+    versus state roads. Kinds: policy, reported_demand. Listed by Discover 2026-12-26 from web search; not
+    opened.'
+- id: oslo-budsjett-2026-forslag
+  name: Budsjettforslag 2026 og økonomiplan 2026–2029
+  publisher: Byrådet, Oslo kommune
+  source_type: budget
+  url: https://www.oslo.kommune.no/politikk/budsjett-regnskap-og-rapportering/budsjett-2026/budsjettforslag-2026-og-okonomiplan-2026-2029/
+  status: listed
+  notes: 'Budget proposal landing page; likely links the full proposal with Bymiljøetaten''s road operation
+    and resurfacing lines and key indicators. Kinds: spending, policy. Listed by Discover 2026-12-26 from
+    web search; not opened.'
+- id: oslo-rapportering
+  name: Årsberetninger og årsrapporter
+  publisher: Oslo kommune
+  source_type: agency_page
+  url: https://www.oslo.kommune.no/politikk/budsjett-regnskap-og-rapportering/rapportering/
+  status: listed
+  notes: 'Index of annual reports; likely links Bymiljøetaten''s annual report, which may give resurfaced
+    square metres and maintenance spending. Kinds: program_output, spending. Listed by Discover 2026-12-26
+    from web search; not opened.'
+- id: oslo-ks-asss-2023-samferdsel
+  name: 'ASSS 2023: Oslo, samferdsel (nøkkeltall og tjenesteprofil)'
+  publisher: KS (Kommunesektorens organisasjon)
+  source_type: statistics_body
+  url: https://www.ks.no/asss-hjem/arlige-publiseringer/asss-23/artikler/nokkeltall-og-tjenesteprofil/oslo/oslo-samferdsel/
+  status: listed
+  notes: 'Benchmarking network of the ten largest municipalities; Oslo''s transport key figures from KOSTRA,
+    likely road spending per kilometre or per resident. Kinds: spending. Listed by Discover 2026-12-26 from
+    web search; not opened.'
+- id: oslo-ks-asss-2024-samferdsel-samlet
+  name: 'ASSS 2024 samlet: Samferdsel'
+  publisher: KS (Kommunesektorens organisasjon)
+  source_type: statistics_body
+  url: https://www.ks.no/asss-hjem/arlige-publiseringer/asss-24/artikler/tabeller-og-figurer/asss-samlet/asss-samlet-samferdsel/
+  status: listed
+  notes: 'Cross-municipality transport tables for the ASSS group, a later year than the Oslo profile.
+    Kinds: spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: oslo-ssb-kostra-samferdsel
+  name: Samferdsel i kommunene (KOSTRA)
+  publisher: Statistisk sentralbyrå (SSB)
+  source_type: statistics_body
+  url: https://www.ssb.no/transport-og-reiseliv/statistikker/samf_kostra
+  status: listed
+  notes: 'National statistics release on municipal transport; may give road length and spending by municipality
+    and link the StatBank tables. Kinds: spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: oslo-svv-etterslep-fv-ntp
+  name: 'NTP 2025–2036, vedlegg 7: Etterslep fylkesvei'
+  publisher: Statens vegvesen
+  source_type: statistics_body
+  url: https://www.vegvesen.no/globalassets/fag/fokusomrader/nasjonal-transportplan-ntp/2025-2036/vedlegg-7-etterslep-fv.pdf
+  status: listed
+  notes: 'Estimate of the maintenance backlog on county roads for the national transport plan. Oslo is
+    both municipality and county, so its county roads may appear with their own figure. Kinds: backlog.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: oslo-svv-fylkeskommunenes-innspill-etterslep
+  name: Fylkeskommunenes innspill om vedlikeholdsetterslep på fylkesvei
+  publisher: Statens vegvesen
+  source_type: statistics_body
+  url: https://www.vegvesen.no/globalassets/fag/fokusomrader/nasjonal-transportplan-ntp/2025-2036/fylkeskommunenes-innspill-om-vedlikeholdsetterslep-pa-fylkesvei.pdf
+  status: listed
+  notes: 'County submissions on the county road backlog; may include Oslo''s own estimate and its method.
+    Kinds: backlog, measured_condition. Listed by Discover 2026-12-26 from web search; not opened.'
