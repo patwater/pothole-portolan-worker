@@ -34,3 +34,14 @@ A Norwegian municipal regime with national statistics behind it. Oslo appears to
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+12 sources listed, found by web search only; no page was opened. By type: 3 audit, 1 budget, 3 agency_page, 5 statistics_body. The search found no Oslo pavement condition report and no published count of potholes. The likeliest condition and backlog figures are national: Statens vegvesen's county road backlog estimate for the 2025 to 2036 national transport plan and the counties' own submissions, which matter because Oslo is both a municipality and a county. Spending comes from KOSTRA, through SSB and the KS ASSS benchmarking pages. The three Kommunerevisjonen audits are on winter operation, excavation coordination and accessibility; none is a road condition audit as far as the titles show.
+
+Notes for Fetch: many Oslo search results were bare `get-file` links with no title; none was listed because their content could not be identified from the search. The audit and budget landing pages likely link the PDFs.
+
+Open questions after this run:
+1. Does Bymiljøetaten's annual report give resurfaced square metres, a resurfacing cycle or a condition measure?
+2. Is Oslo's own figure separable in the county road backlog documents, and on what method?
+3. Does Oslo publish counts of road damage reports from its reporting service?
