@@ -34,3 +34,11 @@ A published-survey and audit regime. The Portland Bureau of Transportation (PBOT
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+12 sources listed, found by web search only; no page was opened. Condition and backlog: the 2021 Citywide Asset Management Report, the 2018 Citywide Assets Report (an earlier edition for the trend), a citywide pavement map and PBOT's asset management page. Oversight: the City Auditor's 2013 transportation funding audit (a PDF) and two audit news releases, on Fixing Our Streets (2019) and on asset management (2025). Outputs and spending: the Fixing Our Streets 2025 annual report (a revised draft), the FY 2024-25 road maintenance summary and a 2024 pothole campaign news item. Policy: the report-a-pothole page. Statewide: ODOT's 2025 infrastructure condition report.
+
+No 311 or pothole request dataset turned up, so the demand strand is likely empty for version 1. Many search results were documents on efiles.portlandoregon.gov with no title in the result; none was listed because their subject could not be confirmed. The two audit entries are news pages; the full reports may be linked from them and would be listed in a later run.
+
+Open after this run: whether the 2021 asset report gives a numeric index or condition bands, and on what survey; whether a newer asset status and condition report exists; whether PBOT states a pothole repair target.

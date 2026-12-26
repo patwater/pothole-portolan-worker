@@ -1,1 +1,105 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+- id: pdx-asset-mgmt-2021
+  name: 2021 Citywide Asset Management Report (transportation documents)
+  publisher: City of Portland
+  source_type: pavement_report
+  url: https://www.portland.gov/transportation/documents/2021-citywide-asset-management-report/download
+  status: listed
+  notes: 'Citywide asset report with a pavement section; likely gives the share of streets in each condition
+    band, the survey basis, the replacement value and the maintenance funding gap. Kinds: measured_condition,
+    backlog, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: pdx-assets-2018
+  name: 2018 Citywide Assets Report
+  publisher: City of Portland, City Budget Office
+  source_type: pavement_report
+  url: https://www.portland.gov/budget/performance/documents/2018-citywide-assets-report/download
+  status: listed
+  notes: 'An earlier edition of the citywide assets report, for a second year of the same pavement measures.
+    Kinds: measured_condition, backlog. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: pdx-citywide-pavement-map
+  name: Citywide pavement map
+  publisher: Portland Bureau of Transportation
+  source_type: pavement_report
+  url: https://www.portland.gov/transportation/documents/citywide-pavement-map/download
+  status: listed
+  notes: 'A citywide map of pavement condition; the legend or summary box may give condition bands and the
+    survey date. Kinds: measured_condition. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: pdx-pbot-assets
+  name: PBOT asset management
+  publisher: Portland Bureau of Transportation
+  source_type: agency_page
+  url: https://www.portland.gov/transportation/assets
+  status: listed
+  notes: 'The bureau''s asset management page; may link the latest asset status and condition report and
+    state the pavement backlog. Kinds: measured_condition, backlog. Listed by Discover 2026-12-26 from web
+    search; not opened.'
+- id: pdx-audit-transport-funding-2013
+  name: 'Transportation Funding: Revenues up, spending on maintenance down (2013)'
+  publisher: Portland City Auditor, Audit Services
+  source_type: audit
+  url: https://www.portland.gov/sites/default/files/2021/436-transportation-funding-published-2.pdf
+  status: listed
+  notes: 'The Auditor''s 2013 audit of transportation revenue and maintenance spending; likely gives paving
+    spending trends and pavement condition at the time. Kinds: spending, measured_condition, backlog. Listed
+    by Discover 2026-12-26 from web search; not opened.'
+- id: pdx-audit-fos-2019
+  name: 'Fixing Our Streets: Some accountability commitments not met (2019)'
+  publisher: Portland City Auditor, Audit Services
+  source_type: audit
+  url: https://www.portland.gov/auditor/audit-services/news/2019/5/29/fixing-our-streets-some-accountability-commitments-not
+  status: listed
+  notes: 'Audit news release on the local gas tax programme; may give project counts and spending against
+    commitments, and link the full report. Kinds: spending, program_output, policy. Listed by Discover 2026-12-26
+    from web search; not opened.'
+- id: pdx-audit-asset-mgmt-2025
+  name: 'Asset management: Strategic and coordinated approach needed (2025)'
+  publisher: Portland City Auditor, Audit Services
+  source_type: audit
+  url: https://www.portland.gov/auditor/audit-services/news/2025/4/23/asset-management-strategic-and-coordinated-approach-needed
+  status: listed
+  notes: 'Audit news release on citywide asset management; may state the transportation maintenance backlog
+    and how condition is assessed. Kinds: backlog, policy. Listed by Discover 2026-12-26 from web search; not
+    opened.'
+- id: pdx-fos-annual-report-2025
+  name: Fixing Our Streets 2025 annual report (revised draft)
+  publisher: Portland Bureau of Transportation, Fixing Our Streets oversight committee
+  source_type: council_document
+  url: https://www.portland.gov/transportation/fixing-our-streets/oversight/documents/revised-draftfos-2025-annual-report/download
+  status: listed
+  notes: 'The gas tax programme''s annual report to its oversight committee; likely gives paving, pothole
+    and base repair outputs and spending. Marked as a revised draft. Kinds: program_output, spending. Listed
+    by Discover 2026-12-26 from web search; not opened.'
+- id: pdx-road-maintenance-fy2425
+  name: Road maintenance work, FY 2024-25
+  publisher: Portland Bureau of Transportation
+  source_type: agency_page
+  url: https://www.portland.gov/transportation/maintenance/construction/road-maintenance-work-fy-2024-25
+  status: listed
+  notes: 'A summary of the year''s maintenance work; may give lane miles paved and potholes repaired. Kinds:
+    program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: pdx-report-pothole
+  name: Report a pothole, sinkhole or emergency road hazard
+  publisher: Portland Bureau of Transportation
+  source_type: agency_page
+  url: https://www.portland.gov/transportation/maintenance/report-pothole-sinkhole-or-emergency-road-hazard
+  status: listed
+  notes: 'How residents report potholes; may state a repair target. Kinds: policy, response_time. Listed by
+    Discover 2026-12-26 from web search; not opened.'
+- id: pdx-march-madness-2024
+  name: PBOT's two-week March Madness campaign fills 1,800 potholes (2024)
+  publisher: Portland Bureau of Transportation
+  source_type: agency_page
+  url: https://www.portland.gov/transportation/news/2024/3/21/pbots-two-week-march-madness-campaign-fills-1800-potholes-repairing
+  status: listed
+  notes: 'The bureau''s own news on a repair push; potholes filled in a stated period. Kinds: program_output.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: pdx-odot-condition-2025
+  name: 2025 Oregon Transportation Infrastructure Condition Report
+  publisher: Oregon Department of Transportation
+  source_type: statistics_body
+  url: https://www.oregon.gov/odot/About/GR/2025_Oregon_Transportation_Infrastructure_Condition_Report.pdf
+  status: listed
+  notes: 'Statewide condition report; may give local road condition for cities or the Portland region beside
+    the state highway figures. Kinds: measured_condition. Listed by Discover 2026-12-26 from web search; not
+    opened.'
