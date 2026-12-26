@@ -35,3 +35,11 @@ A bond and condition-index regime. Salt Lake City appears to rate its streets wi
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+12 sources listed, found by web search only; no page was opened. Condition is the strongest strand: the 2017 Salt Lake City Pavement Condition Report, the council office's item on the survey results, and three editions of the Engineering Division's six-year plan executive summary (May 2019, 2020, 2022), which may give a condition trend and the funding gap. Bond and output: the city's December 2025 announcement on the streets bond close-out and the April 2023 Pothole Palooza announcement. Budget: the FY2026 Capital Improvement Program book and the council staff overview of the FY2026 budget. Policy: the Streets Division road maintenance page. Press: KUTV and the Deseret News on spring pothole blitzes.
+
+Thin spots. The latest condition survey found is 2017; whether a newer survey exists, or the six-year plans carry newer index values, is open. No audit of city street maintenance turned up: the audits found were Salt Lake County's (county class B roads, 2013) and the Utah Legislative Auditor General's on UDOT, neither about city streets. No 311 or app request aggregate turned up, and none was listed. Several city documents sit on slcdocs.com rather than slc.gov; both look official. The KUTV headline figure needs checking against the city's own number.
+
+Open after this run: whether a survey newer than 2017 has been published; the index name and scale the city uses; what the 2018 streets bond promised against what the close-out reports.

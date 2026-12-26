@@ -1,1 +1,106 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+- id: salt-lake-city-pavement-condition-report-2017
+  name: 2017 Salt Lake City Pavement Condition Report
+  publisher: Salt Lake City Engineering Division
+  source_type: pavement_report
+  url: https://www.slcdocs.com/eng/2017_Salt_Lake_City_Pavement_Condition_Report.pdf
+  status: listed
+  notes: 'The citywide pavement condition survey report; likely gives the index name and scale, the network
+    average, condition by band and street class, the survey method and the funding need. Hosted on the city''s
+    document domain. Kinds: measured_condition, backlog, spending. Listed by Discover 2026-12-26 from web
+    search; not opened.'
+- id: salt-lake-city-council-pavement-survey-results
+  name: Results of citywide pavement conditions survey now available
+  publisher: Salt Lake City Council Office
+  source_type: council_document
+  url: https://www.slc.gov/council/results-of-citywide-pavement-conditions-survey-now-available/
+  status: listed
+  notes: 'Council office news item on the citywide survey results; date unconfirmed, probably the 2017 survey.
+    May summarise the average condition and the share of streets in poor condition. Kinds: measured_condition.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: salt-lake-city-engineering-six-year-plan-2019
+  name: Engineering six year plan, executive summary update (May 2019)
+  publisher: Salt Lake City Engineering Division
+  source_type: pavement_report
+  url: https://www.slc.gov/engineering/wp-content/uploads/sites/27/2019/06/Engineering-Six-Year-Plan-Executive-Summary-Update-Combined-May-2019.pdf
+  status: listed
+  notes: 'The six-year street plan; may give the condition index trend, bond and sales tax spending, lane
+    miles planned and the funding gap. Kinds: measured_condition, spending, program_output, backlog. Listed
+    by Discover 2026-12-26 from web search; not opened.'
+- id: salt-lake-city-engineering-six-year-plan-2020
+  name: Engineering six year plan, executive summary transmittal (2020)
+  publisher: Salt Lake City Engineering Division
+  source_type: pavement_report
+  url: https://www.slc.gov/engineering/wp-content/uploads/sites/27/2021/03/Engineering-Six-Year-Plan-Executive-Summary-Transmittal-2020.pdf
+  status: listed
+  notes: 'The 2020 edition of the six-year street plan; compare with the 2019 and 2022 editions for the
+    condition trend. Kinds: measured_condition, spending, program_output, backlog. Listed by Discover 2026-12-26
+    from web search; not opened.'
+- id: salt-lake-city-engineering-six-year-plan-2022
+  name: Engineering six year plan, executive summary transmittal (2022)
+  publisher: Salt Lake City Engineering Division
+  source_type: pavement_report
+  url: https://www.slc.gov/engineering/wp-content/uploads/sites/27/2022/11/Engineering-Six-Year-Plan-Executive-Summary-2022-Transmittal.pdf
+  status: listed
+  notes: 'The 2022 edition of the six-year street plan, the latest found. Kinds: measured_condition, spending,
+    program_output, backlog. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: salt-lake-city-streets-bond-100-projects
+  name: Salt Lake City completes more than 100 projects funded by the voter-approved streets bond (December 2025)
+  publisher: Salt Lake City
+  source_type: agency_page
+  url: https://www.slc.gov/blog/2025/12/02/salt-lake-city-completes-more-than-100-road-and-infrastructure-projects-funded-by-voter-approved-streets-bond/
+  status: listed
+  notes: 'City announcement on the streets bond close-out; may give the bond total, lane miles reconstructed
+    and projects completed. Kinds: program_output, spending. Listed by Discover 2026-12-26 from web search;
+    not opened.'
+- id: salt-lake-city-road-maintenance-page
+  name: Road Maintenance (Asphalt and Concrete)
+  publisher: Salt Lake City Streets Division
+  source_type: agency_page
+  url: https://www.slc.gov/mystreet/services/road-maintenance-asphalt-concrete/
+  status: listed
+  notes: 'Streets Division page on asphalt and concrete maintenance; may describe pothole reporting and a
+    repair standard. Kinds: policy, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: salt-lake-city-pothole-palooza-2023
+  name: Salt Lake City launches week-long Pothole Palooza (April 2023)
+  publisher: Salt Lake City
+  source_type: agency_page
+  url: https://www.slc.gov/blog/2023/04/11/salt-lake-city-launches-week-long-pothole-palooza-to-rapidly-repair-road-damage-citywide/
+  status: listed
+  notes: 'City announcement of a spring pothole repair blitz; may give potholes filled in the prior season
+    and the blitz target. Kinds: program_output, policy. Listed by Discover 2026-12-26 from web search; not
+    opened.'
+- id: salt-lake-city-cip-book-fy26
+  name: FY2026 Capital Improvement Program book
+  publisher: Salt Lake City Finance
+  source_type: budget
+  url: https://www.slcdocs.com/budget/CIPbookFY26.pdf
+  status: listed
+  notes: 'The capital improvement programme for FY2026; street reconstruction and maintenance lines and
+    their funding sources. Kinds: spending. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: salt-lake-city-council-staff-report-fy26-budget
+  name: FY2026 budget council staff report, overview
+  publisher: Salt Lake City Council Office
+  source_type: council_document
+  url: https://www.slcdocs.com/council/WebDoc/FY26_Budget/CouncilStaffReport_Overview.pdf
+  status: listed
+  notes: 'Council staff overview of the FY2026 budget; may cover streets funding and performance measures.
+    Kinds: spending, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: salt-lake-city-kutv-pothole-patrol
+  name: Salt Lake City crews fill potholes in less than a week; many more to go (KUTV)
+  publisher: KUTV
+  source_type: other
+  url: https://kutv.com/news/local/pothole-patrol-salt-lake-city-potholes-2100-south-streets-department-utah-winter-season-spring-road-repair-holes-in-highway
+  status: listed
+  notes: 'Press on a spring repair push; the headline figure (63K) looks unlikely for one week and must
+    be checked against the city''s own figure. Date unconfirmed, probably 2023. Press only. Kinds: program_output.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: salt-lake-city-deseret-palooza-2025
+  name: Salt Lake City relaunches palooza to tackle spring potholes (Deseret News, April 2025)
+  publisher: Deseret News
+  source_type: other
+  url: https://www.deseret.com/utah/2025/04/10/salt-lake-city-relaunches-palooza-to-tackle-pesky-spring-potholes
+  status: listed
+  notes: 'Press on the 2025 pothole blitz; may give potholes filled and the reporting channel. Press only.
+    Kinds: program_output. Listed by Discover 2026-12-26 from web search; not opened.'
