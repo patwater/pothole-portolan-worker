@@ -30,3 +30,109 @@
     program_output. Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: not retrieved,
     robots.txt returned HTTP 403.'
   retrieved: '2026-12-24'
+- id: sj-mtc-pci
+  name: Pavement Condition Index (PCI)
+  publisher: Metropolitan Transportation Commission
+  source_type: statistics_body
+  url: https://mtc.ca.gov/operations/programs-projects/streets-roads-arterials/pavement-condition-index
+  status: listed
+  notes: 'The regional body''s PCI page for Bay Area jurisdictions; likely explains the StreetSaver index,
+    its 0 to 100 scale and the rolling average, and may link the yearly jurisdiction tables. Kinds: measured_condition.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: sj-mtc-pci-table-2022
+  name: PCI table, 2022 data
+  publisher: Metropolitan Transportation Commission
+  source_type: statistics_body
+  url: https://es.mtc.ca.gov/sites/default/files/documents/2023-11/PCI_table-2022_data.pdf
+  status: listed
+  notes: 'The regional table of index scores by city and county for 2022 data, published November 2023;
+    likely gives San Jose''s score, its lane miles and the averaging window. Kinds: measured_condition.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: sj-mtc-pci-table-2021
+  name: PCI table, 2021 data
+  publisher: Metropolitan Transportation Commission
+  source_type: statistics_body
+  url: https://zh-tw.mtc.ca.gov/sites/default/files/documents/2022-11/PCI_table-2021_data.pdf
+  status: listed
+  notes: 'The same table a year earlier, for a second year of the same measure. Kinds: measured_condition.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: sj-mtc-news-pavement-stagnates
+  name: Bay Area pavement earns mid marks as condition of county roads, city streets stagnates
+  publisher: Metropolitan Transportation Commission
+  source_type: statistics_body
+  url: https://mtc.ca.gov/news/bay-area-pavement-earns-mid-marks-condition-county-roads-city-streets-stagnates
+  status: listed
+  notes: 'The regional body''s release on its most recent yearly index, apparently the 2025 one; may give
+    San Jose''s score and the regional average. Kinds: measured_condition. Listed by Discover 2026-12-26
+    from web search; not opened.'
+- id: sj-vitalsigns-pavement
+  name: Vital Signs, street pavement condition
+  publisher: Metropolitan Transportation Commission
+  source_type: statistics_body
+  url: https://vitalsigns.mtc.ca.gov/indicators/street-pavement-condition
+  status: listed
+  notes: 'The regional indicator page; may give a trend for large cities including San Jose. The page may
+    draw its charts with scripts, so the archived copy could hold little text. Kinds: measured_condition.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: sj-vta-tsmp-pavement
+  name: 2025 Transportation System Monitoring Program, street pavement
+  publisher: Santa Clara Valley Transportation Authority
+  source_type: other
+  url: https://www.vta.org/programs/congestion-management-agency/2025-tsmp/street-pavement
+  status: listed
+  notes: 'The county congestion management agency''s monitoring report section on street pavement; may
+    give index scores for San Jose and other county cities. Kinds: measured_condition. Listed by Discover
+    2026-12-26 from web search; not opened.'
+- id: sj-opendata-pci
+  name: Pavement Conditions Index (dataset page)
+  publisher: City of San Jose Open Data
+  source_type: agency_page
+  url: https://data.sanjoseca.gov/dataset/pavement-conditions-index
+  status: listed
+  notes: 'The human landing page of the city''s index dataset; may describe the index, the survey date and
+    the segment fields. Only this page is listed, not the CSV or map resources. Kinds: measured_condition.
+    Listed by Discover 2026-12-26 from web search; not opened.'
+- id: sj-opendata-311
+  name: 311 Service Request Data (dataset page)
+  publisher: City of San Jose Open Data
+  source_type: agency_page
+  url: https://data.sanjoseca.gov/dataset/311-service-request-data
+  status: listed
+  notes: 'The human landing page of the city''s 311 request dataset, with yearly resources; may say whether
+    a pothole request type exists. Only this page is listed: the yearly resources are row-level records.
+    Kinds: reported_demand. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: sj-opendata-paving-archive
+  name: Paving Projects Archive (dataset page)
+  publisher: City of San Jose Open Data
+  source_type: agency_page
+  url: https://data.sanjoseca.gov/dataset/paving-projects-archive
+  status: listed
+  notes: 'The human landing page of the city''s past paving projects dataset; may describe the years and
+    treatment types covered. Kinds: program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+- id: sj-csac-needs-assessment
+  name: Local Streets and Roads Needs Assessment
+  publisher: California State Association of Counties
+  source_type: statistics_body
+  url: https://www.counties.org/ongoing-issue/local-streets-and-roads-needs-assessment/
+  status: listed
+  notes: 'The statewide assessment of local road condition and funding need, done for cities and counties;
+    may give a statewide average index and link the full report. Kinds: measured_condition, backlog. Listed
+    by Discover 2026-12-26 from web search; not opened.'
+- id: sj-spotlight-worst-roads
+  name: Where are the worst roads in San Jose?
+  publisher: San Jose Spotlight
+  source_type: other
+  url: https://sanjosespotlight.com/where-are-the-worst-roads-in-san-jose/
+  status: listed
+  notes: 'Local news on the city''s street condition; may quote the index and the city''s paving figures.
+    Press, a lead only. Kinds: measured_condition, program_output. Listed by Discover 2026-12-26 from web
+    search; not opened.'
+- id: sj-spotlight-backlog
+  name: San Jose's maintenance backlog growing despite major efforts
+  publisher: San Jose Spotlight
+  source_type: other
+  url: https://sanjosespotlight.com/san-joses-maintenance-backlog-growing-despite-major-efforts/
+  status: listed
+  notes: 'Local news on the city''s deferred infrastructure maintenance, likely from the city''s yearly
+    backlog report; may give the pavement share. Press, a lead only. Kinds: backlog. Listed by Discover
+    2026-12-26 from web search; not opened.'
