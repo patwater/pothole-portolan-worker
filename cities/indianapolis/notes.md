@@ -34,3 +34,11 @@ A consolidated city-county regime with a capital plan and a request tracker. Ind
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+11 sources listed, found by web search only; no page was opened. Condition: the Indianapolis MPO's October 2021 Central Indiana local road conditions presentation, which has a DPW section, and the MPO roadway page. State context: Purdue LTAP's Indiana Local Road and Bridge Report of August 2024 and INDOT's Community Crossings grant page. Funding: an IU Public Policy Institute transportation funding report (subject unconfirmed). Press as leads: IBJ on the reported $1 billion annual funding gap, WTHR on road condition and budget, Axios on pothole counts (2025) and patching (2026), WRTV on 157,000 potholes filled, and Mirror Indy on DPW's road budget.
+
+Thin spots. No indy.gov page came up in any search, including site-restricted ones: not the DPW pothole page, the capital plan, the budget book or a performance report. indy.gov may be poorly indexed or may block crawlers; Fetch may meet the same. No audit of street maintenance by the city's Office of Audit and Performance or the State Board of Accounts turned up. The city's Pothole Viewer is an ArcGIS map service of individual Mayor's Action Center requests (gisportal.indy.gov, PotholeViewer/MACRequestsCombined); it serves requests as map features and was not listed (rule 7); no aggregate view turned up. Axios and IBJ may refuse bots or sit behind a paywall. Most of the list is press, so official figures depend on the MPO deck and the Purdue report.
+
+Open after this run: what index and scale the DPW section of the MPO deck uses (PASER is the guess); whether a current DPW capital plan or budget book with resurfacing lines is published as a PDF; whether the city states a pothole repair target.
