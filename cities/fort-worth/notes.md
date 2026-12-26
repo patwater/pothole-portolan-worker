@@ -35,3 +35,11 @@ An audit and bond-programme regime. Fort Worth's Transportation and Public Works
 ## Scout result (2026-12-26)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-26)
+
+12 sources listed, found by web search only; no page was opened. Oversight is the strongest strand: the Department of Internal Audit's July 2018 street maintenance and repairs audit, and two February 2021 audits (street and bridge improvements, concrete street restoration). Condition and funding: TPW's pavement management fee and street maintenance fee pages, a June 5 council presentation on the street maintenance fee and a budget work session deck on street maintenance funding (years unconfirmed), and a Fort Worth street file on NCTCOG's site that came up for the condition index. Budget: the FY2025 adopted budget book and the 2022 bond programme project list. Policy: the TPW services page and CBS Texas on a two-day pothole repair pledge.
+
+Thin spots. No stand-alone pavement condition report turned up; the condition figure will likely come from the audit or the fee presentations. No 311 or MyFW aggregate turned up; no open data request dataset was listed. Tarrant County hosts flipbook copies of the city budget books (citybudgets.tarrantcounty.com); the city's own PDF was listed instead. Several council presentations sit under /files/assets/public/v/1/ addresses, which may change version.
+
+Open after this run: the index name, scale and survey year; whether the two-day repair pledge is current and whether results are reported; whether the street maintenance fee was adopted and which year the June 5 presentation belongs to.
