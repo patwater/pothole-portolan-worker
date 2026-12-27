@@ -35,3 +35,11 @@ An open data regime with a performance culture. Louisville Metro appears to publ
 ## Scout result (2026-12-27)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-27)
+
+12 sources listed, found by web search only; no page was opened. Types: 2 pavement_report, 2 budget, 2 agency_page, 1 open_data_portal, 1 council_document, 2 statistics_body, 2 other (press). The strongest leads are Public Works' own documents: the FY22 three-year paving plan, the 2025 street resurfacing protocol, which may name the condition index and how it is used, and a six-year paving budget update for 2025-26. Metro311 requests are published as yearly datasets; only the Data.gov landing page for 2025 is listed, because the Louisville portal is not on the fetcher's aggregate-only list and a row download is not allowed.
+
+Not found: no Metro audit of paving or pothole repair turned up, and no current report of a pothole response target (the LouieStat programme did not surface). The state Transportation Cabinet reports condition for state routes in the county, which are not Metro streets.
+
+Open after this run: the index, scale and survey year behind the resurfacing protocol; whether any performance report still tracks pothole repair days; whether the 311 portal can be registered for grouped counts in a later fetch policy change (a supervisor decision, not this run's).
