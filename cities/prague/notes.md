@@ -37,3 +37,11 @@ A published-report regime with an agency app. The city's road administration (th
 ## Scout result (2026-12-27)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-27)
+
+Eleven sources listed, found by web search only; no page was opened. The road agency's own publications are the core: TSK annual reports for 2023, 2021 and 2019 (no 2024 edition turned up), and its transport yearbooks for 2024 and 2023 plus an English 2018 edition. All sit on the agency's CDN, which looks stable. A city presentation of the top ten road works for 2025 and an explanatory budget report labelled 2023 may carry spending; a press story gives a headline figure for 2022 maintenance spending as a lead only. Two pages cover the agency's remit and how a district takes defect reports.
+
+Not found: any network condition rating by name (searches for condition classes and road diagnostics returned methodology papers and theses, not Prague results), any published count of defect reports, and any audit office report on road maintenance in Prague. National audit office results came back without titles, so none was listed. The yearbooks are the likeliest place for a condition figure; if they hold none, Prague may end up with program output and spending only.
+
+Open after this run: whether TSK states a condition rating, its scale and survey year; whether repair output is a count or an area; which year and stage the budget report covers. Spending figures in koruna are held under proposal 2026-12-13-001.

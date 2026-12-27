@@ -1,1 +1,99 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+- id: prague-tsk-annual-2023
+  name: TSK Prague, annual report for 2023 (Výroční zpráva TSK za rok 2023)
+  publisher: Technická správa komunikací hl. m. Prahy (TSK)
+  source_type: pavement_report
+  url: https://cdn.tsk-praha.cz/portal/2025/04/Vyrocni_zprava_TSK_za-rok-2023.pdf
+  status: listed
+  notes: 'The road agency''s latest annual report found; likely gives the managed network length, repair
+    and resurfacing output (possibly square metres of patching), maintenance spending and any condition
+    rating. In Czech. Kinds: program_output, spending, measured_condition. Listed by Discover 2026-12-27
+    from web search; not opened.'
+- id: prague-tsk-annual-2021
+  name: TSK Prague, annual report for 2021 (Výroční zpráva TSK za rok 2021)
+  publisher: Technická správa komunikací hl. m. Prahy (TSK)
+  source_type: pavement_report
+  url: https://cdn.tsk-praha.cz/portal/2025/04/Vyrocni_zprava_TSK_za-rok-2021.pdf
+  status: listed
+  notes: 'An earlier annual report, for a second year of the same measures. In Czech. Kinds: program_output,
+    spending. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: prague-tsk-annual-2019
+  name: TSK Prague, annual report for 2019 (Výroční zpráva TSK za rok 2019)
+  publisher: Technická správa komunikací hl. m. Prahy (TSK)
+  source_type: pavement_report
+  url: https://cdn.tsk-praha.cz/portal/2025/04/Vyrocni_zprava_TSK_za-rok-2019.pdf
+  status: listed
+  notes: 'A pre-pandemic annual report, for the trend. In Czech. Kinds: program_output, spending. Listed
+    by Discover 2026-12-27 from web search; not opened.'
+- id: prague-tsk-yearbook-2024
+  name: TSK Prague, transport yearbook for 2024 (Ročenka dopravy za rok 2024)
+  publisher: Technická správa komunikací hl. m. Prahy (TSK)
+  source_type: statistics_body
+  url: https://cdn.tsk-praha.cz/portal/2025/06/TSK-Rocenka-dopravy-za-rok-2024.pdf
+  status: listed
+  notes: 'The yearly transport statistics for Prague; mainly traffic volumes, but may have a chapter on
+    the road network, its condition and maintenance or repair works. In Czech. Kinds: measured_condition,
+    program_output, spending. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: prague-tsk-yearbook-2023
+  name: TSK Prague, transport yearbook for 2023 (Ročenka dopravy 2023)
+  publisher: Technická správa komunikací hl. m. Prahy (TSK)
+  source_type: statistics_body
+  url: https://cdn.tsk-praha.cz/portal/2025/03/udi-rocenka-2023-cz.pdf
+  status: listed
+  notes: 'The previous yearbook, for a second year. In Czech. Kinds: measured_condition, program_output.
+    Listed by Discover 2026-12-27 from web search; not opened.'
+- id: prague-yearbook-2018-en
+  name: TSK Prague, transport yearbook 2018, English edition
+  publisher: Technická správa komunikací hl. m. Prahy (TSK)
+  source_type: statistics_body
+  url: https://cdn.tsk-praha.cz/portal/2025/03/udi-rocenka-2018-en.pdf
+  status: listed
+  notes: 'An English edition of the yearbook; useful for the terms TSK uses for network condition and
+    repairs, and an older year for the trend. Kinds: measured_condition, program_output. Listed by Discover
+    2026-12-27 from web search; not opened.'
+- id: prague-top10-works-2025
+  name: Prague city presentation of the top ten road construction and repair works for 2025
+  publisher: Hlavní město Praha
+  source_type: council_document
+  url: https://eba.praha.eu/documents/d/praha/250205_new_prezentace-top-10-staveb-a-oprav-final
+  status: listed
+  notes: 'A city presentation dated early 2025 of the year''s largest road works; may state the planned
+    repair budget and the number of planned repairs. Kinds: spending, program_output, policy. Listed by
+    Discover 2026-12-27 from web search; not opened.'
+- id: prague-budget-explanatory-2023
+  name: Prague city budget documents, explanatory report part I (dz i 2023)
+  publisher: Hlavní město Praha
+  source_type: budget
+  url: https://praha.eu/documents/d/praha/dz-i-2023
+  status: listed
+  notes: 'An explanatory report (důvodová zpráva) to the city''s 2023 budget or closing account, judging
+    by its title; may give the transport chapter and the funding of TSK for road maintenance. Which year
+    and which stage (plan or outturn) is unknown until opened. In Czech. Kinds: spending. Listed by Discover
+    2026-12-27 from web search; not opened.'
+- id: prague-tsk-en
+  name: TSK Prague, English home page
+  publisher: Technická správa komunikací hl. m. Prahy (TSK)
+  source_type: agency_page
+  url: https://www.tsk-praha.cz/en
+  status: listed
+  notes: 'The road agency''s English page; may describe its remit (which roads it manages) and how defects
+    are reported. Kinds: policy. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: prague-praha1-defect-reporting
+  name: Prague 1 district, reporting road defects (Chci nahlásit závady v komunikacích)
+  publisher: Městská část Praha 1
+  source_type: agency_page
+  url: https://www.praha1.cz/potrebuji-si-vyridit/odbory/chci-nahlasit-zavady-v-komunikacich/
+  status: listed
+  notes: 'A district page on how residents report road defects and which body handles them; likely says
+    which roads belong to the district and which to TSK. Kinds: policy. Listed by Discover 2026-12-27 from
+    web search; not opened.'
+- id: prague-czechdaily-maintenance-2022
+  name: Czech Daily, TSK spent CZK 3.2 billion on road maintenance in 2022
+  publisher: Czech Daily
+  source_type: other
+  url: https://czechdaily.cz/?p=11580
+  status: listed
+  notes: 'Press report with a headline figure for TSK maintenance spending in 2022; a lead to check against
+    TSK''s own annual report, never a claim on its own. Kinds: spending, program_output. Listed by Discover
+    2026-12-27 from web search; not opened.'
