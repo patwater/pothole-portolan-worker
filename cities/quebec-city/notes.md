@@ -36,3 +36,11 @@ A French-language municipal regime with an open data portal and a provincial ass
 ## Scout result (2026-12-27)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-27)
+
+11 sources listed, found by web search only; no page was opened. All are in French. Demand: two city statistics pages of residents' requests, by season and by neighbourhood, which look like aggregate counts by type. Repair: the city's pothole page and the street works hub. Spending: the capital plan (PTI) page, the detailed 2027 budget and the 2027 budget profile, and the city's brief to the provincial pre-budget consultation. Oversight: the auditor general's 2025 report and the list of the auditor general's reports. Perception: the spring 2026 satisfaction survey.
+
+Thin spots. No city road condition index or pavement management report turned up; the province's road condition reports (bilan des chaussées) cover the provincial network, not city streets, and were not listed. The provincial guide for local road intervention plans (PIIRL) concerns smaller municipalities' local roads and was not listed. The pothole datasets on Données Québec that came up are Montreal's (dataset names beginning vmtl), not Quebec City's, and were not listed; one dataset with the same title (id 944e3221) is of unconfirmed publisher and was left out. Whether the auditor general has ever covered streets is unconfirmed.
+
+Open after this run: whether the request statistics pages give pothole counts by year; whether the budget or PTI states a road condition figure, an infrastructure deficit or a repair target; whether an auditor general report covers roads.
