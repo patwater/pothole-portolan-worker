@@ -1,0 +1,87 @@
+- id: rome-acos-sinistri-risarcimenti
+  name: Accidents and damage claims from poor road maintenance (Agenzia per il controllo e la qualità dei servizi pubblici locali)
+  publisher: Agenzia per il controllo e la qualità dei servizi pubblici locali di Roma Capitale
+  source_type: audit
+  url: https://www.agenzia.roma.it/documenti/schede/sinistri_e_risarcimenti_danni_da_mancata_manutenzione_stradale_def.pdf
+  status: listed
+  notes: 'The city''s own services quality agency on accidents and compensation claims caused by poor
+    road maintenance; may give counts of claims, amounts paid and how road maintenance is organised. Year
+    not shown in the search result. Kinds: reported_demand, spending, policy. Listed by Discover 2026-12-27
+    from web search; not opened.'
+- id: rome-acos-annual-report-2024
+  name: Agenzia annual report 2024 on the state of local public services (full)
+  publisher: Agenzia per il controllo e la qualità dei servizi pubblici locali di Roma Capitale
+  source_type: audit
+  url: https://www.agenzia.roma.it/documenti/schede/ra_2024_completa.pdf
+  status: listed
+  notes: 'The agency''s annual report on Rome''s local public services; may hold a roads or mobility section
+    with maintenance figures and resident satisfaction with road surfaces. Kinds: policy, program_output,
+    spending. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: rome-acos-annual-report-2024-mobility
+  name: Agenzia annual report 2024, chapter 4, mobility and transport
+  publisher: Agenzia per il controllo e la qualità dei servizi pubblici locali di Roma Capitale
+  source_type: audit
+  url: https://agenzia.roma.it/documenti/schede/ra_2024_04_mobilita_e_trasporti.pdf
+  status: listed
+  notes: 'The mobility chapter of the same report, smaller to read; may cover road maintenance. Kinds:
+    policy, program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: rome-acos-quality-of-life-2025
+  name: Agenzia quality of life survey 2025, presentation
+  publisher: Agenzia per il controllo e la qualità dei servizi pubblici locali di Roma Capitale
+  source_type: audit
+  url: https://www.agenzia.roma.it/documenti/schede/presentazione_qualitae_768_della_vita_2025_definitiva.pdf
+  status: listed
+  notes: 'The agency''s resident survey; may report satisfaction with road maintenance. A perception survey
+    is neither reported demand nor measured condition, and must be labelled as such. Kinds: other. Listed
+    by Discover 2026-12-27 from web search; not opened.'
+- id: rome-acos-segnalazioni-2021
+  name: Agenzia report on residents' reports and complaints, 2021
+  publisher: Agenzia per il controllo e la qualità dei servizi pubblici locali di Roma Capitale
+  source_type: audit
+  url: https://www.agenzia.roma.it/documenti/schede/report_segnalazioni_2021_def.pdf
+  status: listed
+  notes: 'An aggregate report on complaints received about public services; may count road surface reports.
+    Kinds: reported_demand. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: rome-giubileo-programma-interventi
+  name: Jubilee 2025 programme of works
+  publisher: Commissario straordinario per il Giubileo 2025 (commissari.gov.it)
+  source_type: budget
+  url: https://commissari.gov.it/media/flem5bio/giubileo2025_programma_interventi.pdf
+  status: listed
+  notes: 'The national commissioner''s list of Jubilee works with amounts; may include road resurfacing
+    on the main network with funding per item. One-off money, to be kept apart from regular maintenance.
+    Kinds: spending, program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: rome-rapporto-alla-citta-2025
+  name: Mayor's report to the city, November 2025
+  publisher: Roma Capitale (copy hosted by autobusweb.com)
+  source_type: council_document
+  url: https://www.autobusweb.com/wp-content/uploads/2025/11/4_rapporto_alla_citta_7_novembre_2025_compressed.pdf
+  status: listed
+  notes: 'The administration''s own account of its work, on a trade press site rather than the city''s
+    domain; may give kilometres of roads resurfaced and money spent. Treat its figures as the city''s
+    own statements. Kinds: program_output, spending. Listed by Discover 2026-12-27 from web search; not
+    opened.'
+- id: rome-agi-buche-costo-2025
+  name: Potholes cost the City of Rome 1 million euro a year (AGI, May 2025)
+  publisher: AGI
+  source_type: other
+  url: https://www.agi.it/cronaca/news/2025-05-30/le-buche-di-roma-costano-ogni-anno-1-milione-di-euro-al-comune-31646942/
+  status: listed
+  notes: 'Journalism: a lead only. Points to the city''s compensation claims for road damage. Kinds: spending.
+    Listed by Discover 2026-12-27 from web search; not opened.'
+- id: rome-fanpage-800km-2026
+  name: The plan to resurface Rome's main roads, 800 km by 2026 (Fanpage)
+  publisher: Fanpage.it
+  source_type: other
+  url: https://www.fanpage.it/roma/limponente-piano-di-rifacimento-di-tutte-le-piu-importanti-strade-di-roma-800km-entro-il-2026/
+  status: listed
+  notes: 'Journalism: a lead only. Reports the administration''s resurfacing target for the main network.
+    Kinds: policy, program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: rome-autoit-emergenza-2026
+  name: Rome, capital of potholes, the road emergency continues in 2026 (auto.it, January 2026)
+  publisher: auto.it
+  source_type: other
+  url: https://www.auto.it/news/attualita/2026/01/29-8613715/roma_capitale_delle_buche_nel_2026_resta_lemergenza_strade
+  status: listed
+  notes: 'Journalism: a lead only. Kinds: reported_demand, policy. Listed by Discover 2026-12-27 from web
+    search; not opened.'
