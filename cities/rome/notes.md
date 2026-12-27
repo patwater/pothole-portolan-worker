@@ -35,3 +35,13 @@ An Italian audit and budget regime with famously visible potholes. Roma Capitale
 ## Scout result (2026-12-27)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-27)
+
+10 sources listed, found by web search only; no page was opened. By type: 5 audit, 1 budget, 1 council_document, 3 other. The strongest lead is the city's own services quality agency (Agenzia per il controllo e la qualità dei servizi pubblici locali di Roma Capitale, agenzia.roma.it): a report on accidents and compensation claims from poor road maintenance, its 2024 annual report in full and its mobility chapter, its 2025 quality of life survey and a 2021 report on residents' complaints. Spending and output come from the Jubilee 2025 programme of works on the national commissioner's site and the mayor's November 2025 report to the city, which was found only on a trade press site. Press gives leads on compensation costs and on the plan to resurface 800 km of main roads by 2026.
+
+Open after this run:
+- No page on the city's own site (comune.roma.it) came up in any search, for the infrastructure department, the budget or the DUP; the site may be poorly indexed or may turn away bots. A copy of the report to the city on the city's domain would be better than the trade press copy.
+- No ANAC or Corte dei conti document specific to Rome's road maintenance was confirmed; ANAC search results were opaque document ids and were not listed.
+- No road condition survey of the main network turned up. Condition is likely to be missing; spending, program output and compensation claims look like the strongest strands.
+- The agency's claims report has no year in its search result.
