@@ -36,3 +36,11 @@ A national-grant regime with a shared pavement system. Cork City Council appears
 ## Scout result (2026-12-27)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-27)
+
+12 sources listed, found by web search only; no page was opened. Condition: the NOAC Performance Indicators Report 2023 (a copy hosted on a county council's site) and the national indicator trend report for 2014 to 2019, whose roads indicators should give the share of regional and local roads in each PSCI band by authority. Spending: the council's adopted budgets for 2026 and 2025, its 2026 budget release, the audited annual financial statement for 2024, the local government auditor's statutory audit report for 2024, and the Department of Transport's 2026 roads grant announcement. Output: the council's annual reports page. Press as leads: the Irish Examiner on the 2026 resurfacing programme, and two Echo reports on pothole reports and pothole damage claims.
+
+Thin spots. No noac.ie copy of a recent indicators report came up, and no 2024 or 2025 edition was found by title; Fetch should prefer a noac.ie copy if a later Discover finds one. No council page for reporting potholes, no pothole count from the council itself, and no roads programme or schedule of works for the city turned up; council meeting agendas may hold the roads programme but none was identified by subject. Many results were Cork County Council's (corkcoco.ie), a separate authority, and none was listed. The Irish Examiner and the Echo may refuse bots or sit behind a paywall. MapRoad data itself is not public as far as searches show.
+
+Open after this run: which PSCI bands and years the NOAC reports give for Cork City; whether the indicators split the network before and after the 2019 boundary extension; whether any council source gives a pothole count or repair target.
