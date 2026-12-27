@@ -1,0 +1,110 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+- id: cork-adopted-budget-2026
+  name: Cork City Council adopted budget 2026
+  publisher: Cork City Council
+  source_type: budget
+  url: https://www.corkcity.ie/media/n5ub5hgl/2026-adopted-budget-final.pdf
+  status: listed
+  notes: 'The adopted annual budget; the Roads, Transportation and Safety division tables may give spending
+    on regional and local road maintenance and improvement, and the share funded by state grants. Kinds:
+    spending. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: cork-adopted-budget-2025
+  name: Cork City Council adopted budget 2025
+  publisher: Cork City Council
+  source_type: budget
+  url: https://corkcity.ie/media/t0xpbojq/adopted-budget-2025-final-171224.pdf
+  status: listed
+  notes: 'The prior adopted budget, for a second year of the same roads lines and for the outturn of the
+    year before. Kinds: spending. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: cork-budget-2026-news
+  name: Cork City Council to invest 362.2m in service delivery next year as 2026 budget approved
+  publisher: Cork City Council
+  source_type: budget
+  url: https://www.corkcity.ie/en/council-services/news-room/latest-news/cork-city-council-to-invest-3622m-in-service-delivery-next-year-as-2026-budget-approved/
+  status: listed
+  notes: 'Council news release on the 2026 budget; may name the roads allocation. Kinds: spending. Listed
+    by Discover 2026-12-27 from web search; not opened.'
+- id: cork-afs-2024
+  name: Cork City Council audited annual financial statement 2024
+  publisher: Cork City Council
+  source_type: audit
+  url: https://www.corkcity.ie/media/52zlwx42/afs-audited-2024-final.pdf
+  status: listed
+  notes: 'Audited accounts for 2024; the division expenditure tables may give actual spending on road maintenance
+    and improvement, as distinct from budgeted. Kinds: spending. Listed by Discover 2026-12-27 from web search;
+    not opened.'
+- id: cork-statutory-audit-report-2024
+  name: Cork City Council statutory audit report 2024
+  publisher: Local Government Audit Service, Department of Housing, Local Government and Heritage
+  source_type: audit
+  url: https://www.gov.ie/ga/an-roinn-tith%C3%ADochta-rialtais-%C3%A1it%C3%BAil-agus-oidhreachta/foilseachain/cork-city-council-statutory-audit-report-2024/
+  status: listed
+  notes: 'The local government auditor''s report on the council''s 2024 accounts; may comment on roads spending,
+    grant use or public liability claims. The page is on the Irish-language path of gov.ie and may link
+    the report PDF. Kinds: spending, policy. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: cork-noac-pi-report-2023
+  name: NOAC Performance Indicators Report 2023
+  publisher: National Oversight and Audit Commission (copy hosted by Monaghan County Council)
+  source_type: statistics_body
+  url: https://monaghan.ie/corporateservices/wp-content/uploads/sites/9/2024/11/20240918-NOAC-PI-Report-2023-1.pdf
+  status: listed
+  notes: 'The national report of local authority performance indicators for 2023; the roads indicators
+    may give, for Cork City Council, the share of regional and local roads surveyed and the share in each
+    PSCI band, kilometres strengthened or resurfaced and the cost per square metre. A council-hosted copy
+    of a NOAC publication; prefer a noac.ie copy if one turns up. Kinds: measured_condition, program_output,
+    spending. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: cork-national-pi-trend-report-2014-2019
+  name: National performance indicator trend report 2014 to 2019
+  publisher: Local Government Management Agency (localgov.ie)
+  source_type: statistics_body
+  url: https://localgov.ie/sites/default/files/2024-04/national-performance-indicator-trend-report-2014-2019.pdf
+  status: listed
+  notes: 'A trend report of the local authority indicators over six years; may give Cork City''s road condition
+    shares by PSCI band across the 2019 boundary change. Kinds: measured_condition, program_output. Listed
+    by Discover 2026-12-27 from web search; not opened.'
+- id: cork-dot-regional-local-roads-2026
+  name: Ministers for Transport announce over 1.5 billion for national, regional and local roads
+  publisher: Department of Transport
+  source_type: budget
+  url: https://www.gov.ie/en/department-of-transport/press-releases/ministers-for-transport-announce-over-15-billion-for-national-regional-and-local-roads/
+  status: listed
+  notes: 'The 2026 roads grant announcement; may give or link the regional and local road grant to Cork
+    City Council by scheme (restoration improvement, restoration maintenance). Year of the release to confirm
+    as 2026. Kinds: spending. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: cork-annual-reports
+  name: Cork City Council annual reports
+  publisher: Cork City Council
+  source_type: agency_page
+  url: https://www.corkcity.ie/en/council-services/public-info/publications/annual-reports/
+  status: listed
+  notes: 'The list of the council''s annual reports; the roads section of each may give kilometres resurfaced,
+    potholes repaired and grant spending. Kinds: program_output, spending. Listed by Discover 2026-12-27
+    from web search; not opened.'
+- id: cork-examiner-resurfacing-2026
+  name: Cork City Council to spend over 6m resurfacing more than 40 roads in 2026 (Irish Examiner)
+  publisher: Irish Examiner
+  source_type: other
+  url: https://www.irishexaminer.com/news/munster/arid-41774234.html
+  status: listed
+  notes: 'Press report on the council''s 2026 resurfacing programme; may give the amount, the number of roads
+    and the funding source. Secondhand. Kinds: spending, program_output. Listed by Discover 2026-12-27 from
+    web search; not opened.'
+- id: cork-echo-pothole-complaints-surge
+  name: Pothole complaints surge nationwide with 14,000 reports in Cork alone (Echo)
+  publisher: The Echo (Cork)
+  source_type: other
+  url: https://www.echolive.ie/nationalnews/arid-41658587.html
+  status: listed
+  notes: 'Press report on pothole reports nationally; the Cork figure may cover the county or a national
+    reporting route rather than Cork City Council. Secondhand; confirm the area, period and source. Kinds:
+    reported_demand. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: cork-echo-pothole-claims
+  name: Cork City Council pays out 10k on 150 pothole claims over 18 months (Echo)
+  publisher: The Echo (Cork)
+  source_type: other
+  url: https://www.echolive.ie/corknews/arid-40100111.html
+  status: listed
+  notes: 'Press report on pothole damage claims against the city council; may give the number of claims,
+    the amount paid and the period. Secondhand; date of the article unconfirmed. Kinds: spending, reported_demand.
+    Listed by Discover 2026-12-27 from web search; not opened.'
