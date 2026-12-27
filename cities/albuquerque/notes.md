@@ -33,3 +33,11 @@ A sparse to mixed regime. Albuquerque appears to run a 311 Citizen Contact Cente
 ## Scout result (2026-12-27)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-27)
+
+12 sources listed, found by web search only; no page was opened. Types: 2 budget, 2 audit, 1 council_document, 4 agency_page, 3 other (a 2004 progress indicator, the 2024 year in review and a state report card). Funding documents are the strongest current strand: the street projects of the 2025 bond cycle and the 2025 capital request summary. Condition evidence found so far is old: a 2008 department briefing on street maintenance and rehabilitation and a 2004 progress report indicator. The Office of Internal Audit has an asset management audit (23-101) whose scope is unconfirmed.
+
+Not listed: the department publishes a street conditions map layer on its ArcGIS server, which suggests a current condition rating exists, but map and feature services are not listed under the fetch rules; a published summary of it would be the lead to look for. A 311 service request map service also exists and is not listed for the same reason. Several cabq.gov document addresses carry spaces, written here as %20.
+
+Open after this run: whether a current pavement condition index is published outside the map layer, and from which survey year; whether 311 performance reports break out pothole requests; what audit 23-101 covers. Albuquerque may be thin on current condition and response time figures.

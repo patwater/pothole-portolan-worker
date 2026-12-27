@@ -1,1 +1,84 @@
-[]
+- id: abq-street-bonds-2025
+  name: Street bond projects, 2025 cycle
+  publisher: City of Albuquerque Department of Municipal Development
+  source_type: budget
+  url: https://www.cabq.gov/municipaldevelopment/documents/2025-street-bonds.pdf/@@download/file/2025%20Street%20Bonds.pdf
+  status: listed
+  notes: 'The street projects in the 2025 general obligation bond programme; may give amounts for rehabilitation and reconstruction. Planned, not spent. Kinds: spending. Listed by Discover 2026-12-27 from web search; not opened (spaces in the search result address are written as %20).'
+- id: abq-cip-request-summary-2025
+  name: 2025 initial capital request summary, after the staff review committee
+  publisher: City of Albuquerque Department of Municipal Development
+  source_type: budget
+  url: https://www.cabq.gov/municipaldevelopment/documents/2025-initial-request-summary-post-src.pdf/@@download/file/2025%20Initial%20Request%20Summary%20Post%20SRC.pdf
+  status: listed
+  notes: 'Capital requests for the 2025 bond cycle; may show street maintenance and rehabilitation requests against what was recommended. Requests, not appropriations. Kinds: spending, backlog. Listed by Discover 2026-12-27 from web search; not opened (spaces written as %20).'
+- id: abq-oia-asset-management-23-101
+  name: Asset management audit report 23-101
+  publisher: City of Albuquerque Office of Internal Audit
+  source_type: audit
+  url: https://cabq.gov/audit/documents/23-101_asset_management_report.pdf/@@download/file/23-101_Asset_Management_Report.pdf
+  status: listed
+  notes: 'An internal audit of asset management; scope unconfirmed, and it may or may not cover streets and pavement. Read the scope first. Kinds: policy, backlog. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: abq-oia-fy25-annual-report
+  name: Office of Internal Audit FY25 annual report
+  publisher: City of Albuquerque Office of Internal Audit
+  source_type: audit
+  url: https://www.cabq.gov/audit/documents/office-of-internal-audit-fy25_annual_report.pdf
+  status: listed
+  notes: 'Annual report listing the audits of the year; may show whether street maintenance or the Department of Municipal Development was audited. Kinds: policy. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: abq-dmd-street-maintenance-2008
+  name: Street maintenance and rehabilitation briefing to the transportation task force (June 2008)
+  publisher: City of Albuquerque Department of Municipal Development
+  source_type: council_document
+  url: https://www.cabq.gov/council/documents/21st-century-transportation-task-force/6.11.08.street_maintenance_and_rehab.dmd.pdf/@@download/file/6.11.08.Street%20Maintenance%20and%20Rehab.DMD.pdf
+  status: listed
+  notes: 'A department briefing to a council task force in 2008; may give the condition index then in use, network condition, backlog and funding. Historical. Kinds: measured_condition, backlog, spending. Listed by Discover 2026-12-27 from web search; not opened (spaces written as %20).'
+- id: abq-progress-report-streets-2004
+  name: Albuquerque progress report 2004, street indicator
+  publisher: City of Albuquerque Indicators Progress Commission
+  source_type: other
+  url: https://www.cabq.gov/progress/2004-progress-report/2004-documents/street.pdf
+  status: listed
+  notes: 'A community indicator on street condition from the 2004 progress report; may give a share of streets by condition rating and its source. Historical. Kinds: measured_condition. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: abq-municipal-development
+  name: Department of Municipal Development
+  publisher: City of Albuquerque
+  source_type: agency_page
+  url: https://cabq.gov/municipaldevelopment
+  status: listed
+  notes: 'Department home page; may link street maintenance, pavement management and repair figures. Kinds: policy, program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: abq-dmd-faq
+  name: Municipal Development frequently asked questions
+  publisher: City of Albuquerque Department of Municipal Development
+  source_type: agency_page
+  url: https://cabq.gov/municipaldevelopment/frequently-asked-questions
+  status: listed
+  notes: 'May state how potholes are reported and the repair target. Kinds: policy, response_time. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: abq-street-repair-request
+  name: Street repair request
+  publisher: City of Albuquerque Department of Municipal Development
+  source_type: agency_page
+  url: https://www.cabq.gov/municipaldevelopment/residents/street-repair-request
+  status: listed
+  notes: 'How to request a street or pothole repair; may state a repair target. Kinds: policy, response_time. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: abq-311-performance-reports
+  name: 311 performance reports
+  publisher: City of Albuquerque 311 Community Contact Center
+  source_type: agency_page
+  url: https://www.cabq.gov/311/abq311/performance-reports
+  status: listed
+  notes: 'Index of 311 performance reports; may give call and case volumes and resolution times, possibly by request type. Kinds: reported_demand, response_time. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: abq-mayor-year-in-review-2024
+  name: 2024 year in review
+  publisher: City of Albuquerque Mayor's Office
+  source_type: other
+  url: https://cabq.gov/mayor/documents/2024-yir_draft_dnp_sd-1.pdf
+  status: listed
+  notes: 'The mayor''s 2024 year in review, apparently a draft file; may give potholes filled and lane miles paved. Promotional; use with a departmental source where one exists. Kinds: program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: abq-asce-nm-roads
+  name: New Mexico infrastructure report card, roads
+  publisher: American Society of Civil Engineers, New Mexico Section
+  source_type: other
+  url: https://sections.asce.org/nm/sites/sections.asce.org.nm/files/Roads.pdf
+  status: listed
+  notes: 'The roads chapter of the state infrastructure report card; may give statewide and urban road condition and possibly Albuquerque figures. Context only. Year unconfirmed. Kinds: measured_condition, spending. Listed by Discover 2026-12-27 from web search; not opened.'
