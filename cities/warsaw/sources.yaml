@@ -1,1 +1,95 @@
-[]
+- id: warsaw-zdm-annual-report-2025
+  name: ZDM annual report 2025 (Raport roczny ZDM 2025)
+  publisher: Zarząd Dróg Miejskich w Warszawie
+  source_type: council_document
+  url: https://zdm.waw.pl/wp-content/uploads/2026/02/Raport_Roczny_ZDM__2025_PL_online-1.pdf
+  status: listed
+  notes: 'The roads authority''s annual report, in Polish; may give road length managed, potholes or square
+    metres patched, resurfacing, spending, and any pavement condition assessment. Kinds: program_output,
+    spending, measured_condition. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: warsaw-zdm-annual-report-2025-en
+  name: ZDM annual report 2025, English edition
+  publisher: Zarząd Dróg Miejskich w Warszawie
+  source_type: council_document
+  url: https://zdm.waw.pl/wp-content/uploads/2026/02/Annual-report_ZDM-_2025_ENG_M.pdf
+  status: listed
+  notes: 'The English edition of the same report, to check translations of terms; the Polish edition is
+    the primary source. Kinds: program_output, spending. Listed by Discover 2026-12-27 from web search;
+    not opened.'
+- id: warsaw-zdm-annual-report-2024
+  name: ZDM annual report 2024 (Raport ZDM 2024)
+  publisher: Zarząd Dróg Miejskich w Warszawie
+  source_type: council_document
+  url: https://zdm.waw.pl/wp-content/uploads/2025/03/Raport-ZDM_2024__PL-online.pdf
+  status: listed
+  notes: 'The previous annual report, for a second year of the same measures. Kinds: program_output, spending.
+    Listed by Discover 2026-12-27 from web search; not opened.'
+- id: warsaw-zdm-annual-report-2023
+  name: ZDM annual report 2023 (Raport roczny ZDM 2023)
+  publisher: Zarząd Dróg Miejskich w Warszawie
+  source_type: council_document
+  url: https://zdm.waw.pl/wp-content/uploads/2024/05/Raport-roczny-ZDM_2023_PL__Online-1.pdf
+  status: listed
+  notes: 'A third year of the same measures. Kinds: program_output, spending. Listed by Discover 2026-12-27
+    from web search; not opened.'
+- id: warsaw-zdm-annual-report-2022
+  name: ZDM annual report 2022 (Raport ZDM 2022)
+  publisher: Zarząd Dróg Miejskich w Warszawie
+  source_type: council_document
+  url: https://zdm.waw.pl/wp-content/uploads/2023/06/Raport-ZDM_2022__PL__Online.pdf
+  status: listed
+  notes: 'A fourth year, for the trend. Kinds: program_output, spending. Listed by Discover 2026-12-27
+    from web search; not opened.'
+- id: warsaw-19115-drogownictwo
+  name: Warsaw 19115 contact centre, roads information page (Drogownictwo)
+  publisher: Miejskie Centrum Kontaktu Warszawa 19115
+  source_type: agency_page
+  url: https://warszawa19115.pl/szukasz-informacji/transport-publiczny-drogownictwo/drogownictwo
+  status: listed
+  notes: 'The contact centre''s page on road matters; may say how road defects are reported, which body
+    repairs them and in what time. Kinds: policy, response_time. Listed by Discover 2026-12-27 from web
+    search; not opened.'
+- id: warsaw-19115-brochure
+  name: Warsaw 19115 brochure
+  publisher: Miejskie Centrum Kontaktu Warszawa 19115
+  source_type: agency_page
+  url: https://warszawa19115.pl/documents/20184/13554641/Broszura%2B19115.pdf/4b8c3585-e2e1-3e72-a67e-193e30f667f4?t=1741169736294
+  status: listed
+  notes: 'A brochure on the contact centre; may give total report counts or the most common categories.
+    Kinds: reported_demand. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: warsaw-budget-execution-report
+  name: Report on the execution of the City of Warsaw budget (Sprawozdanie z wykonania budżetu)
+  publisher: Miasto Stołeczne Warszawa (BIP)
+  source_type: budget
+  url: https://bip.warszawa.pl/documents/52453/46355570/Sprawozdaniezwykonaniabud%C5%BC.pdf/ceb3bd01-7be5-9614-18e3-06f9030701e3
+  status: listed
+  notes: 'The city''s budget execution report on its public information bulletin; year not shown in the
+    search result. May give spending on road maintenance under the transport chapter. Kinds: spending.
+    Listed by Discover 2026-12-27 from web search; not opened.'
+- id: warsaw-nik-k-24-002
+  name: NIK audit K/24/002, information on audit results (2025)
+  publisher: Najwyższa Izba Kontroli
+  source_type: audit
+  url: https://www.nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,kin~k_24_002_202504091009271744186167~id0~01,typ,k.pdf
+  status: listed
+  notes: 'A 2025 report by the Supreme Audit Office''s infrastructure department that came first in searches
+    for audits of ZDM and of Warsaw road maintenance; its subject and whether it covers Warsaw are not
+    confirmed from search. Kinds: depends on content. Listed by Discover 2026-12-27 from web search; not
+    opened.'
+- id: warsaw-nik-p-24-018
+  name: NIK post-audit statement P/24/018 by the Warsaw delegation (2024)
+  publisher: Najwyższa Izba Kontroli
+  source_type: audit
+  url: https://bip.nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lwa~p_24_018_202408261441481724676108~id1~01,typ,kj.pdf
+  status: listed
+  notes: 'A post-audit statement by NIK''s Warsaw delegation that came up in searches for audits of road
+    maintenance by ZDM; its subject and audited body are not confirmed from search. Kinds: depends on content.
+    Listed by Discover 2026-12-27 from web search; not opened.'
+- id: warsaw-se-zdm-year-summary
+  name: Officials show what they did last year, some figures are records (Super Express)
+  publisher: Super Express (se.pl)
+  source_type: other
+  url: https://www.se.pl/warszawa/urzednicy-pokazuja-co-zrobili-w-ubieglym-roku-niektore-dane-sa-rekordowe-aa-EZJb-rjen-4bPR.html
+  status: listed
+  notes: 'Journalism: a lead only. Appears to summarise a ZDM annual report, including repairs of road
+    defects. Kinds: program_output. Listed by Discover 2026-12-27 from web search; not opened.'

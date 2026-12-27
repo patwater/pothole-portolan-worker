@@ -34,3 +34,16 @@ A Polish regime with a city contact centre and a roads authority. Warsaw's city 
 ## Scout result (2026-12-27)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-27)
+
+11 sources listed, found by web search only; no page was opened. By type: 5 council_document, 2 agency_page, 1 budget, 2 audit, 1 other. The roads authority (ZDM) is the core: annual reports for 2022 to 2025 in Polish, plus the 2025 English edition for checking terms. They are the likeliest place for repairs of road defects, resurfacing, spending and any condition assessment. The 19115 contact centre's roads page and brochure may say how defects are reported and give report counts. The city's budget execution report on its public information bulletin (bip.warszawa.pl) may give road maintenance spending, but its year is not known from search. Two Supreme Audit Office (NIK) documents came up in searches for audits of ZDM; neither subject is confirmed.
+
+Open after this run:
+- Whether the ZDM reports include a pavement condition survey, and with what index and classes.
+- Whether 19115 publishes counts of road defect reports in aggregate; the city's open data API for 19115 returns individual reports and was not listed (rule 7).
+- What the two NIK documents audit; if neither covers Warsaw's roads, they should be dropped after Fetch.
+- The year of the budget execution report; the district reports on the same bulletin were not listed.
+- National road condition reports from GDDKiA cover national roads, not city streets, and were not listed.
+
+Older ZDM reports (2015, 2018 to 2021) also turned up and are leads for a longer trend.
