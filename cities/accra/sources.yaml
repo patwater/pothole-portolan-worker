@@ -1,1 +1,113 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+- id: accra-dur-annual-2024
+  name: Department of Urban Roads, 2024 Annual Report
+  publisher: Department of Urban Roads, Ghana
+  source_type: pavement_report
+  url: https://dur.gov.gh/wp-content/uploads/2025/03/2024-Annual-Report.pdf
+  status: listed
+  notes: 'The urban roads department''s latest annual report; likely gives the urban road condition mix
+    (good, fair, poor) by metropolitan area, routine maintenance and pothole patching output, and Road
+    Fund releases, possibly broken out for Accra. Kinds: measured_condition, program_output, spending.
+    Listed by Discover 2026-12-27 from web search; not opened.'
+- id: accra-dur-annual-2023
+  name: Department of Urban Roads, 2023 Annual Report
+  publisher: Department of Urban Roads, Ghana
+  source_type: pavement_report
+  url: https://dur.gov.gh/wp-content/uploads/2025/03/2023-Anual-Report.pdf
+  status: listed
+  notes: 'The previous annual report (the file name misspells annual), for a second year of the same measures.
+    Kinds: measured_condition, program_output, spending. Listed by Discover 2026-12-27 from web search;
+    not opened.'
+- id: accra-dur-annual-2022
+  name: Department of Urban Roads, 2022 Annual Report
+  publisher: Department of Urban Roads, Ghana
+  source_type: pavement_report
+  url: https://dur.gov.gh/wp-content/uploads/2024/03/2022-Annual-Report.pdf
+  status: listed
+  notes: 'An earlier annual report, for the trend; reports for 2020 and 2021 also turned up on the same
+    site if more years are wanted. Kinds: measured_condition, program_output. Listed by Discover 2026-12-27
+    from web search; not opened.'
+- id: accra-gha-road-condition-2018
+  name: Ghana Highway Authority, report on 2018 road condition
+  publisher: Ghana Highway Authority
+  source_type: pavement_report
+  url: https://highways.gov.gh/yearly_report/2018
+  status: listed
+  notes: 'The highway authority''s yearly condition report for trunk roads; may break the condition mix
+    out by region, including Greater Accra. Trunk roads only, not the urban network. A 2019 edition also
+    turned up on the same site. Kinds: measured_condition. Listed by Discover 2026-12-27 from web search;
+    not opened.'
+- id: accra-morh-pbb-2025
+  name: Ministry of Roads and Highways, programme based budget estimates for 2025
+  publisher: Ministry of Finance, Ghana
+  source_type: budget
+  url: https://mofep.gov.gh/sites/default/files/pbb-estimates/2025/2025-PBB-MRH.pdf
+  status: listed
+  notes: 'The roads ministry''s budget estimates; likely state the national road condition mix by agency
+    as a baseline and target, the urban roads department''s allocation, and maintenance output targets.
+    National, not Accra alone. Kinds: measured_condition, spending, program_output, policy. Listed by Discover
+    2026-12-27 from web search; not opened.'
+- id: accra-morh-pbb-2026
+  name: Ministry of Roads and Highways, programme based budget estimates for 2026
+  publisher: Ministry of Finance, Ghana
+  source_type: budget
+  url: https://www.mofep.gov.gh/sites/default/files/pbb-estimates/2026/2026-PBB-MRH.pdf
+  status: listed
+  notes: 'The next year''s estimates, which may report 2025 outturn against targets. Kinds: measured_condition,
+    spending, program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: accra-ama-composite-budget-2025
+  name: Accra Metropolitan Assembly, composite budget for 2025
+  publisher: Ministry of Finance, Ghana
+  source_type: budget
+  url: https://mofep.gov.gh/sites/default/files/composite-budget/2025/GR/Accra.pdf
+  status: listed
+  notes: 'The metropolitan assembly''s budget, filed with the finance ministry; may have a roads or infrastructure
+    programme with planned spending and past performance on road works in the assembly''s area. Covers
+    the assembly''s area only, not Greater Accra. Kinds: spending, program_output. Listed by Discover 2026-12-27
+    from web search; not opened.'
+- id: accra-ama-narrative-2026
+  name: Accra Metropolitan Assembly, 2026 budget narrative statement
+  publisher: Accra Metropolitan Assembly
+  source_type: budget
+  url: https://ama.gov.gh/documents/2026_NARRATIVE_STATEMENT.pdf
+  status: listed
+  notes: 'The assembly''s own budget statement for 2026; may report 2025 road works and plans. Kinds:
+    spending, program_output, policy. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: accra-morh-mtdp-2026-2029
+  name: Ministry of Roads and Highways, medium-term development plan 2026 to 2029
+  publisher: National Development Planning Commission, Ghana
+  source_type: other
+  url: https://ndpc.gov.gh/media/Ministry_of_Roads_and_Highways_2026-2029_MTDP.pdf
+  status: listed
+  notes: 'The roads ministry''s four-year plan; likely states the baseline road condition mix and maintenance
+    backlog, possibly with urban roads separate. Kinds: measured_condition, backlog, policy. Listed by Discover
+    2026-12-27 from web search; not opened.'
+- id: accra-auditor-general-mda-2022
+  name: Auditor-General, report on the public accounts of Ghana, ministries, departments and agencies,
+    year to December 2022
+  publisher: Ghana Audit Service
+  source_type: audit
+  url: https://audit.gov.gh/files/audit_reports/Report_of_the_Auditor-General_on_the_Public_Accounts_of_Ghana_%E2%80%93_Ministries,_Departments_and_other_Agencies_for_the_year_ended_31_December_2022.pdf
+  status: listed
+  notes: 'The national audit of central government bodies; may have findings on the roads ministry and
+    the urban roads department, including its Accra office. Long; only the roads sections matter. Kinds:
+    policy, spending. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: accra-graphic-urban-roads-repairs
+  name: Graphic Online, Urban Roads Dept begins fixing Accra roads
+  publisher: Graphic Communications Group
+  source_type: other
+  url: https://graphic.com.gh/news/general-news/urban-roads-dept-begins-fixing-accra-roads.html
+  status: listed
+  notes: 'Press report on a pothole repair drive in Accra; may give the number of roads or kilometres covered
+    and the funding. A lead only, never a claim on its own. Kinds: program_output, spending. Listed by Discover
+    2026-12-27 from web search; not opened.'
+- id: accra-myjoy-maintenance-funding-gap
+  name: MyJoyOnline, Ghana road maintenance funding gap, only 37 percent of needs met (World Bank)
+  publisher: Multimedia Group
+  source_type: other
+  url: https://www.myjoyonline.com/ghanas-road-maintenance-funding-gap-deepens-as-only-37-of-needs-met-world-bank/
+  status: listed
+  notes: 'Press report of a World Bank finding on national road maintenance funding against need; a lead
+    to the World Bank document itself. National, never a claim on its own. Kinds: spending, backlog. Listed
+    by Discover 2026-12-27 from web search; not opened.'

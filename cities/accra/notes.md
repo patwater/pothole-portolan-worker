@@ -37,3 +37,11 @@ A sparse-data regime with national road statistics. Urban roads in Accra appear 
 ## Scout result (2026-12-27)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-27)
+
+Twelve sources listed, found by web search only; no page was opened. The richest lead is the Department of Urban Roads' annual reports for 2024, 2023 and 2022 (2020 and 2021 also exist on the same site), which may give the urban road condition mix and pothole patching output by metropolitan area. The roads ministry's programme based budgets for 2025 and 2026 and its 2026 to 2029 development plan may give the national condition mix by agency; the highway authority's 2018 condition report covers trunk roads, perhaps by region. The Accra Metropolitan Assembly's 2025 composite budget and its 2026 narrative statement cover the assembly's own area. The Auditor-General's 2022 report on ministries and agencies may have roads findings. Two press stories are leads only.
+
+Left out on purpose: press stories about an audit finding against named officials of the department's Accra office (they name individuals), and a press story whose address carries a currency sign.
+
+Not found: any complaints channel publishing counts, which fits the sparse-data hypothesis. Open after this run: whether the department's reports break condition out for Accra; how the assembly's area relates to the department's Accra office; whether the highway authority's page holds figures or only links. Spending figures in cedis are held under proposal 2026-12-13-001. The government sites (dur.gov.gh, mofep.gov.gh, highways.gov.gh, ama.gov.gh) may be slow or unreachable from the runner, as the Kenyan sites were for Nairobi; nothing here suggests they block bots.
