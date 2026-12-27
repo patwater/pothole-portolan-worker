@@ -35,3 +35,11 @@ A bond-funded regime with a large, sprawling network. Oklahoma City appears to c
 ## Scout result (2026-12-27)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-27)
+
+12 sources listed, found by web search only; no page was opened. Condition: the Public Works "Roads in OKC" page, which ranked first for pavement condition index searches, and an untitled okc.gov published document (id 37845, late 2023 by its version stamp) that ranked first for condition and resurfacing searches; its subject is unconfirmed. Output and response: the Streets, Traffic and Drainage Maintenance division page and a National Pothole Day news release. Spending: the fiscal 2024 adopted budget book, the five year forecast for fiscal 2027 to 2031, the council's fiscal 2026 budget release, and the Better Streets, Safer City annual report for 2019 and bond page for streets. Oversight: the City Auditor's fiscal 2025 annual report (coverage of streets unconfirmed). Secondhand: the Harvard Government Performance Lab's resurfacing case study and a FOX25 report on the lowest-rated streets by index.
+
+Thin spots. Most okc.gov search results were untitled showpublisheddocument links, so many city PDFs could not be identified from the search page and only one was listed; a later Discover could identify them by title. Some results point to okc.prod.govaccess.org, which looks like a staging mirror of okc.gov; none was listed. No published pavement management report with a network index turned up by title, and no state audit of the city's streets turned up. No pothole request dataset or dashboard was found; none was searched for as rows (rule 7).
+
+Open after this run: what index and scale the city uses and the survey year; whether the budget book's Public Works pages carry a pothole repair target and result; what document 37845 is.

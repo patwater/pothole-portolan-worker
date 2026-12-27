@@ -1,1 +1,109 @@
-[]
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
+- id: oklahoma-city-roads-in-okc
+  name: Roads in OKC
+  publisher: City of Oklahoma City Public Works
+  source_type: agency_page
+  url: https://www.okc.gov/Infrastructure-Development/Public-Works/Resident-and-Community-Resources/Roads-in-OKC
+  status: listed
+  notes: 'The Public Works page that came up first for pavement condition index searches; may describe how
+    the city rates its streets, the index and scale, the size of the network and who maintains which roads.
+    Kinds: measured_condition, policy. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: oklahoma-city-pavement-document-37845
+  name: City document returned for pavement condition searches (subject unconfirmed)
+  publisher: City of Oklahoma City
+  source_type: other
+  url: https://okc.gov/home/showpublisheddocument/37845/638312376601530000
+  status: listed
+  notes: 'An untitled published document on okc.gov, dated around late 2023 by its version stamp, that ranked
+    first for pavement condition index, street condition rating and Better Streets, Safer City resurfacing
+    searches; it may be a pavement condition or resurfacing programme report. Read the title first. Kinds:
+    measured_condition, program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: oklahoma-city-street-drainage-maintenance
+  name: Streets, Traffic and Drainage Maintenance division
+  publisher: City of Oklahoma City Public Works
+  source_type: agency_page
+  url: https://okc.gov/departments/public-works/divisions/streets-traffic-and-drainage-maintenance
+  status: listed
+  notes: 'The division that repairs potholes; may give potholes repaired a year, a repair target, crews and
+    how reports reach it. Kinds: program_output, response_time, policy. Listed by Discover 2026-12-27 from
+    web search; not opened.'
+- id: oklahoma-city-national-pothole-day-news
+  name: Celebrate National Pothole Day by reporting them to the OKC Action Center
+  publisher: City of Oklahoma City
+  source_type: agency_page
+  url: https://www.okc.gov/News-articles/Celebrate-National-Pothole-Day-by-reporting-them-to-the-OKC-Action-Center
+  status: listed
+  notes: 'City news release on reporting potholes; may give a count of potholes repaired in the past year
+    and the repair goal. Year of the release unconfirmed. Kinds: program_output, response_time. Listed by
+    Discover 2026-12-27 from web search; not opened.'
+- id: oklahoma-city-bssc-annual-report-2019
+  name: Better Streets, Safer City annual report for 2019
+  publisher: City of Oklahoma City Public Works
+  source_type: other
+  url: https://www.okc.gov/files/assets/city/v/1/pim-amp-public-works/documents/bssc-2019-annual-report-f.pdf
+  status: listed
+  notes: 'Annual report of the bond and temporary sales tax street programme; may give miles resurfaced,
+    projects completed and money spent by year. Kinds: program_output, spending. Listed by Discover 2026-12-27
+    from web search; not opened.'
+- id: oklahoma-city-bssc-streets-sidewalks
+  name: Better Streets, Safer City bond package, streets and sidewalks
+  publisher: City of Oklahoma City
+  source_type: agency_page
+  url: https://okc.gov/residents/better-streets-safer-city-projects/bond-package/streets-and-sidewalks
+  status: listed
+  notes: 'The bond programme page for streets; may give the amount voters approved for street resurfacing
+    and rehabilitation and the programme period. Kinds: spending, policy. Listed by Discover 2026-12-27 from
+    web search; not opened.'
+- id: oklahoma-city-fy24-adopted-budget
+  name: Adopted budget, fiscal year 2024
+  publisher: City of Oklahoma City Finance Department
+  source_type: budget
+  url: https://www.okc.gov/files/assets/city/v/1/finance/documents/budget/fy24-adopted-budget.pdf
+  status: listed
+  notes: 'The adopted budget book; the Public Works section may give street maintenance spending and performance
+    measures such as potholes repaired and the share repaired within a target number of days. Kinds: spending,
+    program_output, response_time. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: oklahoma-city-fy27-fy31-five-year-forecast
+  name: Five year forecast, fiscal years 2027 to 2031
+  publisher: City of Oklahoma City Finance Department
+  source_type: budget
+  url: https://www.okc.gov/files/assets/city/v/1/finance/documents/budget/fy27-fy31-five-year-forecast.pdf
+  status: listed
+  notes: 'The financial forecast; may give street resurfacing and maintenance funding over the period and
+    the funding sources. Kinds: spending, backlog. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: oklahoma-city-council-adopts-2026-budget
+  name: Oklahoma City Council adopts 2026 budget
+  publisher: City of Oklahoma City
+  source_type: budget
+  url: https://www.okc.gov/News-articles/Oklahoma-City-Council-adopts-2026-budget
+  status: listed
+  notes: 'City news release on the fiscal 2026 budget; may name street maintenance or resurfacing amounts.
+    Kinds: spending. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: oklahoma-city-auditor-annual-report-fy25
+  name: City Auditor annual report, fiscal year 2025
+  publisher: City of Oklahoma City Office of the City Auditor
+  source_type: audit
+  url: https://www.okc.gov/files/assets/city/v/1/auditor/documents/fy25-city-auditors-annual-report.pdf
+  status: listed
+  notes: 'The City Auditor''s yearly summary; may list any audit of street maintenance, the bond programme
+    or Public Works, with findings. Whether it covers streets is unconfirmed. Kinds: policy, response_time.
+    Listed by Discover 2026-12-27 from web search; not opened.'
+- id: oklahoma-city-govlab-resurfacing-capacity
+  name: Boosting capacity for street construction and resurfacing in Oklahoma City (project feature)
+  publisher: Harvard Kennedy School Government Performance Lab
+  source_type: other
+  url: https://govlab.hks.harvard.edu/files/govlabs/files/oklahoma_city_project_feature.pdf
+  status: listed
+  notes: 'A case study of the city''s work with the Government Performance Lab on resurfacing contracting;
+    may give miles resurfaced before and after, contract capacity and programme funding. Secondhand. Kinds:
+    program_output, spending. Listed by Discover 2026-12-27 from web search; not opened.'
+- id: oklahoma-city-okcfox-worst-roads
+  name: These are OKC's worst roads (FOX25)
+  publisher: KOKH FOX25
+  source_type: other
+  url: https://okcfox.com/news/local/think-the-condition-of-your-street-is-bad-think-again-these-are-okcs-worst-roads-gaylord-pci-potholes-nw-10th-dean-mcgee-western-walker-sw-3rd-edgemere-park-crown-heights-coltrane-bryant-morris-eubank-shartel-
+  status: listed
+  notes: 'Press report on the city''s lowest-rated streets by pavement condition index; a lead for the index
+    the city uses and where its data is published. Secondhand. Kinds: measured_condition. Listed by Discover
+    2026-12-27 from web search; not opened.'
