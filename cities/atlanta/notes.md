@@ -35,3 +35,11 @@ A mixed regime. Atlanta appears to run its 311 service (ATL311) through a city c
 ## Scout result (2026-12-27)
 
 No sources listed, none fetched, no claims written. `claims.yaml` and `sources.yaml` are empty lists, as the content checks require from this stage. The next behavior is Discover.
+
+## Discover result (2026-12-27)
+
+11 sources listed, found by web search only; no page was opened. Types: 1 pavement_report, 2 audit, 1 council_document, 5 agency_page, 1 budget, 2 other (one press report, one state report card). The strongest leads are the ATLDOT asset management document posted in 2025, which may hold the network condition index, and two City Auditor audits: the 2017 audit of Renew Atlanta resurfacing and a 2022 audit of road paving improvements and maintenance. Both audits are listed in copies hosted by news sites (SaportaReport and DocumentCloud), because the search did not return an official copy; the ATLDOT audits page may link one.
+
+Not listed: no open 311 dataset for pothole requests turned up, so reported demand may only be reachable through dashboards or releases. Several council documents came up without titles; only one, which recurred in auditor searches, is listed, marked as unconfirmed. Press coverage of a pothole response team and a downtown pothole push before the 2026 World Cup gives program output figures that need a primary source.
+
+Open after this run: the survey year, index and method in the asset management document; whether ATL311 pothole requests are published anywhere as counts or response times; the official addresses of the two audits; whether the resurfacing dashboard is a static page or an embedded map.
