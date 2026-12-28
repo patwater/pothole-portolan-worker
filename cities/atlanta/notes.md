@@ -43,3 +43,31 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Not listed: no open 311 dataset for pothole requests turned up, so reported demand may only be reachable through dashboards or releases. Several council documents came up without titles; only one, which recurred in auditor searches, is listed, marked as unconfirmed. Press coverage of a pothole response team and a downtown pothole push before the 2026 World Cup gives program output figures that need a primary source.
 
 Open after this run: the survey year, index and method in the asset management document; whether ATL311 pothole requests are published anywhere as counts or response times; the official addresses of the two audits; whether the resurfacing dashboard is a static page or an embedded map.
+
+## Extract result (2026-12-28)
+
+Eight claims. Script: `scripts/extract_atlanta.py`.
+
+- **Condition, 2016 survey.** The asset management appendix of Atlanta's Transportation Plan says every road was scanned for surface data with a sub-grade stress test, loaded into the LUCITY pavement management system, and that approximately 18 percent of pavement was in poor or very poor condition, which it calls the backlog. The condition map is titled 2016. The appendix is undated in its text; the file's metadata names a final draft of January 2018, and the department posted it in 2025. No numeric index or category thresholds are given.
+- **Plan recommendations.** The same appendix recommends re-scanning a fifth of roads each year and puts the investment needed to hold existing condition at a figure per year. Both are recommendations, not records of what was done or spent.
+- **Pothole repairs, 2021.** The department's pothole page gives an approximate count (nearly) of potholes repaired in 2021 and mentions the revived pothole crew, with no later figures.
+- **Renew Atlanta audit, November 2017.** The City Auditor's audit gives the resurfacing allocation from the bond (a lower bound), the streets in scope and how many lacked required approvals. It is read in a copy posted by a local news site.
+- **Downtown, July 2026.** A WSB-TV report relays the department's announcement of fewer downtown potholes than in 2024, measured with road scanning. Press only.
+
+Not written:
+
+- **Resurfacing dashboard page.** An embedded map; the static page carries no figures, only a note that streets absent from the dashboard should be assumed resurfaced more than seven years ago.
+- **2026 LMIG resurfacing page.** Describes the work and shows a placeholder amount of $0; no usable figure.
+- **ASCE Georgia report card, 2024.** No figure for Atlanta's streets.
+- **Unavailable at fetch:** the audits and reports index (404), the 2022 paving audit copy (403), the council document (robots.txt 403) and the FY2026 budget page (robots.txt 403). No ATL311 request counts were among the sources.
+
+## Leads for version 2
+
+- An official copy of the City Auditor's 2022 audit of road paving improvements and maintenance, on the auditor's own site, which may give a newer condition figure, backlog and pothole repair times.
+- A newer citywide pavement survey: the July 2026 press report says the downtown program used AI and road scanning, so a department report with the downtown or citywide results may exist.
+- ATL311 pothole request counts, if the city publishes them as a dataset or dashboard.
+- The adopted FY2026 or FY2027 budget book for ATLDOT street maintenance and resurfacing lines.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_atlanta.py`. Each figure was re-read from `pdftotext -raw` lines or the parsed page, and the audit's count of streets lacking approval from its spelled-out summary (fifty-six out of eighty-four, 67 percent). One claim is supported: the department's own count of potholes repaired in 2021. Seven stay provisional: the three from the asset management appendix because it is undated in its text and its survey is about a decade old, the three from the audit because the copy is a news site's, not the auditor's, and the downtown figure because it is a press report of an announcement.

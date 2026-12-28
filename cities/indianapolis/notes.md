@@ -42,3 +42,25 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Thin spots. No indy.gov page came up in any search, including site-restricted ones: not the DPW pothole page, the capital plan, the budget book or a performance report. indy.gov may be poorly indexed or may block crawlers; Fetch may meet the same. No audit of street maintenance by the city's Office of Audit and Performance or the State Board of Accounts turned up. The city's Pothole Viewer is an ArcGIS map service of individual Mayor's Action Center requests (gisportal.indy.gov, PotholeViewer/MACRequestsCombined); it serves requests as map features and was not listed (rule 7); no aggregate view turned up. Axios and IBJ may refuse bots or sit behind a paywall. Most of the list is press, so official figures depend on the MPO deck and the Purdue report.
 
 Open after this run: what index and scale the DPW section of the MPO deck uses (PASER is the guess); whether a current DPW capital plan or budget book with resurfacing lines is published as a PDF; whether the city states a pothole repair target.
+
+## Extract result (2026-12-28)
+
+Ten claims, all from press. Script: `scripts/extract_indianapolis.py`.
+
+- **No city publication was archived.** The MPO's 2021 local road conditions deck with the DPW section was refused (robots.txt 403), INDOT's Community Crossings page returned 404, and the WTHR and both Axios reports were unavailable. No indy.gov page was ever listed.
+- **HNTB report via the IBJ.** The Indianapolis Business Journal article (dated March 15, 2022 in the page's structured data; the visible dates on the page belong to sidebar items) reports a Department of Public Works report by HNTB: average PCI of 59 for thoroughfares and 51 for residential roads, goals of 65 and 63, a yearly pavement need (checked against the article's itemised list), an annual transportation funding gap that is mostly sidewalks, and $179 million in capital transportation spending in 2021 from the DPW capital plan. Mirror Indy (September 2025) calls the HNTB work a 2019 study; the IBJ article's date and its references to 2021 spending and 2022 base funding point to 2022. The dossier follows the IBJ and notes the discrepancy.
+- **WRTV, April 2025.** The department's spokesperson: about 157,000 potholes filled by mid-April 2025, and about 8,200 more pothole reports than at the same point in 2024. The report also says about 11,000 reports had been closed, but it is not clear of what total, so no claim is written for it.
+- **Mirror Indy, September 2025.** The department's 2026 budget as proposed, and the additional state road funding available if matched.
+
+Not written: Purdue LTAP's Indiana Local Road and Bridge Report (August 2024) rates local roads statewide with PASER from the pavement asset management plans that agencies file, but pools Marion County with all cities and towns, so it gives no Indianapolis figure. The IU Public Policy Institute report (January 2025) is about rural roads and excludes Marion County. The MPO roadway page links reports without figures and warns that their data can be two years old.
+
+## Leads for version 2
+
+- The HNTB transportation infrastructure report itself (DPW, 2022), for the PCI method, survey year and share surveyed.
+- The MPO's local road conditions deck with its DPW section, if robots.txt allows a later fetch, and Indianapolis's own pavement asset management plan as filed with Purdue LTAP.
+- An aggregate count of Mayor's Action Center pothole requests, if published as a count rather than as map points.
+- The adopted 2026 budget and the DPW capital plan from indy.gov.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_indianapolis.py`. All ten claims re-derived from the parsed pages, the pavement need from the article's itemised list and the pothole count from the WRTV headline. All stay provisional: no city publication was archived. The reported-demand statement was reworded in Extract to say plainly that it counts requests.
