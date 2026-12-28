@@ -5,46 +5,64 @@
   publisher: City of Charlotte, Charlotte Department of Transportation
   source_type: agency_page
   url: https://www.charlottenc.gov/Streets-and-Neighborhoods/Parking-and-Streets/Street-and-Sidewalk-Maintenance
-  status: listed
+  status: fetched
   notes: 'CDOT''s street maintenance page; may give miles of city-maintained streets, the pavement condition
     rating and goal, the resurfacing cycle and how to report a pothole. Kinds: measured_condition, policy,
-    program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+    program_output. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP
+    200, text/html, 111229 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/a1515f8cc887f40412412392e15d3aee92d415fd1208df22913bc0f2b48aa3c0.html
+  robots_checked: true
 - id: clt-streets-resurfacing-list
   name: Streets resurfacing list
   publisher: City of Charlotte, Charlotte Department of Transportation
   source_type: agency_page
   url: https://www.charlottenc.gov/files/sharedassets/city/v/64/streets-and-neighborhoods/parking-and-streets/documents/streets-resurfacing-list.pdf
-  status: listed
+  status: fetched
   notes: 'The current list of streets scheduled for resurfacing (street names and segments, not residents);
-    may give the count or miles in the programme year. The address carries a version number and several versions
-    appear in search; this is the highest seen. Kinds: program_output. Listed by Discover 2026-12-26 from web
-    search; not opened.'
+    may give the count or miles in the programme year. The address carries a version number and several
+    versions appear in search; this is the highest seen. Kinds: program_output. Listed by Discover 2026-12-26
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 177267 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/b1db4b4249f7063946c91484d51f2087e5a5b54d176b6c1701f560af0ae80d47.pdf
+  robots_checked: true
 - id: clt-budget-fy2024-adopted
   name: FY2024 adopted budget
   publisher: City of Charlotte Strategy and Budget
   source_type: budget
   url: https://www.charlottenc.gov/files/sharedassets/city/city-government/departments/documents/budget/fy2024/fy24-adopted-budget-final.pdf
-  status: listed
+  status: fetched
   notes: 'The adopted budget book; the CDOT section likely has resurfacing funding and performance measures
-    such as the share of streets rated good and pothole repair time. Kinds: spending, measured_condition, response_time.
-    Listed by Discover 2026-12-26 from web search; not opened.'
+    such as the share of streets rated good and pothole repair time. Kinds: spending, measured_condition,
+    response_time. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200,
+    application/pdf, 16381250 bytes, final URL https://www.charlottenc.gov/files/sharedassets/city/v/2/city-government/departments/documents/budget/fy2024/fy24-adopted-budget-final.pdf.'
+  retrieved: '2026-12-28'
+  archive: sources/81082c23453b6d63e13cc9beb0796445cbc16d6ce1509a836d4fbf30e885ee39.pdf
+  robots_checked: true
 - id: clt-budget-fy2027-adopted-news
   name: City of Charlotte adopts Fiscal Year 2027 budget
   publisher: City of Charlotte
   source_type: agency_page
   url: https://www.charlottenc.gov/City-News/City-of-Charlotte-Adopts-Fiscal-Year-2027-Budget
-  status: listed
+  status: fetched
   notes: 'The city''s release on the current budget; may state resurfacing or street maintenance funding.
-    Kinds: spending. Listed by Discover 2026-12-26 from web search; not opened.'
+    Kinds: spending. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP
+    200, text/html, 2789 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/b8189eaa12a1be058f886d51cc563db863d0eaf7b2dd75108f691bbe3f848ac7.html
+  robots_checked: true
 - id: clt-mobility-blueprint
   name: Blueprint for Charlotte mobility investment
   publisher: City of Charlotte
   source_type: council_document
   url: https://charlottenc.gov/files/sharedassets/city/v/1/story-image/documents/blueprint-for-charlotte-mobility-investment.pdf
-  status: listed
-  notes: 'The city''s mobility investment plan; may state the resurfacing need, the condition goal and the
-    maintenance funding gap. Kinds: backlog, spending, policy. Listed by Discover 2026-12-26 from web search;
-    not opened.'
+  status: fetched
+  notes: 'The city''s mobility investment plan; may state the resurfacing need, the condition goal and
+    the maintenance funding gap. Kinds: backlog, spending, policy. Listed by Discover 2026-12-26 from
+    web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 23432836 bytes, final URL https://www.charlottenc.gov/files/sharedassets/city/v/1/story-image/documents/blueprint-for-charlotte-mobility-investment.pdf.'
+  retrieved: '2026-12-28'
+  archive: sources/0def9845b4f5f999f9b972d66b0e25a0c75b0cd32c1ee7f346c000391f38662c.pdf
+  robots_checked: true
 - id: clt-cdot-sop-2013
   name: CDOT Strategic Operating Plan 2013
   publisher: Charlotte Department of Transportation (copy held by UNC Charlotte library local documents)
@@ -53,47 +71,65 @@
   status: listed
   notes: 'CDOT''s own plan with performance targets; likely gives the pavement condition rating, the goal,
     the resurfacing cycle and a pothole repair target, for the historical record. Kinds: measured_condition,
-    policy, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+    policy, response_time. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    robots.txt could not be read (temporary network failure); left listed to retry later (attempt 1 of
+    3).'
 - id: clt-cdot-sop-2008-09
   name: CDOT Strategic Operating Plan 2008-09
   publisher: Charlotte Department of Transportation (copy held by UNC Charlotte library local documents)
   source_type: council_document
   url: https://localdocs.charlotte.edu/Transportation/Strategic_Operating_Plan/2008-09_SOP.pdf
   status: listed
-  notes: 'An earlier plan, for a second year of the same targets and results. Kinds: measured_condition, policy,
-    response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+  notes: 'An earlier plan, for a second year of the same targets and results. Kinds: measured_condition,
+    policy, response_time. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    robots.txt could not be read (temporary network failure); left listed to retry later (attempt 1 of
+    3).'
 - id: clt-audit-plan-2023-2024
   name: Internal Audit plan 2023-2024, current status
   publisher: City of Charlotte Internal Audit
   source_type: audit
   url: https://www.charlottenc.gov/files/sharedassets/city/city-government/departments/documents/audit/audit-plan-2023-2024-current-status.pdf
-  status: listed
-  notes: 'The audit plan and status; says whether a street maintenance or resurfacing audit was planned or
-    completed. A lead, not likely to hold figures. Kinds: policy. Listed by Discover 2026-12-26 from web search;
-    not opened.'
+  status: fetched
+  notes: 'The audit plan and status; says whether a street maintenance or resurfacing audit was planned
+    or completed. A lead, not likely to hold figures. Kinds: policy. Listed by Discover 2026-12-26 from
+    web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 216441 bytes, final URL https://www.charlottenc.gov/files/sharedassets/city/v/1/city-government/departments/documents/audit/audit-plan-2023-2024-current-status.pdf.'
+  retrieved: '2026-12-28'
+  archive: sources/f608e1b0c1bc904c5407a1cdd7eabcd7d70a2d7d02d8bb0a1fde8f10e63584d8.pdf
+  robots_checked: true
 - id: clt-ncdot-street-aid-2025
   name: Powell Bill state street-aid allocation to municipalities (January 2025, revised)
   publisher: North Carolina Department of Transportation
   source_type: statistics_body
   url: https://connect.ncdot.gov/municipalities/State-Street-Aid/Powell%20Bill/2025%20State%20Street-Aid%20Allocation%20-%20January_rev04.26.pdf
-  status: listed
-  notes: 'State street aid by municipality; likely gives Charlotte''s certified miles of city-maintained streets
-    and its allocation. The search returned the address with literal spaces; they are written here as %20, the same address, and nothing else was changed. Kinds: spending. Listed by Discover
-    2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'State street aid by municipality; likely gives Charlotte''s certified miles of city-maintained
+    streets and its allocation. The search returned the address with literal spaces; they are written
+    here as %20, the same address, and nothing else was changed. Kinds: spending. Listed by Discover 2026-12-26
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 762883 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/291a978122a4e94622f1d3a8013088465860467e4ad8831a64c71d14313523fc.pdf
+  robots_checked: true
 - id: clt-ncdot-potholes
   name: Addressing potholes
   publisher: North Carolina Department of Transportation
   source_type: agency_page
   url: https://www.ncdot.gov/travel-maps/traffic-travel/potholes/Pages/addressing-potholes.aspx
-  status: listed
-  notes: 'The state''s pothole page, for state-maintained roads inside Charlotte; may state the state repair
-    target. Kinds: policy, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'The state''s pothole page, for state-maintained roads inside Charlotte; may state the state
+    repair target. Kinds: policy, response_time. Listed by Discover 2026-12-26 from web search; not opened.
+    Fetch 2026-12-28: HTTP 200, text/html, 87578 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/8775cc087299d516ae34ac092a0a699ca3daed9ca841e6274d370e54ceeae5e7.html
+  robots_checked: true
 - id: clt-council-31m-resurfacing
   name: 'MAP: Council approves $31 million to resurface hundreds of Charlotte''s roads'
   publisher: Yahoo News (syndicated local press)
   source_type: other
   url: https://www.yahoo.com/news/map-council-voting-31-million-183207052.html
-  status: listed
-  notes: 'Press on a council resurfacing contract; a lead to the council action and miles resurfaced. Press
-    only, original outlet and date unconfirmed. Kinds: spending, program_output. Listed by Discover 2026-12-26
-    from web search; not opened.'
+  status: fetched
+  notes: 'Press on a council resurfacing contract; a lead to the council action and miles resurfaced.
+    Press only, original outlet and date unconfirmed. Kinds: spending, program_output. Listed by Discover
+    2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 751736 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/a598cd2977d30b1eab665ac2bc65631fba2f0fc2936a325b921101d741b6bca2.html
+  robots_checked: true

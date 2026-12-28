@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en-US">
+<!--<![endif]-->
+<head>
+	<!-- Published by OpenCities, 1.38.1.0 -->
+
+    
+        
+    
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="theme-color" content="#FFFFFF"/>
+    <title>Street and Sidewalk Maintenance - City of Charlotte</title>
+	<meta name="generator" content="OpenCities - https://granicus.com/product/opencities" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Using mobile-web-app-capable for now to enable full-screen experience on supported platforms -->
+    <!-- Note: This tag works mainly on Android Chrome. It does NOT enable full-screen mode on iOS Safari. -->
+    <!-- For iOS, the correct tag is: <meta name="apple-mobile-web-app-capable" content="yes"> -->
+    <!-- TODO: Monitor for updated meta tag standards from Apple or other browser vendors -->
+    <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="description" content="This page has information about Charlotte street and sidewalk maintenance." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://www.charlottenc.gov/Streets-and-Neighborhoods/Parking-and-Streets/Street-and-Sidewalk-Maintenance" />
+    <meta property="og:title" content="Street and Sidewalk Maintenance" />
+    <meta property="og:description" content="This page has information about Charlotte street and sidewalk maintenance." />
+    <meta property="og:image" content="https://www.charlottenc.gov/files/ocwebsite/City/HeroImage/Homepage-Hero.jpg?w=1200" />
+    <meta property="twitter:card" content="summary" />
+    <meta property="twitter:title" content="Street and Sidewalk Maintenance" />
+    <meta property="twitter:description" content="This page has information about Charlotte street and sidewalk maintenance." />
+    <meta property="twitter:image" content="https://www.charlottenc.gov/files/ocwebsite/City/HeroImage/Homepage-Hero.jpg?w=1080" />
+    <link rel="canonical" href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Parking-and-Streets/Street-and-Sidewalk-Maintenance" />
+
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="/files/ocfavicon/City/apple-touch-icon.png?V=638092061234685952">
+<link rel="icon" type="image/png" sizes="32x32" href="/files/ocfavicon/City/favicon-32x32.png?V=638092061234685952">
+<link rel="icon" type="image/png" sizes="16x16" href="/files/ocfavicon/City/favicon-16x16.png?V=638092061234685952">
+<link rel="manifest" href="/files/ocfavicon/City/site.webmanifest?V=638092061234685952">
+<link rel="shortcut icon" href="/files/ocfavicon/City/favicon.ico?V=638092061234685952">
+<meta name="msapplication-TileColor" content="#000000">
+<meta name="msapplication-config" content="/files/ocfavicon/City/browserconfig.xml?V=638092061234685952">
+    <script>
+        (function () {
+            if (window.__UNLOAD_LAZY_PATCH__) return;
+            window.__UNLOAD_LAZY_PATCH__ = true;
+
+            var supportsPageHide = ("onpagehide" in window);
+            var mappedType = supportsPageHide ? "pagehide" : "beforeunload";
+            var nativeAdd = window.addEventListener;
+            var nativeRemove = window.removeEventListener;
+            var unloadMap = null;
+            var patched = false;
+
+            function ensurePatched() {
+                if (patched) return;
+                unloadMap = new WeakMap();
+
+                window.addEventListener = function (type, listener, options) {
+                    if (type === "unload") {
+                        var wrapped = function (evt) {
+                            if (supportsPageHide && evt.persisted) return;
+                            listener.call(this, evt);
+                        };
+                        unloadMap.set(listener, wrapped);
+                        return nativeAdd.call(this, mappedType, wrapped, options);
+                    }
+                    return nativeAdd.call(this, type, listener, options);
+                };
+
+                window.removeEventListener = function (type, listener, options) {
+                    if (type === "unload") {
+                        var wrapped = unloadMap.get(listener);
+                        if (wrapped) {
+                            nativeRemove.call(this, mappedType, wrapped, options);
+                            unloadMap.delete(listener);
+                        }
+                        return;
+                    }
+                    return nativeRemove.call(this, type, listener, options);
+                };
+
+                var orig = null;
+                Object.defineProperty(window, "onunload", {
+                    configurable: true, enumerable: true,
+                    get: function () { return orig; },
+                    set: function (h) {
+                        orig = h;
+                        if (typeof h === "function") window.addEventListener("unload", h);
+                    }
+                });
+                patched = true;
+            }
+
+            window.addEventListener = function (type, listener, options) {
+                if (type === "unload") {
+                    ensurePatched();
+                    return window.addEventListener(type, listener, options);
+                }
+                return nativeAdd.call(this, type, listener, options);
+            };
+
+            window.removeEventListener = function (type, listener, options) {
+                if (type === "unload" && !patched) {
+                    return;
+                }
+                return nativeRemove.call(this, type, listener, options);
+            };
+
+            function patchTelerik() {
+                ensurePatched();
+                var ns = window.RadAjaxNamespace;
+                if (!ns || !ns.EventManager || !ns.EventManager.Add || ns.EventManager.__UnloadPatched) return;
+                var origAdd = ns.EventManager.Add;
+                ns.EventManager.Add = function (el, evtName, handler, clientId) {
+                    if (el === window && evtName === "unload") {
+                        return window.addEventListener("unload", handler);
+                    }
+                    return origAdd.call(this, el, evtName, handler, clientId);
+                };
+                ns.EventManager.__UnloadPatched = true;
+            }
+
+            if (window.RadAjaxNamespace)
+                patchTelerik();
+            else (window.requestIdleCallback || function (cb)
+            {
+                setTimeout(cb, 120);
+            })(patchTelerik);
+        })();
+    </script>
+    <!-- Preconnecting to Google Fonts servers -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Defer Roboto font loading to avoid render-blocking -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const robotoLink = document.createElement('link');
+            robotoLink.rel = 'stylesheet';
+            robotoLink.href = 'https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap';
+            document.head.appendChild(robotoLink);
+        });
+    </script>
+
+    <style>
+        .gm-style, .gm-style * {
+            font-family: 'Roboto', system-ui, -apple-system, "Segoe UI", Arial, sans-serif !important;
+        }
+    </style>
+
+    <script>
+        document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, "js");
+    </script>
+    <!--<link rel="stylesheet" href="https://use.typekit.net/yxz3jbv.css">-->
+<link rel="stylesheet" href="https://use.typekit.net/qsa6pmy.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@100;400;500&family=Yellowtail&display=swap" rel="stylesheet">
+    
+        
+            <script type="text/javascript">
+                window.__oc_flags_ImprovedBreakpointEventHandling = true;
+            </script>
+            
+        
+    
+    
+    
+        <script type="text/javascript">
+            var __metaQueryBreakpoints = {
+                'sc-size-4': '(max-width: 480px)',
+                'sc-size-3': '(min-width: 480px) and (max-width: 768px)',
+                'sc-size-2': '(min-width: 768px) and (max-width: 992px)',
+                'sc-size-1': '(min-width: 992px)'
+            }
+
+            var __ocSizePoints = [
+                { min: 0, name: 'sc-size-4' },
+                { min: 480, name: 'sc-size-3' },
+                { min: 768, name: 'sc-size-2' },
+                { min: 992, name: 'sc-size-1' }
+            ];
+
+        </script>
+    
+
+    <!-- Framework Section -->
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>window.jQuery || document.write('<script src="/files/templates/00000000-0000-0000-0000-000000000000/26a5aafb-ba6a-4564-8677-0c2d5894966b/v/620/jquery-3.7.1.min.js?seamlessts=639322400575330348" ><\/script>')</script>
+
+    <!--Google Maps API Loader – Improved Version to avoid Warning
+    This script loads the Google Maps JavaScript API using a dynamic and async method.
+    It replaces the old static <script> tag to avoid performance warnings from Google.
+
+    Dynamically creates the <script> tag with loading = async for better performance
+    Builds the API URL with required libraries(places, geometry, marker, geocoding)
+    Uses a Promise and callback(google.maps.__ib__) to confirm when the script is ready
+
+    It Avoids Google’s warning about direct script loading
+    Improves page load speed by loading the API asynchronously-->
+
+    
+        <script>
+            (function (root) {
+                root.OpenCities = root.OpenCities || {};
+                if (!root.OpenCities.GoogleMapsLoader) {
+                    root.OpenCities.GoogleMapsLoader = {
+                        _cbs: [],
+                        _ready: false,
+                        onReady: function (cb) {
+                            if (this._ready) { try { cb(); } catch (e) { console.error(e); } }
+                            else if (typeof cb === 'function') this._cbs.push(cb);
+                        },
+                        _fire: function () {
+                            if (this._ready) return;
+                            this._ready = true;
+                            var q = this._cbs.splice(0);
+                            for (var i = 0; i < q.length; i++) {
+                                try { q[i](); } catch (e) { console.error(e); }
+                            }
+                        }
+                    };
+                }
+            })(window);
+
+            (g => {
+                var h, a, k, p = "The Google Maps JavaScript API", c = "google", l = "importLibrary", q = "__ib__",
+                    m = document, b = window;
+                b = b[c] || (b[c] = {});
+                var d = b.maps || (b.maps = {}), r = new Set, e = new URLSearchParams,
+                    u = () => h || (h = new Promise(async (resolve, reject) => {
+                        a = m.createElement("script");
+                        e.set("libraries", [...r] + "");
+                        for (k in g) e.set(k.replace(/[A-Z]/g, t => "_" + t[0].toLowerCase()), g[k]);
+                        e.set("callback", c + ".maps." + q);
+                        a.src = "https://maps." + c + "apis.com/maps/api/js?" + e.toString();
+                        a.loading = "async";
+                        a.async = true;
+                        a.defer = true;
+                        d[q] = resolve;
+                        a.onerror = () => reject(Error(p + " could not load."));
+                        a.nonce = m.querySelector("script[nonce]")?.nonce || "";
+                        m.head.append(a);
+                    }));
+                if (d[l]) {
+                    console.warn(p + " only loads once. Ignoring duplicate load.");
+                } else {
+                    d[l] = (f, ...n) => (r.add(f), u().then(() => d[l](f, ...n)));
+                }
+            })({
+                key: "AIzaSyAPznWBhSkE8uU2C7DtRKHjiJoD8nGzDQY",
+                v: "3.65"
+            });
+
+            (async () => {
+                try {
+                    if (!google?.maps?.importLibrary) return;
+
+                    if (!window.OpenCities.__mapsLibsPromise) {
+                        window.OpenCities.__mapsLibsPromise = Promise.all([
+                            google.maps.importLibrary('maps'),
+                            google.maps.importLibrary('places'),
+                            google.maps.importLibrary('geocoding'),
+                            google.maps.importLibrary('marker'),
+                            google.maps.importLibrary('geometry')
+                        ]);
+                    }
+                    await window.OpenCities.__mapsLibsPromise;
+
+                    if (window.OpenCities?.GoogleMapsLoader) {
+                        window.OpenCities.GoogleMapsLoader._fire();
+                    }
+                } catch (err) {
+                    console.error('Google Maps failed to initialise', err);
+                }
+            })();
+        </script>
+    
+    <script src="/files/templates/00000000-0000-0000-0000-000000000000/26a5aafb-ba6a-4564-8677-0c2d5894966b/v/620/modernizr.custom.710f3bf.js?seamlessts=639322400575330348" defer></script>
+    
+    <!--// End Framework Section -->
+    <!-- OpenCities Section -->
+    <script>
+        var OpenCities = OpenCities || {};
+        OpenCities.Paths = {
+            SiteTemplate: '/files/templates/00000000-0000-0000-0000-000000000000/26a5aafb-ba6a-4564-8677-0c2d5894966b/v/620/',
+            ThemePath: '/files/templates/00000000-0000-0000-0000-000000000000/26a5aafb-ba6a-4564-8677-0c2d5894966b/v/620/'
+        };
+    </script>
+    <script src='/ocapi/6151fad0-7c75-4a4d-aae1-15397e118bdb/en-US/websitesettings.js'></script>
+    <script src="/files/templates/00000000-0000-0000-0000-000000000000/26a5aafb-ba6a-4564-8677-0c2d5894966b/v/620/oc_head.js?applied=20261207043348"></script>
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/26a5aafb-ba6a-4564-8677-0c2d5894966b/v/620/oc_grid.css~oc_style.css~oc_wizard_style.css~oc_main.css~oc_forms.css~oc_wizard.css~oc_wizard_menu.css~oc_main_s1.css~oc_wizard_s1.css~oc_wizard_menu_s1.css~oc_grid_s1.css~OcScriptCombine_Minify0?uniqueid=20261207043348" rel="stylesheet" type="text/css">
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/26a5aafb-ba6a-4564-8677-0c2d5894966b/v/620/client_style.css~client.css~client_menu.css~client_s1.css~client_menu_s1.css~client_forms.css~OcScriptCombine_Minify0?uniqueid=20261207043348" rel="stylesheet" type="text/css">
+    <script>
+(function (BackgroundSettings, $, undefined) {
+    BackgroundSettings.initialise = function () {
+        this.Application = {"CSSSelector":".content-outer-container","EnableFade":false,"MediaType":"image"};
+    };
+} (OpenCities.BackgroundSettings = OpenCities.BackgroundSettings || {}, jQuery));
+OpenCities.BackgroundSettings.initialise();
+</script>
+    
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/26a5aafb-ba6a-4564-8677-0c2d5894966b/v/620/oc_print.css~client_print.css~OcScriptCombine_Minify0?uniqueid=20261207043348" rel="stylesheet" type="text/css" media="print">
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<script src="/files/oc-templates/00000000-0000-0000-0000-000000000000/26a5aafb-ba6a-4564-8677-0c2d5894966b/v/620/external_plugins.js~oc_form_helper.js~oc_main.js~plugins.js~oc_main_init.js~OcScriptCombine_Minify0?uniqueid=20261207043348" defer="true"></script>
+    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NDM8ZS54');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NDM8ZS54"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    
+
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="DYTCK-JM9C8-ED4EP-C3GGK-Z575H",function(){function e(){if(!r){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.appendChild(e),r=!0}}function t(e){r=!0;var n,t,a,i,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",i=(a.frameElement||a).style,i.width=0,i.height=0,i.border=0,i.display="none",o.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void 0;",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=14,window.BOOMR.url=n+"DYTCK-JM9C8-ED4EP-C3GGK-Z575H";var i=document.currentScript||document.getElementsByTagName("script")[0],o=i.parentNode,r=!1,d=document.createElement("link");if(d.relList&&"function"==typeof d.relList.supports&&d.relList.supports("preload")&&"as"in d)window.BOOMR.snippetMethod="p",d.href=window.BOOMR.url,d.rel="preload",d.as="script",d.addEventListener("load",e),d.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!r)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.appendChild(d);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="amvj3kyx3rf2q2zsztjq-f-8f6429a91-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,o={"ak.v":"41","ak.cp":"1700494","ak.ai":parseInt("1075935",10),"ak.ol":"0","ak.cr":31,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"1ba69457","ak.r":46590,"ak.a2":n,"ak.m":"dscb","ak.n":"essl","ak.cport":64002,"ak.gh":"23.217.119.136","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1798491347","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==5uPxWjbn51R9FgRRdpY2ZNQ1p0Dh7MBYltEO5Z+F/JGUedl4KDAhtqVT4Msw3PQT3skQ+aYs3bWihD1rA+QdcYL0Ew99OG4kb75i9VfIH6LhmIF+EAJq3oDcjToIRS//M/wtmxlVzD3Jm2hqB/npo+AyfDJUFnZxbOVSY0W750MlG0CTcCQ+3U8wrP1y7yUBq41lTy3ttDLBQyzxUUokhS2GK4ZYLszVRedleq1npwDoh5qylJHGMvrxNuJGFL1UiMy3akm7rrh97AiiADDLFdiCphjBs+xlKN5ZYY2AG18feFBu7+gMGZHXTLPhrHkY4dWmQFrur79+yBUyAN8NfVqHXGuydQgpiYbV11IXy3OiA0dT0Wt7syYKfrwSlq+4QKSHJqjg7Stv70f7ibfJVQcO67dehhGnO293941hLl8=","ak.pv":"393","ak.dpoabenc":"","ak.tf":i};if(""!==t)o["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))o["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(o)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:o,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body class="body layout-modern side-menu side-menu-left  header-full-width content-type-oc-general content-template-oc-full-width group-template-oc-full-width-with-default-header page-name-street-and-sidewalk-maintenance page-sequence-3 page-depth-3 page-section-23 website-type-primary device-desktop " id="body-top">
+    <div id="skip-to-content-container">
+        <a href="#main-content" class="visuallyhidden focusable" id="skip-to-content-link">Skip to main content</a>
+    </div>
+    <script>
+        // OCNOW-11988 (Cursor): Proactively focus skip link when returning from browser chrome.
+        // Must run inline (not deferred oc_main.js) so focus is intercepted before NVDA speaks footer.
+        (function () {
+            var awaitingReentry = false;
+            var inertSupported = 'inert' in HTMLElement.prototype;
+
+            function isExplicitlyOutsideDocument(node) {
+                return node != null && !document.documentElement.contains(node);
+            }
+
+            function getSkipContainer() {
+                return document.getElementById('skip-to-content-container');
+            }
+
+            function getSkipLink() {
+                return document.getElementById('skip-to-content-link');
+            }
+
+            function applyGuard() {
+                awaitingReentry = true;
+                if (!inertSupported) {
+                    return;
+                }
+                var skipContainer = getSkipContainer();
+                var children = document.body.children;
+                for (var i = 0; i < children.length; i++) {
+                    if (children[i] !== skipContainer) {
+                        children[i].setAttribute('inert', '');
+                    }
+                }
+            }
+
+            function clearGuard() {
+                awaitingReentry = false;
+                if (!inertSupported) {
+                    return;
+                }
+                var children = document.body.children;
+                for (var i = 0; i < children.length; i++) {
+                    children[i].removeAttribute('inert');
+                }
+            }
+
+            function isSkipLinkElement(target) {
+                if (!target) {
+                    return false;
+                }
+                var skipContainer = getSkipContainer();
+                return target.id === 'skip-to-content-link' ||
+                    (skipContainer && skipContainer.contains(target));
+            }
+
+            function focusSkipLink() {
+                var skipLink = getSkipLink();
+                if (!skipLink) {
+                    return;
+                }
+                if (window.scrollY > 0) {
+                    window.scrollTo(0, 0);
+                }
+                skipLink.focus({ preventScroll: true });
+            }
+
+            function scheduleGuardIfDocumentLostFocus() {
+                window.setTimeout(function () {
+                    if (!document.hasFocus()) {
+                        applyGuard();
+                    }
+                }, 0);
+            }
+
+            document.addEventListener('focusout', function (e) {
+                if (isExplicitlyOutsideDocument(e.relatedTarget)) {
+                    applyGuard();
+                }
+            }, true);
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Tab') {
+                    scheduleGuardIfDocumentLostFocus();
+                } else if (e.key === 'F6' || (e.key === 'l' && e.ctrlKey)) {
+                    scheduleGuardIfDocumentLostFocus();
+                }
+            }, true);
+
+            window.addEventListener('focus', function () {
+                if (!awaitingReentry) {
+                    return;
+                }
+                applyGuard();
+                focusSkipLink();
+            }, true);
+
+            document.addEventListener('focusin', function (e) {
+                var reentryFromChrome = awaitingReentry || isExplicitlyOutsideDocument(e.relatedTarget);
+                if (!reentryFromChrome) {
+                    return;
+                }
+                if (isSkipLinkElement(e.target)) {
+                    clearGuard();
+                    return;
+                }
+                applyGuard();
+                focusSkipLink();
+                clearGuard();
+            }, true);
+        })();
+    </script>
+    <form name="mainForm" method="post" action="/Streets-and-Neighborhoods/Parking-and-Streets/Street-and-Sidewalk-Maintenance" id="mainForm">
+<input type="hidden" name="ctl04_seamless_script_manager_TSM" id="ctl04_seamless_script_manager_TSM" value="" />
+<input type="hidden" name="__SEAMLESSVIEWSTATE" id="__SEAMLESSVIEWSTATE" value="H4sIAAAAAAAEAAHgCB/3QOsaUsRJlxAiPWaJfUPhoRljNo2R4d3n+Tbzh6OEAAJ7IuHAVzutkxyDa/cYf24oMCSGT9ttpR9HkBBinWAeGCcndpdlK9mGiDeMLgFJw3ObgwimWTxqnvEQgKmnAYQuUCTdVwoqMieYO0Sb+2kH3KR0/OqjezQB7SFcLOhnBYbxJdRy2Mm7QgXyZ3kQvNQkCM8TYrABwMjdMuIuCKk6eAIGyHRlirDXbpWH8ZIWElS4upKlyFfxFc9lt1m4o1ELGGabQHHc9RkmJKHY6MhleiEQ3oRb1Ow2ynAjmLAyrsyo3aBtUPRAMyiZ2zTmqYrI0Px8w+r0GcyIS5Dr7FMlJXDtR9zAELdkR3GOcAMJme0deDKXhrn6LHegQU6SzzUssNfpRuwP+IN8JSkb6LcfYsJTCBn6O82l3979Owyc2yjjrvymfPrpTZFWPFoGtHqoaxRU4lStoEKtGfFlOpCqXP3hy5zx33Pa4pYL8xmF7NPPW2th7C33CkXYgfZ0wQyD8j2jTSKX8t7gyO244q3Ma4CWYvzm4/F9D01TZMdIye1+mACNCnUV5PiPlGE5HccrvfNfcn4oSgs2xYSVZQMRfUN8f6xyBzQBg9L2ixE04OX+MJeWRzvOfSpCMtZNkLfErIfMoYh4l8qo06zudzQGdfjBdkDr8H+pdLLxFxt3Et74Vn0Imgpb4MUw8Dru3K1e5K4bBETcYWriVn8T6kgCtjK2ya3ypdnHQ/m1UZ2CX4q9Vpfu5CaRBlsjVjHB1V8IYGbMab/uiSzdw7Zix8j4k76bk6nqprn3zRoaQN9xNwfv177j6CkTsXbYJ4r2vyK66IY3JHj+7Fce+dqnGNpzeXnG0w6SrJ/mi2qPsPvrib9vMSRC8u9G80aYzACYmCu8IBJPpmlREyN3doOgrsVJV3fw0px7SL0bxa6E/e6RbJAewIP/P/0mdG+YWZ4VIeROs3ifqMopcSqkSJIwej92ePCzJcTaDj77SsEsoBzz9i5ySwvCiSjbEUQKwYS+s+aQ/MEmfkphwMWDhZY/GvNvm4GxYWFbGJJg8BHUAl/QKUm0ArIXpXg30gudwgFoBJDa7JkYCtpcEuXq0sypOatjEVOMtMenD5xaM1B9bcmcJqW3F1YE+HTpOtK9eGOcJc27m6e9Y/SVWMbnzNP+mv2Q71/ppLKtx0gI1zlnMCZiyk+mmIjQR6kavacOy/FhyOnww9tirvPpexeIsGAat4NjSVEVFmlemtakOIm6NyP06Z2nguDeHqFB1TJEY5RJL2LQkcVLImL7JZEkuxfUMrX2GRhy1V61Mz1pWWuaPET2izncnIJrpM/Q1ecxstdoywauwnj3Z9sY5qSVoB/Jfgvwwmxwnq6sQaclGHVrnHp0OAKU6Q09+l1p++XVrPmT4DlGgVwK87mVfiiuId/ZB/Ktwbsdp9jYswwRveEzU97XzohZOtSxjnmZYLJMHav9KX81jz35uV1g5HleKonGGEV/HvJ77wvB+WDumE9bt69dkKEmk9tlwiJ74aqqJviOg7EoqNeP2GEC6F1+Wor7khxbQxPpPRKBc+EgG96QUpZbPjkPXPiL2MsDs/1zRDAzFez+VXo6tNhih5SmKlvJdrBd+WVG/0SPNBZ8Bse6tR4xZc5XrZr1M7WRzGBow7NGk3hWSR3+dA+xEK/AmQo31mc6phO5Igk3/bWX0gHEKPfpBpDL5CrG6WZh2KLeuv2EiRaBKtzU244xX8tgYMBUOMFKEgO1yvbLKHYqb9esP0+yNPXenggYePlQqLywlABpQNpGqoJ8HgTo8Ps2MwuqWxRAMwLdf9ptcsKqupUwWf4mNKiNvZduHjSj4vevxwdFNBEZj4PQlFOXxTAZ4rbcT3+ER7OiOEJhK2EsOtlxIXAMMl/AxaitFgHjA4CbemclUka69W06Ij5OeeTMLsZP8rqyTuynVk6YLoYIjsnzO8lYUreQGg5rt0n38tkYAe0QIFMiZauh9EaAKejhbneLPfIQ0jB59L19jXEU82d20q9vxfhD7sPvyRbMR1Ysnro+jhAkAV4F7g2u+L89+79Y/r8lqp7DZT0lyEEFHRxCRIwsq9aNLGBSkWUO1nw/n2R25JjHPxWzw5CfixwDs7S3Y4lQWOIFYMT5ABlYMG8d2YUPpi/q8NTOUyouBJpI6TD7YRiEEasKHdg1WSWz78yJYPBfokMGJdRRVjvSykodeGgORIXz9FUx/q2a2RLntvUYcxde99jaTFIsZgjzwCIKHh5MxOZ92Jge0EUh02/2f285Su4yXi4CO5i7fU/v2Q20k2irqcrfzYlMvW9Wlgd99gTDhWHLPtaIP4VMOBck4GUqn8XYLKTfpXXDghCwfeGEji5P47KBVQ6rM/eYKPfpu2urfyFskFtY+j2+PmSL3sWvRGru3Tx6UCU+QSALDRSqE0y/hTcYFGanMOxlGzM1nk8D8QRoVwgsw/IwWXRyA4JbmkFFzY5kRLv/510O8U1375SlOVGkQYRqCOaZaUY5XqAAUuJJ1yVwLA7UzKbeO1vViH8D1k86s3BNpsbUHnJID7wDC4cleHA9mFpVaq7NGrZ8Msa/OPDavvgmhq/sd0nhpF49qRo0MAY4C2/ww80kaLaVnLwkgX4MN7pYJ1MxMotoV5vizI5kOe0Vn+JSxks+JcLLe+nSLDxBb+z2kIfwI8DrPkRVUChSm1h91/iiukH/t8808oNTomkO0Zzwvjyip26pxCf3PA9PfVmMemZ85QoDLGmIH6NUM6RdO2HaXomcAN7EPUJnJQEz3EudCcYrXffJ5ujbXuT3EKX75FwJnXUgzV1jdWabv9TGQIwQKg0KQdYQ1W/lErEhJYJkcM7sb8K/1Dz0qR4aGrZH3JxjEbQHWP6f+CioVhrk2WMlDc7kzDI6ERw6KsaDoqPWGCu7lma8BZQUSy9bGKLP2cvunc8srPZ+DugFKi9qIZhFNgmnSY9ZoEGt9z1fiduSe9HNJF8toWXKiwBqGxnpIdjavQb5bI/xi8w8JAZCDA2j0JDug+DJ+kbgCAAA" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="" />
+
+
+<script src="/Telerik.Web.UI.WebResource.axd?_TSM_HiddenField_=ctl04_seamless_script_manager_TSM&amp;compress=1&amp;_TSM_CombinedScripts_=%3b%3bSystem.Web.Extensions%2c+Version%3d4.0.0.0%2c+Culture%3dneutral%2c+PublicKeyToken%3d31bf3856ad364e35%3aen-GB%3a5be0f87d-5de1-47e7-ad47-5024518166a0%3aea597d4b%3bOpenCities.CustomControls%3aen-GB%3af97714c8-19f6-43a7-aa7b-897791a075ff%3a8e1d32bf" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=aR3HkSWfqBgdpbeizQT4l4zutKfjED9cdqBEksXAehj3o76rqWXXNZphyjto5Rx2m2hX_UOTFYRgss0y-V7fuF57ZgJJBncBEshCXqtjRvNnF6reG8G_q8HZIN9-S076CxQnqMbvFmOUB6O7Obb0ZPIWjNpx05v7tNux1-MZ7RlvA69aLIOKjogsa_56JojupztYV09J7eHMTA0olF1-naytudS2JT5up33oyfHh3m7ftt7yA0FuJp1OIhy6V6g7CD2MYVSI1VXUHhYmv3G9vMZBeUXwPDAd3jYOSuD_XmgKc09AkTnoQKch1Jts21XRpKh1_wW3y2BNa7oCxp_8wf-TgKAy0LE_Bm4uPaarNrKQveSD-1nauAADpZsqvujwgk0AGvuoy1_BQo0kZeLjw-GUQ_U8IHnjD2t1P9HRCsK9Wo6AjzA11fZuV0_xs6qV0" type="text/javascript"></script>
+    
+<script type="text/javascript">
+    try{
+        function SeamlessEndRequestHandler(sender, args) {
+            try {
+                var dataItems = args.get_dataItems();
+                if(dataItems.ctl04_seamless_script_manager)
+                    document.getElementById('__SEAMLESSVIEWSTATE').value = dataItems.ctl04_seamless_script_manager;
+            }
+            catch (e) { }
+        }
+
+        Sys.WebForms.PageRequestManager.getInstance().add_endRequest(SeamlessEndRequestHandler);
+    }
+    catch (e) { }
+</script>
+
+    <div class="unsupported-browser-warning js-element"></div>
+    
+    <div hidden>
+        <span id="new-window-0">opens in new tab or window </span>
+    </div>
+    <div class="overlay-container"></div>
+    
+    <div role="region" aria-label="Site announcements" class="emergency-container emergency-container-position-1"><div id="PublicEmergencyAnnouncementList" data-cookiekeydismisseditems="OC_EA_EmergencyAnnouncementList_Dismissed" data-querykeydismisseditem="OC_EA_EmergencyAnnouncementList_Dismiss">
+   <div class="oc-emergency-announcement-container">
+  <div class="oc-emergency-undismissed max-severity-30 results-1">
+    <div class="side-box message-box emergency-message-box oc-emergency-severity-30 " >
+   <h3 class="side-box-title">New Year's Collection</h3>
+   <div class="side-box-content">
+      <p >Solid Waste Services is operating on its regular schedule the week of New Year's. Be sure that carts are at the curb no later than 6 a.m. on collection day. It is an orange recycling week.</p>
+      <a href="https://www.charlottenc.gov/Services/Trash-and-Recycling/2026-Holiday-Collection-Schedule"  target="_blank" >View holiday collection guidelines</a>
+      
+   </div>
+   <button type="button" class="emergency-announcement-item-dismiss" aria-label="Close this announcement" data-cvid="bd608516-e97b-4ed5-9d17-44176fd0cb88"></button>
+</div>
+        
+  </div><div class="oc-emergency-dismissed results-0"></div></div></div></div>
+    <div class="background-container">
+        <div class="page-container">
+            <!-- OC Layout Element GROUP TEMPLATE -->
+            <!--groupTemplateStart--><header>
+            <div class="toolbar-outer-container">
+  <div class="toolbar-inner-container clearfix">
+    <div class="toolbar-item toolbar-language notranslate toolbar-display-dropdown"><div class="no-js-element">
+		  <ul>
+		    <li id="toolbar-language-option-en-us-noscript"><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Parking-and-Streets/Street-and-Sidewalk-Maintenance?oc_lang=en-US" class="lang-item lang-en-us" data-translate-to="en-us" lang="en-US">English<span class="visuallyhidden"> Select this as your preferred language</span></a></li>
+          </ul>
+		</div>
+	<button type="button" role="combobox" aria-controls="toolbar-language-drop-down" aria-expanded="false" aria-haspopup="listbox" aria-autocomplete="none" aria-labelledby="toolbar-language-label" class="toolbar-button toolbar-button-language js-element">  
+        <span class="toolbar-language-globe-icon" aria-hidden="true"></span>
+        <span id="toolbar-language-label" class="current-language">
+            Select a language to translate to
+		</span>
+		<i aria-hidden="true"></i>
+	</button>
+	<div id="toolbar-language-drop-down" role="listbox" aria-label="Available languages" class="toolbar-drop-down toolbar-language-drop-down js-element clearfix">
+		<ul role="group">
+		    <li role="presentation"><a id="toolbar-language-option-en-us" role="option" aria-selected="true" href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Parking-and-Streets/Street-and-Sidewalk-Maintenance?oc_lang=en-US" class="lang-item lang-en-us" data-translate-to="en-us" lang="en-US">English<span class="visuallyhidden"> Select this as your preferred language</span></a></li>
+        </ul>
+	</div></div>
+  </div>
+</div>
+            <div class="header-outer-container clearfix">
+		    <div class="side-menu-btn js-element">
+		    <button type="button" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i><span class="side-menu-btn-text">Menu</span></button>
+		    </div>
+ 	<div class="header-container header-layout-2  clearfix">
+			<div class="header-site-logo">
+				<a href="https://www.charlottenc.gov/Home" lang="en-US" aria-label="City of Charlotte - Home - Logo">
+				</a>
+			</div>
+		    <div class="mobile-search-btn js-element">
+		        <button><i aria-hidden="true"></i><span class="mobile-search-btn-text"><span class="visuallyhidden">Open </span>Search</span></button>
+		    </div>			
+			<div class="header-search-control-container" id="header-search">
+				<div class="search-inner-container">
+					<div class="sc-search-panel">
+	<label for="ctl07_txtSearch" id="ctl07_lblSearch" class="sc-search-label">Search</label><input name="ctl07$txtSearch" type="text" id="ctl07_txtSearch" class="sc-search-text" placeholder="What are you looking for?" /><input type="submit" name="ctl07$btnSearch" value="Search" id="ctl07_btnSearch" class="sc-search-button" />
+</div>
+					<div role="status" id="predictiveResults"></div>
+				</div>
+			</div>
+	</div>
+</div>
+<div class="navigation-outer-container">
+	<div id="nav" role="navigation" class="navigation-container" data-menu-type="offscreen" data-offscreen-position="left" aria-label="primary">
+		<div class="grid">
+			<div class="col-xs-12">              
+                <ul class="sf-menu" id="sc-main-menu"><li class="nav-section-quarters-1   first-item nav-item-seq-1">
+<a href="https://www.charlottenc.gov/Help311" class="nav-level-1 "  target="">
+	<i class="item-icon" aria-hidden="true"></i><span class="item-text">Help/311</span>
+</a>
+</li>
+          
+            <li class="nav-section-quarters-1   nav-item-seq-2">
+<a href="https://www.charlottenc.gov/City-Government" class="nav-level-1 nav-has-children"  target="">City Government</a>
+<button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow" aria-controls="sc-menu-second-level-nav-item-seq-2">
+              <i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-second-level-nav-item-seq-2">
+
+          
+            <li class=" "><a  href="https://www.charlottenc.gov/City-Government/Leadership" class="nav-has-children"  target="">Leadership</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-1"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-1">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/City-Government/Leadership/Mayor"  target="">Mayor Rob Harrington</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Leadership/City-Council"  target="">Charlotte City Council</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Leadership/City-Attorney-Andrea-Leslie-Fite"  target="">City Attorney Andrea Leslie-Fite</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Leadership/City-Clerk-Stephanie-C-Kelly"  target="">City Clerk​ Stephanie C. Kel​ly</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Leadership/City-Manager"  target="">City Manager Marcus D. Jones</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/City-Government/Contact-Us" class="nav-has-children"  target="">Contact Us</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-2"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-2">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/City-Government/Contact-Us/Directions-to-Charlotte-Mecklenburg-Government-Center-CMGC"  target="">Directions to Charlotte-Mecklenburg Government Center (CMGC)</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/City-Government/Council-Meetings" class="nav-has-children"  target="">Council Meetings</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-3"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-3">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/City-Government/Council-Meetings/Upcoming-Meetings"  target="">Upcoming Meetings</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Council-Meetings/Agendas-Past-Present"  target="">Agendas, Past and Present</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Council-Meetings/Speak-at-a-City-Council-Meeting"  target="">Speak at a City Council Meeting</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/City-Government/City-Codes-Ordinances" class="nav-has-children"  target="">City Codes, Ordinances and Resolutions</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-4"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-4">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/City-Government/City-Codes-Ordinances/Noise-Ordinances"  target="">Noise Ordinance</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/City-Codes-Ordinances/Ordinances"  target="">Ordinances</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/City-Codes-Ordinances/Resolutions"  target="">Resolutions 1960-present</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/City-Codes-Ordinances/Agendas"  target="">Agendas 1981-2015</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/City-Codes-Ordinances/Meeting-Minutes"  target="">Meeting Minutes 1936-1978</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/City-Codes-Ordinances/past-meeting-minutes"  target="">Meeting Minutes 1937 - 1978</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/City-Government/City-Jobs" class="nav-has-children"  target="">City Jobs</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-5"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-5">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/City-Government/City-Jobs/Internship-Program"  target="">Internship Program</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/City-Government/Departments" class="nav-has-children"  target="">Departments</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-6"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-6">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/Charlotte-Communication-and-Marketing"  target="">Charlotte Communication and Marketing</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/Charlotte-Department-of-Transportation-CDOT"  target="">Charlotte Department of Transportation (CDOT)</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/City-Clerk"  target="">City Clerk</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/Charlotte-Mecklenburg-Community-Relations"  target="">Charlotte-Mecklenburg Community Relations</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/Contracting-and-Procurement"  target="">Contracting and Procurement</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/General-Services"  target="">General Services</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/Finance"  target="">Finance</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/Housing-and-Neighborhoods"  target="">Housing and Neighborhoods</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/Human-Resources"  target="">Human Resources</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/Innovation-and-Technology"  target="">Innovation and Technology</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/Internal-Audit"  target="">Internal Audit</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/Strategy-Budget"  target="">Strategy & Budget</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/Aviation"  target="">Aviation</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Departments/City-Attorney"  target="">City Attorney</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/City-Government/Charlotte-Crown-Store" class=""  target="">Charlotte Crown Store</a></li><li class=" "><a  href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement" class="nav-has-children"  target="">Initiatives and Involvement</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-8"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-8">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/The-Office-of-Sustainability-and-Resilience"  target="">The Office of Sustainability and Resilience</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/Vision-Zero"  target="">Vision Zero</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/Office-of-Youth-Opportunities"  target="">Office of Youth Opportunities</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/Citizens-Review-Board"  target="">Citizens Review Board</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/Civil-Service-Board"  target="">Civil Service Board​</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/Social-Districts"  target="">Charlotte Social Districts</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/Bicycle-Advisory-Committee"  target="">Bicycle Advisory Committee</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/Green-Crown-Program"  target="">Green Crown Program</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/UDO-Board-of-Adjustment"  target="">UDO Board of Adjustment Agendas & Decisions</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/Anti-Displacement"  target="">Anti-Displacement</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/Charlotte-for-All"  target="">Charlotte for All: Resources for New Americans</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/MICA"  target="">Mayor's International Community Awards (MICA)</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/Alternative-Compliance-Review-Board"  target="">Alternative Compliance Review Board</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Initiatives-and-Involvement/Quality-of-Life-Team"  target="">Quality of Life Team</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/City-Government/News-Updates" class="nav-has-children"  target="">News Updates</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-9"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-9">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/City-Government/News-Updates/Subscribe-for-Updates"  target="">Subscribe for Updates</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/News-Updates/Get-the-CLT-App"  target="">Get the CLT+ App</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/News-Updates/For-the-Media"  target="">For the Media</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/City-Government/Accessibility" class="nav-has-children"  target="">​​City of Charlotte Web and Digital Accessibility Policy</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-10"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-10">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/City-Government/Accessibility/ADA-Program"  target="">City of Charlotte's Americans with Disability Act Program</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Accessibility/ADA-Transition-Plan"  target="">ADA Transition Plan</a></li><li  class=" "><a href="https://www.charlottenc.gov/City-Government/Accessibility/ADA-Public-Rights-of-Way"  target="">ADA Self Evaluation for Public Rights-of-Way</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/City-Government/Strategic-Progress-Tracker" class=""  target="">Strategic Progress Tracker</a></li></ul></li>
+          
+            <li class="nav-section-quarters-2 nav-active-path  nav-item-seq-3">
+<a href="https://www.charlottenc.gov/Streets-and-Neighborhoods" class="nav-level-1 nav-has-children"  target="">Streets and Neighborhoods</a>
+<button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow" aria-controls="sc-menu-second-level-nav-item-seq-3">
+              <i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-second-level-nav-item-seq-3">
+
+          
+            <li class=" "><a  href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing" class="nav-has-children"  target="">Housing</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-1"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-1">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing/Affordable-Housing"  target="">Affordable Housing</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing/Neighborhood-Zoning"  target="">Neighborhood Zoning</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing/Emergency-Housing-Assistance"  target="">Emergency Housing Assistance</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing/Staying-In-Place"  target="">Staying In Place</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing/Resources-for-Developers-and-Contractors"  target="">Resources for Developers and Contractors</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing/Resources-for-Homeowners-Renters"  target="">Resources for Homeowners & Renters</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Code-Enforcement" class="nav-has-children"  target="">Code Enforcement</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-2"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-2">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Code-Enforcement/Report-a-Violation"  target="">Report a Violation</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Code-Enforcement/Code-Cases"  target="">Code Cases</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Code-Enforcement/Noise-Ordinances"  target="">Noise Ordinances</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Code-Enforcement/Minimum-Housing-Code"  target="">Minimum Housing Code</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Code-Enforcement/General-Code-Enforcement-Info"  target="">Code Enforcement General Info</a></li></ul></li><li class="nav-active-path "><a  href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Parking-and-Streets" class="nav-has-children"  target="">Parking and Streets</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-3"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-3">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Parking-and-Streets/Parking"  target="">Parking</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Parking-and-Streets/Street-Closings"  target="">Street Closings</a></li><li  class="nav-active-path nav-active-page"><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Parking-and-Streets/Street-and-Sidewalk-Maintenance"  target="">Street and Sidewalk Maintenance</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Parking-and-Streets/StreetNameChange"  target="">Street Name Change</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Parking-and-Streets/Carolina-Carshare"  target="">Carolina Carshare</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Get-Involved" class="nav-has-children"  target="">Get Involved</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-4"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-4">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Get-Involved/Neighborhood-Resources"  target="">Neighborhood Resources</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Get-Involved/Keep-Charlotte-Beautiful"  target="">Keep Charlotte Beautiful</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Get-Involved/Community-Engagement"  target="">Community Engagement</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Get-Involved/Neighborhood-Leadership-Academy"  target="">Neighborhood Leadership Academy</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Get-Involved/Community-Impact-Grants"  target="">Community Impact Grants</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Get-Involved/Neighborhood-Matching-Grants"  target="">Neighborhood Matching Grants</a></li><li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Get-Involved/Neighborhood-Organization-Directory"  target="">Neighborhood Organization Directory</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Activities-Culture" class="nav-has-children"  target="">Activities and Culture</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-5"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-5">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Activities-Culture/Arts-and-Culture"  target="">Arts and Culture</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Street-Lighting" class="nav-has-children"  target="">​Street Lighting Program</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-6"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-6">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Street-Lighting/Street-Lighting-Plans"  target="">Current Neighborhood Street Lighting Plans</a></li></ul></li></ul></li>
+          
+            <li class="nav-section-quarters-2   nav-item-seq-4">
+<a href="https://www.charlottenc.gov/Services" class="nav-level-1 nav-has-children"  target="">Services</a>
+<button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow" aria-controls="sc-menu-second-level-nav-item-seq-4">
+              <i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-second-level-nav-item-seq-4">
+
+          
+            <li class=" "><a  href="https://www.charlottenc.gov/Services/Bus-Rail-and-Air" class=""  target="">Bus, Rail and Air</a></li><li class=" "><a  href="https://www.charlottenc.gov/Services/Trash-and-Recycling" class="nav-has-children"  target="">Trash and Recycling</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-2"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-2">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Services/Trash-and-Recycling/Recycling"  target="">Recycling</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Trash-and-Recycling/Specialized-Services"  target="">Special Services</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Trash-and-Recycling/Multi-family-Services"  target="">Multi-family Services</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Trash-and-Recycling/Disability-Collection-Services"  target="">Disability Collection Services</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Trash-and-Recycling/Hazardous-Waste"  target="">Household Hazardous Waste</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Trash-and-Recycling/Collection-Guidelines"  target="">Collection Guidelines</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Trash-and-Recycling/Pautas-de-Coleccion"  target="">Pautas de Colección</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Trash-and-Recycling/Additional-Services"  target="">Additional Services</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Trash-and-Recycling/FAQ"  target="">Solid Waste Service FAQs</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Trash-and-Recycling/2026-Holiday-Collection-Schedule"  target="">2026 Holiday Collection Schedule</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Services/Stormwater" class="nav-has-children"  target="">Storm Water Services</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-3"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-3">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Services/Stormwater/About-Us"  target="">About Us</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Stormwater/Data-Apps"  target="">Data and Apps</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Stormwater/Fees"  target="">Fees</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Stormwater/Flood-Preparedness-and-Mitigation"  target="">Flood Preparedness and Mitigation</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Stormwater/Storm-Water-Newsroom"  target="">Storm Water Newsroom</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Stormwater/Projects"  target="">Projects</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Stormwater/Report-a-Concern"  target="">Report a Concern</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Stormwater/Stormwater-Regulations"  target="">Stormwater Regulations</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Stormwater/Storm-Drainage-Infrastructure"  target="">Storm Drainage Infrastructure</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Services/Parking-in-Charlotte" class=""  target="">Parking in Charlotte</a></li><li class=" "><a  href="https://www.charlottenc.gov/Services/Request-a-Public-Record" class=""  target="">Request a Public Record</a></li><li class=" "><a  href="https://www.charlottenc.gov/Services/Passport" class=""  target="">City of Charlotte Passport Acceptance Facility</a></li><li class=" "><a  href="https://www.charlottenc.gov/Services/Permits" class="nav-has-children"  target="">Permits</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-7"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-7">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/Events-Management"  target="">Closings, Street Use & Events</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/Event-Permits"  target="">Application for Events, Parades, and Festivals</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/Event-Sign"  target="">Event Sign</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/Utility"  target="">Utility Right of Way Management</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/Land-Development"  target="">CDOT Land Development</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/Right-of-Way"  target="">Right of Way Use Permits - Overview</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/Fence-and-Wall-Certificates"  target="">Fence and Wall Certificates</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/abandonment"  target="">Right of Way Abandonment</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/Encroachment-Agreements"  target="">Right-of-Way Encroachment Agreements</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/Street-Vendor-Programs"  target="">Street Vendor Programs</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/Oversize-Policy"  target="">Oversize Load and House Moving Policy</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/Valet-Parking-Program"  target="">Valet Parking Program</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/Private-Traffic-Control"  target="">Private Traffic Control Permits</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/Newsracks"  target="">Newsracks</a></li><li  class=" "><a href="https://www.charlottenc.gov/Services/Permits/ROW-Management"  target="">Right-of-Way Management</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Services/Request-a-Service" class=""  target="">Request a Service</a></li></ul></li>
+          
+            <li class="nav-section-quarters-3   nav-item-seq-5">
+<a href="https://www.charlottenc.gov/Public-Safety" class="nav-level-1 nav-has-children"  target="">Public Safety</a>
+<button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow" aria-controls="sc-menu-second-level-nav-item-seq-5">
+              <i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-second-level-nav-item-seq-5">
+
+          
+            <li class=" "><a  href="https://www.charlottenc.gov/Public-Safety/Emergency-Management" class="nav-has-children"  target="">Emergency Management</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-5-nav-item-seq-1"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-5-nav-item-seq-1">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Public-Safety/Emergency-Management/Prepare"  target="">Prepare</a></li><li  class=" "><a href="https://www.charlottenc.gov/Public-Safety/Emergency-Management/Get-Involved"  target="">Get Involved</a></li><li  class=" "><a href="https://www.charlottenc.gov/Public-Safety/Emergency-Management/Recovery"  target="">Recovery</a></li><li  class=" "><a href="https://www.charlottenc.gov/Public-Safety/Emergency-Management/Stay-Informed"  target="">Stay Informed</a></li><li  class=" "><a href="https://www.charlottenc.gov/Public-Safety/Emergency-Management/Plan"  target="">Plan</a></li><li  class=" "><a href="https://www.charlottenc.gov/Public-Safety/Emergency-Management/Respond"  target="">Respond</a></li><li  class=" "><a href="https://www.charlottenc.gov/Public-Safety/Emergency-Management/Get-Emergency-Alerts"  target="">Get Emergency Alerts</a></li><li  class=" "><a href="https://www.charlottenc.gov/Public-Safety/Emergency-Management/Winter-Weather-Storm-Response-Info-Center"  target="">Winter Weather Storm Response Info Center</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Public-Safety/Fire-Department" class=""  target="">Fire Department</a></li><li class=" "><a  href="https://www.charlottenc.gov/Public-Safety/Public-Health" class="nav-has-children"  target="">Public Health</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-5-nav-item-seq-3"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-5-nav-item-seq-3">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Public-Safety/Public-Health/COVID"  target="">City of Charlotte COVID-19 Updates</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Public-Safety/Safe-Charlotte" class=""  target="">Safe Charlotte</a></li><li class=" "><a  href="https://www.charlottenc.gov/Public-Safety/Stay-Ready-End-Summer-Safely" class=""  target="">Stay Ready: End Summer Safely</a></li></ul></li>
+          
+            <li class="nav-section-quarters-3   nav-item-seq-6">
+<a href="https://www.charlottenc.gov/Growth-and-Development" class="nav-level-1 nav-has-children"  target="">Growth and Development</a>
+<button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow" aria-controls="sc-menu-second-level-nav-item-seq-6">
+              <i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-second-level-nav-item-seq-6">
+
+          
+            <li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/Economic-Development" class="nav-has-children"  target="">Economic Development</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-6-nav-item-seq-1"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-6-nav-item-seq-1">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Economic-Development/About-Us"  target="">About Us</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Economic-Development/Resources-for-Small-Businesses-and-Entrepreneurs"  target="">Resources for Small Businesses and Entrepreneurs</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Economic-Development/Business-Recruitment-and-Expansion"  target="">Business Recruitment and Expansion</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Economic-Development/Public-Private-Partnerships"  target="">Public-Private Partnerships</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Economic-Development/Charlotte-Small-Business-Month"  target="">Charlotte Small Business Month</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Economic-Development/Global-Entrepreneurship-Week-Charlotte-2026"  target="">Global Entrepreneurship Week Charlotte 2026</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/Bond-Overview-and-FAQs" class="nav-has-children"  target="">Bond Overview and FAQs</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-6-nav-item-seq-2"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-6-nav-item-seq-2">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Bond-Overview-and-FAQs/Planned-Projects-for-the-2026-Bonds"  target="">Planned Projects for the 2026 Bonds</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project" class="nav-has-children"  target="">CLT Development Center</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-6-nav-item-seq-3"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-6-nav-item-seq-3">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/Commercial-Plan-Review"  target="">​Commercial Plan Review Process</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/Single-Family-Co-Hold-Release"  target="">Single Family (Residential) Co-Hold Release Request</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/Search-Projects-and-Permits"  target="">Search Projects and Permits</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/Urban-Forestry"  target="">Urban Forestry</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/cldsm"  target="">Land Development Standards Manual (CLDSM)</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/Questions-Call-Us"  target="">Questions? Call Us!</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/Preconstruction-Meeting"  target="">Preconstruction & Pre-Storm Drainage Infrastructure Install Meetings</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/Bond-Administration"  target="">Land ​Development Bond Administration Program</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/User-Fee-Schedules"  target="">User Fee Schedules</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/Ordinances"  target="">City of Charlotte Development-Related Ordinances</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/Electronic-Plan-Review"  target="">Electronic Plan Review</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/Digital-Plan-Room"  target="">Digital Plan Room</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/As-Built-Survey-Types"  target="">As-Built Survey Types</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/Development-Services-Technical-Advisory-Committee"  target="">Development Services Technical Advisory Committee</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/Individual-Residential-Lot-Reviews"  target="">Individual Residential Lot Reviews</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/Corridors-of-Opportunity" class="nav-has-children"  target="">Corridors of Opportunity</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-6-nav-item-seq-4"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-6-nav-item-seq-4">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Corridors-of-Opportunity/N-Graham-N-Tryon"  target="">North Graham/North Tryon</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Corridors-of-Opportunity/West-Sugar-Creek"  target="">West Sugar Creek</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Corridors-of-Opportunity/Albemarle-Road-Central-Avenue"  target="">Albemarle/Central</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Corridors-of-Opportunity/Beatties-Ford-rd-Rozzelles-Ferry-rd"  target="">Beatties Ford/ Rozzelles Ferry</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Corridors-of-Opportunity/West-Boulevard"  target="">West Boulevard</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Corridors-of-Opportunity/Freedom-drive"  target="">Freedom/Wilkinson</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/Doing-Business" class="nav-has-children"  target="">Doing Business with the City</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-6-nav-item-seq-5"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-6-nav-item-seq-5">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Doing-Business/SpecialProvisions"  target="">Special Provisions Online Library</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Doing-Business/Contract-Opportunities"  target="">Contract Opportunities</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Doing-Business/Supplier-Registration"  target="">Supplier (Vendor) Registration</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Doing-Business/Public-Auctions"  target="">Public Auctions</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Doing-Business/CurrentVendors"  target="">Current Vendors</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Doing-Business/ContractingFAQs"  target="">Contracting FAQs</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Doing-Business/CleanConstruction"  target="">Clean Construction Strategies</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Doing-Business/CADstandards"  target="">General Services CAD Standards</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Doing-Business/SPdetails"  target="">Details & Consultant Resources</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Doing-Business/LandscapeContractors"  target="">Resources for Landscape Contractors</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Doing-Business/Environmental-Purchasing"  target="">Environmental Purchasing</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development" class="nav-has-children"  target="">Charlotte Planning, Design and Development</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-6-nav-item-seq-6"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-6-nav-item-seq-6">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development/Planning"  target="">Planning</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development/Zoning"  target="">Zoning</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development/Common-Services"  target="">Common Services</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development/Historic-District"  target="">Historic District</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development/Rezoning"  target="">Rezoning</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development/Planning-Commission"  target="">Planning Commission</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development/Tree-Canopy-Policy-and-Programs"  target="">Tree Canopy Policy and Programs</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/Projects" class="nav-has-children"  target="">Citywide Projects Portal</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-6-nav-item-seq-7"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-6-nav-item-seq-7">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Projects/NECI"  target="">Northeast Corridor Infrastructure Program (NECI)</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Projects/AshleyFreedomTuck"  target="">Ashley Road, Freedom Drive & Tuckaseegee Road Intersection</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Projects/CNIP-Prosperity"  target="">Prosperity Village CNIP</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Projects/Phases"  target="">Project Phases</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Projects/APD"  target="">Advanced Planning & Design Program</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Projects/RE-FAQs"  target="">Real Estate FAQs</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Projects/A-to-Z"  target="">A to Z Project Listing</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Projects/Vest-WTP-to-Franklin-WTP-Water-Pipe-Project"  target="">Vest WTP to Franklin WTP Water Pipe Project</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Projects/Capital-Projects-Dashboard"  target="">Capital Projects Dashboard</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Projects/PM-Process"  target="">Project Management Process</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Projects/Completed-Projects"  target="">Completed Projects</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Projects/Robinson-Church-Widening"  target="">Robinson Church Road</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/Charlotte-Future" class="nav-has-children"  target="">Charlotte Future</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-6-nav-item-seq-8"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-6-nav-item-seq-8">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Charlotte-Future/CIP"  target="">Capital Investment Plan</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/charlotte-smp" class=""  target="">Strategic Mobility Plan</a></li><li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/Smart-Charlotte" class="nav-has-children"  target="">Smart Charlotte</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-6-nav-item-seq-10"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-6-nav-item-seq-10">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Smart-Charlotte/Access-Charlotte"  target="">Access Charlotte Pilot Summary</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Smart-Charlotte/Learn2Earn"  target="">Learn2Earn</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Smart-Charlotte/Smart-Charlotte-Engagement"  target="">Smart Charlotte Engagement</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Smart-Charlotte/Data-Conference"  target="">Data Conference</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Smart-Charlotte/Innovation-Technology-Awards-and-Recognitions"  target="">Innovation & Technology Awards and Recognitions</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Smart-Charlotte/InnovateHER-Charlotte-2026"  target="">InnovateHER Charlotte 2026</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/Mobility" class="nav-has-children"  target="">Mobility+</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-6-nav-item-seq-11"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-6-nav-item-seq-11">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Mobility/Resources-FAQs"  target="">Resources & FAQs</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Mobility/Strategic-Investment-Areas"  target="">Strategic Investment Areas</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/Silver-Line-Transit-Oriented-Communities" class=""  target="">Silver Line Transit-Oriented Communities</a></li><li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/Office-of-Workforce-Development" class="nav-has-children"  target="">Office of Workforce Development</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-6-nav-item-seq-13"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-6-nav-item-seq-13">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Office-of-Workforce-Development/Virtual-Career-Resources"  target="">Virtual Career Resources</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Office-of-Workforce-Development/City-of-Charlotte-Career-Pathways"  target="">City of Charlotte Career Pathways</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Office-of-Workforce-Development/News-Reports-and-Updates"  target="">News, Reports and Updates</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Office-of-Workforce-Development/Program-Directory"  target="">Program Directory</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Growth-and-Development/Skilled-to-Build" class="nav-has-children"  target="">Skilled to Build</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-6-nav-item-seq-14"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-6-nav-item-seq-14">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Skilled-to-Build/Talent-Development-Grant-Proposal-Request"  target="">Talent Development Grant Proposal Request</a></li><li  class=" "><a href="https://www.charlottenc.gov/Growth-and-Development/Skilled-to-Build/Employer-Engagement-Grant-Proposal-Request"  target="">Employer Engagement Grant Proposal Request</a></li></ul></li></ul></li>
+          
+            <li class="nav-section-quarters-4   nav-item-seq-7">
+<a href="https://www.charlottenc.gov/Animal-Care-and-Control" class="nav-level-1 nav-has-children"  target="">Animal Care & Control</a>
+<button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow" aria-controls="sc-menu-second-level-nav-item-seq-7">
+              <i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-second-level-nav-item-seq-7">
+
+          
+            <li class=" "><a  href="https://www.charlottenc.gov/Animal-Care-and-Control/Adoption-Programs" class="nav-has-children"  target="">Adoption Programs</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-7-nav-item-seq-1"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-7-nav-item-seq-1">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Adoption-Programs/Adopt-a-Pet"  target="">Adopt a Pet</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Adoption-Programs/Adoption-Prices-Specials"  target="">Adoption Prices / Specials</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Adoption-Programs/Staycation-Daycation"  target="">Staycation / Daycation</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Adoption-Programs/Rescue-Groups"  target="">Rescue Groups</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Animal-Care-and-Control/Lost-Found" class="nav-has-children"  target="">Lost / Found</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-7-nav-item-seq-2"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-7-nav-item-seq-2">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Lost-Found/Microchipping"  target="">Microchipping</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Lost-Found/I-Found-a-Roaming-Pet"  target="">I Found a Roaming Pet</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Lost-Found/I-lost-my-pet"  target="">I lost my pet</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Animal-Care-and-Control/Clinic-Services" class="nav-has-children"  target="">Clinic Services</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-7-nav-item-seq-3"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-7-nav-item-seq-3">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Clinic-Services/Spay-Neuter"  target="">Spay & Neuter</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Clinic-Services/Rabies-Vaccinations"  target="">Rabies Vaccinations</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Clinic-Services/Community-Cats"  target="">Community Cats</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Animal-Care-and-Control/Pet-Resources" class="nav-has-children"  target="">Pet Resources</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-7-nav-item-seq-4"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-7-nav-item-seq-4">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Pet-Resources/Permits-and-Citations"  target="">Permits and Citations</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Pet-Resources/Rehoming-Pets"  target="">Rehoming Pets</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Pet-Resources/Pet-License"  target="">Pet License</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Pet-Resources/Pet-Safety-and-Wellness"  target="">Pet Safety and Wellness</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Pet-Resources/Free-Low-Cost-Services"  target="">Free / Low-Cost Services</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Pet-Resources/Wildlife-Rabies-Information"  target="">Wildlife / Rabies Information</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Pet-Resources/Mecklenburg-County-Animal-Ordinance"  target="">Mecklenburg County Animal Ordinance</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Animal-Care-and-Control/Volunteer" class=""  target="">Volunteer</a></li><li class=" "><a  href="https://www.charlottenc.gov/Animal-Care-and-Control/Donate" class="nav-has-children"  target="">Donate</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-7-nav-item-seq-6"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-7-nav-item-seq-6">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/Donate/Kid-Projects"  target="">Kid Projects</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Animal-Care-and-Control/About-Us" class="nav-has-children"  target="">About Us</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-7-nav-item-seq-7"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-7-nav-item-seq-7">
+          
+            <li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/About-Us/Community-Partners"  target="">Community Partners</a></li><li  class=" "><a href="https://www.charlottenc.gov/Animal-Care-and-Control/About-Us/Management-Team"  target="">Management Team</a></li></ul></li><li class=" "><a  href="https://www.charlottenc.gov/Animal-Care-and-Control/ACC-Stats" class=""  target="">Animal Shelter Statistics</a></li><li class=" "><a  href="https://www.charlottenc.gov/Animal-Care-and-Control/Foster" class=""  target="">Foster</a></li><li class=" "><a  href="https://www.charlottenc.gov/Animal-Care-and-Control/Steps-for-Shelter-Pets" class=""  target="">Steps for Shelter Pets</a></li><li class=" "><a  href="https://www.charlottenc.gov/Animal-Care-and-Control/Season-of-Second-Chances" class=""  target="">Season of Second Chances</a></li></ul></li>
+          
+            </ul>
+			</div>
+		</div>
+	</div>
+</div>
+            </header>
+            <div class="content-outer-container">
+                <div id="main" role="main" class="main-outer-container clearfix">
+                        
+                        <div class="content-main-container">
+                            <div class="grid">
+					            <div class="col-xs-12">
+						            <nav id="breadcrumbs-container" aria-label="You Are Here :">
+							            <span role="list">
+<span role="listitem">
+	<a href="https://www.charlottenc.gov/Home"  lang="en-US">Home</a>
+	<span class="nav-separator" aria-hidden="true" role="presentation">/</span>
+</span>
+          <span role="listitem"><a href="https://www.charlottenc.gov/Streets-and-Neighborhoods" >Streets and Neighborhoods</a><span class='nav-separator' aria-hidden="true" role="presentation">/</span></span><span role="listitem">
+	<a href="https://www.charlottenc.gov/Streets-and-Neighborhoods/Parking-and-Streets" >
+		Parking and Streets
+	</a>
+	<span class='nav-separator' aria-hidden="true" role="presentation">/</span>
+</span>
+<span class="current-page" role="listitem" aria-current="page" >Street and Sidewalk Maintenance</span>
+          </span>
+						            </nav>
+					            </div>
+                      
+					            <div class="col-xs-12">
+						            <div class="main-inner-container">
+							            <div id="main-content" class="main-container clearfix">
+							              
+                            <!-- OC Layout Element Conent Template -->
+							              <!--normalTemplateStart--><div class="grid">
+    <div class="col-xs-12 col-m-8">
+        <h1 class='oc-page-title '>Street and Sidewalk Maintenance</h1>
+        
+        
+        <p><iframe aria-label="Night Shift Vol. 2: Charlotte Department of Transportation" title="Night Shift Vol. 2: Charlotte Department of Transportation" src="https://www.youtube.com/embed/-RljbNQlQAk?controls=1?disablekb=0?cc_load_policy=0?iv_load_policy=1?autoplay=0?rel=1?color=white" type="text/html" frameborder="0" width="100%" height="400" allowfullscreen=""></iframe></p>
+<div data-type="0" data-title-level="2" class="oc-wysiwyg-container">
+<div class="oc-wysiwyg-container-panel">
+<h2>Transcription Night Shift Vol. 2: Charlotte Department of Transportation</h2>
+<div class="oc-wysiwyg-container-panel-content">
+<p>It's a tough job. But someone's got to do it.</p>
+<p>You can find Charlotte Department of Transport. 6ation crews filling potholes any time of day.</p>
+<p>"This job is around the clock. 24/7, 365 days a year.&rdquo;Jason Bell, Labor Crew Chief II</p>
+<p>Their work never ends. CDOT repaired about 1,500 potholes in 2018 alone. They expect to fill even more in 2019.</p>
+<p>"It feels good to know that you&rsquo;ve played a part in actually doing something good for the city. You know, it's a really good feeling.&rdquo; Weylyn Ivey, CDOT Crew Member</p>
+<p>With more than 2,500 miles of roads to maintain, nine CDOT crew members are on call every night. Their goal is to investigate and repair any potholes that create a safety hazard within 24 hours. CDOT says their hard work pays off.</p>
+<p>"You got a person that might have a very expensive vehicle and really loves their vehicle. They hit that pothole or they spill that coffee on themselves early in the morning. You know, maybe you helped avoid that.&rdquo; Jason Bell, Labor Crew Chief II</p>
+<p>If you&rsquo;d like to report a pothole, contact 311. Team Charlotte has you covered.</p>
+</div>
+</div>
+</div>
+<p>Safe, well-maintained streets and sidewalks are important to everyone. CDOT handles this responsibility year-round. CDOT's Street Maintenance Division is committed to ensuring Charlotte streets, drainage structures and sidewalks are in safe condition.</p>
+<h2>Maintenance work areas:</h2>
+<ul style="margin-left: 40px;">
+<li>Asphalt repair and maintenance.</li>
+<li>Pot hole repair.</li>
+<li>Resurfacing.</li>
+<li>Sidewalk repair.</li>
+<li>Storm drain maintenance, repair and debris clean up.</li>
+<li>Winter weather preparedness, emergency response and unscheduled maintenance need.</li>
+</ul>
+<h3>Street Cut Regulations and Certification:</h3>
+<p>Any time a City of Charlotte street is cut, specific regulations and requirements must be followed. Cuts are only allowed to be made by certified personnel acting on behalf of utility companies or contractors. The following documents and links provide the necessary information to legally perform street cuts within the City of Charlotte's Right of Way. &nbsp;</p>
+<p><a title="Registration for Certification Class" href="https://charlottenc.seamlessdocs.com/f/StreetCutRegistrationForm" class="adalink">Registration for Certification Class&nbsp;</a>(class capacity varies&nbsp;by&nbsp;date)</p>
+<p><a title="StreetCutRegulationsandProcedures.pdf" href="/files/sharedassets/city/v/2/streets-and-neighborhoods/parking-and-streets/documents/street-maintenance/streetcutregulationsandprocedures.pdf" target="_blank" class="adalink document ext-pdf"><i aria-hidden="true"></i>Street Cut Regulations and Procedures<span class="file-info">(PDF,&nbsp;523KB)</span></a><br />
+<a href="/files/sharedassets/city/v/32/streets-and-neighborhoods/parking-and-streets/documents/street-maintenance/utilitycertificationlistbyname.pdf" target="_blank" title="UtilityCertificationListbyname.pdf" class="adalink document ext-pdf"><i aria-hidden="true"></i>Utility Cut Certification List&nbsp;<span class="file-info">(PDF,&nbsp;496KB)</span></a></p>
+<p>For&nbsp;information&nbsp;pertaining to&nbsp;Utility Companies&nbsp;visit the&nbsp;<a href="https://www.charlottenc.gov/Services/Permits/Utility" class="adalink">Utility Right of Way Management page.</a></p>
+<div data-type="0" data-title-level="4" class="oc-wysiwyg-container">
+<div class="oc-wysiwyg-container-panel">
+<h4>Resurfacing</h4>
+<div class="oc-wysiwyg-container-panel-content">
+<p>City crews maintain more than 2500 miles of streets. Funding for resurfacing and repairs comes from gasoline taxes collected by the State of North Carolina.<br />
+<br />
+Utility companies and City agencies are consulted to avoid cuts in newly resurfaced streets. Do they have some work planned that would conflict with CDOT street maintenance and resurfacing work? For instance, should water or electric lines need repairing or installing?</p>
+<p>Resurfacing Process</p>
+<ol style="margin-left: 40px;">
+<li>Asphalt Base Repair - An asphalt repair patch crew digs out the cracked and broken asphalt base failure, then patches back</li>
+<li>Concrete Work - After the asphalt repair crew finishes the asphalt repair, the concrete repair crews to repair any damaged or broken curb and gutter, and install handicap ramps if needed.</li>
+<li>Milling &amp; Structure Adjustment - If the street needs milling, existing pavement will be ground down to make room for the resurfacing asphalt overlay (usually 1 inch of asphalt).</li>
+<li>On Street Parked Car Notification &ndash; About 48 hours before resurfacing, notices are placed on parked car windshields notifying motorists of upcoming street work and asks motorists to park elsewhere during the resurfacing work.</li>
+<li>Asphalt Surface Treatment and Asphalt Resurfacing - A bituminous surface treatment (tar and gravel) is applied, then immediately paved over by the resurfacing crews.</li>
+<li>Pavement Markings - Pavement markings such as centerline, stop bars, and lane markings will be reapplied within 3 days of the resurfacing.</li>
+</ol>
+</div>
+</div>
+<div class="oc-wysiwyg-container-panel">
+<h4>Resurfacing List (Planned)</h4>
+<div class="oc-wysiwyg-container-panel-content">
+<p><a href="/files/sharedassets/city/v/64/streets-and-neighborhoods/parking-and-streets/documents/streets-resurfacing-list.pdf" class="adalink document ext-pdf" target="_blank"><i aria-hidden="true"></i>Streets Resurfacing List<span class="file-info">(PDF,&nbsp;173KB)</span></a></p>
+</div>
+</div>
+<div class="oc-wysiwyg-container-panel">
+<h4>Report a Pot Hole</h4>
+<div class="oc-wysiwyg-container-panel-content">
+<p>Potholes can occur on City streets at any time of the year. Mostly they appear during winter and spring. When water, snow and ice seeps into the pavement, then refreezes, the asphalt heaves up, causing cracks and deterioration. Vehicles running over the road dislodge chunks causing potholes.</p>
+<p><a title="Report a Pot Hole" href="http://servicerequest.charlottenc.gov/service/POTHOLERPR" target="_blank" class="adalink">To report a pothole in a street include a street location.</a> If possible, include a house number or block range in the location comments.</p>
+<p>Be sure to have accurate information about where the pothole is located - street name, block number, house number, inbound lanes, outbound lanes, etc. Any information that can help repair crews find it quickly is needed.</p>
+</div>
+</div>
+<div class="oc-wysiwyg-container-panel">
+<h4>Report Sidewalk Repairs and Obstructions</h4>
+<div class="oc-wysiwyg-container-panel-content">
+<p>The Charlotte Department of Transportation (CDOT) inspects sidewalks and will repair unsafe conditions to sidewalks at the City's expense. This includes driveway pads for residential sidewalks, only if the sidewalk needing repair crosses that particular driveway pad. CDOT will also repair sidewalks with unsafe conditions at commercial properties, but will not repair the driveway pad.</p>
+<p>CDOT may initially patch a sidewalk with asphalt in order to make it safe and protect both the City and the adjacent property owner from associated liability. CDOT will replace the asphalt with concrete sidewalk when crews are available at a later date.</p>
+<p><a title="Report a sidewalk for repairs" href="http://servicerequest.charlottenc.gov/service/SIDEWLKRPR" target="_blank" class="adalink">Report an unsafe sidewalk needing repairs for a street within the Charlotte city limits.</a></p>
+<p><a title="Report sidewalk obstruction" href="http://servicerequest.charlottenc.gov/service/SIDEOBS" target="_blank" class="adalink">Report an obstruction to the sidewalk for a street within the Charlotte city limits.</a></p>
+</div>
+</div>
+<div class="oc-wysiwyg-container-panel">
+<h4>Inclement Weather Information</h4>
+<div class="oc-wysiwyg-container-panel-content">
+<ul style="margin-left: 40px;">
+<li><a title="Emergency Plan for Ice and Snow" href="https://www.charlottenc.gov/files/sharedassets/city/v/2/streets-and-neighborhoods/parking-and-streets/documents/street-maintenance/emergency-plan-for-ice-and-snow-2026-2027.pdf" target="_blank" class="adalink">Emergency Plan for Ice and Snow 2026-2027</a></li>
+<li><a title="Salt and Brine Safety Video" href="https://www.youtube.com/watch?v=pzKWBx7GKU4&amp;feature=youtu.be" target="_blank" class="adalink">CDOT Salt &amp; Brine Truck Safety Facts Video</a></li>
+<li><a title="Salt Deployment Video" href="https://www.youtube.com/watch?v=j14_tSZYMqo&amp;feature=youtu.be" target="_blank" class="adalink">CDOT Salt Deployment Quick Facts Video</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p>&nbsp;</p>
+
+
+      
+        
+    </div>
+    
+        <div class="col-xs-12 col-m-4">
+            <div class="side-box consultation-snapshot">
+		
+			<h2 class="side-box-title">
+				Contact Information
+			</h2>
+		
+		
+		<div class="side-box-content">
+			<div class="side-box-section body-content">
+				<p><strong>Street Superintendent:</strong></p>
+<ul>
+<li>Stephen Bolt</li>
+<li><a href="mailto:sbolt@charlottenc.gov" class="adalink">sbolt@charlottenc.gov</a></li>
+</ul>
+<hr />
+<p><strong>Deputy Street Superintendent:</strong></p>
+<ul>
+<li>Alfred Oyoyo</li>
+<li><a href="mailto:alfred.oyoyo@charlottenc.gov" class="adalink">alfred.oyoyo@charlottenc.gov</a></li>
+</ul>
+<hr />
+<p><strong>NORTHWEST DISTRICT</strong></p>
+<p><strong>Supervisor:</strong></p>
+<ul>
+<li>Jeffrey Osborne</li>
+<li><a href="mailto:Jeffrey.Osborne@charlottenc.gov" class="adalink">Jeffrey.Osborne@charlottenc.gov</a></li>
+<li><a href="https://maps.app.goo.gl/ikJHcNQoUUCtgD1a7" target="_blank" class="adalink">4411 Northpointe Industrial Boulevard<br />
+Charlotte, N.C. 28216</a></li>
+</ul>
+<hr />
+<p><strong>NORTHEAST DISTRICT</strong></p>
+<p><strong>Supervisor:</strong></p>
+<ul>
+<li>Jeremy Hill</li>
+<li><a href="mailto:jhill@ci.charlotte.nc.us" class="adalink">jhill@ci.charlotte.nc.us</a></li>
+<li><a href="https://goo.gl/maps/nUxzimfnT3EvXa148" target="_blank" class="adalink">6001 General Commerce Drive<br />
+Charlotte, N.C. 28213</a></li>
+</ul>
+<hr />
+<p><strong>SOUTHWEST DISTRICT</strong></p>
+<p><strong>Supervisor:</strong></p>
+<ul>
+<li>Tom Shabani</li>
+<li><a href="mailto:oshabani@ci.charlotte.nc.us" target="_blank" class="adalink">oshabani@ci.charlotte.nc.us</a></li>
+<li><a href="https://goo.gl/maps/aXtBRyHwM7MRJB7J9" target="_blank" class="adalink">4600 Sweden Road<br />
+Charlotte, N.C. 28273</a></li>
+</ul>
+
+
+			</div>
+		</div>
+		
+	</div>
+            
+        </div>
+    
+    
+</div><!--normalTemplateEnd-->
+                            
+                            
+                            
+							            </div>
+						            </div>
+					            </div>
+                        
+                            </div>
+                        </div>
+                        <div class="back-to-top-container text-center">
+                            <a href="#body-top" id="back-to-top"><i aria-hidden="true"></i><span class="js-visuallyhidden">Back to top</span></a>
+                        </div>
+                </div>
+            </div><!--groupTemplateEnd-->
+            <footer>
+                
+                    <div class="footer-outer-container footer-first-row">
+                        <div class="footer-container clearfix">
+                            <div class="grid grid-pad">
+                                <div class="col-xs-3 col-s-2 col-m-4 col-lg-3 footer-logo" >
+	
+	<p><img alt="City of Charlotte Crown Logo" src="/files/sharedassets/city/v/3/footer/city-of-charlotte-crown-logo.png?w=161&amp;h=132" /></p>
+<!-- Meta Pixel Code -->
+<script type="text/javascript">
+//<![CDATA[
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '659030786226924');
+fbq('track', 'PageView');
+//]]>
+</script><noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=659030786226924&amp;ev=PageView&amp;noscript=1" /></noscript><!-- End Meta Pixel Code -->
+
+	
+	
+</div><div class="col-xs-9 col-s-10 col-m-8 col-lg-6 footer-widget-links" >
+	
+	
+	<ul class="footer-links without-icons ">  <li>
+<a href="https://www.charlottenc.gov/City-Government/Accessibility" target="_self"  >Accessibility Policy</a>
+</li>
+          <li>
+<a href="https://www.charlottenc.gov/City-Government/Accessibility/ADA-Program" target="_self"  >ADA Accommodations</a>
+</li>
+          <li>
+<a href="https://www.charlottenc.gov/Sitemap" target="_self"  >Sitemap</a>
+</li>
+          <li>
+<a href="https://www.charlottenc.gov/Services/Request-a-Public-Record" target="_self"  >Public Records</a>
+</li>
+          <li>
+<a href="https://www.charlottenc.gov/City-Government/Privacy-and-Legal-Notices" target="_self"  >Privacy & Legal Notices</a>
+</li>
+          <li>
+<a href="https://www.charlottenc.gov/City-Government/Contact-Us" target="_self"  >Contact Us</a>
+</li>
+          <li>
+<a href="https://www.charlottenc.gov/City-Government/Contact-Us/Directions-to-Charlotte-Mecklenburg-Government-Center-CMGC" target="_self"  >Directions to CMGC</a>
+</li>
+          <li>
+<a href="https://www.charlottenc.gov/City-Government/News-Updates" target="_self"  >Subscribe/Notify Me</a>
+</li>
+          <li>
+<a href="https://www.charlottenc.gov/Public-Safety/Emergency-Management/Get-Emergency-Alerts" target="_self"  >CharMeck Alerts</a>
+</li>
+          <li>
+<a href="https://www.charlottenc.gov/CATS/News" target="_self"  >CATS Riders Alerts</a>
+</li>
+           </ul>
+	
+</div><div class="col-xs-12 col-s-12 col-m-12 col-lg-3 footer-widget-social" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Social</h3>
+			
+	
+	<ul class="footer-links with-icons social-media-links">  <li class="footer-link-facebook-white-background">
+	<a href="https://www.facebook.com/CLTgov" target="_blank"  >
+<i aria-hidden="true"></i>Facebook
+</a>
+</li>
+          <li class="footer-link-linkedin-white-background">
+	<a href="https://www.linkedin.com/company/city-of-charlotte" target="_blank"  >
+<i aria-hidden="true"></i>LinkedIn
+</a>
+</li>
+          <li class="footer-link-twitter-white-background">
+	<a href="https://twitter.com/CLTgov" target="_blank"  >
+<i aria-hidden="true"></i>Twitter
+</a>
+</li>
+          <li class="footer-link-instagram-white-background">
+	<a href="https://www.instagram.com/cltgov/" target="_blank"  >
+<i aria-hidden="true"></i>Instagram
+</a>
+</li>
+           </ul>
+	
+</div>
+                            </div>
+                        </div>
+                    </div>
+                
+                <div class="footer-outer-container footer-second-row">
+                    <div class="footer-container clearfix">
+                        <div class="grid grid-pad footer-secondary-links">
+                            <div class="col-xs-12 col-m-7">
+                                
+                                    
+                                
+                            </div>
+                            <div class="col-xs-12 col-m-5 powered-by">
+                                <div class="right">
+                                    &copy; 2026 City of Charlotte&nbsp;|&nbsp;<span class="powered-by">Powered by <a href="https://granicus.com/solution/govaccess/opencities/" target="_blank">Granicus</a></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="/files/oc-resources/b9015858-988c-48a4-9473-7c193df083e4/JsTextSnippets.js?ocsvclang=en-US" type="text/javascript"></script><script></script>
+    
+    <!-- begin onecloud code -->
+<link type="text/css" rel="stylesheet" href="https://cx-webchat.onecloud.com/chat-client-v4/css/form.css">
+<script type="text/javascript">
+    SERVICE_PATTERN_CHAT_CONFIG = {
+        appId: '8504391fdb1b46c89c3018e3c2dd0ce3',
+        apiUrl: 'https://cityofcharlotte.cx.onecloud.com/clientweb/api/v1',
+        tenantUrl: 'cityofcharlotte.cx.onecloud.com',
+        chatPath: 'https://cx-webchat.onecloud.com/chat-client-v4/',
+        lang: 'en'
+    };
+</script>
+<script src="https://cx-webchat.onecloud.com/chat-client-v4/js/init.js"></script>
+<!-- end onecloud code -->
+
+<!-- Monsido tag -->
+<script type="text/javascript">
+    window._monsido = window._monsido || {
+        token: "xsK5IvmYUT63xkp039TTjA",
+        statistics: {
+            enabled: true,
+            cookieLessTracking: true,
+            documentTracking: {
+                enabled: false,
+                documentCls: "monsido_download",
+                documentIgnoreCls: "monsido_ignore_download",
+                documentExt: [],
+            },
+        },
+        heatmap: {
+            enabled: true,
+        },
+    };
+</script>
+<script type="text/javascript" async src="https://app-script.monsido.com/v2/monsido-script.js"></script>
+<!-- End of script -->
+<!-- Site Improve Analytics tag -->
+<script async src="https://siteimproveanalytics.com/js/siteanalyze_15202845.js"></script>
+<!-- end Site Improve tag -->
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WDBZ2E3FNJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WDBZ2E3FNJ');
+</script>
+    
+    
+
+<script type="text/javascript">
+//<![CDATA[
+window.__TsmHiddenField = $get('ctl04_seamless_script_manager_TSM');//]]>
+</script>
+</form>
+</body>
+</html>
