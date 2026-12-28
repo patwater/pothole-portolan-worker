@@ -5,94 +5,123 @@
   publisher: Indianapolis Metropolitan Planning Organization
   source_type: pavement_report
   url: https://d16db69sqbolil.cloudfront.net/mpo-website/downloads/Asset-Management/Central-Indiana-Local-Road-Conditions_10.08..21_including-DPW-Update.pdf
-  status: listed
+  status: unavailable
   notes: 'A regional presentation on local road condition with an Indianapolis DPW section; may give the
     city''s pavement rating, its scale (possibly PASER), the survey year and the share in poor condition.
     Served from the MPO website''s file host. Kinds: measured_condition, backlog. Listed by Discover 2026-12-26
-    from web search; not opened.'
+    from web search; not opened. Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: indianapolis-mpo-roadway-page
   name: Roadway plans and initiatives
   publisher: Indianapolis Metropolitan Planning Organization
   source_type: agency_page
   url: https://indympo.gov/plans-initiatives/roadway/
-  status: listed
-  notes: 'The MPO''s roadway page; may link the asset management and road condition work and name the survey
-    method. Kinds: policy, measured_condition. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'The MPO''s roadway page; may link the asset management and road condition work and name the
+    survey method. Kinds: policy, measured_condition. Listed by Discover 2026-12-26 from web search; not
+    opened. Fetch 2026-12-28: HTTP 200, text/html, 158290 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/d2a7a11b82b248ae07bce701515d2e2d32d599cf383f03e199e811f005b166dc.html
+  robots_checked: true
 - id: indianapolis-purdue-ltap-local-road-bridge-2024
   name: Indiana Local Road and Bridge Report (August 2024)
   publisher: Purdue University Indiana Local Technical Assistance Program
   source_type: statistics_body
   url: https://www.purdue.edu/inltap/resources/2024-08-20-Indiana-Local-Road-and-Bridge-Report---FINAL.pdf
-  status: listed
+  status: fetched
   notes: 'Statewide report on local road condition and funding from the asset management plans that local
     agencies file; may give Marion County or Indianapolis figures beside state totals. Kinds: measured_condition,
-    spending, backlog. Listed by Discover 2026-12-26 from web search; not opened.'
+    spending, backlog. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP
+    200, application/pdf, 12979694 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/ee339abd99365739c0000b5c54281390c9391912a38f37a167988b141c00e563.pdf
+  robots_checked: true
 - id: indianapolis-iu-ppi-charting-sustainable-course
   name: Charting a sustainable course
   publisher: Indiana University Public Policy Institute
   source_type: other
   url: https://policychoices.iu.edu/doc/charting-a-sustainable-course.pdf
-  status: listed
+  status: fetched
   notes: 'A transportation funding report that came up for Indianapolis infrastructure funding and road
-    condition; subject, year and whether it is the study behind the reported $1 billion annual gap are unconfirmed.
-    Kinds: backlog, spending, measured_condition. Listed by Discover 2026-12-26 from web search; not opened.'
+    condition; subject, year and whether it is the study behind the reported $1 billion annual gap are
+    unconfirmed. Kinds: backlog, spending, measured_condition. Listed by Discover 2026-12-26 from web
+    search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 2681219 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/e0d26006aa3f3bdae6e12ab82437e0d601c14566d1940a09dc48c9b3aed45b2b.pdf
+  robots_checked: true
 - id: indianapolis-indot-community-crossings
   name: Community Crossings Matching Grant Program
   publisher: Indiana Department of Transportation
   source_type: agency_page
   url: https://www.in.gov/indot/doing-business-with-indot/local-public-agency-programs/community-crossing-matching-grant-program/index.html
-  status: listed
+  status: unavailable
   notes: 'The state grant programme for local roads; may state the asset management plan requirement and
-    the rating scale local agencies use, and may list awards to Indianapolis. Kinds: policy, spending. Listed
-    by Discover 2026-12-26 from web search; not opened.'
+    the rating scale local agencies use, and may list awards to Indianapolis. Kinds: policy, spending.
+    Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 404 Not Found.'
+  retrieved: '2026-12-28'
 - id: indianapolis-ibj-funding-gap-report
   name: Indy faces $1B annual transportation infrastructure funding gap, report says (IBJ)
   publisher: Indianapolis Business Journal
   source_type: other
   url: https://www.ibj.com/articles/indy-faces-1-billion-annual-transportation-infrastructure-funding-gap-report-says
-  status: listed
+  status: fetched
   notes: 'Press on a study of the city''s road funding gap; a lead to the study itself and any condition
     figures it cites. IBJ may be paywalled. Press only. Kinds: backlog, spending. Listed by Discover 2026-12-26
-    from web search; not opened.'
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 210923 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/cf58f844d07b1f84f05167ca0dfa6bfb339a42cc1a3a57bbf6b157199aa244e9.html
+  robots_checked: true
 - id: indianapolis-wthr-roads-budget-falls-short
   name: Indy roads in less than good shape, budget falls short for improvements (WTHR)
   publisher: WTHR
   source_type: other
   url: https://wthr.com/article/news/local/indy-roads-in-less-than-good-shape-budget-falls-short-for-improvements-indianapolis/531-3e4a40d8-4bab-45f0-a127-bfbcfe787463
-  status: listed
+  status: unavailable
   notes: 'Press on road condition and funding; may quote a DPW condition rating and its scale. Date unconfirmed.
-    Press only. Kinds: measured_condition, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+    Press only. Kinds: measured_condition, spending. Listed by Discover 2026-12-26 from web search; not
+    opened. Fetch 2026-12-28: HTTP 403 Forbidden.'
+  retrieved: '2026-12-28'
 - id: indianapolis-axios-pothole-numbers-2025
   name: Indy's pothole numbers are trending down (Axios Indianapolis, February 2025)
   publisher: Axios
   source_type: other
   url: https://www.axios.com/local/indianapolis/2025/02/21/pothole-numbers-streets-driving
-  status: listed
+  status: unavailable
   notes: 'Press on pothole reports and repairs by year, probably from DPW or Mayor''s Action Center figures.
     Axios may refuse bots. Press only. Kinds: reported_demand, program_output. Listed by Discover 2026-12-26
-    from web search; not opened.'
+    from web search; not opened. Fetch 2026-12-28: HTTP 403 Forbidden.'
+  retrieved: '2026-12-28'
 - id: indianapolis-axios-pothole-patching-2026
   name: Indianapolis pothole patching ramps up to make up for lost time (Axios Indianapolis, March 2026)
   publisher: Axios
   source_type: other
   url: https://www.axios.com/local/indianapolis/2026/03/24/indianapolis-pothole-patching-ramps-up-to-make-up-for-lost-time
-  status: listed
+  status: unavailable
   notes: 'Press on the 2026 patching season; may give potholes filled to date and crew shifts. Axios may
-    refuse bots. Press only. Kinds: program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+    refuse bots. Press only. Kinds: program_output. Listed by Discover 2026-12-26 from web search; not
+    opened. Fetch 2026-12-28: HTTP 403 Forbidden.'
+  retrieved: '2026-12-28'
 - id: indianapolis-wrtv-157000-potholes
   name: Indy DPW 157,000 potholes filled so far this year (WRTV)
   publisher: WRTV
   source_type: other
   url: https://www.wrtv.com/news/local-news/indy-dpw-157-000-potholes-filled-so-far-this-year-working-on-thousands-more-reports
-  status: listed
+  status: fetched
   notes: 'Press on a season''s potholes filled and open reports, from DPW; year unconfirmed. Press only.
-    Kinds: program_output, backlog. Listed by Discover 2026-12-26 from web search; not opened.'
+    Kinds: program_output, backlog. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, text/html, 189634 bytes, final URL https://www.wrtv.com/news/indy-dpw-157-000-potholes-filled-so-far-this-year-working-on-thousands-more-reports/.'
+  retrieved: '2026-12-28'
+  archive: sources/198b36955f49dfd37df1d3830a9ffb0455d1feac2268a813650c4d2526f3bfa4.html
+  robots_checked: true
 - id: indianapolis-mirror-dpw-road-funding-budget
   name: Indy DPW director on road funding and the budget (Mirror Indy)
   publisher: Mirror Indy
   source_type: other
   url: https://mirrorindy.org/indy-dpw-director-todd-wilson-road-funding-budget/
-  status: listed
+  status: fetched
   notes: 'Nonprofit newsroom report on DPW''s budget and road funding; may give resurfacing spending and
-    condition figures from the department. Press only. Kinds: spending, measured_condition. Listed by Discover
-    2026-12-26 from web search; not opened.'
+    condition figures from the department. Press only. Kinds: spending, measured_condition. Listed by
+    Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 341060 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/f91b8df9c707da65fa418cc9a06541b07ca0fef067e6d9cfe21174c3cb6ad363.html
+  robots_checked: true
