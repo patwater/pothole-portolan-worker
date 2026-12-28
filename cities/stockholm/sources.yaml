@@ -1,77 +1,110 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: sthlm-audit-trafiknamnden-2023
   name: Trafiknämnden årsrapport 2023 (audit annual report on the traffic committee)
   publisher: Stockholms stad, Stadsrevisionen
   source_type: audit
   url: https://start.stockholm.se/globalassets/start/om-stockholms-stad/politik-och-demokrati/revision/revisionsrapporter/arsrapporter/arsrapport-namnder-2023/trafiknamnden-arsrapport-2023.pdf
-  status: listed
+  status: fetched
   notes: 'The city audit office''s annual report on the city''s traffic committee for 2023; may assess
     street maintenance, the maintenance backlog, and whether the committee met its targets. Kinds: policy,
-    backlog, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+    backlog, spending. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP
+    200, application/pdf, 526303 bytes, final URL https://start.stockholm/globalassets/start/om-stockholms-stad/politik-och-demokrati/revision/revisionsrapporter/arsrapporter/arsrapport-namnder-2023/trafiknamnden-arsrapport-2023.pdf.'
+  retrieved: '2026-12-28'
+  archive: sources/f3889802140cbabc27e3900911fe0b6bc4a62b01e2053cde39da37efb32f7345.pdf
+  robots_checked: true
 - id: sthlm-audit-trafiknamnden-2022
   name: Trafiknämnden årsrapport 2022 (audit annual report on the traffic committee)
   publisher: Stockholms stad, Stadsrevisionen
   source_type: audit
   url: https://start.stockholm.se/globalassets/start/om-stockholms-stad/politik-och-demokrati/revision/revisionsrapporter/arsrapporter/arsrapport-namnder-2022/trafiknamnden_arsrapport-2022.pdf
-  status: listed
+  status: fetched
   notes: 'The 2022 edition, for a second year of the same assessment. Kinds: policy, backlog, spending.
-    Listed by Discover 2026-12-26 from web search; not opened.'
+    Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf,
+    329418 bytes, final URL https://start.stockholm/globalassets/start/om-stockholms-stad/politik-och-demokrati/revision/revisionsrapporter/arsrapporter/arsrapport-namnder-2022/trafiknamnden_arsrapport-2022.pdf.'
+  retrieved: '2026-12-28'
+  archive: sources/fd5960ec70ca60cb866fdc9e3f0f077563cb7ee7dd90f1c32751f56173bb6ed4.pdf
+  robots_checked: true
 - id: sthlm-audit-trafiknamnden-2021
   name: Trafiknämnden årsrapport 2021 (audit annual report on the traffic committee)
   publisher: Stockholms stad, Stadsrevisionen
   source_type: audit
   url: https://start.stockholm.se/globalassets/start/om-stockholms-stad/politik-och-demokrati/revision/revisionsrapporter/arsrapporter/arsrapport-namnder-2021/trafiknamnden_arsrapport_2021.pdf
-  status: listed
-  notes: 'The 2021 edition, for the trend. Kinds: policy, backlog. Listed by Discover 2026-12-26 from web
-    search; not opened.'
+  status: fetched
+  notes: 'The 2021 edition, for the trend. Kinds: policy, backlog. Listed by Discover 2026-12-26 from
+    web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 442368 bytes, final URL https://start.stockholm/globalassets/start/om-stockholms-stad/politik-och-demokrati/revision/revisionsrapporter/arsrapporter/arsrapport-namnder-2021/trafiknamnden_arsrapport_2021.pdf.'
+  retrieved: '2026-12-28'
+  archive: sources/f1ed9b1cc7bb1e4156e5804d4af6e7443c4791c4b0259d73fb0f609ab41beb8d.pdf
+  robots_checked: true
 - id: sthlm-audit-trafiknamnden-statement-2024
   name: Trafiknämnden revisionsberättelse 2024 (auditors' report on the traffic committee)
   publisher: Stockholms stad, Stadsrevisionen
   source_type: audit
   url: https://start.stockholm/globalassets/start/om-stockholms-stad/politik-och-demokrati/revision/revisionsrapporter/revisionsberattelser-namnder-2024/trafiknamnden-revisionsberattelse-2024.pdf
-  status: listed
+  status: fetched
   notes: 'The auditors'' formal statement for 2024; probably short, but may name criticism of maintenance.
     No 2024 annual report on the committee turned up. Kinds: policy. Listed by Discover 2026-12-26 from
-    web search; not opened.'
+    web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 167957 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/0c2672d7cc79b82c033e74e889d3149a096d97edc944891645ff22c5615f0c69.pdf
+  robots_checked: true
 - id: sthlm-audit-city-2025
   name: Årsrapport Stockholms stad 2025 (audit annual report on the city)
   publisher: Stockholms stad, Stadsrevisionen
   source_type: audit
   url: https://start.stockholm/globalassets/start/om-stockholms-stad/politik-och-demokrati/revision/revisionsrapporter/arsrapporter/arsrapport-namnder-2025/arsrapport-stockholms-stad-2025.pdf
-  status: listed
-  notes: 'The audit office''s city-wide annual report for 2025; may summarise findings on the traffic committee
-    and infrastructure maintenance. Kinds: policy, backlog. Listed by Discover 2026-12-26 from web search;
-    not opened.'
+  status: fetched
+  notes: 'The audit office''s city-wide annual report for 2025; may summarise findings on the traffic
+    committee and infrastructure maintenance. Kinds: policy, backlog. Listed by Discover 2026-12-26 from
+    web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 315176 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/6ea15986b46c43e92a461700cb3a791d645a7d4eeb6532ee13fd164ee5cb208a.pdf
+  robots_checked: true
 - id: sthlm-stadsrevisionen-arsredogorelse-2025
   name: Stadsrevisionens årsredogörelse 2025
   publisher: Stockholms stad, Stadsrevisionen
   source_type: audit
   url: https://start.stockholm/globalassets/start/om-stockholms-stad/politik-och-demokrati/revision/arsredogorelse-stadsrevisionen-2025.pdf
-  status: listed
-  notes: 'The audit office''s own account of its 2025 work; may list any review of street maintenance that
-    search did not surface. Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'The audit office''s own account of its 2025 work; may list any review of street maintenance
+    that search did not surface. Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened.
+    Fetch 2026-12-28: HTTP 200, application/pdf, 9267989 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/8f2c678947327386f1543301e2b46003df32f398ab17cb8cee2bc3958f8473c0.pdf
+  robots_checked: true
 - id: sthlm-annual-report-2025
   name: Stockholms stads årsredovisning 2025
   publisher: Stockholms stad
   source_type: budget
   url: https://start.stockholm/globalassets/start/om-stockholms-stad/sa-anvands-dina-skattepengar/arsredovisningar/stockholm_arsredovisning_2025_tillganglighetsanpassad_version.pdf
-  status: listed
+  status: fetched
   notes: 'The city''s 2025 annual report; likely gives the traffic committee''s net costs and investment,
     and may report street maintenance indicators. Large document. Kinds: spending, program_output. Listed
-    by Discover 2026-12-26 from web search; not opened.'
+    by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 12807194
+    bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/b0c818fe0f4297fb4d9ae70caf30570b229bc734777370e9b9ab362e3fe181e1.pdf
+  robots_checked: true
 - id: sthlm-budget-2026-ks
   name: Kommunstyrelsens förslag till budget 2026
   publisher: Stockholms stad, Kommunstyrelsen
   source_type: budget
   url: https://start.stockholm/globalassets/start/om-stockholms-stad/sa-anvands-dina-skattepengar/stadens-budget-ar-fran-ar/kommunstyrelsens-forslag-till-budget-2026.pdf
-  status: listed
+  status: unavailable
   notes: 'The executive board''s proposed 2026 budget; likely gives the traffic committee''s budget, street
     maintenance targets and indicators. A proposal: check whether the council adopted it unchanged. Kinds:
-    spending, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+    spending, policy. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP
+    404 Not Found.'
+  retrieved: '2026-12-28'
 - id: sthlm-transport-department
   name: Transport Department (Trafikkontoret)
   publisher: Stockholms stad
   source_type: agency_page
   url: https://start.stockholm/en/about-the-city-of-stockholm/organisation/fackforvaltningar/trafikkontoret
-  status: listed
+  status: fetched
   notes: 'The city''s page for the traffic office; may state its responsibilities, network size and link
-    its plans. Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened.'
+    its plans. Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, text/html, 122237 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/2b5a3d3432513793dabd8f5bc5894aae45ddcabf98cdc6797e6221b86f3375d7.html
+  robots_checked: true
