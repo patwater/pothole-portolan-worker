@@ -13,7 +13,7 @@
   kind: spending
   method: Read from the 'What is the FUNDING' slide (total programme) and the 'What was PROMISED' slide; the funding
     chart adds general obligation bonds to the two quarter-cent amounts.
-  confidence: provisional
+  confidence: supported
   caveats: A 2008 department briefing; its ratings span 1999 to 2007 and are far older than this dossier. A programme
     size from slides, not audited spending.
 - source_url: https://www.cabq.gov/council/documents/21st-century-transportation-task-force/6.11.08.street_maintenance_and_rehab.dmd.pdf/@@download/file/6.11.08.Street%20Maintenance%20and%20Rehab.DMD.pdf
@@ -29,7 +29,7 @@
   kind: program_output
   method: Read from the 'Roadway Lanes Maintained' slide; the four treatments sum to the total. An earlier slide
     gives 2,330 lane miles rehabilitated since 2000.
-  confidence: provisional
+  confidence: supported
   caveats: A 2008 department briefing; its ratings span 1999 to 2007 and are far older than this dossier. Includes
     surface seals as well as rehabilitation.
 - source_url: https://www.cabq.gov/council/documents/21st-century-transportation-task-force/6.11.08.street_maintenance_and_rehab.dmd.pdf/@@download/file/6.11.08.Street%20Maintenance%20and%20Rehab.DMD.pdf
@@ -43,7 +43,7 @@
   period: 2000-2007
   kind: spending
   method: Read from the 'Roadway Lanes Maintained' slide ('Total Investment (00-07)').
-  confidence: provisional
+  confidence: supported
   caveats: A 2008 department briefing; its ratings span 1999 to 2007 and are far older than this dossier. Not adjusted
     for inflation; no breakdown by year.
 - source_url: https://www.cabq.gov/council/documents/21st-century-transportation-task-force/6.11.08.street_maintenance_and_rehab.dmd.pdf/@@download/file/6.11.08.Street%20Maintenance%20and%20Rehab.DMD.pdf
@@ -102,7 +102,7 @@
     survey_method: not stated
   method: 'Computed from the 1999 column for arterial streets in the indicator''s table of lane miles by rating:
     poor (174) plus very poor (11) over the five ratings'' total.'
-  confidence: provisional
+  confidence: supported
   caveats: Old ratings. The same report says streets had not been rated since 1999 and gives 2004 figures only as
     estimates from the 1999 ratings plus completed work, which are not used here.
 - source_url: https://www.cabq.gov/progress/2004-progress-report/2004-documents/street.pdf
@@ -124,7 +124,7 @@
     survey_method: not stated
   method: 'Computed from the 1999 column for residential streets in the indicator''s table of lane miles by rating:
     poor (948) plus very poor (91) over the five ratings'' total.'
-  confidence: provisional
+  confidence: supported
   caveats: Old ratings. The same report says streets had not been rated since 1999 and gives 2004 figures only as
     estimates from the 1999 ratings plus completed work, which are not used here.
 - source_url: https://sections.asce.org/nm/sites/sections.asce.org.nm/files/Roads.pdf
@@ -172,7 +172,7 @@
   period: 2025 bond cycle
   kind: spending
   method: Read from the bond question; the document's 'Total Street Bonds' line gives the same figure.
-  confidence: provisional
+  confidence: supported
   caveats: An authorisation put to voters, not spending; most of it is for projects other than repaving.
 - source_url: https://www.cabq.gov/municipaldevelopment/documents/2025-street-bonds.pdf/@@download/file/2025%20Street%20Bonds.pdf
   retrieved: '2026-12-28'
@@ -186,7 +186,7 @@
   kind: spending
   method: Read from the bond project list; the 2025 capital request summary gives the same amount and describes
     it as ongoing, based on a 20-year asphalt life and over 4,600 lane miles of roads.
-  confidence: provisional
+  confidence: supported
   caveats: A bond allocation for a two-year cycle, not annual spending.
 - source_url: https://www.cabq.gov/municipaldevelopment/documents/2025-initial-request-summary-post-src.pdf/@@download/file/2025%20Initial%20Request%20Summary%20Post%20SRC.pdf
   retrieved: '2026-12-28'
@@ -228,6 +228,6 @@
   period: 2026-11
   kind: reported_demand
   method: Read from the page's list of the top 10 reasons for November 2026 calls, by department.
-  confidence: provisional
+  confidence: supported
   caveats: A count of calls for the whole department, which also handles traffic signals, parking, storm drainage
     and construction; it is not a count of pothole reports, and it does not measure the streets.

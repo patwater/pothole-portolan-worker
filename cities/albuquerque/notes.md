@@ -61,3 +61,7 @@ Not added to sources.yaml in this run.
 - The department's street conditions map layer on its ArcGIS server suggests a current rating exists; a published summary of it, or a pavement management report, would replace the 2008 figures.
 - The 311 service request data, if published with a pothole type, for counts of pothole reports (reported demand only).
 - The 2011 Albuquerque roads survey cited by the ASCE report card, from the city itself.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_albuquerque.py`. All 14 claims re-derived from raw PDF lines or parsed HTML, with the checks the sources allow (treatments against their total, the need's parts, the 1999 table recomputed, the report card's shares, the bond question against its total, the paving line in two documents). 8 supported: the 2008 programme, investment and lane miles treated, the 1999 shares, the 2025 bonds and paving line, and the November 2026 311 count. 6 provisional: the 2008 condition count and need, the two report card figures, the initial capital request and the Year in Review's pothole figure. None speculative.
