@@ -11,7 +11,7 @@
   kind: policy
   method: Read from the Chaussée row of Table 1, the inventory by asset family; the 2027 detailed budget gives the
     same length for its 2025 inventory of road infrastructure.
-  confidence: provisional
+  confidence: supported
   caveats: From the city's 2026 asset portrait, which updates its 2025 infrastructure inventory (bilan des infrastructures
     2025). The portrait does not say whether the figure is centreline or lane length. Highways and their ramps are
     maintained by the provincial transport ministry, according to the city's pothole page.
@@ -27,7 +27,7 @@
   kind: policy
   method: Read from the Chaussée row of Table 2 (all asset families) and of Table 6 (the engineering department's
     assets), which agree.
-  confidence: provisional
+  confidence: supported
   caveats: From the city's 2026 asset portrait, which updates its 2025 infrastructure inventory (bilan des infrastructures
     2025). Estimated from a three-year moving average of industry unit costs and indexed by 2.9 percent to 2026
     costs. A valuation, not spending.
@@ -43,7 +43,7 @@
   kind: backlog
   method: Read from the Chaussée row of Table 2 and of Table 6, column 'Besoins en investissements (10 ans)', which
     agree.
-  confidence: provisional
+  confidence: supported
   caveats: 'From the city''s 2026 asset portrait, which updates its 2025 infrastructure inventory (bilan des infrastructures
     2025). Combines two estimates the portrait defines: renewal of roadway reaching the end of its life within ten
     years, projected from its present state on theoretical deterioration curves, and the accumulated maintenance
@@ -60,7 +60,7 @@
   kind: policy
   method: Read from 'inspections périodiques réalisées tous les trois à cinq ans' and the roadway (Voirie) row of
     Table 7, the structural and functional criteria by asset type.
-  confidence: provisional
+  confidence: supported
   caveats: A statement of method. The portrait gives no condition index, score or share of roadway by condition,
     and does not name the index or say when the roadway was last inspected.
 - source_url: https://www.ville.quebec.qc.ca/apropos/profil-financier/docs/budget2027-Detaille.pdf
@@ -76,7 +76,7 @@
   method: Read from the 'Hausse 2027' column of the table of budget increases under 'Assurer les déplacements des
     personnes et des biens'; the public works narrative lists added planing, paving and sidewalk work among its
     increases.
-  confidence: provisional
+  confidence: supported
   caveats: An increase over the previous budget, not the whole paving budget, which the archived pages do not give.
     A budget, not spending.
 - source_url: https://www.ville.quebec.qc.ca/apropos/acces-information/rapports-statistiques/demandes-citoyens.aspx
@@ -90,6 +90,6 @@
   period: stated December 2026
   kind: reported_demand
   method: Read from 'plus de 1 000 demandes téléphoniques et plus de 700 demandes par courriel'.
-  confidence: provisional
+  confidence: supported
   caveats: All subjects together; the page names potholes as one of them but gives no pothole count. Counts what
     residents ask for, not road condition. A rounded lower bound with no year.

@@ -68,3 +68,7 @@ These are leads only; none was listed or fetched in this run.
 - The summaries behind the two request statistics pages, for a yearly count of pothole requests to 311.
 - The city's 2025 infrastructure inventory (bilan des infrastructures 2025) of the engineering department, which may give roadway condition by class.
 - The operating budget line for roadway repair (réparation et entretien des chaussées) in the public works budget.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_quebec_city.py`. All six claims re-derive from `pdftotext -raw` lines (each table row is one line) and the html.parser text of the 311 page. The roadway length equals the budget's 2025 inventory line, the value and needs agree between Tables 2 and 6, and the paving increase appears twice in the budget with the same amount. All six are supported: each is the city's own publication, read directly. Their caveats carry the limits (no condition index; the 311 volume covers all subjects).
