@@ -30,7 +30,7 @@
   period: 2025 allocation
   kind: policy
   method: Read from the certified non-system mileage column of Raleigh's row in the allocation table.
-  confidence: provisional
+  confidence: supported
   caveats: The length of streets the city certifies as its own responsibility, which excludes state-system roads
     inside the city. The report does not say whether these are centerline or lane miles. A size of the network,
     not a measure of its condition or of work done.

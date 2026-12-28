@@ -56,3 +56,7 @@ Open after this run: the current pavement condition rating, its scale and survey
 - The city's pages on raleighnc.gov, if the 403 answer turns out to be a bot block that a supervisor can resolve: the annual street resurfacing page (rating method and condition goal), the 2024 resurfacing close-out, the budget books and the internal audit list.
 - The UNC School of Government benchmarking report at a current address, since the listed one answered 404.
 - The city's open data portal for an aggregate count of pothole service requests, and Powell Bill expenditure reports, which the allocation report says each municipality must file.
+
+## Assess result (2026-12-28)
+
+`scripts/assess_raleigh.py` re-derived both claims from `pdftotext -raw` lines, where Raleigh's row is split over five lines, re-adding the awards and halves. Supported (1): the certified street mileage. Provisional (1): the Powell Bill allocation, which is state aid allocated to the city and usable for more than resurfacing, not the city's own spending.
