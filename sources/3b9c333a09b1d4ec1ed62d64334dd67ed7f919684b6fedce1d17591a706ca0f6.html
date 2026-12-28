@@ -1,0 +1,2760 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <!-- Favicon -->
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="icon" type="image/x-icon" sizes="96x96" href="/favicon_96x96.ico" />
+<link rel="icon" type="image/x-icon" sizes="192x192" href="/favicon_192x192.ico" />
+
+<!-- Apple Touch Icon -->
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="apple-touch-icon" sizes="192x192" href="/web-app-manifest-192x192.png" />
+<link rel="apple-touch-icon" sizes="512x512" href="/web-app-manifest-512x512.png" />
+
+        
+    <link rel="stylesheet" type="text/css" href="/media/desktop/zpr_layouts_web/css/wide_plugins.css?__f4f259ab">
+
+
+        
+
+
+  <link rel="stylesheet" type="text/css" href="/topboard.css">
+  <script src="/media/desktop/zpr_layouts_web/js/topboard.min.js?__f4f259ab" async></script>
+
+
+
+        
+        
+
+        <!-- hook_header_css -->
+        
+            
+<!-- RENDER_LINK -->
+
+
+    <link rel="preconnect"  href="https://smart.idmnet.pl/" >
+
+    <link rel="preconnect"  href="https://pagead2.googlesyndication.com/" >
+
+
+
+<!-- RENDER_LINK -->
+
+
+    <link rel="dns-prefetch"  href="https://smart.idmnet.pl/" >
+
+    <link rel="dns-prefetch"  href="https://cdn.galleries.smcloud.net/" >
+
+    <link rel="dns-prefetch"  href="https://cdn.files.smcloud.net/" >
+
+    <link rel="dns-prefetch"  href="https://cdn2.pollster.pl/" >
+
+    <link rel="dns-prefetch"  href="//pagead2.googlesyndication.com/" >
+
+    <link rel="dns-prefetch"  href="//idm.hit.gemius.pl/" >
+
+
+
+
+<link rel="preload" href="/media/desktop/reels/css/reels.css?__f4f259ab" as="style">
+<link rel="stylesheet" href="/media/desktop/reels/css/reels.css?__f4f259ab" media="print" onload="this.media='all'" >
+<noscript><link rel="stylesheet" href="/media/desktop/reels/css/reels.css?__f4f259ab" ></noscript>
+
+<link rel="stylesheet" type="text/css" href="/media/desktop/zpr_radios_web/css/mediateka_widget.css?__f4f259ab" >
+
+        
+        <!-- /hook_header_css -->
+
+        <!--[if IE]>
+        <link rel="stylesheet" type="text/css" href="/media/css/ie.css?__f4f259ab">
+        <![endif]-->
+
+        <!-- ticket112510 do przeniesienia w ramach porzadkowania analityk -->
+        <script>
+    class ViewSourceManager {
+        constructor() {
+            this.referrerUrl = document.referrer;
+            this.currentDomain = window.location.hostname
+            this.pageUrl = window.location.href
+            this.sourceCookieName = "pageViewSource"
+        }
+
+        setCookie() {
+            const sourceCookieValue = this.getSourceCookie()
+            const mainDomain = this.getMainDomainName()
+
+            if (this.sourceCookieExist(sourceCookieValue)) {
+                this.updateCookie(sourceCookieValue, mainDomain)
+            } else {
+                const source = this.getSource()
+                this.createCookie(source, mainDomain)
+            }
+        }
+
+        getMainDomainName() {
+            return this.currentDomain.substring(this.currentDomain.lastIndexOf(".", this.currentDomain.lastIndexOf(".") - 1) + 1);
+        }
+
+        getSourceCookie() {
+            let sourceCookie = {};
+            document.cookie.split(';').forEach(function(el) {
+                let [key, value] = el.split('=');
+                sourceCookie[key.trim()] = value;
+            })
+            return sourceCookie[this.sourceCookieName];
+        }
+
+        sourceCookieExist(sourceCookieValue) {
+            return (typeof sourceCookieValue !== "undefined")
+        }
+
+        updateCookie(sourceCookieValue, mainDomain) {
+            const reInt = /\d+/;
+            let currentCount = null;
+            let lastCount = sourceCookieValue.match(reInt);
+            currentCount = parseInt(lastCount[0]) > 9 ? 10 : parseInt(lastCount[0]) + 1;
+            console.log("lastCount: "+lastCount+"; currentCount: "+currentCount)
+            let updatedSourceValue = sourceCookieValue.replace(lastCount, currentCount)
+            document.cookie = `${this.sourceCookieName}=${updatedSourceValue};domain=${mainDomain};path=/`;
+        }
+
+        // order must be maintained
+        getSource() {
+            if (this.pageUrl.includes("utm_medium=push")) {
+                return "push"
+            }
+            if (this.pageUrl.includes("utm_source=facebook") || this.pageUrl.includes("utm_medium=paidsocial")) {
+                return "paid_facebook"
+            }
+            if (this.isDirect()) {
+                return "direct"
+            }
+            if (this.referrerUrl.includes("quicksearchbox") || this.referrerUrl.includes("googleapis")) {
+                return "google_discover"
+            }
+            if (this.referrerUrl.includes("www.google.")) {
+                return "google_search"
+            }
+            if (this.referrerUrl.includes(".facebook.com")) {
+                return "facebook"
+            }
+            return "other"
+        }
+
+        isDirect() {
+            return (this.pageUrl === `https://www.${this.currentDomain}/` && (this.referrerUrl.includes("//www.google")) || this.referrerUrl === "")
+        }
+
+        createCookie(source, mainDomain) {
+            document.cookie = `${this.sourceCookieName}=${source}_1;domain=${mainDomain};path=/`;
+        }
+    }
+
+    const viewSourceManagerInstance = new ViewSourceManager()
+    viewSourceManagerInstance.setCookie()
+</script>
+
+        <script>
+var dataLayer = typeof dataLayer === "undefined" ? [] : dataLayer;
+dataLayer.forEach((element, index) => {
+    if ("objectId" in element || "objectType" in element) {
+      delete dataLayer[index];
+    }
+  });
+</script>
+        <!-- hook_header_meta -->
+        
+            <meta name="robots" content="max-image-preview:large">
+<script>
+    
+    var dataLayer = typeof dataLayer === "undefined" ? [] : dataLayer;
+    dataLayer.push(
+        {"objectId": "aa-EZJb-rjen-4bPR", "objectType": "article", "title": "Urz\u0119dnicy pokazuj\u0105, co zrobili w ubieg\u0142ym roku. Niekt\u00f3re dane s\u0105 rekordowe!", "author": "MB", "authorId": "", "pubdate": "2020-05-08T15:17+02:00", "createdDate": "2020-05-08T15:12+02:00", "editDate": "2020-05-08T17:17+02:00", "blockVideoOn": true, "blockGalleryOn": true, "blockQuizOn": false, "customOption": "", "publish": true, "adult": false, "container": "pa-b11q-JUwK-vFU3", "articleTemplate": "Domy\u015blny", "articleTags": "WARSZAWA REMONTY, ZARZ\u0104D DR\u00d3G MIEJSKICH", "articleBlockCount": 4, "feedCount": 1, "articleSponsor": "", "sponsorType": "Brak", "openingComponent": "zdj\u0119cia", "articleOriginalObjectId": "aa-EZJb-rjen-4bPR", "articleContainerAdd": "", "articleSpecialMark": "MB", "articleBlocks": "Tekst, Galeria, Tekst, Wideo", "hideLeadObject": false, "textStatus": "ozo", "IsVideoAutomatic": false}
+    )
+    
+</script>
+<!-- Marfeel Meta Tags -->
+
+  
+    <meta property="mrf:tags" encrypted="true" content="HluExd7//D3Vyp4mXDdDwfM169CJGbxZ+ImBj+ntdCkfOYK2F77hSUct57oyaryvH2YJog+D/j/aBQRPQsT5BnSnChifFY/nrbcFeNAlYsbPg+hIwf3rVNzYIIk+jWVJAV58Wx7zFCjW5YRyqrEvobQcvrOacP7pcrr1TZkix/r9cEipjnYA4SjAe9CsFDWNJYJ74xtJn3c7X4oQHzmeKLUFcWI0DAsL++WTzq8cQ8JymXCsUk3emHlMNqx23WKnktoZduCpRSJxafz0ERoUrEry9c5omkZkuB0vOwc1yjtU0JrgZDkc4F0r0tQORLJmhhOTOHvuhQw5VWas2PAboUy51ypDGsS9XcwR6jP+AGJkZ8pzvMpvCjcrVOR4LeCx8r7vPxDX+F4bbuSr1qM+oKISK5j2pt7iYFToGTa3azLwS3l2iNAHQrmmKidOjlXbkppjgED2DEd+4tK7A0G7+oL8Zkq9GUXI2Mk6/6SIjtUkedMl7ZwcmDLdvE1e4L4mzesHXoQ/+QtP0CuW0OsDgKKH1n2jZxx30LBtsdpRm2KHr24SnTCiLX22tZzqBRPB5cV6L2emJgyJ2dB1VqemwC24s3CcOjTx9QyCGgTg8TUnWOMtuz3oiYlQopU3RCyTMVi2UWLEZUM0PDo8/VcPDN52LHMGayBs7yV9Lfhuu4A=" />
+  
+
+<script>
+    
+</script>
+<script>
+var dataLayer = typeof dataLayer === "undefined" ? [] : dataLayer;
+
+dataLayer.forEach((element, index) => {
+    if ("adblockStatus" in element || "section" in element) {
+      delete dataLayer[index];
+    }
+  });
+
+dataLayer.push({
+    adblockStatus: typeof idmNetAdblockStatus === "undefined" ? "off" : "on",
+    url: window.location.href,
+})
+
+dataLayer.push(
+    {"domain": "se.pl", "adsOffStatus": false, "isPaid": false, "section": "warszawa", "pageType": "article"}
+)
+
+const sourceValForPrism = typeof viewSourceManagerInstance !== "undefined" ? viewSourceManagerInstance.getSourceCookie() : null;
+if (sourceValForPrism) {
+  dataLayer.push({sourcePrism:sourceValForPrism});
+}
+
+</script>
+        
+        <!-- /hook_header_meta -->
+
+        
+
+        
+<script>
+  window._taboola_notifications = window._taboola_notifications || [];
+  window._taboola_notifications.push({ swPath: '/tb_sw.js' });
+</script>
+<script async src="https://cdn.taboola.com/webpush/publishers/1968633/taboola-push-sdk.js"></script>
+
+
+        
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-53W55K9');</script>
+<!-- End Google Tag Manager -->
+<script>
+function ads_slot_responded(){
+	dataLayer.push({event: "slot_response_received_event"})
+}
+
+function ads_slot_requested(){
+	dataLayer.push({event: "slot_requested_event"})
+}
+
+function addEventListenerOnce(event, fn) {
+var func = function () {
+	googletag.pubads().removeEventListener(event, func);
+	fn();
+};
+googletag.pubads().addEventListener(event, func);
+}
+	window.googletag = window.googletag || {cmd: []};
+	googletag.cmd.push(function() {
+    dataLayer.push({event: "gam_library_loaded"})
+	addEventListenerOnce("slotRequested", ads_slot_requested)
+	addEventListenerOnce("slotResponseReceived", ads_slot_responded)
+	})
+</script>
+
+
+
+        
+        
+            <!-- Facebook Pixel Code -->
+<script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,"script",
+    "https://connect.facebook.net/en_US/fbevents.js");
+    fbq("init", "490206092400186");
+    fbq("track", "PageView");
+</script>
+<noscript>
+    <img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=490206092400186&amp;ev=PageView&amp;noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->
+        
+
+        <!-- hook_header -->
+        
+            <!-- CMP -->
+
+<script>
+/*******TCF 2.0******************/
+window.sas_idmnet = window.sas_idmnet || {};
+window.sas_idmnet.cmd = window.sas_idmnet.cmd || [];
+
+// Wywołanie okna z konsoli  window.__tcfapi("displayCmpModal", 2, () => {});   do wykorzystania  np. pod przyciski  na stronie  w polityce cookie.
+
+if (!sas_idmnet.tcf2){
+  sas_idmnet.tcf2 = 1;
+
+  window.cmpConfig = {
+    worker: {
+      cmpID: 225,
+      iabVendorUrl: "https://smart.idmnet.pl/consent/",
+      googleVendorUrl: "https://smart.idmnet.pl/consent/google-vendors.json",
+      locale: "pl",
+    },
+    ui: {
+      logoUrl: "https://www.se.pl/media/se/desktop/images/logo_se_2022.svg",
+      consentText: "https://smart.idmnet.pl/consent/consent-grupazpr.json",
+      theme: {
+        textColor: "#000",
+        secondaryTextColor: "#999",
+        primaryColor: "#41afbb",
+      },
+    },
+  };
+  /*********************/
+  "use strict";!function(){var e=function(){var e,t="__tcfapiLocator",a=[],r=window;for(;r;){try{if(r.frames[t]){e=r;break}}catch(e){}if(r===window.top)break;r=r.parent}e||(!function e(){var a=r.document,n=!!r.frames[t];if(!n)if(a.body){var s=a.createElement("iframe");s.style.cssText="display:none",s.name=t,s.id="iframe",a.body.appendChild(s)}else setTimeout(e,5);return!n}(),r.__tcfapi=function(){for(var e,t=arguments.length,r=new Array(t),n=0;n<t;n++)r[n]=arguments[n];if(!r.length)return a;if("setGdprApplies"===r[0])r.length>3&&2===parseInt(r[1],10)&&"boolean"==typeof r[3]&&(e=r[3],"function"==typeof r[2]&&r[2]("set",!0));else if("ping"===r[0]){var s={gdprApplies:e,cmpLoaded:!1,cmpStatus:"stub"};"function"==typeof r[2]&&r[2](s)}else a.push(r)},r.addEventListener("message",function(e){var t="string"==typeof e.data,a={};try{a=t?JSON.parse(e.data):e.data}catch(e){}var r=a.__tcfapiCall;r&&window.__tcfapi(r.command,r.version,function(a,n){var s={__tcfapiReturn:{returnValue:a,success:n,callId:r.callId}};t&&(s=JSON.stringify(s)),e&&e.source&&e.source.postMessage&&e.source.postMessage(s,"*")},r.parameter)},!1))};"undefined"!=typeof module?module.exports=e:e()}();
+  /*********************/
+}
+</script>
+
+<script type = "text/javascript" src="https://smart.idmnet.pl/consent/cmp-widget-latest.js?_260724b" charset="UTF-8" async fetchpriority="high"> </script>
+
+
+<!-- RENDER_CSS -->
+
+
+    <link rel="stylesheet" type="text/css" href="/media/se/desktop/css/styleguide_se_new.css?__f4f259ab" >
+
+
+<!-- ADS_HEAD -->
+
+    <!-- SmartAdServer -->
+
+
+
+
+
+<!-- SmartAdServer -->
+ <!-- Wyłączenie ładowania zewnętrznych rzeczy -->
+<script>
+  var sas_idmnet = sas_idmnet || {}; sas_idmnet.cmd = sas_idmnet.cmd || [];
+  var sas = sas || {}; sas.cmd = sas.cmd || [];
+  var NzpPyBmOTGuZ = NzpPyBmOTGuZ || false;
+</script>
+
+
+<script id="gptScript" async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+
+
+
+
+
+  <script type="text/javascript" src="//smart.idmnet.pl/86868/smartConfig_611087.js" async fetchpriority="high"></script>
+
+
+
+<script type="text/javascript" src="//cdn2.pollster.pl/nw.js" async></script>
+
+  <script type="text/javascript" src="//smart.idmnet.pl/prebidBoilerplate.js" async fetchpriority="high"></script>
+
+<!-- /SmartAdServer -->
+  
+  <script type="text/javascript">
+    var wbtg_value = 'cat=warszawa;art=aa-EZJb-rjen-4bPR';
+    const sourceValForGAM = typeof viewSourceManagerInstance !== "undefined" ? viewSourceManagerInstance.getSourceCookie() : null;
+    wbtg_value = sourceValForGAM ? `${wbtg_value};source=${sourceValForGAM}` : wbtg_value;
+  </script>
+  
+
+
+
+    <!-- InVideoGam -->
+
+
+    <!-- FloorAd -->
+
+
+    <!-- InAudioStreamGam -->
+
+<link rel="stylesheet" type="text/css" href="/media/desktop/zpr_ads_web/css/videojs.ima.turbo.css?__f4f259ab">
+
+
+<!-- META_TITLE -->
+<title>Urzędnicy pokazują, co zrobili w ubiegłym roku. Niektóre dane są rekordowe! - Warszawa, Super Express</title>
+<!-- META -->
+<meta name="description" content="ZDM opublikował raport, który podsumowuje ich działania w ubiegłym roku i trzeba przyznać, Warszawa jest w naprawdę dobrych rękach. 86,8 tys. metrów kwadratowyc...">
+
+<!-- OPENGRAPH -->
+
+    
+        <link rel="preload" as="image" href="https://cdn.galleries.smcloud.net/thumbs/gf-PDuu-dimU-TACb_remont-wiaduktu-na-ostrobramskiej-12-j.webp" type="image/webp" media="(min-width: 1280px)" fetchpriority="high" />
+<link rel="preload" as="image" href="https://cdn.galleries.smcloud.net/thumbs/gf-PDuu-dimU-TACb_remont-wiaduktu-na-ostrobramskiej-9-j.webp" type="image/webp" media="(max-width: 1279px)" fetchpriority="high" />
+    
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta property="og:title" content="Urzędnicy pokazują, co zrobili w ubiegłym roku. Niektóre dane są rekordowe!" />
+<meta property="og:url" content="https://www.se.pl/warszawa/urzednicy-pokazuja-co-zrobili-w-ubieglym-roku-niektore-dane-sa-rekordowe-aa-EZJb-rjen-4bPR.html" />
+<meta property="og:type" content="Article" />
+
+<meta property="og:image" content="https://cdn.galleries.smcloud.net/t/galleries/gf-YWG2-5Xkv-iHjn_remont-wiaduktu-na-ostrobramskiej-1920x1080-nocrop.jpg" />
+<meta name="twitter:image" content="https://cdn.galleries.smcloud.net/t/galleries/gf-YWG2-5Xkv-iHjn_remont-wiaduktu-na-ostrobramskiej-1920x1080-nocrop.jpg" />
+
+<meta property="og:description" content="ZDM opublikował raport, który podsumowuje ich działania w ubiegłym roku i trzeba przyznać, Warszawa jest w naprawdę dobrych rękach. 86,8 tys. metrów kwadratowyc..." />
+
+<meta property="og:section" content="warszawa" />
+<meta name="articleSection" content="warszawa" />
+
+
+
+        
+        <!-- /hook_header -->
+        <!-- hook_header_extended -->
+        
+            
+
+<!-- CANONICAL -->
+
+<link rel="canonical" href="https://www.se.pl/warszawa/urzednicy-pokazuja-co-zrobili-w-ubieglym-roku-niektore-dane-sa-rekordowe-aa-EZJb-rjen-4bPR.html" />
+
+<script {&#x27;container_id&#x27;: &#x27;taboola-below-article-thumbnails&#x27;, &#x27;container_type&#x27;: &#x27;article&#x27;, &#x27;placement_name&#x27;: &#x27;Below Article Thumbnails&#x27;, &#x27;publisher_id&#x27;: &#x27;timezpr-network&#x27;} type="text/javascript">
+    window._taboola = window._taboola || [];
+    _taboola.push({article:'auto'});
+    !function (e, f, u, i) {
+      if (!document.getElementById(i)){
+        e.async = 1;
+        e.src = u;
+        e.id = i;
+        f.parentNode.insertBefore(e, f);
+      }
+    }(document.createElement('script'),
+    document.getElementsByTagName('script')[0],
+    '//cdn.taboola.com/libtrc/timezpr-network/loader.js',
+    'tb_loader_script');
+    if(window.performance && typeof window.performance.mark == 'function')
+      {window.performance.mark('tbl_ic');}
+</script>
+
+<link rel="stylesheet" type="text/css" href="/media/desktop/site_header/css/desktop_site_header.css?__f4f259ab" >
+
+        
+        <!-- /hook_header_extended -->
+
+        
+
+        <!-- marfeel-static -->
+<script type="text/javascript">
+!function(){"use strict";function e(e){var t=!(arguments.length>1&&void 0!==arguments[1])||arguments[1],c=document.createElement("script");c.src=e,t?c.type="module":(c.async=!0,c.type="text/javascript",c.setAttribute("nomodule",""));var n=document.getElementsByTagName("script")[0];n.parentNode.insertBefore(c,n)}!function(t,c){!function(t,c,n){var a,o,r;n.accountId=c,null!==(a=t.marfeel)&&void 0!==a||(t.marfeel={}),null!==(o=(r=t.marfeel).cmd)&&void 0!==o||(r.cmd=[]),t.marfeel.config=n;var i="https://sdk.mrf.io/statics";e("".concat(i,"/marfeel-sdk.js?id=").concat(c),!0),e("".concat(i,"/marfeel-sdk.es5.js?id=").concat(c),!1)}(t,c,arguments.length>2&&void 0!==arguments[2]?arguments[2]:{})}(window,2716,{} /* Config */)}();
+const isMarfeelInitialized = true;
+</script>
+
+
+        <!-- no-4770 -->
+        
+
+
+
+    </head>
+
+    <body class="article-layout wide ">
+        
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-53W55K9"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+
+        <div class="dummy_header" style="display: none;"></div>
+
+        
+            
+        
+
+        <!-- stylebook topboard -->
+        <section>
+            <div class="zpr_box_topboard www-se-pl_topboard" id="hook_box_topboard">
+                <!-- hook_box_topboard -->
+                
+                    <!-- ADS top_0 -->
+
+    <!-- SmartAdServer -->
+
+
+
+
+
+
+
+
+
+
+
+<div id="top_0" class="zpr_top_0">
+    
+        <script type="text/javascript">
+        try {
+            sas_idmnet.cmd.push(function(){ sas_idmnet.release("top_0"); });
+        } catch (ReferenceError) {console.log('Reklamy są wyłączone.');}
+        </script>
+    
+</div>
+
+
+
+
+<!-- ADS m_top_0 -->
+
+
+                
+                <!-- /hook_box_topboard -->
+            </div>
+        </section>
+        <!--- / stylebook topboard -->
+
+        <!-- gl_plugin header -->
+        <header class="gl_plugin header">
+            <!-- hook_top -->
+            
+                <div id='hook_top'><!-- Site Header -->
+<div class="site-header">
+  <div class="site-header__container">
+    <div class="site-header__left">
+      <div class="site-header__logo">
+        <a class="site-header__logo-link" href="https://www.se.pl/" aria-label="Przejście do strony głównej">
+          <img class="site-header__logo-image" src="/media/desktop/site_header/images/logos/logo-se-35lat.svg" alt="" width="165" height="36">
+        </a>
+      </div>
+      <nav class="site-header__nav">
+        <ul class="site-header__nav-list">
+          
+          <li class="site-header__nav-item">
+            <a href="https://tv.se.mediateka.pl/" class="site-header__nav-link">
+              <img class="site-header__nav-icon" src="/media/desktop/site_header/images/television.svg" alt="TV" width="24" height="24">
+              <span class="site-header__nav-label">TV</span>
+            </a>
+          </li>
+          
+          <li class="site-header__nav-item">
+            <a href="https://www.se.pl/najnowsze/" class="site-header__nav-link">
+              <img class="site-header__nav-icon" src="/media/desktop/site_header/images/newspaper.svg" alt="Nowe" width="24" height="24">
+              <span class="site-header__nav-label">Nowe</span>
+            </a>
+          </li>
+          
+          <li class="site-header__nav-item">
+            <a href="https://player.se.pl/" class="site-header__nav-link">
+              <img class="site-header__nav-icon" src="/media/desktop/site_header/images/play.svg" alt="Radio" width="24" height="24">
+              <span class="site-header__nav-label">Radio</span>
+            </a>
+          </li>
+          
+          <li class="site-header__nav-item">
+            <a href="https://www.se.pl/temat/paparazzi,tg-sjn8-NDPU-E5zM/" class="site-header__nav-link">
+              <img class="site-header__nav-icon" src="/media/desktop/site_header/images/paparazzi.svg" alt="Paparazzi" width="24" height="24">
+              <span class="site-header__nav-label">Paparazzi</span>
+            </a>
+          </li>
+          
+        </ul>
+      </nav>
+    </div>
+    <div class="site-header__right">
+      
+      <a class="site-header__highlighted" href="https://35.se.pl/" target="_blank">
+        <img class="site-header__highlighted-icon" src="/media/desktop/site_header/images/cta/cta-35lat-se.svg" alt="" width="40" height="40">
+        <span class="site-header__highlighted-label">35 lat SE</span>
+      </a>
+      
+      <button class="site-header__menu-button" aria-expanded="false" aria-label="Menu">
+        <span class="site-header__menu-button-content">
+          <span class="site-header__menu-icon">
+          <svg class="site-header__menu-icon__svg" width="21" height="24" viewBox="0 0 21 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 3.75C0 3.32812 0.328125 3 0.75 3H20.25C20.6719 3 21 3.32812 21 3.75C21 4.17188 20.6719 4.5 20.25 4.5H0.75C0.328125 4.5 0 4.17188 0 3.75ZM0 12C0 11.5781 0.328125 11.25 0.75 11.25H20.25C20.6719 11.25 21 11.5781 21 12C21 12.4219 20.6719 12.75 20.25 12.75H0.75C0.328125 12.75 0 12.4219 0 12ZM21 20.25C21 20.6719 20.6719 21 20.25 21H0.75C0.328125 21 0 20.6719 0 20.25C0 19.8281 0.328125 19.5 0.75 19.5H20.25C20.6719 19.5 21 19.8281 21 20.25Z" fill="#000000" />
+          </svg>
+          <svg class="site-header__menu-icon__svg site-header__menu-icon__svg--hover" width="21" height="24" viewBox="0 0 21 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 4.5C0 3.65625 0.65625 3 1.5 3H19.5C20.3438 3 21 3.65625 21 4.5C21 5.34375 20.3438 6 19.5 6H1.5C0.65625 6 0 5.34375 0 4.5ZM0 12C0 11.1562 0.65625 10.5 1.5 10.5H19.5C20.3438 10.5 21 11.1562 21 12C21 12.8438 20.3438 13.5 19.5 13.5H1.5C0.65625 13.5 0 12.8438 0 12ZM21 19.5C21 20.3438 20.3438 21 19.5 21H1.5C0.65625 21 0 20.3438 0 19.5C0 18.6562 0.65625 18 1.5 18H19.5C20.3438 18 21 18.6562 21 19.5Z" fill="#000000"/>
+          </svg>
+        </span>
+        <span class="site-header__menu-label">Menu</span>
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Site Menu -->
+<div class="site-menu">
+  <div class="site-menu__header">
+    <div class="site-menu__logo-wrapper">
+      <img class="site-menu__logo-image" src="/media/desktop/site_header/images/signets/signet-se.svg" alt="signet-se" width="36" height="36">
+      <span class="site-menu__title">Menu</span>
+    </div>
+    <button class="site-menu__close" aria-label="Close menu">
+      <svg class="site-menu__close-icon" width="19" height="24" viewBox="0 0 19 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17.8594 4.26562L10.1719 12L17.8594 19.7344C18.1875 20.0156 18.1875 20.4844 17.8594 20.7656C17.5781 21.0938 17.1094 21.0938 16.8281 20.7656L9.09375 13.0781L1.35938 20.7656C1.07812 21.0938 0.609375 21.0938 0.328125 20.7656C0 20.4844 0 20.0156 0.328125 19.7344L8.01562 12L0.328125 4.26562C0 3.98438 0 3.51562 0.328125 3.23438C0.609375 2.95312 1.07812 2.95312 1.35938 3.23438L9.09375 10.9219L16.8281 3.23438C17.1094 2.95312 17.5781 2.95312 17.8594 3.23438C18.1875 3.51562 18.1875 3.98438 17.8594 4.26562Z" fill="black" />
+      </svg>
+    </button>
+  </div>
+  <div class="site-menu__body">
+    
+    <div class="site-menu__highlighted-container">
+      <a href="https://35.se.pl/" class="site-menu__highlighted" target="_blank">
+        <img class="site-menu__highlighted-icon" src="/media/desktop/site_header/images/cta/cta-35lat-se.svg" alt="" width="40" height="40">
+        <span class="site-menu__highlighted-label">35 lat SE</span>
+      </a>
+    </div>
+    
+    
+    <ul class="site-menu__list">
+      
+      <li class="site-menu__item">
+        <a href="https://www.se.pl/wiadomosci/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Super Express lokalnie</span>
+          </div>
+          
+        </a>
+        
+        <button type="button" aria-label="Rozwiń kategorię Super Express lokalnie" class="site-menu__icon-right" aria-expanded="false">
+          <svg class="site-menu__icon-right--chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.4297 18.0547C12.1953 18.3281 11.8047 18.3281 11.5703 18.0547L3.44531 9.92969C3.17188 9.69531 3.17188 9.30469 3.44531 9.07031C3.67969 8.83594 4.07031 8.83594 4.30469 9.07031L12 16.7266L19.6953 9.07031C19.9297 8.83594 20.3203 8.83594 20.5547 9.07031C20.8281 9.30469 20.8281 9.69531 20.5547 9.92969L12.4297 18.0547Z" fill="black" fill-opacity="0.6"></path>
+          </svg>
+        </button>
+        <ul class="site-menu__sublist site-menu__sublist--hidden">
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/warszawa/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Warszawa</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/bydgoszcz/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Bydgoszcz</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/krakow/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Kraków</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/trojmiasto/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Trójmiasto</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/slask/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Śląskie</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/torun/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Toruń</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://szczecin.se.pl/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Szczecin</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://wroclaw.se.pl/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Wrocław</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/poznan/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Poznań</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/rzeszow/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Rzeszów</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://lodz.se.pl/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Łódź</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/olsztyn/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Olsztyn</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/zielona-gora/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Zielona Góra</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/opole/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Opole</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/tarnow/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Tarnów</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://lublin.se.pl/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Lublin</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/koszalin/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Koszalin</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/kielce/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Kielce</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/kalisz/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Kalisz</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/gorzow/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Gorzów</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://bialystok.se.pl/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Białystok</span>
+              </div>
+              
+            </a>
+          </li>
+          
+        </ul>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://www.se.pl/wiadomosci/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Wiadomości</span>
+          </div>
+          
+        </a>
+        
+        <button type="button" aria-label="Rozwiń kategorię Wiadomości" class="site-menu__icon-right" aria-expanded="false">
+          <svg class="site-menu__icon-right--chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.4297 18.0547C12.1953 18.3281 11.8047 18.3281 11.5703 18.0547L3.44531 9.92969C3.17188 9.69531 3.17188 9.30469 3.44531 9.07031C3.67969 8.83594 4.07031 8.83594 4.30469 9.07031L12 16.7266L19.6953 9.07031C19.9297 8.83594 20.3203 8.83594 20.5547 9.07031C20.8281 9.30469 20.8281 9.69531 20.5547 9.92969L12.4297 18.0547Z" fill="black" fill-opacity="0.6"></path>
+          </svg>
+        </button>
+        <ul class="site-menu__sublist site-menu__sublist--hidden">
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/wiadomosci/polska/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Polska</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/wiadomosci/swiat/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Świat</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/wiadomosci/superopinie/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Super Opinie</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/wiadomosci/exclusive/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Gwiazdy</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/wiadomosci/lekkie/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Lekkie newsy</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/wiadomosci/po-godzinach/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Sport po godzinach</span>
+              </div>
+              
+            </a>
+          </li>
+          
+        </ul>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://www.se.pl/styl-zycia/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Styl</span>
+          </div>
+          
+        </a>
+        
+        <button type="button" aria-label="Rozwiń kategorię Styl" class="site-menu__icon-right" aria-expanded="false">
+          <svg class="site-menu__icon-right--chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.4297 18.0547C12.1953 18.3281 11.8047 18.3281 11.5703 18.0547L3.44531 9.92969C3.17188 9.69531 3.17188 9.30469 3.44531 9.07031C3.67969 8.83594 4.07031 8.83594 4.30469 9.07031L12 16.7266L19.6953 9.07031C19.9297 8.83594 20.3203 8.83594 20.5547 9.07031C20.8281 9.30469 20.8281 9.69531 20.5547 9.92969L12.4297 18.0547Z" fill="black" fill-opacity="0.6"></path>
+          </svg>
+        </button>
+        <ul class="site-menu__sublist site-menu__sublist--hidden">
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/styl-zycia/porady/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Porady</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/styl-zycia/horoskop-i-magia/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Horoskop i magia</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/styl-zycia/zyczenia/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Życzenia</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/styl-zycia/moda/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Moda i Uroda</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/styl-zycia/milosc-i-zwiazki/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Miłość i związki</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/styl-zycia/senniki/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Sennik</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/styl-zycia/ksiazki/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Książki</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/styl-zycia/psychologia/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Psychologia</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/styl-zycia/silversi/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Silversi</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/styl-zycia/podroze/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Podróże</span>
+              </div>
+              
+            </a>
+          </li>
+          
+        </ul>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://www.se.pl/rozrywka/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Rozrywka</span>
+          </div>
+          
+        </a>
+        
+        <button type="button" aria-label="Rozwiń kategorię Rozrywka" class="site-menu__icon-right" aria-expanded="false">
+          <svg class="site-menu__icon-right--chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.4297 18.0547C12.1953 18.3281 11.8047 18.3281 11.5703 18.0547L3.44531 9.92969C3.17188 9.69531 3.17188 9.30469 3.44531 9.07031C3.67969 8.83594 4.07031 8.83594 4.30469 9.07031L12 16.7266L19.6953 9.07031C19.9297 8.83594 20.3203 8.83594 20.5547 9.07031C20.8281 9.30469 20.8281 9.69531 20.5547 9.92969L12.4297 18.0547Z" fill="black" fill-opacity="0.6"></path>
+          </svg>
+        </button>
+        <ul class="site-menu__sublist site-menu__sublist--hidden">
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/rozrywka/quizy/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Quizy</span>
+              </div>
+              
+            </a>
+          </li>
+          
+        </ul>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://supersport.se.pl/" class="site-menu__link" target="_blank">
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Super Sport</span>
+          </div>
+          
+          <span class="site-menu__icon-right">
+            <svg class="site-menu__icon-right--arrow-link" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 20.75C16.8438 20.75 20.75 16.8438 20.75 12C20.75 7.15625 16.8438 3.25 12 3.25C7.15625 3.25 3.25 7.15625 3.25 12C3.25 16.8438 7.15625 20.75 12 20.75ZM12 2C17.5078 2 22 6.49219 22 12C22 17.5078 17.5078 22 12 22C6.49219 22 2 17.5078 2 12C2 6.49219 6.49219 2 12 2ZM14.5 13.875V10.3984L9.30469 15.5547C9.07031 15.8281 8.67969 15.8281 8.44531 15.5547C8.21094 15.3203 8.21094 14.9297 8.44531 14.6953L13.6016 9.5H10.125C9.77344 9.5 9.5 9.22656 9.5 8.875C9.5 8.52344 9.77344 8.25 10.125 8.25H15.125C15.4766 8.25 15.75 8.52344 15.75 8.875V13.875C15.75 14.2266 15.4766 14.5 15.125 14.5C14.7734 14.5 14.5 14.2266 14.5 13.875Z" fill="black" fill-opacity="0.6"></path>
+            </svg>
+          </span>
+          
+        </a>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://superbiz.se.pl/" class="site-menu__link" target="_blank">
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Super Biznes</span>
+          </div>
+          
+          <span class="site-menu__icon-right">
+            <svg class="site-menu__icon-right--arrow-link" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 20.75C16.8438 20.75 20.75 16.8438 20.75 12C20.75 7.15625 16.8438 3.25 12 3.25C7.15625 3.25 3.25 7.15625 3.25 12C3.25 16.8438 7.15625 20.75 12 20.75ZM12 2C17.5078 2 22 6.49219 22 12C22 17.5078 17.5078 22 12 22C6.49219 22 2 17.5078 2 12C2 6.49219 6.49219 2 12 2ZM14.5 13.875V10.3984L9.30469 15.5547C9.07031 15.8281 8.67969 15.8281 8.44531 15.5547C8.21094 15.3203 8.21094 14.9297 8.44531 14.6953L13.6016 9.5H10.125C9.77344 9.5 9.5 9.22656 9.5 8.875C9.5 8.52344 9.77344 8.25 10.125 8.25H15.125C15.4766 8.25 15.75 8.52344 15.75 8.875V13.875C15.75 14.2266 15.4766 14.5 15.125 14.5C14.7734 14.5 14.5 14.2266 14.5 13.875Z" fill="black" fill-opacity="0.6"></path>
+            </svg>
+          </span>
+          
+        </a>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://polityka.se.pl/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Polityka</span>
+          </div>
+          
+        </a>
+        
+        <button type="button" aria-label="Rozwiń kategorię Polityka" class="site-menu__icon-right" aria-expanded="false">
+          <svg class="site-menu__icon-right--chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.4297 18.0547C12.1953 18.3281 11.8047 18.3281 11.5703 18.0547L3.44531 9.92969C3.17188 9.69531 3.17188 9.30469 3.44531 9.07031C3.67969 8.83594 4.07031 8.83594 4.30469 9.07031L12 16.7266L19.6953 9.07031C19.9297 8.83594 20.3203 8.83594 20.5547 9.07031C20.8281 9.30469 20.8281 9.69531 20.5547 9.92969L12.4297 18.0547Z" fill="black" fill-opacity="0.6"></path>
+          </svg>
+        </button>
+        <ul class="site-menu__sublist site-menu__sublist--hidden">
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/wybory/prezydenckie/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Wybory Prezydenckie</span>
+              </div>
+              
+            </a>
+          </li>
+          
+        </ul>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://portalobronny.se.pl/" class="site-menu__link" target="_blank">
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Portal Obronny</span>
+          </div>
+          
+          <span class="site-menu__icon-right">
+            <svg class="site-menu__icon-right--arrow-link" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 20.75C16.8438 20.75 20.75 16.8438 20.75 12C20.75 7.15625 16.8438 3.25 12 3.25C7.15625 3.25 3.25 7.15625 3.25 12C3.25 16.8438 7.15625 20.75 12 20.75ZM12 2C17.5078 2 22 6.49219 22 12C22 17.5078 17.5078 22 12 22C6.49219 22 2 17.5078 2 12C2 6.49219 6.49219 2 12 2ZM14.5 13.875V10.3984L9.30469 15.5547C9.07031 15.8281 8.67969 15.8281 8.44531 15.5547C8.21094 15.3203 8.21094 14.9297 8.44531 14.6953L13.6016 9.5H10.125C9.77344 9.5 9.5 9.22656 9.5 8.875C9.5 8.52344 9.77344 8.25 10.125 8.25H15.125C15.4766 8.25 15.75 8.52344 15.75 8.875V13.875C15.75 14.2266 15.4766 14.5 15.125 14.5C14.7734 14.5 14.5 14.2266 14.5 13.875Z" fill="black" fill-opacity="0.6"></path>
+            </svg>
+          </span>
+          
+        </a>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://beszamel.se.pl/" class="site-menu__link" target="_blank">
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Gotowanie</span>
+          </div>
+          
+          <span class="site-menu__icon-right">
+            <svg class="site-menu__icon-right--arrow-link" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 20.75C16.8438 20.75 20.75 16.8438 20.75 12C20.75 7.15625 16.8438 3.25 12 3.25C7.15625 3.25 3.25 7.15625 3.25 12C3.25 16.8438 7.15625 20.75 12 20.75ZM12 2C17.5078 2 22 6.49219 22 12C22 17.5078 17.5078 22 12 22C6.49219 22 2 17.5078 2 12C2 6.49219 6.49219 2 12 2ZM14.5 13.875V10.3984L9.30469 15.5547C9.07031 15.8281 8.67969 15.8281 8.44531 15.5547C8.21094 15.3203 8.21094 14.9297 8.44531 14.6953L13.6016 9.5H10.125C9.77344 9.5 9.5 9.22656 9.5 8.875C9.5 8.52344 9.77344 8.25 10.125 8.25H15.125C15.4766 8.25 15.75 8.52344 15.75 8.875V13.875C15.75 14.2266 15.4766 14.5 15.125 14.5C14.7734 14.5 14.5 14.2266 14.5 13.875Z" fill="black" fill-opacity="0.6"></path>
+            </svg>
+          </span>
+          
+        </a>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://superseriale.se.pl/" class="site-menu__link" target="_blank">
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Super Seriale</span>
+          </div>
+          
+          <span class="site-menu__icon-right">
+            <svg class="site-menu__icon-right--arrow-link" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 20.75C16.8438 20.75 20.75 16.8438 20.75 12C20.75 7.15625 16.8438 3.25 12 3.25C7.15625 3.25 3.25 7.15625 3.25 12C3.25 16.8438 7.15625 20.75 12 20.75ZM12 2C17.5078 2 22 6.49219 22 12C22 17.5078 17.5078 22 12 22C6.49219 22 2 17.5078 2 12C2 6.49219 6.49219 2 12 2ZM14.5 13.875V10.3984L9.30469 15.5547C9.07031 15.8281 8.67969 15.8281 8.44531 15.5547C8.21094 15.3203 8.21094 14.9297 8.44531 14.6953L13.6016 9.5H10.125C9.77344 9.5 9.5 9.22656 9.5 8.875C9.5 8.52344 9.77344 8.25 10.125 8.25H15.125C15.4766 8.25 15.75 8.52344 15.75 8.875V13.875C15.75 14.2266 15.4766 14.5 15.125 14.5C14.7734 14.5 14.5 14.2266 14.5 13.875Z" fill="black" fill-opacity="0.6"></path>
+            </svg>
+          </span>
+          
+        </a>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://www.se.pl/auto/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Auto</span>
+          </div>
+          
+        </a>
+        
+        <button type="button" aria-label="Rozwiń kategorię Auto" class="site-menu__icon-right" aria-expanded="false">
+          <svg class="site-menu__icon-right--chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.4297 18.0547C12.1953 18.3281 11.8047 18.3281 11.5703 18.0547L3.44531 9.92969C3.17188 9.69531 3.17188 9.30469 3.44531 9.07031C3.67969 8.83594 4.07031 8.83594 4.30469 9.07031L12 16.7266L19.6953 9.07031C19.9297 8.83594 20.3203 8.83594 20.5547 9.07031C20.8281 9.30469 20.8281 9.69531 20.5547 9.92969L12.4297 18.0547Z" fill="black" fill-opacity="0.6"></path>
+          </svg>
+        </button>
+        <ul class="site-menu__sublist site-menu__sublist--hidden">
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/auto/nowosci/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Nowości</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/auto/porady/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Porady motoryzacyjne</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://www.se.pl/auto/testy/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Testy samochodów</span>
+              </div>
+              
+            </a>
+          </li>
+          
+        </ul>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://usa.se.pl/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">USA</span>
+          </div>
+          
+        </a>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://www.se.pl/zdrowie/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Zdrowie</span>
+          </div>
+          
+        </a>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://pogoda.se.pl/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Pogoda</span>
+          </div>
+          
+        </a>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://mediateka.pl/" class="site-menu__link" target="_blank">
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Mediateka</span>
+          </div>
+          
+          <span class="site-menu__icon-right">
+            <svg class="site-menu__icon-right--arrow-link" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 20.75C16.8438 20.75 20.75 16.8438 20.75 12C20.75 7.15625 16.8438 3.25 12 3.25C7.15625 3.25 3.25 7.15625 3.25 12C3.25 16.8438 7.15625 20.75 12 20.75ZM12 2C17.5078 2 22 6.49219 22 12C22 17.5078 17.5078 22 12 22C6.49219 22 2 17.5078 2 12C2 6.49219 6.49219 2 12 2ZM14.5 13.875V10.3984L9.30469 15.5547C9.07031 15.8281 8.67969 15.8281 8.44531 15.5547C8.21094 15.3203 8.21094 14.9297 8.44531 14.6953L13.6016 9.5H10.125C9.77344 9.5 9.5 9.22656 9.5 8.875C9.5 8.52344 9.77344 8.25 10.125 8.25H15.125C15.4766 8.25 15.75 8.52344 15.75 8.875V13.875C15.75 14.2266 15.4766 14.5 15.125 14.5C14.7734 14.5 14.5 14.2266 14.5 13.875Z" fill="black" fill-opacity="0.6"></path>
+            </svg>
+          </span>
+          
+        </a>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://www.se.pl/pomocnadlon/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Pomocna Dłoń</span>
+          </div>
+          
+        </a>
+        
+      </li>
+      
+    </ul>
+  </div>
+</div>
+</div>
+            
+            <!-- /hook_top -->
+        </header>
+
+        <section class="main__section">
+            <!-- zpr_screening -->
+            <div class="zpr_screening">
+                <section>
+                    <!-- zpr_combo -->
+                    <div class="zpr_combo">
+                        
+                        <!-- zpr_top1 -->
+                        <div class="zpr_box_top1" id="hook_box_top1">
+                            <!-- hook_box_top1 -->
+                            
+                               <!-- ADS top_1 -->
+
+    <!-- SmartAdServer -->
+
+
+
+
+
+
+
+
+
+
+
+<div id="top_1" class="zpr_top_1">
+    
+        <script type="text/javascript">
+        try {
+            sas_idmnet.cmd.push(function(){ sas_idmnet.release("top_1"); });
+        } catch (ReferenceError) {console.log('Reklamy są wyłączone.');}
+        </script>
+    
+</div>
+
+
+
+
+
+                            
+                            <!-- /hook_box_top1 -->
+                        </div>
+                        <!-- /zpr_top1 -->
+                        
+
+                        <!-- zpr_sky -->
+                        <div class="zpr_skyscrapper">
+                            <div class="zpr_box_sky" id="hook_box_sky">
+                                <!-- hook_box_sky -->
+                                
+                                    
+                                
+                                <!-- /hook_box_sky -->
+                            </div>
+                         </div>
+                        <!-- /zpr_sky -->
+                    </div>
+                    <!-- /zpr_combo -->
+                </section>
+
+                <section>
+                    <!-- gl_wrapper -->
+                    <div class="gl_wrapper">
+
+
+
+                        <!-- hook_pre_content -->
+                        
+                            
+                        
+                        <!-- /hook_pre_content -->
+
+                        
+                        <!-- row -->
+                        <div class="row">
+                            <!-- col-8 -->
+                            <div class="col col-8">
+                                <div class="main-content">
+                                    <!-- hook_content -->
+                                    
+                                        <div id='hook_content'>
+<!-- RICH_SNIPPET -->
+
+<script type="application/ld+json">
+{
+    "@context": "http://schema.org",
+    "headline": "Urzędnicy pokazują, co zrobili w ubiegłym roku. Niektóre dane są rekordowe!",
+    "image": {
+        "@type": "ImageObject",
+        "url": "//cdn.galleries.smcloud.net/t/galleries/gf-YWG2-5Xkv-iHjn_remont-wiaduktu-na-ostrobramskiej-1920x1080-nocrop.jpg",
+        "width": 1920,
+        "height": 1277
+    },
+    "author": [
+        {"@type": "Person", "name": "MB"}
+    ],
+    "datePublished": "2020-05-08T15:17:39+02:00",
+    "dateModified": "2020-05-08T17:17:46+02:00",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Super Express",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.se.pl/media/se/desktop/images/logo_se_2022.svg",
+            "height": "60",
+            "width": "275"
+        }
+    },
+    "description": "ZDM opublikował raport, który podsumowuje ich działania w ubiegłym roku i trzeba przyznać, Warszawa jest w naprawdę dobrych rękach. 86,8 tys. metrów kwadratowych wyremontowanych ulic, 81,9 tys. metrów kwadratowych wyremontowanych chodników, 60 km nowych i odnowionych tras rowerowych – to tylko niektóre z inwestycji, które miały miejsce w ubiegłym roku. Sprawdź, jakie rekordy udało się pobić!",
+    "mainEntityOfPage": "https://www.se.pl/warszawa/urzednicy-pokazuja-co-zrobili-w-ubieglym-roku-niektore-dane-sa-rekordowe-aa-EZJb-rjen-4bPR.html",
+    "sameAs": [
+        
+        "https://pl.wikipedia.org/wiki/Super_Express",
+        
+        "https://www.facebook.com/wwwsepl"
+        
+    ],
+    
+    
+    
+    
+    
+    
+    
+    "about": [
+        {"@type": "Thing", "name": "WARSZAWA REMONTY"},{"@type": "Thing", "name": "ZARZĄD DRÓG MIEJSKICH"}
+    ],
+    "@type": "NewsArticle"
+}
+</script>
+<section>
+    <nav class="row">
+        <ol class="breadcrumbs">
+            <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/">Strona główna</a></li>
+            
+                
+                    <li class="breadcrumbs__item">Urzędnicy pokazują, co zrobili w ubiegłym roku. Niektóre dane są rekordowe!</li>
+                
+            
+        </ol>
+    </nav>
+</section>
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+        
+            {"@type": "ListItem",
+                "position": 1,
+                "name": "Strona główna",
+                "item": "https://www.se.pl/"
+            },
+        
+        
+            {"@type": "ListItem",
+             "position": 2,
+             "name": "Urzędnicy pokazują, co zrobili w ubiegłym roku. Niektóre dane są rekordowe!",
+             "item": "https://www.se.pl/warszawa/urzednicy-pokazuja-co-zrobili-w-ubieglym-roku-niektore-dane-sa-rekordowe-aa-EZJb-rjen-4bPR.html"
+            }
+        
+        ]
+    }
+</script>
+
+<!-- ARTICLE -->
+
+
+
+<!--lewa kolumna-->
+<div class="gl_plugin article">
+    <article article_uid="aa-EZJb-rjen-4bPR" page_uid="pa-b11q-JUwK-vFU3" class=" article__wide" data-video-position="30">
+
+        <!--tytul-->
+        <div class="article__title">
+            <h1>Urzędnicy pokazują, co zrobili w ubiegłym roku. Niektóre dane są rekordowe!</h1>
+        </div>
+        <!--/tytul-->
+
+        <!--social+autor-->
+        <div class="neck display-flex">
+            <!--autor-->
+            <div class="autor flex display-flex items-spaced-between">
+                <!--authors-top-->
+                
+                    
+
+
+
+<div class="article-authors">
+	
+	
+	
+	
+			
+			<div class="article-author">
+				<span class="article-author__plug-icon"></span>
+				<span class="article-author__name h3">
+					
+					
+						MB
+					
+				</span>
+			</div>
+			
+	
+</div>
+                
+                <!--/authors-top-->
+
+                
+                <span id="timezone" title="Europe/Warsaw" class="">
+                    <span class="h3 pub_time_date" >2020-05-08</span>
+                    <span class="h3 pub_time_hours_minutes">15:17</span>
+                </span>
+                
+
+                
+            </div>
+            <!--/autor-->
+
+            <!--share buttons-->
+            
+<!-- SHARE_BUTTONS -->
+
+<div class="share-buttons-wrapper">
+    <a
+    id="google-preferences"
+    target="_blank"
+    href="https://google.com/preferences/source?q=https://www.se.pl"
+    class="google-preference-btn"
+    >
+        <span class="google-preference-btn__icon"></span>
+        <span class="google-preference-btn__text">Dodaj do źródeł w Google</span>
+    </a>
+    <div class="share-buttons">
+        <a rel="nofollow" class="fb-button" href="https://www.facebook.com/sharer/sharer.php?u=https://www.se.pl/warszawa/urzednicy-pokazuja-co-zrobili-w-ubieglym-roku-niektore-dane-sa-rekordowe-aa-EZJb-rjen-4bPR.html%23source%3Dfb" target="_blank"></a>
+        <a rel="nofollow" class="tt-button" href="https://www.twitter.com/share?url=https://www.se.pl/warszawa/urzednicy-pokazuja-co-zrobili-w-ubieglym-roku-niektore-dane-sa-rekordowe-aa-EZJb-rjen-4bPR.html%23source%3Dtt" target="_blank"></a>
+        <a rel="nofollow" class="mail-button" href="/cdn-cgi/l/email-protection#95aaf7faf1eca8c0e7ef510cf1fbfcf6ecb5e5fafef4efe0ff5110b9b5f6fab5efe7faf7fcf9fcb5e2b5e0f7fcf0f25017ecf8b5e7fafee0bbb5dbfcf0fee15626e7f0b5f1f4fbf0b5e65110b5e7f0fefae7f1fae2f0b4b5fde1e1e5e6afbabae2e2e2bbe6f0bbe5f9bae2f4e7e6eff4e2f4bae0e7eff0f1fbfcf6ecb8e5fafef4efe0fff4b8f6fab8efe7faf7fcf9fcb8e2b8e0f7fcf0f2f9ecf8b8e7fafee0b8fbfcf0fee1fae7f0b8f1f4fbf0b8e6f4b8e7f0fefae7f1fae2f0b8f4f4b8d0cfdff7b8e7fff0fbb8a1f7c5c7bbfde1f8f9b0a7a6e6fae0e7f6f0b0a6d1f8f4fcf9" target="_blank"></a>
+    </div>
+</div>
+
+            <!--/share buttons-->
+        </div>
+        <!--/social+autor-->
+
+
+
+        <!--lead-->
+            <p class="article__lead">ZDM opublikował raport, który podsumowuje ich działania w ubiegłym roku i trzeba przyznać, Warszawa jest w naprawdę dobrych rękach. 86,8 tys. metrów kwadratowych wyremontowanych ulic, 81,9 tys. metrów kwadratowych wyremontowanych chodników, 60 km nowych i odnowionych tras rowerowych – to tylko niektóre z inwestycji, które miały miejsce w ubiegłym roku. Sprawdź, jakie rekordy udało się pobić!</p>
+        <!--/lead-->
+
+         <!-- plugin-lead-photo-top -->
+        <div id="lead_object">
+            
+
+            
+                
+                    <!-- gl_plugin photo -->
+                    
+<!-- $Source$ -->
+<!-- zdjęcie webp w artykule -->
+<div class="article-photo article-photo--lead article-photo--framed">
+    
+      <figure class="article-photo__figure">
+          
+              <div class="article-photo__media">
+                  <picture class="article-photo__picture">
+                      
+                          
+                            <source srcset="https://cdn.galleries.smcloud.net/thumbs/gf-PDuu-dimU-TACb_remont-wiaduktu-na-ostrobramskiej-12-j.webp 1280w" type="image/webp" media="(min-width: 1280px)" sizes="1280px"/>
+                          
+                            <source srcset="https://cdn.galleries.smcloud.net/thumbs/gf-PDuu-dimU-TACb_remont-wiaduktu-na-ostrobramskiej-9-j.webp 994w" type="image/webp" media="(max-width: 1279px)" sizes="1279px"/>
+                          
+                            <source srcset="https://cdn.galleries.smcloud.net/thumbs/gf-PDuu-dimU-TACb_remont-wiaduktu-na-ostrobramskiej-5-j.webp 576w" type="image/webp" media="(max-width: 576px)" sizes="576px"/>
+                          
+                            <source srcset="https://cdn.galleries.smcloud.net/thumbs/gf-PDuu-dimU-TACb_remont-wiaduktu-na-ostrobramskiej-3-j.webp 300w" type="image/webp" media="(max-width: 300px)" sizes="300px"/>
+                          
+                      
+                      <img src="https://cdn.galleries.smcloud.net/thumbs/gf-PDuu-dimU-TACb_remont-wiaduktu-na-ostrobramskiej-9-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-PDuu-dimU-TACb_remont-wiaduktu-na-ostrobramskiej-9-j.jpg" alt="Remont wiaduktu na Ostrobramskiej " data-link="https://cdn.galleries.smcloud.net/thumbs/gf-PDuu-dimU-TACb_remont-wiaduktu-na-ostrobramskiej-9-j.jpg" width="994" height="828"/>
+                  </picture>
+              </div>
+          
+            <figcaption class="article-photo__caption">
+                <span class="article-photo__author">Autor: zdm</span>
+                <span class="article-photo__description">Remont wiaduktu na Ostrobramskiej </span>
+                
+            </figcaption>
+      </figure>
+    
+</div>
+<!-- zdjęcie webp w artykule -->
+<!-- /$Source$ -->
+                    <!--/gl_plugin photo -->
+                
+            
+        </div>
+        <!-- /plugin-lead-photo-top -->
+
+        
+
+        
+        <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>inside1ArticleB = "\u003C!\u002D\u002D ADS inside_1_article_B \u002D\u002D\u003E\u000A\u000A    \u003C!\u002D\u002D SmartAdServer \u002D\u002D\u003E\u000A\u000A\u000A\u000A\u000A\u000A\u000A\u000A\u000A\u000A\u000A\u000A\u003Cdiv id\u003D\u0022inside_1_article_B\u0022 class\u003D\u0022zpr_inside_1_article_B\u0022\u003E\u000A    \u000A        \u003Cscript type\u003D\u0022text/javascript\u0022\u003E\u000A        try {\u000A            sas_idmnet.cmd.push(function(){ sas_idmnet.release(\u0022inside_1_article_B\u0022)\u003B })\u003B\u000A        } catch (ReferenceError) {console.log(\u0027Reklamy są wyłączone.\u0027)\u003B}\u000A        \u003C/script\u003E\u000A    \u000A\u003C/div\u003E\u000A\u000A\u000A\u000A\u000A";</script>
+
+        
+        <div class="one_column_article__container">
+            <div class="block_list__container">
+                
+                    <!-- ARTICLE_BLOCK_TEXT -->
+
+<p>Obecny rok jest nietypowy. W 2019 roku nikt nie mógł przewidzieć, że wybuchnie epidemia i większość planów i inwestycji może się posypać. Zarząd Dróg Miejskich przyznaje jednak, ze pod wieloma względami ubiegły rok był rekordowy. Co zmieniło się w Warszawie? Zobaczcie podsumowanie.</p>
+<p></p>
+<p><a href="https://www.se.pl/warszawa/przerazajaca-wiadomosc-pozar-w-centrum-jadrowym-w-swierku-aa-8cK5-QGeN-mxFi.html" target="_blank" rel="follow">ZOBACZ TEŻ: Przerażająca wiadomość! POŻAR w Centrum Jądrowym w Świerku!</a></p>
+<p><br />- <strong>Niezmiennie kluczowym elementem naszych działań jest bezpieczeństwo mieszkańców stolicy. W ubiegłym roku wybitni specjaliści sprawdzili 1085 przejść dla pieszych. Dzięki temu przebudowujemy najbardziej niebezpieczne skrzyżowania, budujemy sygnalizacje świetlne, zmieniamy geometrię jezdni. 386 przejść zyskało nowe oświetlenie – w sumie w efekcie audytu doświetliliśmy ich już ponad tysiąc. Nie tylko jest tam jaśniej, ale światło wskazuje kierowcy pieszego, a go nie oślepia</strong> – podał Zarząd Dróg Miejskich.</p>
+<p></p>
+<p><a href="https://www.se.pl/warszawa/warszawiacy-szturmuja-veturilo-na-ulicach-tlumy-rowerzystow-na-wypozyczonych-rowerach-galeria-aa-GabH-MCk5-9yBS.html" target="_blank" rel="follow">ZOBACZ TEŻ: Warszawiacy szturmują Veturilo! Na ulicach tłumy rowerzystów na wypożyczonych rowerach [GALERIA]</a></p>
+<p><br />Prace związane z remontami i utrzymaniem warszawskich dróg – nie tylko jezdni, ale też chodników, dróg rowerowych czy oświetlenia – również okazały się sukcesem w ubiegłym roku. - <strong>Wyremontowaliśmy jezdnie i chodniki na kilkunastu ulicach, a sieć dróg dla rowerów wydłużyła się o kolejne 60 km</strong> – wyliczają urzędnicy z ZDM.</p>
+
+                
+                    <!-- ARTICLE_BLOCK_GALLERY -->
+
+
+<!-- $Source$ -->
+
+<!-- zdjęcie leadowe -->
+<div class="gl_plugin galleries " data-recommendation-id="galeria_artykul"  >
+    <div class="lead-gallery lead_element__aspect_ratio ">
+        <a href="https://www.se.pl/warszawa/galeria/veturilo-juz-dziala/gg-VzRD-85Ed-5fFt/gp-GPaf-fLo3-JWUk"   data-recommendation-id="galeria_artykul" >
+            <picture>
+              
+                
+    <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-sAME-27Pw-2iwZ_veturilo-juz-dziala-9-JPG.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-sAME-27Pw-2iwZ_veturilo-juz-dziala-9-JPG.jpg" alt="Veturilo już działa" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-sAME-27Pw-2iwZ_veturilo-juz-dziala-9-JPG.jpg" width="994" height="828"/>
+
+            </picture>
+        </a>
+        <div class="lead-gallery-more">
+            <img src="/media/icons/camera-icon-design-system.svg" alt="Galeria zdjęć" width="16" height="16"/>
+            <span class="media__count">10</span>
+        </div>
+    </div>
+    
+</div>
+
+
+<!-- /zdjęcie leadowe -->
+
+<!-- /$Source$ -->
+
+
+                
+                    <!-- ARTICLE_BLOCK_TEXT -->
+
+<h3>Veturilo vs hulajnogi</h3>
+<p>Okazuje się, że zarówno hulajnogi elektryczne jak i rowery miejskie cieszyły się bardzo dużą popularnością. - <strong>Największy system w tej części Europy, liczący 5,7 tys. rowerów, zanotował w sezonie 2019 blisko 6 mln wypożyczeń. Tylko ze stacji przy Centrum Nauki Kopernik warszawiacy skorzystali 112,5 tys. razy</strong> – podaje ZDM.</p>
+<p>Liczne inwestycje ZDM miały związek bezpośrednio ze zgłoszeniami ze strony obywateli. Chodziło głównie o poprawę bezpieczeństwa, zarówno pieszych, jak i kierowców. ZDM zrealizował także 61 projektów złożonych w ramach budżetu obywatelskiego, nieustannie kontynuowane są także duże remonty i przebudowy.</p>
+<p></p>
+<p><a href="https://www.se.pl/warszawa/5000-zl-mandatu-za-podlanie-ogrodka-wladze-piaseczna-walcza-z-susza-aa-5sXu-7PNK-tKF8.html" target="_blank">ZOBACZ TEŻ: 5000 zł mandatu za podlanie ogródka?! Władze Piaseczna walczą z suszą</a></p>
+<p><br />A co czeka warszawiaków w 2020 roku? -<strong> W tym roku ruszamy z kompleksową inwestycją polegającą na wymianie opraw wszystkich zarządzanych przez nas latarni na ledowe. Projekt rozpisany na trzy lata sprawi, że każda z 43 tys. latarni będzie „pożerała” aż 2/3 prądu mniej. Oznacza to coroczną oszczędność 16 mln zł</strong> – poinformował ZDM.</p>
+<p></p>
+<p>Czytaj Super Express bez wychodzenia z domu. Kup bezpiecznie Super Express <a href="https://www.wiemiwybieram.pl/index.php?p=catalog&amp;catalogID=340" target="_blank">KLIKNIJ tutaj.</a></p>
+
+                
+                    <!-- ARTICLE_BLOCK_VIDEO_NEW -->
+
+    
+    
+
+<!-- VIDEO_YPLAYER -->
+
+<div class="gl_plugin player video_player">
+  
+    <div class="player__title">Express Biedrzyckiej - gość Szymon Hołownia</div>
+  
+
+  
+
+  <!-- ADS invideogam yplayer -->
+
+
+  
+  <script>
+    window.IMA_VIDEO_PREROLL = true; 
+  </script>
+  
+
+
+
+  <script>
+    window["vv-S27R-3aUm-vjrx"] = {
+      length: 1945,
+      splash: "https://static.stream.smcdn.pl/tovfr/6/321/B857C4AD3F3442F7A22DC55CD4B86442/1.jpg",
+      sticky: true,
+      title: "Express Biedrzyckiej \u002D gość Szymon Hołownia",
+      turn_off_ads: false,
+      is_vertical: false,
+      uid: "vv-S27R-3aUm-vjrx",
+      url: "https://cache.stream.smcdn.pl/tovid/_definst_/5/321/D9B6A902EC10428888E7777D3AED1287/2db7def9\u002D7d27\u002D4c44\u002Daed4\u002D79b4ca3d46c3.mp4/playlist.m3u8",
+      loadSubsequentVideo: true,
+      block_autoplay: false,
+      is_live: false,
+      time_minutes_to_end: 0,
+    }
+    if (typeof wbtg_value !== "undefined") {
+      wbtg_value += ";testAB=hp092026";
+    }
+  </script>
+  <div class="r-video-player" data-video-id="vv-S27R-3aUm-vjrx"></div>
+</div>
+
+
+
+
+  
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "VideoObject",
+          "name": "Express Biedrzyckiej - gość Szymon Hołownia",
+          "description": "Express Biedrzyckiej - gość Szymon Hołownia",
+          "thumbnailUrl": ["https://cdn.media.smcloud.net/t/videos/B857C4AD3F3442F7A22DC55CD4B86442_1-1008x442.jpg","https://cdn.media.smcloud.net/t/videos/B857C4AD3F3442F7A22DC55CD4B86442_1-664x442.jpg","https://cdn.media.smcloud.net/t/videos/B857C4AD3F3442F7A22DC55CD4B86442_1-320x213.jpg","https://cdn.media.smcloud.net/t/videos/B857C4AD3F3442F7A22DC55CD4B86442_1-148x96.jpg","https://cdn.media.smcloud.net/t/videos/B857C4AD3F3442F7A22DC55CD4B86442_1-86x58.jpg"],
+          "uploadDate": "2020-05-08T12:40:50+00:00",
+          "contentUrl": "https://cache.stream.smcdn.pl/tovid/_definst_/5/321/D9B6A902EC10428888E7777D3AED1287/2db7def9-7d27-4c44-aed4-79b4ca3d46c3.mp4/playlist.m3u8"
+        }
+    </script>
+
+
+
+
+
+                
+                
+            </div>
+        </div>
+        
+
+        
+
+        
+    </article>
+    
+        <div class="mediateka-widget" data-recommendation-id="mediateka_in_article">
+    <div class="mediateka-widget__logo">
+        <a href="javascript:;" onclick="window.open('https://mediateka.pl/');return false;" data-recommendation-id="mediateka_in_article">
+            <img src="https://mediateka.pl/media/mediateka/desktop/images/logo-mediateka2025-black.svg" width="160" height="30" alt="Mediateka logo" loading="lazy">
+        </a>
+    </div>
+    <div class="mediateka-widget__links">
+        <div class="mediateka__brands-links">
+            
+                <a href="javascript:;" onclick="window.open('https://player.se.pl/');return false;" class="mediateka__brands-link" data-recommendation-id="mediateka_in_article" data-radio-player-url="https://player.se.pl/">
+                    <img src="https://cdn.files.smcloud.net/t/ac7eb6a2-97c9-4e62-bef6-ac338aa2661b.svg" width="24" height="24" alt="Mediateka ikona stacji" loading="lazy">
+                </a>
+            
+                <a href="javascript:;" onclick="window.open('https://mediateka.pl/?stream_uid=hity_na_czasie');return false;" class="mediateka__brands-link" data-recommendation-id="mediateka_in_article" data-radio-player-url="https://mediateka.pl/?stream_uid=hity_na_czasie">
+                    <img src="/media/icons/mediateka-eska.svg" width="24" height="24" alt="Mediateka ikona stacji" loading="lazy">
+                </a>
+            
+                <a href="javascript:;" onclick="window.open('https://mediateka.pl/?stream_uid=eska2_warszawa');return false;" class="mediateka__brands-link" data-recommendation-id="mediateka_in_article" data-radio-player-url="https://mediateka.pl/?stream_uid=eska2_warszawa">
+                    <img src="/media/icons/mediateka-eska2.svg" width="24" height="24" alt="Mediateka ikona stacji" loading="lazy">
+                </a>
+            
+                <a href="javascript:;" onclick="window.open('https://mediateka.pl/?stream_uid=radio_eska_rock');return false;" class="mediateka__brands-link" data-recommendation-id="mediateka_in_article" data-radio-player-url="https://mediateka.pl/?stream_uid=radio_eska_rock">
+                    <img src="/media/icons/mediateka-Erock.svg" width="24" height="24" alt="Mediateka ikona stacji" loading="lazy">
+                </a>
+            
+                <a href="javascript:;" onclick="window.open('https://mediateka.pl/?stream_uid=vox_fm');return false;" class="mediateka__brands-link" data-recommendation-id="mediateka_in_article" data-radio-player-url="https://mediateka.pl/?stream_uid=vox_fm">
+                    <img src="/media/icons/mediateka-vox.svg" width="24" height="24" alt="Mediateka ikona stacji" loading="lazy">
+                </a>
+            
+        </div>
+        <div class="mediateka__types-links">
+            
+                <a href="javascript:;" onclick="window.open('https://mediateka.pl/#wi-XFoP-qBCi-Bpoi');return false;" class="mediateka__types-link" data-recommendation-id="mediateka_in_article">
+                    <img src="/media/icons/Mediateka-podcast.svg" width="24" height="24" alt="Mediateka ikona playlisty" loading="lazy">
+                    Podcasty
+                </a>
+            
+                <a href="javascript:;" onclick="window.open('https://mediateka.pl/#dedicated_streams_playlist');return false;" class="mediateka__types-link" data-recommendation-id="mediateka_in_article">
+                    <img src="/media/icons/Mediateka-playlist.svg" width="24" height="24" alt="Mediateka ikona playlisty" loading="lazy">
+                    Playlisty tematyczne
+                </a>
+            
+        </div>
+    </div>
+    <div class="mediateka-widget__info">
+        <p>Player otwiera się w nowej karcie przeglądarki</p>
+    </div>
+</div>
+
+    
+</div>
+<!--koniec lewej kolumny-->
+
+<!-- TAGS_ARTICLE -->
+
+    <div class="tags gl_plugin">
+        <!-- podswietlany, aktywny element -->
+        
+            
+                <div class="breadcrumb__item">
+                    <a href="https://www.se.pl/temat/warszawa-remonty,tg-R1m5-Khe1-gAB6/" class="breadcrumb__link">WARSZAWA REMONTY</a>
+                </div>
+            
+        
+            
+                <div class="breadcrumb__item">
+                    <a href="https://www.se.pl/temat/zarzad-drog-miejskich,tg-Szp2-eZsP-29YE/" class="breadcrumb__link">ZARZĄD DRÓG MIEJSKICH</a>
+                </div>
+            
+        
+    </div>
+
+
+<!-- LISTING -->
+
+<!--   Rolki SE newsroom 10 -->
+<div class="gl_plugin listing listing-wi-yoCX-bwHG-bSz7" data-upscore-zone="Rolki SE newsroom 10" data-recommendation-id="wi-yoCX-bwHG-bSz7">
+    
+    <div id="wi-yoCX-bwHG-bSz7" class="main-title-listing">
+        
+            
+    <h2>
+        <span>
+            ROLKI
+        </span>
+    </h2>
+
+        
+    </div>
+
+    
+    
+    <div class="listing-container listing-reels">
+        
+    
+    <section class="reels">
+        <ul class="reels__list">
+            
+                
+
+<li class="reels__item">
+    <button type="button" class="reels__link r-reels-trigger" data-uid="vv-djcB-yLPp-9hyb" data-reels-feed="cc-9D4M-VVkb-P42E" aria-label="LAMBORGHINI LEBRONA JAMESA WE WZÓR Z BUTÓW! PODNIOSŁO CENĘ O 300 TYS. DOLARÓW">
+        <span class="reels__media">
+            <img loading="lazy" src="https://cdn.media.smcloud.net/t/videos/DAF1C9A97D2B49F3B9EBC8B70045B23B_1-540x960.jpg" srcset="https://cdn.media.smcloud.net/t/videos/DAF1C9A97D2B49F3B9EBC8B70045B23B_1-540x960.jpg" alt="LAMBORGHINI LEBRONA JAMESA WE WZÓR Z BUTÓW! PODNIOSŁO CENĘ O 300 TYS. DOLARÓW" data-link="https://cdn.media.smcloud.net/t/videos/DAF1C9A97D2B49F3B9EBC8B70045B23B_1-540x960.jpg" width="360" height="640" />
+            <span class="reels__play" aria-hidden="true"></span>
+            <span class="reels__overlay">
+                <span class="reels__title">LAMBORGHINI LEBRONA JAMESA WE WZÓR Z BUTÓW! PODNIOSŁO CENĘ O 300 TYS. DOLARÓW</span>
+            </span>
+        </span>
+    </button>
+</li>
+
+
+            
+                
+
+<li class="reels__item">
+    <button type="button" class="reels__link r-reels-trigger" data-uid="vv-GFv5-nmet-f3zd" data-reels-feed="cc-9D4M-VVkb-P42E" aria-label="SAMOCHÓD NADALA Z MĄCZKI TENISOWEJ! TAKIEGO PROJEKTU JESZCZE NIE BYŁO">
+        <span class="reels__media">
+            <img loading="lazy" src="https://cdn.media.smcloud.net/t/videos/9B4E5CF2A2BC41D28FB35275A9F2C43E_1-540x960.jpg" srcset="https://cdn.media.smcloud.net/t/videos/9B4E5CF2A2BC41D28FB35275A9F2C43E_1-540x960.jpg" alt="SAMOCHÓD NADALA Z MĄCZKI TENISOWEJ! TAKIEGO PROJEKTU JESZCZE NIE BYŁO" data-link="https://cdn.media.smcloud.net/t/videos/9B4E5CF2A2BC41D28FB35275A9F2C43E_1-540x960.jpg" width="360" height="640" />
+            <span class="reels__play" aria-hidden="true"></span>
+            <span class="reels__overlay">
+                <span class="reels__title">SAMOCHÓD NADALA Z MĄCZKI TENISOWEJ! TAKIEGO PROJEKTU JESZCZE NIE BYŁO</span>
+            </span>
+        </span>
+    </button>
+</li>
+
+
+            
+                
+
+<li class="reels__item">
+    <button type="button" class="reels__link r-reels-trigger" data-uid="vv-dFhH-SwRa-U1Sp" data-reels-feed="cc-9D4M-VVkb-P42E" aria-label="MAYWEATHER KUPIŁ DIAMENTOWE AUTO ZA 4,8 MLN DOLARÓW! STRACIŁ FORTUNĘ?">
+        <span class="reels__media">
+            <img loading="lazy" src="https://cdn.media.smcloud.net/t/videos/898DA4ECFA9440098043BACC38B5DCC9_1-540x960.jpg" srcset="https://cdn.media.smcloud.net/t/videos/898DA4ECFA9440098043BACC38B5DCC9_1-540x960.jpg" alt="MAYWEATHER KUPIŁ DIAMENTOWE AUTO ZA 4,8 MLN DOLARÓW! STRACIŁ FORTUNĘ?" data-link="https://cdn.media.smcloud.net/t/videos/898DA4ECFA9440098043BACC38B5DCC9_1-540x960.jpg" width="360" height="640" />
+            <span class="reels__play" aria-hidden="true"></span>
+            <span class="reels__overlay">
+                <span class="reels__title">MAYWEATHER KUPIŁ DIAMENTOWE AUTO ZA 4,8 MLN DOLARÓW! STRACIŁ FORTUNĘ?</span>
+            </span>
+        </span>
+    </button>
+</li>
+
+
+            
+                
+
+<li class="reels__item">
+    <button type="button" class="reels__link r-reels-trigger" data-uid="vv-ybFr-jodX-Deuu" data-reels-feed="cc-9D4M-VVkb-P42E" aria-label="GARAŻ HURKACZA TO MARZENIE FANA! KOLEKCJA MCLARENÓW">
+        <span class="reels__media">
+            <img loading="lazy" src="https://cdn.media.smcloud.net/t/videos/FEBA81496544479EB9A2760EB0936521_1-540x960.jpg" srcset="https://cdn.media.smcloud.net/t/videos/FEBA81496544479EB9A2760EB0936521_1-540x960.jpg" alt="GARAŻ HURKACZA TO MARZENIE FANA! KOLEKCJA MCLARENÓW" data-link="https://cdn.media.smcloud.net/t/videos/FEBA81496544479EB9A2760EB0936521_1-540x960.jpg" width="360" height="640" />
+            <span class="reels__play" aria-hidden="true"></span>
+            <span class="reels__overlay">
+                <span class="reels__title">GARAŻ HURKACZA TO MARZENIE FANA! KOLEKCJA MCLARENÓW</span>
+            </span>
+        </span>
+    </button>
+</li>
+
+
+            
+        </ul>
+    </section>
+
+        
+    </div>
+    
+        
+    
+</div>
+
+
+    
+    <script>window["cc-9D4M-VVkb-P42E"] = {"reel_uids": ["vv-djcB-yLPp-9hyb", "vv-GFv5-nmet-f3zd", "vv-dFhH-SwRa-U1Sp", "vv-ybFr-jodX-Deuu", "vv-ziyX-84MN-8om6", "vv-eBRV-xPct-j6w1", "vv-Fwdx-uZxB-prW5", "vv-Yt1a-EFFb-1AyJ", "vv-VWph-sN7n-EZ7J", "vv-aZgM-cWV8-WBp4", "vv-4gR6-W3pY-T2TC", "vv-yvUB-qvm4-ZJ1G", "vv-Gyr9-tweC-f8Nu", "vv-aDSn-9t4o-fyU3", "vv-tmQb-oNbG-gSnm", "vv-C6Lz-isuP-oDTM", "vv-e8sU-rUBu-XtC8", "vv-aMWQ-cY8S-Tf11", "vv-KMW1-ZjGf-JQgA", "vv-oqoy-dw3Z-zyG8", "vv-mC4q-jZXW-WpRC", "vv-ZCbY-iXCY-KsjW", "vv-LcDz-U2T8-yKKA", "vv-gHyB-khGo-CTkC", "vv-SGJn-G6cj-wmiL", "vv-wN5v-TdD5-zQNZ", "vv-pWof-5XmJ-RwCv", "vv-NiBQ-rjjM-deGc", "vv-2fK2-T8XC-vE98", "vv-NkTo-XV4p-V8eX", "vv-LZ2e-NMUt-YXnp", "vv-tbY7-MTQe-YYAq", "vv-McJW-Km3X-18bd", "vv-1NNQ-UJnH-kyLU", "vv-Cj8q-J83f-Rds5", "vv-tKgT-9h2b-pz5P", "vv-M65K-pscN-ehf3", "vv-PbZw-1th1-ysnn", "vv-L98u-dnoS-gK7o", "vv-VYWd-y2GE-5Y8X", "vv-cJph-g85v-xJqy", "vv-dmMB-byQu-6KT7", "vv-tykm-Co5w-7EJm", "vv-x38j-j35B-jRVg", "vv-VhYL-Aska-s3Xj", "vv-kwjr-YqBN-473G", "vv-DGPt-GyFK-7BPL", "vv-sf6i-G6HD-RS7E", "vv-zENr-jMyo-Rp2B", "vv-sN67-4bP2-DGBT", "vv-nSTH-SQ5k-MJqT", "vv-RBpJ-rqNY-d2CB", "vv-16b9-KzuQ-e1Jk", "vv-vAHF-cpcU-vHeP", "vv-G4Mb-4kTg-B9ud", "vv-YnLk-kaPw-akAp", "vv-bFTo-u65R-X63s", "vv-eBon-Mweq-bKFt", "vv-3Pj1-1Ppw-JjgD", "vv-eeYG-CNPw-oqQN", "vv-PZMp-Tbe7-Mxdd", "vv-6AAD-pF6v-b8k1", "vv-xxwQ-PBBi-BHhb", "vv-dxJs-xXbc-DCfe", "vv-yP7K-z1PZ-RPsE", "vv-7ycS-9881-3q1U", "vv-6LFj-w7KC-1s6v", "vv-hdEC-gaLj-ttRs", "vv-ZxbE-NdVV-eEdK", "vv-auyy-J669-wgej", "vv-1nWg-G6KC-1Uyf", "vv-5C5a-pKTh-dtTz", "vv-QzA2-t9SA-Ww26", "vv-fi4J-UbhA-ZD2t", "vv-r52C-JPQ2-jBHE", "vv-vUro-m363-CHPT", "vv-uWA5-ooGH-4qjf", "vv-Kuf7-cFS7-LEC6", "vv-wwvE-TA28-TMGt", "vv-zY3s-KH6P-Q9hQ", "vv-sWjp-EDwm-y7DF", "vv-ikgm-SC7J-8UZ3", "vv-Vv4G-gJNk-ZvSL", "vv-grDR-SnaP-wEkA", "vv-L6JS-vVy2-u3er", "vv-Z9Tt-1Bs7-pspM", "vv-HX3Q-Ygrg-C5Lm", "vv-7JrW-vC6d-6yv6", "vv-DKKP-DTnH-fS5W", "vv-78m1-9ejL-Zt3E", "vv-yTrg-EVHq-G47Y", "vv-ghac-cvt3-BWPF", "vv-68es-cd1L-UDXi", "vv-nA1g-nRd9-RwpU", "vv-XyT7-MMa1-uB16", "vv-xerp-2w3S-qWEw", "vv-4a3u-CkRY-hLEd", "vv-6vCH-UNoZ-tzBN", "vv-MXxL-9jQi-nPXz", "vv-rqei-mkHQ-foRj"]};</script>
+    <script>
+    /* Niezaladowana miniatura rolki -> modyfikator .reels__media--broken (ukrywa <img>,
+       zostaje tlo zastepcze). Samo CSS (img::after) dziala tylko w Chrome/Firefox,
+       Safari tego nie renderuje. Event "error" nie babelkuje, wiec nasluch w fazie capture;
+       obrazki, ktore padly przed tym skryptem, lapiemy przez complete && !naturalWidth
+       (leniwie odlozony obrazek ma complete === false, wiec nie zostanie oznaczony). */
+    (function () {
+        if (window.reelsBrokenImageInit) {
+            return;
+        }
+        window.reelsBrokenImageInit = true;
+
+        var selector = '.reels__media img';
+
+        function markBroken(img) {
+            img.closest('.reels__media').classList.add('reels__media--broken');
+        }
+
+        document.addEventListener('error', function (event) {
+            var target = event.target;
+            if (target.matches && target.matches(selector)) {
+                markBroken(target);
+            }
+        }, true);
+
+        document.querySelectorAll(selector).forEach(function (img) {
+            if (img.complete && !img.naturalWidth) {
+                markBroken(img);
+            }
+        });
+    })();
+</script>
+
+
+</div>
+                                    
+                                    <!-- /hook_content -->
+                                </div>
+                            </div>
+                            <!-- /col-8 -->
+
+                            <!-- col-4 -->
+                            <div class="col col-4">
+                                <div class="aside">
+                                    <!-- hook_content_right -->
+                                    
+                                        <div id='hook_content_right'>
+<!-- _BASE_SECTION -->
+
+
+<div class="section__container section__v4 section__light se v18_side"
+     data-upscore-zone="se-T1RH-ZAxm-9QH1"
+     data-recommendation-id="se-T1RH-ZAxm-9QH1"
+>
+    
+        
+        <div class="section__header">
+            
+                
+                    
+<div class="section__title">
+    
+        
+            Dzieje się
+        
+    
+</div>
+
+                
+            
+            
+        </div>
+        
+    
+    
+        <div class="section__slots">
+            
+    
+        <div class="slot_container">
+            <a href="https://supersport.se.pl/sporty-zimowe/skoki-narciarskie/fatalna-atmosfera-tuz-przed-startem-tcs-czekam-na-publiczne-przeprosiny-aa-3Nqj-hEvv-QoiZ.html"
+               title="Fatalna atmosfera tuż przed startem TCS! &quot;Czekam na publiczne przeprosiny&quot;"
+               class="slot slot_1 type--articles  "
+               data-box-id="se-T1RH-ZAxm-9QH1"
+               data-box-art-id="aa-3Nqj-hEvv-QoiZ"
+               data-box-art-num="1"
+               target="_self"
+               data-recommendation-id="se-T1RH-ZAxm-9QH1"
+            > Fatalna atmosfera tuż przed startem TCS! &quot;Czekam na publiczne przeprosiny&quot; </a>
+        </div>
+    
+        <div class="slot_container">
+            <a href="https://www.se.pl/poznan/31-letni-maciej-zostal-zagryziony-przez-psy-wlasciciel-zwierzat-zrobil-potem-cos-niewyobrazalnego-aa-K4pT-3yyd-Jegu.html"
+               title="31-letni Maciej został zagryziony przez psy. Ich właściciel zrobił coś niewyobrażalnego!"
+               class="slot slot_2 type--articles  "
+               data-box-id="se-T1RH-ZAxm-9QH1"
+               data-box-art-id="aa-K4pT-3yyd-Jegu"
+               data-box-art-num="2"
+               target="_self"
+               data-recommendation-id="se-T1RH-ZAxm-9QH1"
+            > 31-letni Maciej został zagryziony przez psy. Ich właściciel zrobił coś niewyobrażalnego! </a>
+        </div>
+    
+        <div class="slot_container">
+            <a href="https://www.se.pl/warszawa/koszmarne-podsumowanie-swiat-na-mazowieckich-drogach-cztery-osoby-nie-zyja-pijanych-kierowcow-wiecej-niz-przed-rokiem-aa-egyR-bfSY-kGuJ.html"
+               title="Bilans świąt na drogach Mazowsza. Cztery osoby nie żyją, zatrważająca liczba pijanych kierowców"
+               class="slot slot_3 type--articles  "
+               data-box-id="se-T1RH-ZAxm-9QH1"
+               data-box-art-id="aa-egyR-bfSY-kGuJ"
+               data-box-art-num="3"
+               target="_self"
+               data-recommendation-id="se-T1RH-ZAxm-9QH1"
+            > Bilans świąt na drogach Mazowsza. Cztery osoby nie żyją, zatrważająca liczba pijanych kierowców </a>
+        </div>
+    
+        <div class="slot_container">
+            <a href="https://www.se.pl/warszawa/glupi-zart-na-lotnisku-chopina-pasazerka-o-podrozy-mogla-juz-tylko-pomarzyc-aa-aPuB-jUr5-Ffm5.html"
+               title="Głupi żart na Lotnisku Chopina. Pasażerka o podróży mogła już tylko pomarzyć"
+               class="slot slot_4 type--articles  "
+               data-box-id="se-T1RH-ZAxm-9QH1"
+               data-box-art-id="aa-aPuB-jUr5-Ffm5"
+               data-box-art-num="4"
+               target="_self"
+               data-recommendation-id="se-T1RH-ZAxm-9QH1"
+            > Głupi żart na Lotnisku Chopina. Pasażerka o podróży mogła już tylko pomarzyć </a>
+        </div>
+    
+        <div class="slot_container">
+            <a href="https://superbiz.se.pl/wiadomosci/atak-na-giganta-platniczego-hakerzy-dorwali-kody-cvv-tysiecy-osob-aa-FiYG-bpCj-M2df.html"
+               title="PILNE! Atak na giganta płatniczego. Hakerzy dorwali kody CVV tysięcy osób!"
+               class="slot slot_5 type--articles  "
+               data-box-id="se-T1RH-ZAxm-9QH1"
+               data-box-art-id="aa-FiYG-bpCj-M2df"
+               data-box-art-num="5"
+               target="_self"
+               data-recommendation-id="se-T1RH-ZAxm-9QH1"
+            > PILNE! Atak na giganta płatniczego. Hakerzy dorwali kody CVV tysięcy osób! </a>
+        </div>
+    
+
+        </div>
+    
+    
+        
+    
+</div>
+
+</div>
+                                    
+                                    <!-- /hook_content_right -->
+
+                                    <!--reklama-->
+                                    <div class="side_box_container">
+                                        <div class="zpr_box_half_page">
+                                            <div class="half_page_sticky"></div>
+                                            <div class="zpr_hp" id="hook_box_half_page">
+                                                <!-- hook_box_half_page -->
+                                                
+                                                    <!-- ADS side_1 -->
+
+    <!-- SmartAdServer -->
+
+
+
+
+
+
+
+
+
+
+
+<div id="side_1" class="zpr_side_1">
+    
+        <script type="text/javascript">
+        try {
+            sas_idmnet.cmd.push(function(){ sas_idmnet.release("side_1"); });
+        } catch (ReferenceError) {console.log('Reklamy są wyłączone.');}
+        </script>
+    
+</div>
+
+
+
+
+
+                                                
+                                                <!-- /hook_box_half_page -->
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="zpr_box_side_bottom">
+                                        <div class="rectangle_sticky"></div>
+                                        <div class="zpr_rect" id="hook_box_side_bottom">
+                                            <!-- hook_box_side_bottom -->
+                                            
+                                                
+                                            
+                                            <!-- /hook_box_side_bottom -->
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <!-- /col-4 -->
+                        </div>
+                        <!-- /row -->
+                        
+
+                    </div>
+                    <!-- /gl_wrapper -->
+                </section>
+
+                <section>
+                    <div class="gl_wrapper">
+                        <div class="row">
+                            <div class="col col-12">
+                                <div class="bottom_hook" id="hook_content_bottom">
+                                    <!-- hook_content_bottom -->
+                                    
+<!-- LISTING -->
+
+<!--   [se.pl-projekt miasto] Warszawa -->
+<div class="gl_plugin listing listing-wi-13ws-GuVh-Yhzd" data-upscore-zone="[se.pl-projekt miasto] Warszawa" data-recommendation-id="wi-13ws-GuVh-Yhzd">
+    
+        
+            
+            <div id="wi-13ws-GuVh-Yhzd" class="main-title-listing">
+                
+                    
+    <a href="/warszawa/">Najnowsze z działu Warszawa</a>
+
+                
+            </div>
+            
+            
+        
+    
+    
+    
+    <div class="listing-container listing-container v30 display-flex">
+        
+    
+        
+
+<div class="element   type--article " >
+    <div class="element__media ">
+        <a href="https://www.se.pl/warszawa/koszmarne-podsumowanie-swiat-na-mazowieckich-drogach-cztery-osoby-nie-zyja-pijanych-kierowcow-wiecej-niz-przed-rokiem-aa-egyR-bfSY-kGuJ.html" title="Koszmarne podsumowanie świąt na mazowieckich drogach. Cztery osoby nie żyją, pijanych kierowców więcej niż przed rokiem" data-box-id="cc-kx52-7dCK-uT5B" data-box-art-id="aa-egyR-bfSY-kGuJ" data-box-art-num="1"  target="_self"   data-recommendation-id="wi-13ws-GuVh-Yhzd">
+            
+                
+        <div class="lead-gallery-more"><img src="/media/icons/camera-icon-design-system.svg" alt="Galeria zdjęć" width="16" height="16"/><span class="media__count">6</span></div>
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-Q1QP-bMDZ-FYGr_koszmarne-podsumowanie-swiat-na-mazowieckich-drogach-cztery-osoby-nie-zyja-pijanych-kierowcow-wiecej-niz-przed-rokiem-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-Q1QP-bMDZ-FYGr_koszmarne-podsumowanie-swiat-na-mazowieckich-drogach-cztery-osoby-nie-zyja-pijanych-kierowcow-wiecej-niz-przed-rokiem-3-j.jpg" alt="Koszmarne podsumowanie świąt na mazowieckich drogach. Cztery osoby nie żyją, pijanych kierowców więcej niż przed rokiem" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-Q1QP-bMDZ-FYGr_koszmarne-podsumowanie-swiat-na-mazowieckich-drogach-cztery-osoby-nie-zyja-pijanych-kierowcow-wiecej-niz-przed-rokiem-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://www.se.pl/warszawa/koszmarne-podsumowanie-swiat-na-mazowieckich-drogach-cztery-osoby-nie-zyja-pijanych-kierowcow-wiecej-niz-przed-rokiem-aa-egyR-bfSY-kGuJ.html" title="Koszmarne podsumowanie świąt na mazowieckich drogach. Cztery osoby nie żyją, pijanych kierowców więcej niż przed rokiem" data-box-id="cc-kx52-7dCK-uT5B" data-box-art-id="aa-egyR-bfSY-kGuJ" data-box-art-num="1"  target="_self"   data-recommendation-id="wi-13ws-GuVh-Yhzd">
+                    <div class="element__superscription"><p>Przerażające statystyki</p></div>
+                    
+                    Koszmarne podsumowanie świąt na mazowieckich drogach. Cztery osoby nie żyją, pijanych kierowców więcej niż przed rokiem
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--article " >
+    <div class="element__media ">
+        <a href="https://www.se.pl/warszawa/glupi-zart-na-lotnisku-chopina-pasazerka-o-podrozy-mogla-juz-tylko-pomarzyc-aa-aPuB-jUr5-Ffm5.html" title="Głupi żart na Lotnisku Chopina. Pasażerka o podróży mogła już tylko pomarzyć" data-box-id="cc-kx52-7dCK-uT5B" data-box-art-id="aa-aPuB-jUr5-Ffm5" data-box-art-num="2"  target="_self"   data-recommendation-id="wi-13ws-GuVh-Yhzd">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-hsEA-oVXR-saFv_glupio-zazartowala-na-swieta-do-barcelony-nie-poleciala-incydent-na-lotnisku-chopina-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-hsEA-oVXR-saFv_glupio-zazartowala-na-swieta-do-barcelony-nie-poleciala-incydent-na-lotnisku-chopina-3-j.jpg" alt="Głupi żart na Lotnisku Chopina. Pasażerka o podróży mogła już tylko pomarzyć" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-hsEA-oVXR-saFv_glupio-zazartowala-na-swieta-do-barcelony-nie-poleciala-incydent-na-lotnisku-chopina-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://www.se.pl/warszawa/glupi-zart-na-lotnisku-chopina-pasazerka-o-podrozy-mogla-juz-tylko-pomarzyc-aa-aPuB-jUr5-Ffm5.html" title="Głupi żart na Lotnisku Chopina. Pasażerka o podróży mogła już tylko pomarzyć" data-box-id="cc-kx52-7dCK-uT5B" data-box-art-id="aa-aPuB-jUr5-Ffm5" data-box-art-num="2"  target="_self"   data-recommendation-id="wi-13ws-GuVh-Yhzd">
+                    <div class="element__superscription"><p>szokujący incydent</p></div>
+                    
+                    Głupi żart na Lotnisku Chopina. Pasażerka o podróży mogła już tylko pomarzyć
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--article " >
+    <div class="element__media ">
+        <a href="https://www.se.pl/warszawa/od-stycznia-w-warszawskich-parkomatach-pojawi-sie-nowa-funkcja-ulatwiajaca-oplacanie-postoju-aa-3SDe-4RCA-icSk.html" title="Od stycznia w warszawskich parkomatach pojawi się nowa funkcja ułatwiająca opłacanie postoju" data-box-id="cc-kx52-7dCK-uT5B" data-box-art-id="aa-3SDe-4RCA-icSk" data-box-art-num="3"  target="_self"   data-recommendation-id="wi-13ws-GuVh-Yhzd">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-rq2w-xfVD-PTcZ_nowa-funkcja-w-stolecznych-parkomatach-zdm-warszawa-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-rq2w-xfVD-PTcZ_nowa-funkcja-w-stolecznych-parkomatach-zdm-warszawa-3-j.jpg" alt="Od stycznia w warszawskich parkomatach pojawi się nowa funkcja ułatwiająca opłacanie postoju" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-rq2w-xfVD-PTcZ_nowa-funkcja-w-stolecznych-parkomatach-zdm-warszawa-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://www.se.pl/warszawa/od-stycznia-w-warszawskich-parkomatach-pojawi-sie-nowa-funkcja-ulatwiajaca-oplacanie-postoju-aa-3SDe-4RCA-icSk.html" title="Od stycznia w warszawskich parkomatach pojawi się nowa funkcja ułatwiająca opłacanie postoju" data-box-id="cc-kx52-7dCK-uT5B" data-box-art-id="aa-3SDe-4RCA-icSk" data-box-art-num="3"  target="_self"   data-recommendation-id="wi-13ws-GuVh-Yhzd">
+                    
+                    
+                    Od stycznia w warszawskich parkomatach pojawi się nowa funkcja ułatwiająca opłacanie postoju
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--article " >
+    <div class="element__media ">
+        <a href="https://www.se.pl/warszawa/kradzieze-aut-paserstwo-oszustwa-i-narkotyki-33-osoby-zatrzymane-wsrod-nich-znany-raper-aa-NhGj-XsoS-X8R2.html" title="Kradzieże aut, paserstwo, oszustwa i narkotyki. 33 osoby zatrzymane, wśród nich znany raper!" data-box-id="cc-kx52-7dCK-uT5B" data-box-art-id="aa-NhGj-XsoS-X8R2" data-box-art-num="4"  target="_self"   data-recommendation-id="wi-13ws-GuVh-Yhzd">
+            
+                
+        <div class="lead-gallery-more"><img src="/media/icons/camera-icon-design-system.svg" alt="Galeria zdjęć" width="16" height="16"/><span class="media__count">16</span></div>
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-HA2k-sqKd-Qnis_kradzieze-aut-paserstwo-oszustwa-i-narkotyki-33-osoby-zatrzymane-wsrod-nich-znany-raper-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-HA2k-sqKd-Qnis_kradzieze-aut-paserstwo-oszustwa-i-narkotyki-33-osoby-zatrzymane-wsrod-nich-znany-raper-3-j.jpg" alt="Kradzieże aut, paserstwo, oszustwa i narkotyki. 33 osoby zatrzymane, wśród nich znany raper!" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-HA2k-sqKd-Qnis_kradzieze-aut-paserstwo-oszustwa-i-narkotyki-33-osoby-zatrzymane-wsrod-nich-znany-raper-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://www.se.pl/warszawa/kradzieze-aut-paserstwo-oszustwa-i-narkotyki-33-osoby-zatrzymane-wsrod-nich-znany-raper-aa-NhGj-XsoS-X8R2.html" title="Kradzieże aut, paserstwo, oszustwa i narkotyki. 33 osoby zatrzymane, wśród nich znany raper!" data-box-id="cc-kx52-7dCK-uT5B" data-box-art-id="aa-NhGj-XsoS-X8R2" data-box-art-num="4"  target="_self"   data-recommendation-id="wi-13ws-GuVh-Yhzd">
+                    <div class="element__superscription"><p>SZOK!</p></div>
+                    
+                    Kradzieże aut, paserstwo, oszustwa i narkotyki. 33 osoby zatrzymane, wśród nich znany raper!
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+
+        
+    </div>
+    
+        
+    
+</div>
+
+
+
+<div id="taboola-below-article-thumbnails"></div>
+<script type="text/javascript">
+  window._taboola = window._taboola || [];
+  _taboola.push({
+    mode: 'thumbnails-a',
+    container: 'taboola-below-article-thumbnails',
+    placement: 'Below Article Thumbnails',
+    target_type: 'mix'
+  });
+  let widgetTaboola = document.querySelector("#taboola-below-article-thumbnails")
+  let taboolaObserver = new MutationObserver(function(entires, observer) {
+    entires.forEach(function(entry) {
+      observer.disconnect()
+      if (typeof(setVisibilityEvent) !== "undefined"){
+          setVisibilityEvent(entry.target,"taboola")
+      }
+      else{
+          console.log("nie znaleziono funkcji")
+      }
+    });
+  });
+  taboolaObserver.observe(widgetTaboola, {childList: true});
+</script>
+
+<!-- LISTING -->
+
+<!--   [NCES] - RON -->
+<div class="gl_plugin listing listing-nces  listing-wi-U6tD-z88K-MSvS" data-upscore-zone="[NCES] - RON" data-recommendation-id="wi-U6tD-z88K-MSvS">
+    
+        
+            
+            <div id="wi-U6tD-z88K-MSvS" class="main-title-listing">
+                
+                    
+    
+        <span>
+            Nasi Partnerzy polecają 
+        </span>
+    
+
+                
+            </div>
+            
+            
+        
+    
+    
+    
+    <div class="listing-container listing-ron-nces display-flex">
+        
+    
+
+        
+            
+
+<div class="element item-sp  type--teaser">
+    <div class="element__media ">
+        <a href="https://www.se.pl/zdrowie/zgaga-wieczorem-dlaczego-nasila-sie-pod-koniec-dnia-aa-EsHN-9GEN-6NKd.html#source=nces&amp;medium=coll" rel="nofollow" title="Dlaczego zgaga nasila się wieczorem? Winny może być jeden nawyk" data-box-id="cc-6gdZ-xFjw-KAEn" data-box-art-id="tt-oM4a-ftJU-FUe2" data-box-art-num="1"  target="_self"   data-recommendation-id="wi-U6tD-z88K-MSvS">
+            
+                
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-C9vv-XY9H-JdWC_alfasigma-4-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-C9vv-XY9H-JdWC_alfasigma-4-j.jpg, https://cdn.galleries.smcloud.net/thumbs/gf-C9vv-XY9H-JdWC_alfasigma-6-j.jpg 2x" alt="Dlaczego zgaga nasila się wieczorem? Winny może być jeden nawyk" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-C9vv-XY9H-JdWC_alfasigma-4-j.jpg" width="320" height="213" />
+
+            
+        </a>
+    </div>
+    
+<div class="element__content">
+    <div class="element__headline">
+        <a href="https://www.se.pl/zdrowie/zgaga-wieczorem-dlaczego-nasila-sie-pod-koniec-dnia-aa-EsHN-9GEN-6NKd.html#source=nces&amp;medium=coll" rel="nofollow" title="Dlaczego zgaga nasila się wieczorem? Winny może być jeden nawyk" data-box-id="cc-6gdZ-xFjw-KAEn" data-box-art-id="tt-oM4a-ftJU-FUe2" data-box-art-num="1"  target="_self"   data-recommendation-id="wi-U6tD-z88K-MSvS">
+            Dlaczego zgaga nasila się wieczorem? Winny może być jeden nawyk
+        </a>
+    </div>
+    <div class="element__extras">
+        <div class="extras_component extras__component--spon">
+            <p>Materiał sponsorowany</p>
+        </div>
+    </div>
+</div>
+
+</div>
+
+
+        
+
+    
+
+        
+            
+
+<div class="element item-sp  type--article">
+    <div class="element__media ">
+        <a href="//www.eska.pl/news/pomoc-to-dopiero-poczatek-jak-unicef-polska-buduje-lepsze-warunki-dla-dzieci-aa-ebBv-mwuY-8XpS.html" rel="nofollow" title="Pomoc to dopiero początek. Jak UNICEF Polska buduje lepsze warunki dla dzieci" data-box-id="cc-6gdZ-xFjw-KAEn" data-box-art-id="aa-ebBv-mwuY-8XpS" data-box-art-num="2"  target="_self"   data-recommendation-id="wi-U6tD-z88K-MSvS">
+            
+                
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-oU8R-oJYW-z8PT_unicef-4-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-oU8R-oJYW-z8PT_unicef-4-j.jpg, https://cdn.galleries.smcloud.net/thumbs/gf-oU8R-oJYW-z8PT_unicef-6-j.jpg 2x" alt="Pomoc to dopiero początek. Jak UNICEF Polska buduje lepsze warunki dla dzieci" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-oU8R-oJYW-z8PT_unicef-4-j.jpg" width="320" height="213" />
+
+            
+        </a>
+    </div>
+    
+<div class="element__content">
+    <div class="element__headline">
+        <a href="https://www.eska.pl/news/pomoc-to-dopiero-poczatek-jak-unicef-polska-buduje-lepsze-warunki-dla-dzieci-aa-ebBv-mwuY-8XpS.html" rel="nofollow" title="Pomoc to dopiero początek. Jak UNICEF Polska buduje lepsze warunki dla dzieci" data-box-id="cc-6gdZ-xFjw-KAEn" data-box-art-id="aa-ebBv-mwuY-8XpS" data-box-art-num="2"  target="_self"   data-recommendation-id="wi-U6tD-z88K-MSvS">
+            Pomoc to dopiero początek. Jak UNICEF Polska buduje lepsze warunki dla dzieci
+        </a>
+    </div>
+    <div class="element__extras">
+        <div class="extras_component extras__component--spon">
+            <p>Tekst sponsorowany</p>
+        </div>
+    </div>
+</div>
+
+</div>
+
+
+        
+
+    
+
+        
+    </div>
+    
+        
+    
+</div>
+
+
+
+
+                                    <!-- /hook_content_bottom -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+                <div class="gl_plugin footer">
+                    
+                        <!-- hook_footer -->
+                        <div id='hook_footer'>
+<footer class="site-footer">
+    <div class="site-footer__wrapper">
+        <div class="site-footer__row">
+            
+            <div class="site-footer__logo">
+                <a class="site-footer__logo-link" href="https://www.grupazpr.pl" target="_blank">
+                    <img class="site-footer__logo-image" loading="lazy" src="/media/images/logo-grupazpr.svg" alt="group logo" width="200" height="92">
+                </a>
+            </div>
+            
+            
+            <div class="site-footer__legal-info">
+                <p class="site-footer__legal-text">Żaden utwór zamieszczony w serwisie nie może być powielany i rozpowszechniany lub dalej rozpowszechniany w jakikolwiek sposób (w tym także elektroniczny lub mechaniczny) na jakimkolwiek polu eksploatacji w jakiejkolwiek formie, włącznie z umieszczaniem w Internecie bez pisemnej zgody właściciela praw. Jakiekolwiek użycie lub wykorzystanie utworów w całości lub w części z naruszeniem prawa, tzn. bez właściwej zgody, jest zabronione pod groźbą kary i może być ścigane prawnie.</p>
+            </div>
+            
+            <div class="site-footer__section site-footer__section--about" data-footer-section>
+                <div class="site-footer__section-title" data-footer-toggle="about">O nas <i class="site-footer__caret" aria-hidden="true"></i></div>
+                <ul class="site-footer__links">
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="https://www.se.pl/redakcja/redakcja-se-pl-aa-Nxjf-oyM6-NQvb.html">kontakt i redakcja</a></li>
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="https://www.se.pl/redakcja/prenumerata-aa-Uma5-joT8-vZty.html">prenumerata</a></li>
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="https://www.se.pl/redakcja/reklama-w-portalu-www-se-pl-aa-x3jc-6BUD-ikPW.html">reklama</a></li>
+                    
+                </ul>
+            </div>
+            
+            <div class="site-footer__section site-footer__section--legal" data-footer-section>
+                <div class="site-footer__section-title" data-footer-toggle="legal">Informacje prawne <i class="site-footer__caret" aria-hidden="true"></i></div>
+                <ul class="site-footer__links">
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="https://rodo.grupazpr.pl/#time-regulamin-serwisow" rel="nofollow">Regulamin</a></li>
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="https://www.grupazpr.pl/licencje_time.pdf" rel="nofollow">Licencje</a></li>
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="https://rodo.grupazpr.pl/#time-polityka-prywatnosci-cookies" rel="nofollow">Polityka prywatności i cookies</a></li>
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="https://rodo.grupazpr.pl/#time-dane-osobowe" rel="nofollow">Dane osobowe</a></li>
+                    
+                </ul>
+            </div>
+            <div class="site-footer__section site-footer__section--services" data-footer-section>
+    
+    <div class="site-footer__services-toggle" data-footer-toggle="services">Nasze serwisy <i class="site-footer__caret" aria-hidden="true"></i></div>
+    <div class="site-footer__service-list">
+        <ul class="site-footer__service-group">
+            <li class="site-footer__service-item site-footer__service-item--label"><span class="site-footer__service-label">Budowa i Wnętrza:</span></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://muratordom.pl/">Murator.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://projekty.muratordom.pl/">Projekty.murator.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.urzadzamy.pl/">Urzadzamy.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://architektura.muratorplus.pl/">Architektura.murator.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.muratorplus.pl/">Muratorplus.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://haleprzemyslowe.muratorplus.pl/">Haleprzemyslowe.muratorplus.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://obiektykomercyjne.muratorplus.pl/">Obiektykomercyjne.muratorplus.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://obiektymieszkalne.muratorplus.pl/">Obiektymieszkalne.muratorplus.pl</a></li>
+        </ul>
+        <ul class="site-footer__service-group">
+            <li class="site-footer__service-item site-footer__service-item--label"><span class="site-footer__service-label">Zdrowie i parenting:</span></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.poradnikzdrowie.pl/">Poradnikzdrowie.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.mjakmama24.pl/">Mjakmama.pl</a></li>
+        </ul>
+        <ul class="site-footer__service-group">
+            <li class="site-footer__service-item site-footer__service-item--label"><span class="site-footer__service-label">Hobby:</span></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://podroze.pl/">Podroze.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://beszamel.se.pl/">Beszamel.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.poradyplus.pl/">Poradyplus.pl</a></li>
+        </ul>
+        <ul class="site-footer__service-group">
+            <li class="site-footer__service-item site-footer__service-item--label"><span class="site-footer__service-label">News:</span></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.se.pl/">Se.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://superbiz.se.pl/">Superbiz.se.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://superseriale.se.pl/">Superseriale.se.pl</a></li>
+        </ul>
+        <ul class="site-footer__service-group">
+            <li class="site-footer__service-item site-footer__service-item--label"><span class="site-footer__service-label">Radio:</span></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.eska.pl/">Eska.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://dwa.eska.pl/">dwa.eska.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.eskarock.pl/">Eskarock.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.voxfm.pl/">Voxfm.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.radioplus.pl/">RadioPLUS.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.vibefm.pl/">Vibefm.pl</a></li>
+        </ul>
+        <ul class="site-footer__service-group">
+            <li class="site-footer__service-item site-footer__service-item--label"><span class="site-footer__service-label">Centrum Usług Wspólnych:</span></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://azb-cuw.pl/">azb-cuw.pl</a></li>
+        </ul>
+    </div>
+    
+    <div class="site-footer__copyright">
+        <div class="site-footer__copyright-text">&copy; 2026 Grupa ZPR Media</div>
+    </div>
+</div>
+
+        </div>
+    </div>
+</footer>
+</div>
+                        <!-- /hook_footer -->
+                    
+                    
+                        <!-- hook_footer_extended -->
+                        
+                        <!-- /hook_footer_extended -->
+                    
+                </div>
+
+                <div class="gl_plugin cookies">
+                    
+                        <!-- hook_footer_cookies -->
+                        
+                        <!-- /hook_footer_cookies -->
+                    
+                </div>
+
+            </div>
+            <!-- /zpr_screening -->
+        </section>
+
+        
+            <!-- hook_layer -->
+            
+            <!-- /hook_layer -->
+        
+
+        
+        
+
+        <script async src="/media/desktop/zpr_layouts_web/js/common.min.js?__f4f259ab"></script>
+
+
+
+        
+            <!-- hook_end_body -->
+            <div id='hook_end_body'><!-- ADS_END -->
+
+    <!-- SmartAdServer -->
+
+
+
+<script>
+  function sendPushPlacements() {
+    let placementsList = ["i2a","i3a","i4a","i5a","i6a","i7a","i8a","s1","s2","s3","t0","t1"];
+    let allPlacements;
+
+    if (typeof fixedPlacements === "undefined") {
+      allPlacements = placementsList;
+    } else {
+      allPlacements = placementsList.concat(fixedPlacements || []);
+    }
+
+    dataLayer[0]["placements"] = allPlacements.toString()
+    
+    }
+  sendPushPlacements();
+</script>
+
+
+    <!-- InVideoGam -->
+
+
+    <!-- FloorAd -->
+<script type="text/javascript">
+    try {sas_idmnet.cmd.push(function(){ try {sas_idmnet.layerRelease()}catch (e){}});} catch (ReferenceError) {console.log('Reklamy są wyłączone.');}
+</script>
+
+
+    <!-- InAudioStreamGam -->
+
+
+</div>
+            <!-- /hook_end_body -->
+        
+        
+            <!-- hook_end_body_extended -->
+            <div id='hook_end_body_extended'>
+<script type="text/javascript" src="/media/desktop/zpr_recommendations_web/js/promoted_object.min.js?__f4f259ab" async></script>
+<script type="text/javascript" src="/media/desktop/js/article_ads_inserter.min.js?__f4f259ab" async></script>
+<script type="text/javascript" src="/media/desktop/zpr_articles_web/js/video_placer.min.js?__f4f259ab" ></script>
+<script type="text/javascript" src="https://cdn.static.smcloud.net/front/videoPlayer.js" ></script>
+<script type="text/javascript" src="https://cdn.static.smcloud.net/front/reels.js" ></script><script {&#x27;container_id&#x27;: &#x27;taboola-below-article-thumbnails&#x27;, &#x27;container_type&#x27;: &#x27;article&#x27;, &#x27;placement_name&#x27;: &#x27;Below Article Thumbnails&#x27;, &#x27;publisher_id&#x27;: &#x27;timezpr-network&#x27;} type="text/javascript">
+    window._taboola = window._taboola || [];
+    _taboola.push({flush: true});
+</script>
+<script>
+(function () {
+  const CONTAINER_SELECTOR = ".block_list__container";
+  const ANCHOR_ID = "placement2";
+
+  // Polling: jak często sprawdzamy i jak długo maksymalnie
+  const POLL_INTERVAL_MS = 100;
+  const POLL_MAX_MS = 2000;
+
+  const TABOOLA_AT_END = {
+    id: "taboola-article-for-you-1x4",
+    mode: "thumbnails-1x4-stream",
+    placement: "Article For You SE 1x4",
+    target_type: "mix"
+  };
+
+  const TABOOLA_AFTER_PLACEMENT = {
+    id: "taboola-article-for-you-1x2",
+    mode: "organic-1x2-stream",
+    placement: "Article For You SE 1x2",
+    target_type: "mix"
+  };
+
+  function ensureTaboolaQueue() {
+    window._taboola = window._taboola || [];
+    return window._taboola;
+  }
+
+  function pushTaboola(widget) {
+    ensureTaboolaQueue().push({
+      mode: widget.mode,
+      container: widget.id,
+      placement: widget.placement,
+      target_type: widget.target_type
+    });
+  }
+
+  function injectAtEnd(containerEl, widget) {
+    if (!containerEl) return false;
+    if (document.getElementById(widget.id)) return true;
+
+    const div = document.createElement("div");
+    div.id = widget.id;
+    containerEl.appendChild(div);
+    pushTaboola(widget);
+    return true;
+  }
+
+  function injectAfter(anchorEl, widget) {
+    if (!anchorEl) return false;
+    if (document.getElementById(widget.id)) return true;
+
+    const div = document.createElement("div");
+    div.id = widget.id;
+    anchorEl.insertAdjacentElement("afterend", div);
+    pushTaboola(widget);
+    return true;
+  }
+
+  /* =========================
+     1) TABOOLA NA KOŃCU (DOM ready)
+     ========================= */
+  function injectEndWhenReady() {
+    const container = document.querySelector(CONTAINER_SELECTOR);
+    if (!container) return false;
+    return injectAtEnd(container, TABOOLA_AT_END);
+  }
+
+  if (document.readyState !== "loading") {
+    injectEndWhenReady();
+  } else {
+    document.addEventListener("DOMContentLoaded", injectEndWhenReady);
+  }
+
+  /* =========================
+     2) TABOOLA PO #placement2 (polling max 2s)
+     ========================= */
+  const start = Date.now();
+
+  const timer = setInterval(() => {
+    const elapsed = Date.now() - start;
+    if (elapsed > POLL_MAX_MS) {
+      clearInterval(timer);
+      return;
+    }
+
+    const container = document.querySelector(CONTAINER_SELECTOR);
+    if (!container) return;
+
+    // jeśli placement2 istnieje, wstrzyknij widget po nim
+    const anchor = container.querySelector("#" + ANCHOR_ID);
+    if (anchor) {
+      const ok = injectAfter(anchor, TABOOLA_AFTER_PLACEMENT);
+      if (ok) clearInterval(timer); // sukces → kończymy
+    }
+  }, POLL_INTERVAL_MS);
+
+  // twardy kill-switch (na wypadek gdyby clearInterval nie zadziałał z jakiegoś powodu)
+  setTimeout(() => clearInterval(timer), POLL_MAX_MS + 50);
+})();
+</script>
+
+<script type="text/javascript" src="/media/desktop/site_header/js/desktop_site_header.min.js?__f4f259ab" ></script></div>
+            <!-- /hook_end_body_extended -->
+        
+
+    <a href="/cdn-cgi/l/email-protection#3a5f5c4e5b56535b145952555952565b7a494f4a5f48575f5e535b144a56" class="link__hide" style="display: none;">email</a>
+    <!-- SENTRY-->
+    
+    <!-- /SENTRY-->
+
+    <!-- LAYOUT -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>
