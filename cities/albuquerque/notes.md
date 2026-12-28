@@ -41,3 +41,23 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Not listed: the department publishes a street conditions map layer on its ArcGIS server, which suggests a current condition rating exists, but map and feature services are not listed under the fetch rules; a published summary of it would be the lead to look for. A 311 service request map service also exists and is not listed for the same reason. Several cabq.gov document addresses carry spaces, written here as %20.
 
 Open after this run: whether a current pavement condition index is published outside the map layer, and from which survey year; whether 311 performance reports break out pothole requests; what audit 23-101 covers. Albuquerque may be thin on current condition and response time figures.
+
+## Extract result (2026-12-28)
+
+14 claims. Script: `scripts/extract_albuquerque.py`. All twelve archives opened; none is a block page. As Discover expected, the condition evidence is old.
+
+- **Condition.** The department's June 2008 briefing to the 21st Century Transportation Task Force counts lane miles rated poor or very poor on its Surface Defect Index (ratings 1999 to 2007; the four rating groups sum to about the network total). The 2004 Progress Report's indicator table gives 1999 ratings by lane mile for arterial and residential streets; poor and very poor shares are computed from it. Its 2004 figures are estimates from the 1999 ratings and are not used. Secondhand: the ASCE New Mexico 2012 report card cites a 2011 Albuquerque roads survey (shares sum to 100).
+- **Need.** The 2008 briefing's total maintenance need (its three parts sum to it within rounding) and the report card's mill-and-inlay cost for poor and very poor lane miles.
+- **Spending.** The 2008 programme size and its 2000-2007 investment; the 2025 street bond question (equal to its listed total), its major paving rehabilitation line (the same in the 2025 capital request summary), and the streets division's 2025 request. The request summary's total column does not equal the sum of its five cycles for the streets row, so only the 2025 column is used.
+- **Outputs.** Lane miles treated 2000-2007 (the four treatments sum to the total); potholes repaired in 2024 from the Mayor's Year in Review, whose file name marks it as a draft.
+- **Demand.** 311 calls about Municipal Development in November 2026, for the whole department, not potholes alone.
+
+Not written: the asset management audit 23-101 (capital asset accounting, not pavement); the internal audit FY2025 annual report; the department home page, FAQ and street repair request page (reporting routes, no target).
+
+### Leads for version 2
+
+Not added to sources.yaml in this run.
+
+- The department's street conditions map layer on its ArcGIS server suggests a current rating exists; a published summary of it, or a pavement management report, would replace the 2008 figures.
+- The 311 service request data, if published with a pothole type, for counts of pothole reports (reported demand only).
+- The 2011 Albuquerque roads survey cited by the ASCE report card, from the city itself.
