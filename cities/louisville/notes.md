@@ -65,3 +65,7 @@ Not written: the Metro311 2025 dataset landing page on Data.gov describes an Ope
 - A newer Public Works paving plan or pavement survey than the 2020 one (the plan suggested re-surveying arterials and collectors every two or three years).
 - The Mayor's Office release behind the March 2026 pothole count, and any Department of Transportation report of potholes filled per year.
 - The adopted FY27 capital budget document, for the paving line in detail.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_louisville.py`. Every claim re-derived by a second path (raw table rows, the sum of the consultant's three 2021 unfunded-projects rows for its need figure, the raw total row of Appendix A, the state table read value by value). Eight supported: the five 2020 class PCIs, the arterial and collector goal, the FY22 to FY24 planning budget and the FY27 paving allocation. Ten provisional, each with a reason: the 2013 local PCI (method not given), the local share above 55 (its bands add to 65 percent, not 64), the FY22 planned lane miles (district rows add to 202.3, not the stated 202.13), the two unmet-need estimates, the maintenance need and recommended budget, the two press figures and the state score.

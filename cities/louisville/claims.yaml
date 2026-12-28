@@ -20,7 +20,7 @@
       direction, undivided roads in one.
   method: Read from the Local row, 2020 column, of the Weighted Avg PCI table in the plan's conclusion; it matches
     the Average row of the table of weighted average PCI by class and council district.
-  confidence: provisional
+  confidence: supported
   caveats: From Louisville Metro Public Works' three-year paving plan for FY22 to FY24, released in October 2021.
     A weighted average for one road class, not a network figure; the plan gives none for all classes together. The
     weighting is not described.
@@ -44,7 +44,7 @@
       direction, undivided roads in one.
   method: Read from the Secondary Collector row, 2020 column, of the Weighted Avg PCI table in the plan's conclusion;
     it matches the Average row of the table of weighted average PCI by class and council district.
-  confidence: provisional
+  confidence: supported
   caveats: From Louisville Metro Public Works' three-year paving plan for FY22 to FY24, released in October 2021.
     A weighted average for one road class, not a network figure; the plan gives none for all classes together. The
     weighting is not described.
@@ -68,7 +68,7 @@
       direction, undivided roads in one.
   method: Read from the Primary Collector row, 2020 column, of the Weighted Avg PCI table in the plan's conclusion;
     it matches the Average row of the table of weighted average PCI by class and council district.
-  confidence: provisional
+  confidence: supported
   caveats: From Louisville Metro Public Works' three-year paving plan for FY22 to FY24, released in October 2021.
     A weighted average for one road class, not a network figure; the plan gives none for all classes together. The
     weighting is not described.
@@ -92,7 +92,7 @@
       direction, undivided roads in one.
   method: Read from the Minor Arterial row, 2020 column, of the Weighted Avg PCI table in the plan's conclusion;
     it matches the Average row of the table of weighted average PCI by class and council district.
-  confidence: provisional
+  confidence: supported
   caveats: From Louisville Metro Public Works' three-year paving plan for FY22 to FY24, released in October 2021.
     A weighted average for one road class, not a network figure; the plan gives none for all classes together. The
     weighting is not described.
@@ -116,7 +116,7 @@
       direction, undivided roads in one.
   method: Read from the Major Arterial row, 2020 column, of the Weighted Avg PCI table in the plan's conclusion;
     it matches the Average row of the table of weighted average PCI by class and council district.
-  confidence: provisional
+  confidence: supported
   caveats: From Louisville Metro Public Works' three-year paving plan for FY22 to FY24, released in October 2021.
     A weighted average for one road class, not a network figure; the plan gives none for all classes together. The
     weighting is not described.
@@ -177,7 +177,7 @@
   period: FY22 to FY24
   kind: policy
   method: Read from the Purpose section of the plan.
-  confidence: provisional
+  confidence: supported
   caveats: From Louisville Metro Public Works' three-year paving plan for FY22 to FY24, released in October 2021.
     A goal, not a result.
 - source_url: https://content.govdelivery.com/attachments/KYLOUISVILLE/2021/10/07/file_attachments/1960153/fy22-3-year-paving-plan-final.pdf
@@ -191,7 +191,7 @@
   period: FY22 to FY24
   kind: spending
   method: Read from the plan's overview; each of the three fiscal year budget tables shows the same total.
-  confidence: provisional
+  confidence: supported
   caveats: From Louisville Metro Public Works' three-year paving plan for FY22 to FY24, released in October 2021.
     A planning assumption of consistent funding, not an adopted appropriation or money spent.
 - source_url: https://content.govdelivery.com/attachments/KYLOUISVILLE/2021/10/07/file_attachments/1960153/fy22-3-year-paving-plan-final.pdf
