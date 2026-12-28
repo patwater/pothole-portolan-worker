@@ -69,3 +69,7 @@ Not written:
 - The City's current transport or road asset management plan, which would hold the results of the three-yearly condition inspections.
 - The long term financial plan narrative (robots.txt disallowed the archive; check another route the City permits).
 - The City's customer request system, for any published count of road defect reports.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_perth.py`. All 20 claims re-derive from `pdftotext -raw` lines (html.parser for the street maintenance page), with each PERTH row found by its shape. WALGA rows were cross-checked: actual over required preservation reproduces the printed preservation performance within the rounding of figures in thousands, and the age row length matches the road data total. Eight City figures are supported; the twelve WALGA figures stay provisional as the association's compilation of the City's survey answers.

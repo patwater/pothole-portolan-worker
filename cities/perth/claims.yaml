@@ -12,7 +12,7 @@
   kind: policy
   method: 'Read from the Roads paragraph of the street maintenance page: ''The City undertakes condition inspections
     of roads every ... years''.'
-  confidence: provisional
+  confidence: supported
   caveats: A stated cycle; the page does not publish the inspection results, the rating method or when the last
     inspection was made. Freeways and some main roads in the city are Main Roads WA's, not the City's.
 - source_url: https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Reports-and-Important-Documents/Annual-Budgets/Budget-2025-26/Budget-2025-26-V6.pdf
@@ -27,7 +27,7 @@
   kind: spending
   method: Read from the 'Asset Renewal - Roads Network' row (expense type Renewal) of Table 5 (A), the capital renewal
     program, in the budget.
-  confidence: provisional
+  confidence: supported
   caveats: A budget, not spending. Renewal of roads only; road maintenance is budgeted within a wider infrastructure
     maintenance service that also covers paths, drainage and street furniture.
 - source_url: https://www.perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Council-Meetings/Agendas-and-minutes/2026/07---July/Minutes---Special-Council-Meeting---22-July-2026.pdf
@@ -42,7 +42,7 @@
   kind: spending
   method: Read from the 'Asset Renewal - Roads Network' row (expense type Renewal) of Table 5 (A), the capital renewal
     program, in the budget.
-  confidence: provisional
+  confidence: supported
   caveats: A budget, not spending. Renewal of roads only; road maintenance is budgeted within a wider infrastructure
     maintenance service that also covers paths, drainage and street furniture.
 - source_url: https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Reports-and-Important-Documents/Annual-Budgets/Budget-2025-26/Budget-2025-26-V6.pdf
@@ -57,7 +57,7 @@
   kind: spending
   method: Read from the 'Infrastructure - Roads' row of the Infrastructure block in Note 10 (a), Acquisition of
     Assets, in the budget's notes; the column header names the year and whether it is budget or estimated actual.
-  confidence: provisional
+  confidence: supported
   caveats: Capital acquisition of road assets (renewal, upgrade and new), not maintenance. An estimate made before
     the year's accounts closed, or a budget.
 - source_url: https://www.perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Council-Meetings/Agendas-and-minutes/2026/07---July/Minutes---Special-Council-Meeting---22-July-2026.pdf
@@ -72,7 +72,7 @@
   kind: spending
   method: Read from the 'Infrastructure - Roads' row of the Infrastructure block in Note 10 (a), Acquisition of
     Assets, in the budget's notes; the column header names the year and whether it is budget or estimated actual.
-  confidence: provisional
+  confidence: supported
   caveats: Capital acquisition of road assets (renewal, upgrade and new), not maintenance. An estimate made before
     the year's accounts closed, or a budget. The 2026/27 budget shows the 2025/26 road budget as 6,247,013 dollars,
     while the 2025/26 budget itself gave 5,250,000, so the line was amended during the year.
@@ -88,7 +88,7 @@
   kind: spending
   method: Read from the 'Infrastructure - Roads' row of the Infrastructure block in Note 10 (a), Acquisition of
     Assets, in the budget's notes; the column header names the year and whether it is budget or estimated actual.
-  confidence: provisional
+  confidence: supported
   caveats: Capital acquisition of road assets (renewal, upgrade and new), not maintenance. An estimate made before
     the year's accounts closed, or a budget.
 - source_url: https://www.perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Annual-Reports/25-576-Annual-Report-2025---A4---04-FINAL2-WEB.pdf
@@ -102,7 +102,7 @@
   period: 2024/25
   kind: backlog
   method: Read from the Asset Consumption Ratio row of Table 2, Key Financial Ratios, columns 2024/25 and 2020/21.
-  confidence: provisional
+  confidence: supported
   caveats: A statutory ratio for all of the City's depreciable assets (buildings, parks, lighting and others as
     well as roads), not for roads alone. It is computed from book values and depreciation, not from a condition
     survey. The report calls it an indicator of the 'aged condition' of fixed assets.
@@ -118,7 +118,7 @@
   kind: backlog
   method: Read from the Asset Sustainability Ratio row of Table 2, Key Financial Ratios, column 2024/25; the report's
     definition compares renewal and replacement spending with annual depreciation.
-  confidence: provisional
+  confidence: supported
   caveats: A statutory ratio for all of the City's depreciable assets (buildings, parks, lighting and others as
     well as roads), not for roads alone. It is computed from book values and depreciation, not from a condition
     survey.
