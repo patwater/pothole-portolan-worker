@@ -65,3 +65,7 @@ Not added to sources.yaml in this run.
 ## Assess result (2026-12-28)
 
 Script: `scripts/assess_albuquerque.py`. All 14 claims re-derived from raw PDF lines or parsed HTML, with the checks the sources allow (treatments against their total, the need's parts, the 1999 table recomputed, the report card's shares, the bond question against its total, the paving line in two documents). 8 supported: the 2008 programme, investment and lane miles treated, the 1999 shares, the 2025 bonds and paving line, and the November 2026 311 count. 6 provisional: the 2008 condition count and need, the two report card figures, the initial capital request and the Year in Review's pothole figure. None speculative.
+
+## Draft result (2026-12-28)
+
+`dossier.md` written from all 14 claims (8 supported, 6 provisional). The 1999 shares, the 2008 count and the report card's 2011 shares sit in one table or paragraph each, on their own scales, unconverted. The 311 figure is a department-wide call count with its disclaimer. Gaps listed: a current survey, method and coverage, pothole reports, a repair target and times, yearly repairs, and street maintenance spending.
