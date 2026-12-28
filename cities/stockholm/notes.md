@@ -46,3 +46,25 @@ Passed over: Region Stockholm also has a trafiknämnd, for public transport, and
 Notes for Fetch: the audit reports sit on both start.stockholm.se and start.stockholm, as the search returned them.
 
 Open questions: whether the traffic office reports street condition or a backlog at all; where the city traffic committee's own operating report is published (meetingspublic.stockholm.se is the likely place); whether the 2024 audit annual report on the committee exists.
+
+## Extract result (2026-12-28)
+
+5 claims written by `scripts/extract_stockholm.py`; two kronor figures held by extract_common (proposal 2026-12-13-001). Eight sources archived; the executive board's 2026 budget proposal answered 404. What the archives hold:
+
+- **Audit annual report 2021 on the traffic committee** (dated 23 March 2022): the review of street and bridge maintenance found serious gaps in the committee's knowledge of the network's condition and in the financial planning of maintenance; the operation and maintenance strategy had not been revised since 2010; no maintenance plans for streets existed; seven recommendations. A review of customer cases (fault reports, complaints, questions) found no targets for handling times.
+- **Audit annual report 2022** (22 March 2023): all seven recommendations still open at follow-up; street and traffic installation costs over budget because of higher street maintenance costs (kronor, held).
+- **Audit annual report 2023** (25 March 2024): follow-up review found the committee had not fully acted; bridges get annual condition assessments but streets do not; no city-wide maintenance plan for streets; condition assessment of streets folded into a street scanning project; three further recommendations; the committee's net costs (kronor, held).
+- **Auditors' statement on 2024**: internal control still not sufficient; no street figures. **City-wide audit report 2025 and the audit office's account of 2025**: no street maintenance review. **City annual report 2025**: traffic indicators (parking, bus speed, emissions, car traffic), none on street condition or maintenance. **Traffic office page**: responsibilities, and fault reports through the Tyck till app or by phone; no figures.
+
+Not found in the archives: any street condition measure (the audit office says none is made annually), any maintenance backlog figure, any count of fault reports, any repair target or measured repair time, any count of repairs.
+
+## Leads for version 2
+
+- The street scanning and analysis project the 2023 audit mentions, and any condition results it has produced.
+- The traffic committee's own operating report (verksamhetsberättelse) and committee papers on meetingspublic.stockholm.se.
+- The audit office's 2024 annual report on the traffic committee, which would show whether the three 2023 recommendations were acted on.
+- The adopted 2026 city budget, in place of the proposal that answered 404.
+
+## Assess result (2026-12-28)
+
+`scripts/assess_stockholm.py` re-derived all 5 claims from `pdftotext -raw` text: 4 supported, 1 provisional (the 2021 finding of no handling-time target, which covers all customer cases and predates the new case system).

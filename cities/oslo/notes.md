@@ -45,3 +45,27 @@ Open questions after this run:
 1. Does Bymiljøetaten's annual report give resurfaced square metres, a resurfacing cycle or a condition measure?
 2. Is Oslo's own figure separable in the county road backlog documents, and on what method?
 3. Does Oslo publish counts of road damage reports from its reporting service?
+
+## Extract result (2026-12-28)
+
+2 claims written by `scripts/extract_oslo.py`; two kroner figures (the winter operation budget for 2018 and 2019) held by extract_common (proposal 2026-12-13-001). Eight sources were archived, all HTML; the two KS benchmarking pages and both Statens vegvesen backlog PDFs were refused by robots.txt. What the archives hold:
+
+- **Planlagt asfaltering** (Bymiljøetaten): holes in the asphalt are patched continuously when conditions allow, and a form takes reports of holes. Written as a policy claim. The page also lists one week's planned resurfacing sites by street; not counted.
+- **Kommunerevisjonen 10/2019** (landing page only; the PDF was not fetched): road operation and maintenance is tendered in four contract areas; winter operation budget for 2018 and 2019 in kroner (held); findings on winter access for pedestrians and cyclists in words.
+- **Kommunerevisjonen 4/2020 and 8/2026** (landing pages): findings in words on excavation permits and on accessibility; no figures.
+- **Road works hub, budget 2026 landing page, annual reports index**: link lists only. The index links Bymiljøetaten's 2025 annual report on Framsikt, which was not fetched.
+- **SSB KOSTRA transport page**: national averages per inhabitant for municipalities and counties, not Oslo's own figures; it says KOSTRA transport does not cover Oslo's districts. Not used.
+
+Not found in the archives: any pavement condition measure, any count of residents' reports of holes, any repair target or measured repair time, any count of holes patched or square metres resurfaced, any road maintenance spending other than the winter budget.
+
+## Leads for version 2
+
+- Bymiljøetaten's 2025 annual report (Framsikt), linked from the annual reports index.
+- The full PDFs of Kommunerevisjonen reports 10/2019 and 4/2020, linked from their landing pages.
+- Oslo's own rows in SSB StatBank tables 11816 and 11822, which the KOSTRA page names as its source tables.
+- The budget proposal 2026 PDF, linked from the budget landing page, for Bymiljøetaten's road lines.
+- The Statens vegvesen county road backlog documents, if a fetch path that robots.txt allows exists.
+
+## Assess result (2026-12-28)
+
+`scripts/assess_oslo.py` re-derived both claims through the HTML parser: the patching practice is supported (the agency's own page); the four contract areas stay provisional (stated in a 2019 audit).

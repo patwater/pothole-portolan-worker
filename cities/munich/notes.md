@@ -46,3 +46,28 @@ Passed over: a budget volume whose URL ended in stray characters from the search
 Notes for Fetch: two PDFs are on lhm.muenchen.swm.de, a mirror of the city site; its robots policy is unknown. Two stadt.muenchen.de URLs carry jcr%3A as the search returned them.
 
 Open questions: whether the Baureferat has reported a road condition survey to the council at all (a search of the RIS by subject is the lead for version 2); whether the budget's Baureferat section carries road maintenance indicators; whether the Revisionsamt has audited road maintenance.
+
+## Extract result (2026-12-28)
+
+19 claims written by `scripts/extract_munich.py`; three euro figures held by extract_common (proposal 2026-12-13-001). What the archives hold:
+
+- **RIS 5157024** is council paper 14-20 / V 09512, the Baureferat's road condition and maintenance funding report to the building committee of 9 October 2018. It is the core source: shares of carriageway area in the very poor band (4.5 to 5.0) and the very good band (1.0 to 1.5) of the 1.0 to 5.0 substance value scale, for side streets (maintenance classes III and IV) and main streets (classes I and II), in the 2005, 2011 and 2016 surveys; the inspection cycle by maintenance class; the main-street share of maintenance funds; and the maintenance budget in euros (held).
+- **RIS 5783698** is council paper 14-20 / V 16059 of 3 December 2019 on the local mobility allowance. It gives the 2015 survey of the whole cycle path network (good to very good, satisfactory, sufficient), the kilometres of cycle paths renovated since 2014, and euro figures (held).
+- **RIS 5646831** is a 2019 council motion from one party group asking for a repair plan for streets in Feldmoching; it names streets but gives no figures. No claim.
+- **Both 2025 annual reviews** (Jahresrückblick, Jahresbericht) are the press office's year in review, in two layouts; neither gives a road maintenance figure.
+- **The 2025 annual accounts report** names road maintenance among the Baureferat's tasks but gives no road maintenance line or indicator; its one product indicator for the Baureferat is for road tunnels.
+- **The damage reporting page** says reports go by email or telephone and are handled as quickly as possible; written as a policy claim with no number.
+- **The audit office page** describes the office; it links no road audit. **The Abendzeitung article** is dated 30 May 2014 and is press; not used. **The KfW municipal panel** is national; not used.
+
+Not found in the archives: any condition survey after 2016 (the 2018 paper promised a new report in five years), any count of residents' damage reports, any measured repair time, any count of potholes repaired.
+
+## Leads for version 2
+
+- The follow-up road condition report promised in the 2018 paper for about 2023, through a subject search of the city council information system.
+- The separate 2018 paper 14-20 / V 12839 that asked for the maintenance budget increase, and whether the council adopted it.
+- The 2020 cycle path condition survey that the 2019 paper said was being prepared.
+- The Baureferat budget volume's road maintenance product and indicators.
+
+## Assess result (2026-12-28)
+
+`scripts/assess_munich.py` re-derived all 19 claims from `pdftotext -raw` lines and the parsed HTML: 14 supported, 5 provisional, none speculative. Kept provisional: the main-street share of maintenance funds ('knapp', no years named), the three 2015 cycle path shares (classes named but not defined; two are approximate) and the kilometres of cycle paths renovated (rounded, dated both from 2014 and from 2015).
