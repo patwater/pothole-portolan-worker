@@ -54,3 +54,7 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Assess result (2026-12-28)
 
 `scripts/assess_calgary.py` re-derived all 18 claims through the HTML parser. Supported (11): the three condition shares (re-added to 100), the network size, the repair timelines and inspection range, and the four request counts. Provisional (7): the three target shares by road class (the level of service is still being developed) and the four repair counts (their row sits under a header that counts requests). None demoted. While assessing, the parser showed that the collector target sentence is whole ("in good or greater condition"); Extract had read a line break as its end, so its pattern and caveat were corrected and claims.yaml regenerated.
+
+## Draft result (2026-12-28)
+
+`dossier.md` written from the 18 claims, every number as a claim marker: the PQI shares and the targets under the survey heading, the request counts under residents' reports with the disclaimer, and the repair targets, inspection range and repair counts under spending and repair performance. The page's national comparison is mentioned in words and not repeated, since nothing says the other municipalities use the same index.
