@@ -67,3 +67,7 @@ Not written:
 - A newer citywide pavement survey: the July 2026 press report says the downtown program used AI and road scanning, so a department report with the downtown or citywide results may exist.
 - ATL311 pothole request counts, if the city publishes them as a dataset or dashboard.
 - The adopted FY2026 or FY2027 budget book for ATLDOT street maintenance and resurfacing lines.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_atlanta.py`. Each figure was re-read from `pdftotext -raw` lines or the parsed page, and the audit's count of streets lacking approval from its spelled-out summary (fifty-six out of eighty-four, 67 percent). One claim is supported: the department's own count of potholes repaired in 2021. Seven stay provisional: the three from the asset management appendix because it is undated in its text and its survey is about a decade old, the three from the audit because the copy is a news site's, not the auditor's, and the downtown figure because it is a press report of an announcement.

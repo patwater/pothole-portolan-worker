@@ -69,7 +69,7 @@
   kind: program_output
   method: Read from the department's pothole page (In 2021, nearly N potholes were repaired throughout the city
     of Atlanta).
-  confidence: provisional
+  confidence: supported
   caveats: An approximate count (nearly), with no later year given on the page. It counts repairs, not requests
     and not the state of the streets. The page says the department maintains more than 4,500 lane miles.
 - source_url: https://saportakinsta.s3.amazonaws.com/wp-content/uploads/2017/11/renew_atlanta_roadway_resurfacing_.pdf
