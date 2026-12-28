@@ -50,3 +50,19 @@ Listed, all `listed`, none opened:
 - Press (2): two San Jose Spotlight articles, on the worst roads and the maintenance backlog. Leads only.
 
 Open questions: whether data.sanjoseca.gov shares the main site's robots.txt answer (it is a separate host, so it may not); San Jose's index and averaging window in the MTC tables; whether the 311 dataset has a pothole request type, which an aggregate query would need a new registered guard to count; whether any audit or budget figure can be reached from a host other than sanjoseca.gov (sanjose.legistar.com did not appear in search results).
+
+## Extract result (2026-12-28)
+
+13 claims written by `scripts/extract_san_jose.py`, all from archives fetched on 2026-12-28. Every sanjoseca.gov page and every MTC page other than Vital Signs stayed unavailable (robots.txt answered HTTP 403), so no city publication was archived.
+
+- Condition: San Jose's annual network PCI for 2023 and 2024 from Table 1 of the Santa Clara Valley Transportation Authority's 2025 monitoring report (the change column checks against the two years), the regional goal stated there, and the Bay Area 2024 average from Vital Signs for context. Vital Signs names no San Jose figure in its text; its city figures sit in script-drawn charts.
+- Demand: the open data portal's 311 dataset page lists the row count of each yearly file. These are requests of every type; the page does not say how many concern potholes. Only the 2025 file's count was written. The files themselves were not fetched (rule 7).
+- Press, all provisional: two San Jose Spotlight articles from April and June 2021 restate city figures for the average PCI and goal then, the pavement maintenance backlog, the pavement maintenance budget for the 2012 and 2021 financial years, potholes filled the year before, and the three-year paving plan. The two articles give different three-year mileages (686 and 325) without explaining the gap; the caveat says so.
+- Not used: the pavement index and paving archive dataset pages describe the survey (an electronic assessment vehicle every few years, estimates in between) but give no figure; the CSAC page is a landing page with no figures. The articles' count of damage claims against the city was not written; it is neither a request count nor a measure.
+
+## Leads for version 2
+
+- The yearly 311 files on data.sanjoseca.gov, counted by request type through an aggregate-only path, which would need a registered guard for this CKAN-style portal before Fetch could use it.
+- The city's own pavement condition report, annual infrastructure backlog report and budget documents, if sanjoseca.gov's robots.txt answer changes.
+- MTC's jurisdiction PCI tables (2021 and 2022 data) and its latest release, refused on 2026-12-28 for the same reason.
+- The California statewide local streets and roads needs assessment report itself, linked from the CSAC page.
