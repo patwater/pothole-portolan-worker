@@ -21,7 +21,8 @@
   notes: 'The yearly program of street work; may give condition, lane miles treated and spending. Kinds:
     measured_condition, spending, program_output. Listed by Discover 2026-12-15 from web search; not opened.
     Fetch 2026-12-24: robots.txt could not be read (temporary network failure); left listed to retry later
-    (attempt 1 of 3).'
+    (attempt 1 of 3). Fetch 2026-12-28: robots.txt could not be read (temporary network failure); left
+    listed to retry later (attempt 2 of 3).'
 - id: dal-street-selection-2021
   name: Street Selection Manual 2021
   publisher: City of Dallas Public Works
@@ -76,7 +77,8 @@
   status: listed
   notes: 'A memo to council on street condition and funding. Kinds: measured_condition, spending. Listed
     by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: UnicodeEncodeError, a temporary
-    network failure; left listed to retry later (attempt 1 of 3).'
+    network failure; left listed to retry later (attempt 1 of 3). Fetch 2026-12-28: UnicodeEncodeError,
+    a temporary network failure; left listed to retry later (attempt 2 of 3).'
 - id: dal-311-streets
   name: 311 streets services
   publisher: City of Dallas
