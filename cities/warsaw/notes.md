@@ -47,3 +47,23 @@ Open after this run:
 - National road condition reports from GDDKiA cover national roads, not city streets, and were not listed.
 
 Older ZDM reports (2015, 2018 to 2021) also turned up and are leads for a longer trend.
+
+## Extract result (2026-12-28)
+
+21 claims written by `scripts/extract_warsaw.py`. No złoty figure was extracted in this round (it would be held under proposal 2026-12-13-001). What the archives hold:
+
+- **ZDM annual report 2025 (Polish)**, the core source, checked against the **English edition**: reports reaching ZDM through 19115 each year from 2017 to 2025 (all subjects), and in 2025 those about damage to footways, cycle paths and carriageways; cases registered by the road emergency service (Pogotowie Drogowe), including damaged carriageway; cold mix used on spalling; about 46 km of carriageway resurfaced; 800 km photographed and scanned for ZDM View. The English text says about 45 km and nearly 60 streets where the Polish says 46 km and nearly 70 streets; the Polish is used.
+- **ZDM annual reports 2022, 2023 and 2024 (Polish)**: the emergency service's registered cases and cold mix for each year, cross-checked against the bag counts. Each also gives a list of carriageway renovations by street with square metres, not summed here. The damaged-carriageway counts for 2022 to 2024 sit in infographics whose layout interleaves columns and were not extracted.
+- **Budget execution report**: an empty body (HTTP 202, zero bytes); unusable.
+- **NIK K/24/002**: post-audit statement to ZDM on road lane management (follow-up of P/21/031); not about pavement. **NIK P/24/018**: post-audit statement to the city office on road signage; not about pavement. No claims.
+- **19115 roads page**: a menu of topics; no figures. **19115 brochure**: city-wide report totals across all subjects over ten years; not used.
+- **Super Express article**: dated 8 May 2020, a press summary of ZDM's 2019 report; a lead only.
+
+Not found in the archives: any pavement condition survey or index (the 3D scanning is an inventory), any repair target or measured repair time for road defects, a count of potholes repaired.
+
+## Leads for version 2
+
+- A readable copy of the city's budget execution report (the fetch returned an empty body).
+- Whether ZDM or the city publishes a condition assessment from the ZDM View scans, which the 2025 report says can measure surface unevenness.
+- The damaged-carriageway counts for 2022 to 2024 from the infographics, read page by page.
+- The district offices' reports on local streets, which ZDM does not manage.
