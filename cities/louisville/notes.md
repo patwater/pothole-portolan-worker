@@ -43,3 +43,25 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Not found: no Metro audit of paving or pothole repair turned up, and no current report of a pothole response target (the LouieStat programme did not surface). The state Transportation Cabinet reports condition for state routes in the county, which are not Metro streets.
 
 Open after this run: the index, scale and survey year behind the resurfacing protocol; whether any performance report still tracks pothole repair days; whether the 311 portal can be registered for grouped counts in a later fetch policy change (a supervisor decision, not this run's).
+
+## Extract result (2026-12-28)
+
+Eighteen claims. Script: `scripts/extract_louisville.py`.
+
+- **Wrong city in four sources.** The four listed sources on the louisvilleco.gov domain (the 2025 street resurfacing protocol, the six-year paving budget map, the street maintenance page and the report-a-pothole page) are publications of the City of Louisville, Colorado, a small city of a few hundred lane miles, not of Louisville Metro, Kentucky. Discover matched them by name. They are not used, and the dossier says so. The budget map also carries a request not to post it online.
+- **2020 condition survey.** Public Works' three-year paving plan for FY22 to FY24 (released October 2021) reports a 2020 survey of all Metro-maintained roads: an automated survey by a consultant to ASTM D6433, with PCI computed in PAVER. It gives a weighted average PCI for each of five road classes (2013, 2015 and 2020 columns), cross-checked against the average row of the table by council district, and the share of local roads above PCI 55. It gives no single network PCI.
+- **Goals, budgets and need.** The plan's condition goals, the planning budget of the same amount in each of three years (checked against all three tables), the FY22 lane miles planned (the 26 district rows add to the total), Public Works' estimate of unmet need beside its consultant's much larger model figure, the annual maintenance need for 2022 (checked against the table) and a recommended budget.
+- **FY27 allocation.** Metro Council's bulletin of June 26, 2026 gives the paving allocation in the amended FY27 budgets.
+- **Press.** Spectrum News 1 (March 2026) relays the Mayor's Office count of potholes filled since January 1; Louisville Public Media (February 2016) gives roads resurfaced in 2015 from city data.
+- **State routes.** The Kentucky Transportation Cabinet's FY2023 county supplement gives a potholes feature score for state-maintained roads in Jefferson County, from 2020 to 2022 sample ratings. The scale is not stated, and these are not Metro streets.
+
+Small inconsistencies in the plan, recorded rather than resolved: its text gives about 4,546 lane miles where its inventory table totals 4,563, and for local roads the 0 to 40 band reads 20 percent where the below-40 row reads 19 percent.
+
+Not written: the Metro311 2025 dataset landing page on Data.gov describes an Open311-style dataset updated weekly, with no counts; a count needs a grouped query that the fetcher does not allow for this portal. The Cabinet's pavement data page is a directory. The budgets and financial reports index returned 404.
+
+## Leads for version 2
+
+- A grouped count of pothole service requests from the Metro311 yearly datasets, if the supervisor registers the Louisville portal for aggregate queries.
+- A newer Public Works paving plan or pavement survey than the 2020 one (the plan suggested re-surveying arterials and collectors every two or three years).
+- The Mayor's Office release behind the March 2026 pothole count, and any Department of Transportation report of potholes filled per year.
+- The adopted FY27 capital budget document, for the paving line in detail.
