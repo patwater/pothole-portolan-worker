@@ -40,3 +40,23 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Eleven sources listed, found by web search only; no page was opened. No city pavement condition report turned up as a standalone PDF; condition looks likely to sit inside programme material instead: the 2017 Better Streets presentation, two Bond Oversight Commission reports on the 2012 road bond (2016 and 2018), and two 2024 city presentations hosted by WTS International (State of the Streets and a Proposition 411 update). A board and commission PDF (`assets.tucsonaz.gov/share/bcc/42049.pdf`) came up in several searches but its subject is unconfirmed. The FY 2026 budget book landing page, the Street Maintenance and Report a Concern pages, the University of Arizona MAP Dashboard road conditions indicator (secondhand, major roads) and one KOLD press report round it out. No open 311 dataset was found; reports go through 311 and a reporting app, and no aggregate count surfaced.
 
 Open questions: whether the city publishes a network condition index and on what scale; whether a current Proposition 411 oversight report exists on the city's own site; whether the WTS-hosted slides match a city-hosted copy. The 2022 election pamphlet was found but not listed, since it carries signed arguments from residents. No search result suggested a bot block, but tucson.com (press) was passed over as a likely paywall.
+
+## Extract result (2026-12-28)
+
+17 claims. Script: `scripts/extract_tucson.py`. All eleven archives opened; none is a block page. Two are mostly images: the August 2017 Better Streets presentation and the January 2024 State of the Streets slides carry only a little text, and the commission's 2025 report has its condition snapshots and financial pages as images. No OCR was available, so nothing is read from the images.
+
+- **Condition.** The department's April 2024 Proposition 411 update says a share of neighborhood streets is very poor, with Overall Condition Index scores in a stated band. The index is defined (zero for failed pavement to a hundred for excellent, from a visual survey) in the department's 2017 presentation. No network average, survey year or share surveyed was found. Secondhand: the University of Arizona MAP Dashboard's 2015 roughness shares for principal arterials in the urban area, from federal data.
+- **Need.** An estimated need for local streets, given identically in the 2017 presentation and the commission's 2018 report (cross-checked), and a larger estimate for all streets recorded in the 2018 meeting highlights.
+- **Spending.** The 2012 road bond (the arterial and residential parts sum to the total; the 2017 presentation gives a different split, noted in the caveat); Proposition 411's projected collections (the two parts sum), annual budgets for neighborhood and collector streets, and taxes collected to March 2024.
+- **Outputs.** Lane miles improved by the bond programme by July 2018; Proposition 411 neighborhood projects completed by April 2024, square yards resurfaced in 2023, and lane miles repaved, collector lane miles and the share of residential streets resurfaced from the commission's 2025 report; a press figure for potholes filled per day in March 2024.
+
+Not written: the Street Maintenance and Report a Concern pages (reporting routes, no figures or targets); the budget book landing page (no figures); the 2016 bond commission report (kept for prose). No count of pothole reports was found: the KOLD headline speaks of reports daily but its body gives potholes filled and quotes only "hundreds of requests daily". The 2025 commission report names residents who spoke at meetings; none of that is used.
+
+### Leads for version 2
+
+Not added to sources.yaml in this run.
+
+- The commission's 2025 report lists a June 2025 presentation on Proposition 411 performance, including its impact on pothole claims and paving costs; the presentation itself would carry the figures.
+- The Tucson Delivers Better Streets website and its map, linked from the commission's report.
+- The FY 2026 budget book's street maintenance and performance pages, behind the landing page.
+- A city pavement management report giving a network OCI and the share surveyed, if one exists.
