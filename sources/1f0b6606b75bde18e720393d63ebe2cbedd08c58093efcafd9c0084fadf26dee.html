@@ -1,0 +1,1272 @@
+
+
+
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en">
+<!--<![endif]-->
+<head>
+
+    <style type="text/css">@font-face {font-family:'Bitter';font-style:normal;font-weight:400;src:url(/cf-fonts/s/bitter/5.2.10/cyrillic-ext/400/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Bitter';font-style:normal;font-weight:400;src:url(/cf-fonts/s/bitter/5.2.10/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Bitter';font-style:normal;font-weight:400;src:url(/cf-fonts/s/bitter/5.2.10/vietnamese/400/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Bitter';font-style:normal;font-weight:400;src:url(/cf-fonts/s/bitter/5.2.10/cyrillic/400/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Bitter';font-style:normal;font-weight:400;src:url(/cf-fonts/s/bitter/5.2.10/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Bitter';font-style:normal;font-weight:700;src:url(/cf-fonts/s/bitter/5.2.10/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Bitter';font-style:normal;font-weight:700;src:url(/cf-fonts/s/bitter/5.2.10/cyrillic/700/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Bitter';font-style:normal;font-weight:700;src:url(/cf-fonts/s/bitter/5.2.10/latin-ext/700/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Bitter';font-style:normal;font-weight:700;src:url(/cf-fonts/s/bitter/5.2.10/vietnamese/700/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Bitter';font-style:normal;font-weight:700;src:url(/cf-fonts/s/bitter/5.2.10/cyrillic-ext/700/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}</style>
+    <style type="text/css">@font-face {font-family:'Open Sans';font-style:normal;font-weight:300;src:url(/cf-fonts/s/open-sans/5.2.7/hebrew/300/normal.woff2);unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:300;src:url(/cf-fonts/s/open-sans/5.2.7/latin-ext/300/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:300;src:url(/cf-fonts/s/open-sans/5.2.7/latin/300/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:300;src:url(/cf-fonts/s/open-sans/5.2.7/greek-ext/300/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:300;src:url(/cf-fonts/s/open-sans/5.2.7/math/300/normal.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:300;src:url(/cf-fonts/s/open-sans/5.2.7/symbols/300/normal.woff2);unicode-range:U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:300;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic/300/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:300;src:url(/cf-fonts/s/open-sans/5.2.7/greek/300/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:300;src:url(/cf-fonts/s/open-sans/5.2.7/vietnamese/300/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:300;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic-ext/300/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/symbols/400/normal.woff2);unicode-range:U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/vietnamese/400/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic-ext/400/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/hebrew/400/normal.woff2);unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/greek/400/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic/400/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/greek-ext/400/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/math/400/normal.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic/400/italic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/greek-ext/400/italic.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/symbols/400/italic.woff2);unicode-range:U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/hebrew/400/italic.woff2);unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/vietnamese/400/italic.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/latin-ext/400/italic.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic-ext/400/italic.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/greek/400/italic.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/math/400/italic.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/latin/400/italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/math/700/normal.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/hebrew/700/normal.woff2);unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/greek-ext/700/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/latin-ext/700/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/greek/700/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic/700/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic-ext/700/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/symbols/700/normal.woff2);unicode-range:U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/vietnamese/700/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}</style>
+    <style type="text/css">@font-face {font-family:'Permanent Marker';font-style:normal;font-weight:400;src:url(/cf-fonts/s/permanent-marker/5.2.7/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}</style>
+
+<link href="/-/media/Base-Themes/Core-Libraries-COP/styles/mediaelementplayer.css" rel="stylesheet"><link href="/-/media/Base-Themes/Core-Libraries-COP/styles/mediaelementplayer-legacy.css" rel="stylesheet"><link href="/-/media/Base-Themes/Core-Libraries-COP/styles/font-awesomemin.css" rel="stylesheet"><link href="/-/media/Base-Themes/Core-Libraries-COP/styles/fullcalendar.css" rel="stylesheet"><link href="/-/media/Base-Themes/Core-Libraries-COP/styles/jquerymCustomScrollbar.css" rel="stylesheet"><link href="/-/media/Base-Themes/Core-Libraries-COP/styles/jquery-ui.css" rel="stylesheet"><link href="/-/media/Base-Themes/Main-Theme-COP/styles/author.css" rel="stylesheet"><link href="/-/media/Base-Themes/Main-Theme-COP/styles/core.css" rel="stylesheet"><link href="/-/media/Base-Themes/Main-Theme-COP/styles/file-type-icons.css" rel="stylesheet"><link href="/-/media/Base-Themes/Main-Theme-COP/styles/grayscale-mode.css" rel="stylesheet"><link href="/-/media/Base-Themes/Main-Theme-COP/styles/reset.css" rel="stylesheet">
+
+    
+
+ 
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MLQLM5P');</script>
+<!-- End Google Tag Manager -->
+
+
+
+    <title>Street Maintenance | City of Perth</title>
+
+
+
+
+
+<link rel="apple-touch-icon" sizes="180x180" href="/-/media/Themes/COP/COP/COP/COP/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/-/media/Themes/COP/COP/COP/COP/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/-/media/Themes/COP/COP/COP/COP/images/favicon-32x32.png">
+<link rel="shortcut icon" href="/-/media/Themes/COP/COP/COP/COP/images/favicon-32x32.png">
+
+
+<meta  name="description" content="View the various policies and street maintence services carried out by the city with a focus on drainage and design." /><meta  name="keywords" content="Roads, streets, roads city of Perth, Street Maintenance City of Perth" />
+
+
+<meta property="last_modified"  content="20250827T031735Z" /><meta property="og:title"  content="Street Maintenance" /><meta property="og:url"  content="https://perth.wa.gov.au/community/community-services-and-facilities/street-maintenance" /><meta property="og:image"  content="https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Site-files/Top-Level-Images/community_maintenance.jpg?h=300&w=400&modified=20180716061237&hash=18A48CDE7D606F5F90D3AEF6DF66D86B" />
+
+
+<meta property="twitter:title"  content="Street Maintenance" /><meta property="twitter:card"  content="summary_large_image" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    
+        <script>
+            if (window.dataLayer != null) {
+                window.dataLayer.push({"page":{"categories":{},"name":"Street Maintenance","type":"Page"}});
+            }
+        </script>  
+  
+
+                
+                    <link rel="stylesheet" href="https://use.typekit.net/fmd3vkk.css">
+                
+                
+                    <link rel="stylesheet" href="/dist/cityofperth/css/main.min.css">
+                
+                
+                    
+                
+                
+                    <script type="text/javascript">
+                
+                
+                        window._monsido = window._monsido || {
+                
+                
+                            token: "ofBm8P5-KEi4BCqHHJWGKA",
+                
+                
+                            statistics: {
+                
+                
+                                enabled: true,
+                
+                
+                                cookieLessTracking: true,
+                
+                
+                                documentTracking: {
+                
+                
+                                    enabled: true,
+                
+                
+                                    documentCls: "monsido_download",
+                
+                
+                                    documentIgnoreCls: "monsido_ignore_download",
+                
+                
+                                    documentExt: [],
+                
+                
+                                },
+                
+                
+                            },
+                
+                
+                            pageAssistV2: {
+                
+                
+                                enabled: true,
+                
+                
+                                theme: "light",
+                
+                
+                                mainColor: "#003B5D",
+                
+                
+                                textColor: "#ffffff",
+                
+                
+                                linkColor: "#567EBF",
+                
+                
+                                buttonHoverColor: "#4F2B49",
+                
+                
+                                mainDarkColor: "#052942",
+                
+                
+                                textDarkColor: "#ffffff",
+                
+                
+                                linkColorDark: "#FFCF4B",
+                
+                
+                                buttonHoverDarkColor: "#FFCF4B",
+                
+                
+                                greeting: "",
+                
+                
+                                direction: "leftbottom",
+                
+                
+                                coordinates: "unset unset 3 20",
+                
+                
+                                iconShape: "circle",
+                
+                
+                                title: "Accessibility Menu",
+                
+                
+                                titleText: "Welcome to PageAssist™ toolbar! Adjust the options below to cater the website to your accessibility needs.",
+                
+                
+                                iconPictureUrl: "logo",
+                
+                
+                                logoPictureUrl: "",
+                
+                
+                                logoPictureBase64: "data:image/png;base64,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",
+                
+                
+                                languages: ["en-US"],
+                
+                
+                                defaultLanguage: "en-US",
+                
+                
+                                skipTo: false,
+                
+                
+                                alwaysOnTop: false,
+                
+                
+                            },
+                
+                
+                        };
+                
+                
+                    </script>
+                
+                
+                    <script type="text/javascript" async src="https://app-script.monsido.com/v2/monsido-script.js"></script>
+                
+                
+                    
+                
+                
+                    
+                
+                
+                    <script>
+                
+                
+                      window.addEventListener('mon-pageassist-open', function() {
+                
+                
+                        if (window.dataLayer) {
+                
+                
+                          window.dataLayer.push({
+                
+                
+                            'event': 'PageAssist',
+                
+                
+                            'event_category': 'open'
+                
+                
+                          });
+                
+                
+                        }
+                
+                
+                      });
+                
+                
+                    </script>
+                
+
+</head>
+<body class="default-device theme-colour--05 bodyclass">
+    
+
+ 
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MLQLM5P"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    
+<a class="sr-only skip-to-link" tabindex="0" rel="nofollow" href="#content" title="Skip to the main content">Skip to main content</a>
+<a class="sr-only skip-to-link" tabindex="0" rel="nofollow" href="#navigation-main" title="Skip to main navigation">Skip to main navigation</a>
+<!-- #wrapper -->
+<div id="wrapper" class="mm-page">
+    <!-- #alerts -->
+    <div id="alerts" class="">
+        
+    </div>
+    <!-- /#alerts -->
+    <!-- #header -->
+    <header>
+        <div id="header" class="header grid-flex">
+            <div class="row">
+                
+
+
+
+
+<div class="component container header__container">
+    <div class="component-content" >
+ 
+                <div class="header__toggle">
+                    <button type="button" id="js-nav-toggle" class="navigation__toggle" data-toggle="collapse" data-target="#nav" aria-expanded="false">
+                        <span class="icon-bar">Nav toggle</span>
+                        <span class="icon-bar">Nav toggle</span>
+                        <span class="icon-bar">Nav toggle</span>
+                    </button>
+                </div>
+
+
+<div class="component container" id="site-header__logo">
+    <div class="component-content" >
+
+
+<div class="component image file-type-icon-media-link header__logo">
+    <div class="component-content">
+<a title="Header Logo" href="/"><img src="/-/media/Project/COP/COP/COP/Assets/Logos/City-of-Perth-Logos/COP_Brandmark_Tagline_Primary_Colour_Black.svg?iar=0&amp;hash=FD818229A51E676988076425CFA850B0" alt="City of Perth - City of Light logo" data-variantitemid="{3C189918-87F0-493F-B50C-269F454EBB91}" data-variantfieldname="Image" /></a>    </div>
+</div>
+    </div>
+</div>
+
+
+<div class="component container" id="site-header__nav">
+    <div class="component-content" >
+
+<div class="component link-list nav-quick-links">
+    <div class="component-content">
+
+
+                            <ul>
+                    <li class="item0 odd first">
+<div class="field-link"><a data-variantfieldname="Link" target="_blank" href="https://visitperth.com/" data-variantitemid="{49EBEF2E-4E0E-4B04-A45A-34BE24FFC804}">Visit Perth</a></div>                    </li>
+                    <li class="item1 even">
+<div class="field-link"><a data-variantfieldname="Link" href="/news-and-updates" data-variantitemid="{84889D70-0E2F-4312-A97C-0F0ACECD4E47}">News</a></div>                    </li>
+                    <li class="item2 odd">
+<div class="field-link"><a data-variantfieldname="Link" href="/public-notices" data-variantitemid="{C47604A2-FBF7-4533-9466-B7E8A7228186}">Public Notices</a></div>                    </li>
+                    <li class="item3 even">
+<div class="field-link"><a data-variantfieldname="Link" target="_blank" rel="noopener noreferrer" href="https://www.cityofperthparking.com.au/" data-variantitemid="{83DBF46D-D141-4D4F-A0DB-856709CF0032}">City of Perth Parking</a></div>                    </li>
+                    <li class="item4 odd">
+<div class="field-link"><a data-variantfieldname="Link" href="/contact" data-variantitemid="{D3A65B9C-91C6-4E4C-8CBC-9C8C18D9D742}">Contact us</a></div>                    </li>
+                    <li class="item5 even last">
+<div class="field-link"><a class="open-popup-link search-button" data-variantfieldname="Link" href="#search-modal" data-variantitemid="{0A266F7F-3002-4607-B9B1-0AF19185A01D}">Search</a></div>                    </li>
+            </ul>
+    </div>
+</div>
+    <div class="component navigation">
+        <div class="component-content">
+<ul>
+            <li tabindex="0" role="menuitem">
+                    <a href="/forms-and-payments" rel="noopener noreferrer" target="_self">Forms & Payments</a>
+            </li><li class="navigation__has-subnav js-nav__toggle--megamenu" tabindex="0" role="menuitem">
+                <span>Residents</span><div class="navigation__mega-menu">
+                    <button class="navigation__btn-close js-nav__btn-close"><span class="sr-only">Close mega menu</span></button>
+                    <div class="navigation__mega-menu-container">
+                        <div class="navigation__mega-menu-image">
+                        </div>
+                        <div class="navigation__mega-menu-links">
+                            <button class="btn--back js-nav__btn-back">Back</button>
+                            <h2 class="navigation__section-title"><a href="/residents">Residents</a></h2>
+                            <ul>
+                                        <li>
+                                            <a href="/residents/report-an-issue"><span>Report an issue</span></a>
+                                            <ul>
+                                                        <li><a href="/residents/report-an-issue/complaints"><span>Complaints</span></a></li>
+                                                        <li><a href="/residents/report-an-issue/graffiti"><span>Graffiti</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/residents/building-and-extensions"><span>Building and extensions</span></a>
+                                            </li>
+                                        <li>
+                                            <a href="/residents/noise-complaints"><span>Noise complaints</span></a>
+                                            </li>
+                                        <li>
+                                            <a href="/residents/new-residents"><span>New residents</span></a>
+                                            </li>
+                                        <li>
+                                            <a href="/residents/rates-and-payments"><span>Rates and payments</span></a>
+                                            <ul>
+                                                        <li><a href="/residents/rates-and-payments/pay-rates"><span>Pay rates</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/residents/residential-parking"><span>Residential parking</span></a>
+                                            <ul>
+                                                        <li><a href="/residents/residential-parking/residential-parking-permit"><span>Apply for a residential parking permit</span></a></li>
+                                                        <li><a href="/residents/residential-parking/reserved-on-street-parking-bay"><span>Reserve or Pay for a Street Parking Bay</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/residents/rubbish-waste-and-recycling"><span>Waste and recycling for residents</span></a>
+                                            <ul>
+                                                        <li><a href="/residents/rubbish-waste-and-recycling/request-additional-bin-services"><span>Request additional or replacement bins</span></a></li>
+                                                        <li><a href="/residents/rubbish-waste-and-recycling/apply-for-an-assisted-bin-service"><span>Apply for an assisted household bin service</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/residents/pets-and-animals"><span>Pets and animals</span></a>
+                                            <ul>
+                                                        <li><a href="/residents/pets-and-animals/nuisance-barking-dogs"><span>Nuisance barking dogs</span></a></li>
+                                                        <li><a href="/residents/pets-and-animals/pets-enquiry"><span>Pets enquiry</span></a></li>
+                                                        <li><a href="/residents/pets-and-animals/register-a-cat"><span>Register a Cat</span></a></li>
+                                                        <li><a href="/residents/pets-and-animals/register-a-dog"><span>Register a dog</span></a></li>
+                                                        <li><a href="/residents/pets-and-animals/animal-infringements"><span>Animal infringements</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/residents/fogo"><span>FOGO</span></a>
+                                            <ul>
+                                                        <li><a href="/residents/fogo/what-goes-in-the-fogo-bin"><span>What goes in the FOGO bin?</span></a></li>
+                                                        <li><a href="/residents/fogo/fogo-like-a-pro"><span>FOGO like a pro</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/residents/streets-and-verges"><span>Streets and verges</span></a>
+                                            </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </li>  
+        <li class="navigation__has-subnav js-nav__toggle--megamenu" tabindex="0" role="menuitem">
+                <span>Business</span><div class="navigation__mega-menu">
+                    <button class="navigation__btn-close js-nav__btn-close"><span class="sr-only">Close mega menu</span></button>
+                    <div class="navigation__mega-menu-container">
+                        <div class="navigation__mega-menu-image">
+                        </div>
+                        <div class="navigation__mega-menu-links">
+                            <button class="btn--back js-nav__btn-back">Back</button>
+                            <h2 class="navigation__section-title"><a href="/businesses">Business</a></h2>
+                            <ul>
+                                        <li>
+                                            <a href="/businesses/investing-in-perth"><span>Investing in Perth</span></a>
+                                            <ul>
+                                                        <li><a href="/businesses/investing-in-perth/key-sectors-and-industries"><span>Investment</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/businesses/starting-a-business"><span>Starting a business</span></a>
+                                            </li>
+                                        <li>
+                                            <a href="/businesses/small-business-advice"><span>Small business advice</span></a>
+                                            </li>
+                                        <li>
+                                            <a href="/businesses/environmental-health"><span>Environmental health</span></a>
+                                            </li>
+                                        <li>
+                                            <a href="/businesses/event-partnerships"><span>Event partnerships</span></a>
+                                            </li>
+                                        <li>
+                                            <a href="/businesses/waste-and-recycling-for-business"><span>Waste and recycling for businesses</span></a>
+                                            <ul>
+                                                        <li><a href="/businesses/waste-and-recycling-for-business/city-clean-machine"><span>Clean Machine</span></a></li>
+                                                        <li><a href="/businesses/waste-and-recycling-for-business/containers-for-change"><span>Containers for Change</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/businesses/health-approvals-licenses-and-permits"><span>Licenses and permits</span></a>
+                                            <ul>
+                                                        <li><a href="/businesses/health-approvals-licenses-and-permits/mall-access-deliveries-and-loading-docks"><span>Mall access, deliveries and loading docks</span></a></li>
+                                                        <li><a href="/businesses/health-approvals-licenses-and-permits/public-trading-permit-application"><span>Public trading permits</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/businesses/marketing-and-promotion"><span>Marketing and promotion</span></a>
+                                            <ul>
+                                                        <li><a href="/businesses/marketing-and-promotion/plateful-perth"><span>Plateful Perth</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/businesses/perth-parking-levy"><span>Perth parking levy</span></a>
+                                            </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </li>  
+        <li class="navigation__has-subnav js-nav__toggle--megamenu" tabindex="0" role="menuitem">
+                <span>Building & Planning</span><div class="navigation__mega-menu">
+                    <button class="navigation__btn-close js-nav__btn-close"><span class="sr-only">Close mega menu</span></button>
+                    <div class="navigation__mega-menu-container">
+                        <div class="navigation__mega-menu-image">
+                        </div>
+                        <div class="navigation__mega-menu-links">
+                            <button class="btn--back js-nav__btn-back">Back</button>
+                            <h2 class="navigation__section-title"><a href="/building-and-planning">Building and Planning</a></h2>
+                            <ul>
+                                        <li>
+                                            <a href="/building-and-planning/building-and-works"><span>Building and works</span></a>
+                                            <ul>
+                                                        <li><a href="/building-and-planning/building-and-works/building-legislation"><span>Building legislation</span></a></li>
+                                                        <li><a href="/building-and-planning/building-and-works/undertaking-work"><span>Undertaking work</span></a></li>
+                                                        <li><a href="/building-and-planning/building-and-works/building-and-construction-notes"><span>Building and construction notes</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/building-and-planning/planning-and-building-applications"><span>Planning applications</span></a>
+                                            <ul>
+                                                        <li><a href="/building-and-planning/planning-and-building-applications/building-permits-licenses-and-approvals"><span>Permits, licences and approvals</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-and-building-applications/development-applications"><span>Planning applications</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-and-building-applications/e-lodgement"><span>eLodgement</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-and-building-applications/property-enquiries"><span>Property enquiries</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-and-building-applications/advertised-planning-applications"><span>Advertised planning applications</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-and-building-applications/waste-guidelines-for-developments"><span>Waste guidelines for developments</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-and-building-applications/building-and-development-applications"><span>Building and development applications</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-and-building-applications/mapping"><span>Mapping</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-and-building-applications/3d-perth"><span>3D Perth</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-and-building-applications/frequently-asked-questions"><span>Frequently asked questions</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/building-and-planning/planning-framework"><span>Planning framework</span></a>
+                                            <ul>
+                                                        <li><a href="/building-and-planning/planning-framework/planning-strategies"><span>Local Planning Strategy</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-framework/planning-schemes"><span>Planning schemes</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-framework/planning-policies-and-precinct-plans"><span>Planning policies and precinct plans</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-framework/planning-registers-and-lists"><span>Planning registers and lists</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-framework/heritage-planning-and-incentives"><span>Heritage planning and incentives</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/building-and-planning/future-perth"><span>Future Perth</span></a>
+                                            <ul>
+                                                        <li><a href="/building-and-planning/future-perth/city-living"><span>City living</span></a></li>
+                                                        <li><a href="/building-and-planning/future-perth/major-projects"><span>Major projects</span></a></li>
+                                                        <li><a href="/building-and-planning/future-perth/perth-city-deal"><span>Perth City Deal</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/building-and-planning/planning-information"><span>Planning information</span></a>
+                                            <ul>
+                                                        <li><a href="/building-and-planning/planning-information/short-term-rental-accommodation-stra"><span>Short-Term Rental Accommodation (STRA)</span></a></li>
+                                                        <li><a href="/building-and-planning/planning-information/trees-on-private-property-in-crawley-nedlands"><span>Trees on private property in Crawley-Nedlands</span></a></li>  
+                                                </ul>  
+                                            </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </li>  
+        <li class="navigation__has-subnav js-nav__toggle--megamenu" tabindex="0" role="menuitem">
+                <span>Community</span><div class="navigation__mega-menu">
+                    <button class="navigation__btn-close js-nav__btn-close"><span class="sr-only">Close mega menu</span></button>
+                    <div class="navigation__mega-menu-container">
+                        <div class="navigation__mega-menu-image">
+                        </div>
+                        <div class="navigation__mega-menu-links">
+                            <button class="btn--back js-nav__btn-back">Back</button>
+                            <h2 class="navigation__section-title"><a href="/community">Community</a></h2>
+                            <ul>
+                                        <li>
+                                            <a href="/community/arts-and-community-groups"><span>Arts, heritage and public art</span></a>
+                                            <ul>
+                                                        <li><a href="/community/arts-and-community-groups/arts-culture-and-heritage"><span>Arts, culture and heritage</span></a></li>
+                                                        <li><a href="/community/arts-and-community-groups/public-art-collection"><span>Public art collection</span></a></li>
+                                                        <li><a href="/community/arts-and-community-groups/community-groups"><span>Community groups</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/community/auspire-awards"><span>Auspire Awards</span></a>
+                                            </li>
+                                        <li>
+                                            <a href="/community/citizenship"><span>Citizenship</span></a>
+                                            <ul>
+                                                        <li><a href="/community/citizenship/citizenship-frequently-asked-questions"><span>Citizenship frequently asked questions</span></a></li>
+                                                        <li><a href="/community/citizenship/new-citizens-new-stories"><span>New citizens, new stories</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/community/community-services-and-facilities"><span>Community services and facilities</span></a>
+                                            <ul>
+                                                        <li><a href="/community/community-services-and-facilities/citiplace-community-centre"><span>Citiplace Community Centre</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/elders-advisory-group"><span>Elders Advisory Group</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/parking"><span>Parking</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/emergency-and-disaster-relief"><span>Emergencies and disasters</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/city-of-perth-library"><span>City of Perth Library</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/lgbtqia"><span>LGBTQIA+ community</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/access-and-inclusion"><span>Accessibility</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/homeless-services"><span>Homelessness</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/noise-management"><span>Noise management</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/equity-diversity-inclusion"><span>Equity, diversity and inclusion</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/health-and-wellbeing"><span>Health and wellbeing</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/street-maintenance"><span>Street Maintenance</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/security-and-surveillance"><span>Safety and surveillance </span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/cctv-reimbursement-scheme"><span>CCTV Reimbursement Scheme</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/e-scooter-trial"><span>E-Scooter trial</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/rangers"><span>Rangers</span></a></li>
+                                                        <li><a href="/community/community-services-and-facilities/facilities-list"><span>Facilities for hire</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/community/have-your-say"><span>Have your say</span></a>
+                                            </li>
+                                        <li>
+                                            <a href="/community/hire-and-bookings"><span>Hire and bookings</span></a>
+                                            <ul>
+                                                        <li><a href="/community/hire-and-bookings/banner-bookings"><span>Banner and flag site bookings</span></a></li>
+                                                        <li><a href="/community/hire-and-bookings/hold-an-event-or-activity-in-the-citys-malls"><span>Activities on footpaths, roads or in the malls</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/community/neighbourhoods"><span>Neighbourhoods</span></a>
+                                            <ul>
+                                                        <li><a href="/community/neighbourhoods/central-perth"><span>Central Perth</span></a></li>
+                                                        <li><a href="/community/neighbourhoods/claisebrook"><span>Claisebrook</span></a></li>
+                                                        <li><a href="/community/neighbourhoods/crawley-nedlands"><span>Crawley-Nedlands</span></a></li>
+                                                        <li><a href="/community/neighbourhoods/east-perth"><span>East Perth</span></a></li>
+                                                        <li><a href="/community/neighbourhoods/northbridge"><span>Northbridge</span></a></li>
+                                                        <li><a href="/community/neighbourhoods/west-perth"><span>West Perth</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/community/sustainability"><span>Sustainability</span></a>
+                                            <ul>
+                                                        <li><a href="/community/sustainability/sustainability-for-residents"><span>Sustainability for residents</span></a></li>
+                                                        <li><a href="/community/sustainability/sustainability-strategy"><span>Sustainability strategy</span></a></li>
+                                                        <li><a href="/community/sustainability/urban-greening"><span>Urban Greening</span></a></li>
+                                                        <li><a href="/community/sustainability/youth-climate-action-fund"><span>Youth Climate Action Fund</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/community/parks-and-reserves"><span>Parks and reserves</span></a>
+                                            <ul>
+                                                        <li><a href="/community/parks-and-reserves/environment"><span>Environment</span></a></li>
+                                                        <li><a href="/community/parks-and-reserves/pshb"><span>Polyphagous shot-hole borer (PSHB)</span></a></li>
+                                                        <li><a href="/community/parks-and-reserves/trees"><span>Trees</span></a></li>
+                                                        <li><a href="/community/parks-and-reserves/verges"><span>Verges</span></a></li>
+                                                        <li><a href="/community/parks-and-reserves/native-planter-boxes"><span>Native planter boxes</span></a></li>
+                                                        <li><a href="/community/parks-and-reserves/thomas-street-biodiversity-corridor"><span>Thomas Street Biodiversity Corridor</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/community/sponsorship-and-grants"><span>Sponsorship and grants</span></a>
+                                            <ul>
+                                                        <li><a href="/community/sponsorship-and-grants/sponsorship-case-studies"><span>Sponsorship case studies</span></a></li>  
+                                                </ul>  
+                                            </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </li>  
+        <li class="navigation__has-subnav js-nav__toggle--megamenu" tabindex="0" role="menuitem">
+                <span>Council</span><div class="navigation__mega-menu">
+                    <button class="navigation__btn-close js-nav__btn-close"><span class="sr-only">Close mega menu</span></button>
+                    <div class="navigation__mega-menu-container">
+                        <div class="navigation__mega-menu-image">
+                        </div>
+                        <div class="navigation__mega-menu-links">
+                            <button class="btn--back js-nav__btn-back">Back</button>
+                            <h2 class="navigation__section-title"><a href="/council">Council</a></h2>
+                            <ul>
+                                        <li>
+                                            <a href="/council/about-council"><span>About Council</span></a>
+                                            <ul>
+                                                        <li><a href="/council/about-council/elected-members"><span>Elected Members</span></a></li>
+                                                        <li><a href="/council/about-council/lord-mayor"><span>Lord Mayor</span></a></li>
+                                                        <li><a href="/council/about-council/history-of-the-council"><span>Council history</span></a></li>
+                                                        <li><a href="/council/about-council/city-of-light"><span>City of Light</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/council/council-meetings"><span>Council meetings</span></a>
+                                            <ul>
+                                                        <li><a href="/council/council-meetings/search-meetings"><span>Search Council Meetings</span></a></li>
+                                                        <li><a href="/council/council-meetings/upcoming-2018-council-meetings"><span>Upcoming Council Meetings</span></a></li>
+                                                        <li><a href="/council/council-meetings/2026-council-meetings"><span>2026 Council Meetings</span></a></li>
+                                                        <li><a href="/council/council-meetings/2025-council-meetings"><span>2025 Council Meetings</span></a></li>
+                                                        <li><a href="/council/council-meetings/2024-council-meetings"><span>2024 Council Meetings</span></a></li>
+                                                        <li><a href="/council/council-meetings/2023-council-meetings"><span>2023 Council Meetings</span></a></li>
+                                                        <li><a href="/council/council-meetings/2022-council-meetings"><span>2022 Council Meetings</span></a></li>
+                                                        <li><a href="/council/council-meetings/2021-council-meetings"><span>2021 Council Meetings</span></a></li>
+                                                        <li><a href="/council/council-meetings/2020-council-meetings"><span>2020 Council Meetings</span></a></li>
+                                                        <li><a href="/council/council-meetings/2019-council-meetings"><span>2019 Council Meetings</span></a></li>
+                                                        <li><a href="/council/council-meetings/2018-council-meetings"><span>2018 Council Meetings</span></a></li>
+                                                        <li><a href="/council/council-meetings/2017-meetings"><span>2017 Council Meetings</span></a></li>
+                                                        <li><a href="/council/council-meetings/2016-meetings"><span>2016 Council Meetings</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/council/inspectors-inquiry"><span>Inspector’s Inquiry</span></a>
+                                            <ul>
+                                                        <li><a href="/council/inspectors-inquiry/independent-psychosocial-risk-assessment"><span>Independent psychosocial risk assessment</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/council/elections"><span>Elections</span></a>
+                                            <ul>
+                                                        <li><a href="/council/elections/previous-election-results"><span>Previous election results</span></a></li>
+                                                        <li><a href="/council/elections/the-2025-election"><span>The 2025 Election</span></a></li>
+                                                        <li><a href="/council/elections/the-2024-extraordinary-election"><span>The 2024 Extraordinary Election</span></a></li>
+                                                        <li><a href="/council/elections/electoral-gift-register"><span>Electoral Gift Register</span></a></li>
+                                                        <li><a href="/council/elections/information-for-voters"><span>Information for voters</span></a></li>
+                                                        <li><a href="/council/elections/information-for-candidates"><span>Information for candidates</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/council/vision-and-strategy"><span>Vision and strategy</span></a>
+                                            <ul>
+                                                        <li><a href="/council/vision-and-strategy/our-evolution-to-sustained-excellence"><span>Our evolution to sustained excellence</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/council/city-of-perth-staff"><span>City of Perth staff</span></a>
+                                            <ul>
+                                                        <li><a href="/council/city-of-perth-staff/executive-leadership-team"><span>Executive leadership team</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/council/our-committees"><span>Committees</span></a>
+                                            <ul>
+                                                        <li><a href="/council/our-committees/audit-risk-and-improvement-committee"><span>Audit, Risk and Improvement Committee</span></a></li>
+                                                        <li><a href="/council/our-committees/chief-executive-officer-performance-review-committee"><span>Chief Executive Officer Performance Review Committee</span></a></li>
+                                                        <li><a href="/council/our-committees/city-of-perth-committee"><span>City of Perth Committee</span></a></li>
+                                                        <li><a href="/council/our-committees/policy-legislation-and-governance-committee"><span>Policy, Legislation and Governance Committee</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/council/international-business"><span>International business</span></a>
+                                            </li>
+                                        <li>
+                                            <a href="/council/transparency-and-accountability"><span>Transparency and accountability</span></a>
+                                            <ul>
+                                                        <li><a href="/council/transparency-and-accountability/state-election"><span>State Election</span></a></li>
+                                                        <li><a href="/council/transparency-and-accountability/primary-returns-and-annual-returns"><span>Primary Returns and Annual Returns</span></a></li>
+                                                        <li><a href="/council/transparency-and-accountability/council-resolution-status-report"><span>Council Resolution Status Report</span></a></li>
+                                                        <li><a href="/council/transparency-and-accountability/freedom-of-information"><span>Freedom of Information</span></a></li>
+                                                        <li><a href="/council/transparency-and-accountability/code-of-conduct"><span>Code of Conduct</span></a></li>
+                                                        <li><a href="/council/transparency-and-accountability/reporting-misconduct"><span>Reporting misconduct</span></a></li>
+                                                        <li><a href="/council/transparency-and-accountability/statement-of-business-ethics"><span>Statement of Business Ethics</span></a></li>
+                                                        <li><a href="/council/transparency-and-accountability/ombudsman-service"><span>Ombudsman Service</span></a></li>
+                                                        <li><a href="/council/transparency-and-accountability/elected-members-attendance-and-allowance"><span>Elected Members attendance and allowance</span></a></li>
+                                                        <li><a href="/council/transparency-and-accountability/elected-members-registers"><span>Elected  Members Registers </span></a></li>
+                                                        <li><a href="/council/transparency-and-accountability/customer-service-commitment"><span>Customer Service Commitment</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/council/partnerships"><span>Partnerships</span></a>
+                                            <ul>
+                                                        <li><a href="/council/partnerships/council-of-capital-city-lord-mayors"><span>Council of Capital City Lord Mayors</span></a></li>
+                                                        <li><a href="/council/partnerships/world-energy-city-partnerships"><span>World Energy Cities Partnerships</span></a></li>
+                                                        <li><a href="/council/partnerships/lord-mayors-distress-relief-fund"><span>Lord Mayors Distress Relief Fund</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/council/awards"><span>Awards</span></a>
+                                            </li>
+                                        <li>
+                                            <a href="/council/reports-and-important-documents"><span>Reports and important documents</span></a>
+                                            <ul>
+                                                        <li><a href="/council/reports-and-important-documents/policies"><span>Policies</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/council/local-laws"><span>Local laws</span></a>
+                                            </li>
+                                        <li>
+                                            <a href="/council/volunteers"><span>Volunteers</span></a>
+                                            <ul>
+                                                        <li><a href="/council/volunteers/volunteer-opportunities"><span>Volunteer opportunities</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/council/city-careers"><span>City careers</span></a>
+                                            <ul>
+                                                        <li><a href="/council/city-careers/current-job-opportunities"><span>Current job opportunities</span></a></li>
+                                                        <li><a href="/council/city-careers/benefits"><span>Employee benefits</span></a></li>
+                                                        <li><a href="/council/city-careers/guide-for-job-applicants"><span>Guide for job applicants</span></a></li>
+                                                        <li><a href="/council/city-careers/tenders-and-expressions-of-interest"><span>Tenders and expressions of interest</span></a></li>  
+                                                </ul>  
+                                            </li>
+                                        <li>
+                                            <a href="/council/budget"><span>Budget</span></a>
+                                            </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </li>  
+        
+</ul>        </div>
+    </div>
+    </div>
+</div>    </div>
+</div>
+
+
+<div class="component container mfp-hide search-modal mfp-hide" id="search-modal">
+    <div class="component-content" >
+ 
+<div id="search-box-app"></div>    </div>
+</div>
+
+ 
+<a name="top" id="top"></a>
+            </div>
+        </div>
+    </header>
+    <!-- /#header -->
+    <!-- #content -->
+    <main>
+
+        <div id="content" class="content grid-flex">
+            <div class="row">
+                
+
+
+
+
+<div class="component container">
+    <div class="component-content" >
+
+<div class="component page-header hero-image">
+    <div class="component-content">
+<div class="page-header__container">
+    <div class="page-header__breadcrumbs">
+        <div class="breadcrumbs"><ul><li class="breadcrumbs__home"><a href="/"><span class="sr-only">Home</span>
+                <?xml version="1.0" encoding="UTF-8"?>
+                <svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 50 38">
+                    <defs>
+                        <style>
+                        .st0 {
+                            fill: none;
+                        }
+                        .st1 {
+                            fill: #3c464c;
+                        }
+                        </style>
+                    </defs>
+                    <path id="bg" class="st0" d="M.5,8.43C.5,4.05,3.84.5,7.95.5h24.46c2.02,0,3.95.87,5.35,2.41l9.63,10.57c2.8,3.07,2.8,7.96,0,11.03l-9.63,10.57c-1.4,1.54-3.34,2.41-5.35,2.41H7.95c-4.12,0-7.45-3.55-7.45-7.93V8.43Z"/>
+                    <path id="outline" class="st1" d="M32.57,1c1.77,0,3.49.78,4.72,2.15l9.83,10.86c2.49,2.75,2.49,7.24,0,9.99l-9.83,10.86c-1.24,1.37-2.96,2.15-4.72,2.15H7.61c-3.64,0-6.61-3.2-6.61-7.14V8.14C1,4.2,3.96,1,7.61,1h24.96M32.57,0H7.61C3.41,0,0,3.65,0,8.14v21.71c0,4.5,3.41,8.15,7.61,8.15h24.96c2.06,0,4.03-.89,5.46-2.48l9.83-10.86c2.86-3.16,2.86-8.17,0-11.33l-9.83-10.86C36.6.89,34.63,0,32.57,0h0Z"/>
+                    <path id="door" class="st1" d="M22,21c-1.1,0-2,.9-2,2v4h4v-4c0-1.11-.9-2-2-2Z"/>
+                    <path id="house" class="st1" d="M25.33,23v4h2.67c1.1,0,2-.9,2-2v-6.08c0-.35-.13-.68-.38-.93l-5.67-6.13c-1-1.08-2.69-1.15-3.77-.15-.05.05-.1.1-.15.15l-5.66,6.13c-.25.25-.39.59-.39.94v6.07c0,1.11.9,2,2,2h2.67v-4c.01-1.82,1.48-3.3,3.25-3.35,1.83-.04,3.4,1.47,3.41,3.35,0,0,.02,0,.02,0Z"/>
+                </svg></a></li><li><a href="/community">Community</a></li><li><a href="/community/community-services-and-facilities">Community services and facilities</a></li></ul></div>
+    </div>
+    <div class="page-header__txt">
+        <div class="page-header__title"><h1>Street maintenance</h1></div>
+        <div class="page-header__synopsis"></div>
+    </div>
+    <div class="page-header__img">
+        
+            <img src="/-/media/Project/COP/COP/COP/Site-files/Top-Level-Images/community_maintenance.jpg?modified=20180716061237&w=1440&hash=5CA879B9491B92D81E2A7F30F4860FF8" alt="" sizes="(max-width: 320px) 320px, (max-width: 480px) 480px, 1440px" srcset="/-/media/Project/COP/COP/COP/Site-files/Top-Level-Images/community_maintenance.jpg?modified=20180716061237&amp;w=320&amp;hash=E0C955FAF15574522BCF5786D67DD5DC 320w,/-/media/Project/COP/COP/COP/Site-files/Top-Level-Images/community_maintenance.jpg?modified=20180716061237&amp;w=480&amp;hash=EFD6F591452139609C3A5E6E2F8CAAB6 480w,/-/media/Project/COP/COP/COP/Site-files/Top-Level-Images/community_maintenance.jpg?modified=20180716061237&amp;w=1440&amp;hash=5CA879B9491B92D81E2A7F30F4860FF8 1440w" class="" />
+        
+    </div>
+</div>    </div>
+</div>    </div>
+</div>
+
+
+<div class="component container grid">
+    <div class="component-content" >
+    </div>
+</div>
+
+
+<div class="component container grid nia">
+    <div class="component-content" >
+
+<div class="component content">
+    <div class="component-content">
+<div class="row__col-md--8 col-left"><div class="field-content"><p class="intro-text">The City of Perth manage and maintain more than $670,000,000 worth of assets within and under the road reserve. </p>
+<h3>Roads</h3>
+<p>Most roads within the city are managed and maintained by the City of Perth. Some roads, including freeways, freeway entries and exits, and Mounts Bay Road (west of the Narrows Bridge) are managed and maintained by Main Roads WA. The City manages 113 kilometres (or 1,030,000m2) of roadway with 95 per cent asphalted. The balance consists of other aesthetic surfaces such as brick paving. The City undertakes condition inspections of roads every three years.</p>
+<h3>Footpaths and kerbs&nbsp;</h3>
+<p>The City manages and maintains over 400,000m<sup>2</sup> of footpaths, 51,000m<sup>2 </sup>driveway crossovers and 150 kilometres of kerbing. The City also manages 43,000m<sup>2</sup> of dual use paths and cycleways while other stakeholders including Main Roads WA and Public Transport Authority manage dual use pathways and cycleways in specific areas such as rail and freeway reserves.&nbsp;</p>
+<p>The City undertakes condition inspections on its footpath and kerb assets every three years. For more information, view the City's policy for <a href="/-/media/Project/COP/COP/COP/Documents-and-Forms/Live-and-Work/Documents/Community-Services-and-Facilities/Policy-203-Footpaths---Upgrading.pdf">Upgrading of footpaths</a>&nbsp;and <a href="/-/media/Project/COP/COP/COP/Documents-and-Forms/Live-and-Work/Documents/Community-Services-and-Facilities/Policy-2010-Vehicle-Crossovers---Specification.pdf">Vehicle crossovers</a>.</p>
+<h3>Stormwater drainage systems&nbsp;</h3>
+<p>The City manages over 117 kilometres of stormwater piping together with 6,507 associated assets including manholes and gully pits. All pits within the city are cleaned at least once per annum. Based on asset age, the City undertakes programmed CCTV inspections of pipes to ensure the network is in good condition and to identify possible risks. The City&rsquo;s Policy Stormwater Drainage Connections can be found in <a href="/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Reports-and-Important-Documents/Policies/Policy-211-Stormwater-Drainage-Connections.pdf">Policy 21.1</a>.</p>
+<h3>Streetlights and switchboards</h3>
+<p>The City manages a wide range of lighting assets including light poles, up-lights, wall lights and bollards along with more than 100 switchboards. Not all street lighting is managed by the City, with large sections owned and managed by other stakeholders including Main Roads WA, Western Power and Public Transport Authority.</p>
+<p>The City undertakes fortnightly fault inspections of streetlights. Faults to assets other than those owned by the City are reported to the relevant authority. Electrical assets are inspected for condition every three years.</p>
+<p>For more information, view the City&rsquo;s <a href="/-/media/Project/COP/COP/COP/Documents-and-Forms/Live-and-Work/Documents/Community-Services-and-Facilities/Policy-207-Lighting_0.pdf">Street lighting policy</a>.</p>
+<h3>Civil structures</h3>
+<p>These incorporate various structures including Jacobs Ladder, Trafalgar Bridge and all jetties within Claisebrook Cove. Bridges, overpasses and underpasses are all condition inspected on various schedules based on construction type and use while jetties are inspected above water every three years and below water every five years.</p>
+<h3>River walls</h3>
+<p>The City currently manages 8,124 metres of hard landscape along the Swan River frontage. Condition inspections are undertaken either every two years or six years, based on the known condition.</p>
+<br /></div>
+<div class="component accordion" data-properties='{&quot;expandOnHover&quot;:false,&quot;expandedByDefault&quot;:false,&quot;speed&quot;:500,&quot;easing&quot;:&quot;swing&quot;,&quot;canOpenMultiple&quot;:true,&quot;canToggle&quot;:true,&quot;isControlEditable&quot;:false}'>
+    <div class="component-content">
+                            <div>
+                <ul class="items">
+                        <li class="item">
+                                <a href="#" class="toggle-header ">
+                                    <div class="label">
+                                        
+<div class="component content">
+    <div class="component-content">
+<div class="field-heading">Graffiti</div>    </div>
+</div>
+                                    </div>
+                                </a>
+                                <div class="toggle-content">
+                                    
+<div class="component content">
+    <div class="component-content">
+<div class="field-content"><p>The City of Perth has a comprehensive Graffiti Management Plan with five focus areas:&nbsp;&nbsp;</p>
+<ul>
+    <li>prevention&nbsp;</li>
+    <li>reporting&nbsp;</li>
+    <li>recording and analysis&nbsp;</li>
+    <li>treatment and rapid removal</li>
+    <li>response and enforcement.&nbsp;</li>
+</ul>
+<p>The whole community can contribute to graffiti management and reduce the impact this criminal offence has on our city.&nbsp;</p>
+<p>The City of Perth remove graffiti from private properties where it is visible from the street, in line with Council policy and procedures.&nbsp;Property owners and managers are asked to remove graffiti where it does not fall under Council policy and procedures.</p>
+<p>Graffiti vandalism is a crime, unsightly and makes people feel unsafe. You can report graffiti online via the <a rel="noopener noreferrer" href="https://www.goodbyegraffiti.wa.gov.au/" target="_blank">Goodbye Graffiti</a> website. This website is an online information service to assist the community with graffiti management and reduction strategies within Western Australia.<br />
+<br />
+If you see anyone committing any act of graffiti vandalism, report it directly to WA Police by calling <a href="tel:131444">131 444</a>.</p></div>    </div>
+</div>
+                                </div>
+                        </li>
+                        <li class="item">
+                                <a href="#" class="toggle-header ">
+                                    <div class="label">
+                                        
+<div class="component content">
+    <div class="component-content">
+<div class="field-heading">Drainage and dewatering</div>    </div>
+</div>
+                                    </div>
+                                </a>
+                                <div class="toggle-content">
+                                    
+<div class="component content">
+    <div class="component-content">
+<div class="field-content"><p>If a proposed building project involves dewatering or has any impact on the City&rsquo;s storm water system then approvals need to be in place prior to commencement of works. The City of Perth can provide specialised advice on these matters to ensure that all drainage and dewatering have been addressed and have the appropriate approvals prior to the issue of a Building Permit.</p>
+<h3>City of Perth drainage connection guidelines&nbsp; </h3>
+<p>Disposal of stormwater generated on properties shall be as follows:&nbsp;</p>
+<p>1. Stormwater to be retained on site.</p>
+<p>2. Where (1) above is not possible, an approved onsite detention system must be provided prior to connection to the City&rsquo;s drainage system.</p>
+<p><span style="white-space: pre;">	</span>2.1 If exceptional circumstances exist where stormwater cannot be detained onsite then direct disposal to the City&rsquo;s drainage system may be approved.</p>
+<p><span style="white-space: pre;">	</span>2.2 If an adjoining street drainage system does not exist, or where the existing system is not capable of handling the flow from the property, an application may be made by the owner of the property for an extension or upgrading of the City&rsquo;s stormwater system.</p>
+<p><span style="white-space: pre;">	</span>2.3 Water to be discharged to the City&rsquo;s drains must be adequately treated onsite to comply with the requirements of the Manual for Stormwater Management Manual for Western Australia as published by the Department of Water 2004-2007.</p>
+<p><span style="white-space: pre;">	</span>2.4 The cost of connecting onsite drainage to the City's drainage system shall be the responsibility of the owner of the property being connected, including the cost of any necessary extensions or upgrading to the City's drainage system.&nbsp;</p>
+<h3>Onsite detention systems </h3>
+<p>Onsite detention systems are used to counteract the effects of development within a catchment by reducing the peak discharge resulting from storms. This is done by storing the stormwater onsite and slowly releasing it to the street drainage system. Onsite detention systems are installed in conjunction with property development and building works. The construction and maintenance of these systems is the responsibility of the property owner.</p>
+<h3>Design criteria</h3>
+<p>There are accepted criteria for the design of onsite detention systems to reduce the peak run-off rate from the developed site. The system is normally designed to cater for a high intensity, short duration, once-in-50-year storm. Storage is used to reduce the outflow rate to that which would have been produced by a longer, but lower intensity once-in-20-year storm on the original undeveloped property. However, this premise is not based on inner city areas and it is considered that adequate provision should be made to cater for a once-in-100-year storm. </p>
+<p>In designing onsite detention systems, consulting engineers may use the limiting criteria given or may undertake a detailed analysis of the relevant catchment system. The criteria for storage is meant as a guide only and would be the minimum that the City would accept in approving detention systems. In the case of high rise buildings, it would be advisable to make allowance in designing the storage tanks, for the equivalent extra property area created by the facade. </p>
+<p>It should be noted that provision may be made for an overflow from the detention system to the road drainage system to provide some relief from a larger storm than these criteria allow or from temporary problems in storage systems. Therefore, the allowable site discharge should be set at 0.12 cubic metres/second per hectare or 120 litres/second per hectare.</p>
+<p>For a 100-year return frequency storm on the developed property the minimum storage required is 184.28 m3/ha. Several catchments were analysed and gave similar results. It is therefore considered that the minimum volume of storage required should be set at 185 cubic metres/hectare.</p>
+<h3>Soakwells</h3>
+<p>Design criteria (Note: This should be used as a guide only to the minimum number of soakwells and the city takes no responsibility for drainage based on these guidelines). </p>
+<p>The design method is based on the basic concept that sumps function by providing temporary storage. While inflow (stormwater runoff) arrives at a high rate, outflow (soakage) occurs at a slower rate. The design method consists of developing very simple inflow and outflow hydrographs, integrating these and determining the difference between them to give the required storage volume.</p>
+<p>Shallow Water Table (maximum height of water table less than 1 metre below bottom of soakwell).&nbsp;</p>
+<p>1000 sqm runoff requires 31.99 sqm soakage area in Perth sand.&nbsp;<br />
+Seven soakwells (1.8 diameter and 1.8 depth).&nbsp;</p>
+<p>Deep Water Table (maximum height of water table more than 1 metre below bottom of soakwell).&nbsp;<br />
+1000 sqm runoff requires 22.85sqm soakage area in Perth sand.&nbsp;<br />
+Five soakwells (1.8 diameter and 1.8 depth).&nbsp;</p>
+<p>Excessive storm conditions can cause flooding therefore an overflow pipe may be required.&nbsp;</p>
+<p>Soakwell calculation is based on slotted side soakwells and assuming that soakage area is the base area plus 25 per cent of the side walls area. (It is assumed soakwells has an open base). Additional soakwells may be required in the case of high rise developments. Also, please note that optimal soakage will only occur if the soakwells are regularly maintained.&nbsp;</p>
+<p>Note: The City encourages the recycling of the storm water. Where possible, recharging the groundwater system is encouraged.&nbsp;</p>
+<h3>Dewatering&nbsp;</h3>
+<p>Dewatering during winter months is not recommended. All dewatering applications must demonstrate that drainage network is not negatively impacted. &nbsp;</p>
+<p>All dewatering applications must include:&nbsp;</p>
+<ul>
+    <li>Written approval from the Department of Water and Department of Parks and Wildlife.&nbsp;</li>
+    <li>Construction Management Plan (lodged with Building License).&nbsp;</li>
+    <li>Dewatering Impact Report. </li>
+    <li>Demonstrated compliance with Swan River Trust Policy SRT/DE6.&nbsp;</li>
+</ul>
+<p>All complex dewatering applications will be referred to the Construction Unit for review and approval.&nbsp;</p></div>    </div>
+</div>
+                                </div>
+                        </li>
+                        <li class="item">
+                                <a href="#" class="toggle-header ">
+                                    <div class="label">
+                                        
+<div class="component content">
+    <div class="component-content">
+<div class="field-heading">Onsite detention systems</div>    </div>
+</div>
+                                    </div>
+                                </a>
+                                <div class="toggle-content">
+                                    
+<div class="component content">
+    <div class="component-content">
+<div class="field-content"><p>Onsite detention systems are used to counteract the effects of development within a catchment by reducing the peak discharge resulting from storms. This is done by storing the stormwater onsite and slowly releasing it to the street drainage system. Onsite detention systems are installed in conjunction with property development and building works. The construction and maintenance of these systems is the responsibility of the property owner.</p></div>    </div>
+</div>
+                                </div>
+                        </li>
+                        <li class="item">
+                                <a href="#" class="toggle-header ">
+                                    <div class="label">
+                                        
+<div class="component content">
+    <div class="component-content">
+<div class="field-heading">Design criteria</div>    </div>
+</div>
+                                    </div>
+                                </a>
+                                <div class="toggle-content">
+                                    
+<div class="component content">
+    <div class="component-content">
+<div class="field-content"><p>There are accepted criteria for the design of onsite detention systems to reduce the peak run-off rate from the developed site. The system is normally designed to cater for a high intensity, short duration, once-in-50-year storm. Storage is used to reduce the outflow rate to that which would have been produced by a longer, but lower intensity once-in-20-year storm on the original undeveloped property. However, this premise is not based on inner city areas and it is considered that adequate provision should be made to cater for a once-in-100-year storm.</p>
+<p>In designing on-site detention systems, consulting engineers may use the limiting criteria given or may undertake a detailed analysis of the relevant catchment system. The criteria for storage is meant as a guide only and would be the minimum that the City would accept in approving detention systems. In the case of high rise buildings, it would be advisable to make allowance in designing the storage tanks, for the equivalent extra property area created by the facade.</p>
+<p>It should be noted that provision may be made for an overflow from the detention system to the road drainage system to provide some relief from a larger storm than these criteria allow or from temporary problems in storage systems.</p>
+<p>Therefore, the allowable site discharge should be set at 0.12 cubic metres/second per hectare or 120 litres/second per hectare.</p>
+<p>For a 100-year return frequency storm on the developed property: </p>
+<p>The minimum storage required for these conditions is 184.28 m3/ha. Several catchments were analysed and gave similar results.</p>
+<p>It is therefore considered that the minimum volume of storage required should be set at 185 cubic metres/hectare.</p></div>    </div>
+</div>
+                                </div>
+                        </li>
+                        <li class="item">
+                                <a href="#" class="toggle-header ">
+                                    <div class="label">
+                                        
+<div class="component content">
+    <div class="component-content">
+<div class="field-heading">Soakwells</div>    </div>
+</div>
+                                    </div>
+                                </a>
+                                <div class="toggle-content">
+                                    
+<div class="component content">
+    <div class="component-content">
+<div class="field-content"><h4>Design Criteria</h4>
+<p> (Note: This should be used as a guide only to the minimum number of soakwells and the city takes no responsibility for drainage based on these guidelines).</p>
+<p>The design method is based on the basic concept that sumps function by providing temporary storage. While inflow (stormwater runoff) arrives at a high rate, outflow (soakage) occurs at a slower rate.</p>
+<p>The design method consists of developing very simple inflow and outflow hydrographs, integrating these and determining the difference between them to give the required storage volume.</p>
+<p><strong>Shallow Water Table</strong> (maximum height of water table less than 1 metre below bottom of soakwell).</p>
+<ul>
+    <li>1000m<sup>2</sup> runoff requires 31.99m<sup>2</sup> soakage area in Perth Sand.</li>
+    <li>7 soakwells (1.8 diameter and 1.8 depth).</li>
+</ul>
+<p><strong>Deep Water Table</strong> (maximum height of water table more than 1 metre below bottom of soakwell).</p>
+<ul>
+    <li>1000m<sup>2</sup> runoff requires 22.85m<sup>2</sup> soakage area in Perth Sand.</li>
+    <li>5 soakwells (1.8 diameter and 1.8 depth).</li>
+</ul>
+<p>Excessive storm conditions can cause flooding therefore an overflow pipe may be required.</p>
+<p>Soakwell calculation is based on slotted side soakwells and assuming that soakage area is the base area plus 25% of the side walls area. (It is assumed soakwells has an open base)</p>
+<p>Additional soakwells may be required in the case of high rise developments. Also, please note that optimal soakage will only occur if the soakwells are regularly maintained.</p>
+<p>Note: City encourages the recycling of the storm water. Where possible, re charging the groundwater system is encouraged.</p></div>    </div>
+</div>
+                                </div>
+                        </li>
+                        <li class="item">
+                                <a href="#" class="toggle-header ">
+                                    <div class="label">
+                                        
+<div class="component content">
+    <div class="component-content">
+<div class="field-heading">Dewatering</div>    </div>
+</div>
+                                    </div>
+                                </a>
+                                <div class="toggle-content">
+                                    
+<div class="component content">
+    <div class="component-content">
+<div class="field-content"><p>Dewatering during winter months is not recommended. All dewatering applications must demonstrate that drainage network is not negatively impacted.&nbsp;</p>
+<p>All dewatering applications must include:</p>
+<ul>
+    <li>Written approval from the Department of Water and Department of Park and Wildlife.</li>
+    <li>Construction Management Plan (lodged with Building License).</li>
+    <li>Dewatering Impact Report.</li>
+    <li>Demonstrated compliance with Swan River Trust Policy SRT/DE6.</li>
+</ul>
+<p>All complex dewatering applications will be referred to the Construction Unit for review and approval.</p></div>    </div>
+</div>
+                                </div>
+                        </li>
+                </ul>
+            </div>
+    </div>
+</div>
+</div><div class="row__col-md--1"></div><div class="row__col-md--3 col-right"><div class="resource-links resource-links-docs"></div></div>    </div>
+</div>    </div>
+</div>
+
+
+<div class="component container">
+    <div class="component-content" >
+
+
+
+<div class="component container grid">
+    <div class="component-content" >
+
+<div class="component nav-panel-wrapper clearfix">
+    <div class="component-content">
+
+
+
+                <a href="https://perth.wa.gov.au/community/community-services-and-facilities/health-and-wellbeing" class="nav-panel nav-panel-prev">
+                
+
+<span class="nav-panel__step"></span>
+<div class="nav-panel__container">
+    <span class="nav-panel__content">
+        <span class="nav-panel__title">Health and wellbeing</span>
+    </span>
+</div>
+                </a>
+                <a href="https://perth.wa.gov.au/community/community-services-and-facilities/security-and-surveillance" class="nav-panel nav-panel-next">
+                
+
+<span class="nav-panel__step"></span>
+<div class="nav-panel__container">
+    <span class="nav-panel__content">
+        <span class="nav-panel__title">Safety and surveillance</span>
+    </span>
+</div>
+                </a>
+
+
+    </div>
+</div>
+
+
+    </div>
+</div>
+
+<div class="component snippet">
+    <div class="component-content">
+            <div class="snippet-inner">
+                <div class="snippet-container">
+
+
+
+<div class="snippet">
+</div>
+                </div>
+            </div>
+    </div>
+</div>
+    </div>
+</div>
+
+ 
+<button class="btn--back-to-top"><span class="sr-only">Back to </span>Top</button>
+            </div>
+        </div>
+    </main>
+    <!-- /#content -->
+    <!-- #footer -->
+    <footer>
+        <div id="footer" class="footer grid-flex">
+            <div class="row">
+                
+
+
+
+
+<div class="component container footer__container" id="footer">
+    <div class="component-content" >
+
+
+<div class="component image file-type-icon-media-link footer__logo">
+    <div class="component-content">
+<a title="City of Perth" href="/"><img src="/-/media/Project/COP/COP/COP/Assets/Logos/City-of-Perth-Logos/logo-cop-footer.svg?h=196&amp;iar=0&amp;w=80&amp;hash=94424E908312F571421B4281164F8170" alt="City of Perth" width="80" height="196" data-variantitemid="{7C6BEA67-1284-41A9-8BDC-383E340A3B08}" data-variantfieldname="Image" /></a>    </div>
+</div>
+
+
+    <div class="component rich-text footer__need-help">
+        <div class="component-content">
+        <!-- HIIIII1111 ----> 
+<h2>Need Help?</h2>
+<h3>Customer service</h3>
+<ul>
+    <li><a href="tel:0894613333">(08) 9461 3333</a></li>
+    <li><a href="/cdn-cgi/l/email-protection#f39a9d959cdd909a878ab3909a878a9c95839681879bdd8492dd949c85dd9286"><span class="__cf_email__" data-cfemail="325b5c545d1c515b464b72515b464b5d54425740465a1c45531c555d441c5347">[email&#160;protected]</span></a></li>
+    <li>
+    <a href="https://www.google.com.au/maps/dir//City+of+Perth,+Council+House,+27+St+Georges+Terrace,+Perth+WA+6000/@-31.9567637,115.856385,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x2a32bb29a5ec1db7:0xc805b6eb17146df2!2m2!1d115.8608147!2d-31.9566575">Council House<br />
+    27 St Georges Tce<br />
+    Perth WA 6000</a>
+    </li>
+</ul>        </div>
+    </div>
+
+
+
+<div class="component container footer__quicklinks">
+    <div class="component-content" >
+
+
+    <div class="component rich-text">
+        <div class="component-content">
+        <!-- HIIIII1111 ----> 
+<h2>Quick Links</h2>        </div>
+    </div>
+
+<div class="component link-list position-center">
+    <div class="component-content">
+
+
+                            <ul>
+                    <li class="item0 odd first">
+<div class="field-link"><a data-variantfieldname="Link" href="/council/city-careers/current-job-opportunities" data-variantitemid="{AF9C85CE-4467-459A-813C-F070E41C2183}">Careers</a></div>                    </li>
+                    <li class="item1 even">
+<div class="field-link"><a data-variantfieldname="Link" href="/council/city-careers" data-variantitemid="{0E5F896A-42DD-4D72-BEF7-AA7C364D230E}">Work with us</a></div>                    </li>
+                    <li class="item2 odd">
+<div class="field-link"><a data-variantfieldname="Link" href="/privacy" data-variantitemid="{14758F68-7EF4-494C-BC08-4B44E0BAB47C}">Information Governance Privacy and Personal Information</a></div>                    </li>
+                    <li class="item3 even">
+<div class="field-link"><a data-variantfieldname="Link" href="/contact" data-variantitemid="{77B4C4A0-667F-4A0A-844D-385BEC47B7E1}">Contact Us</a></div>                    </li>
+                    <li class="item4 odd">
+<div class="field-link"><a data-variantfieldname="Link" href="/businesses" data-variantitemid="{FE53DCAF-C0C3-4222-AE16-BCCB9AE6AE47}">Business</a></div>                    </li>
+                    <li class="item5 even">
+<div class="field-link"><a data-variantfieldname="Link" target="target=_blank" title="business directory" href="https://www.visitperth.com/business-directory" data-variantitemid="{1A4C4F52-7203-42AD-9B46-F93B34813EEB}">Business directory</a></div>                    </li>
+                    <li class="item6 odd last">
+<div class="field-link"><a data-variantfieldname="Link" href="/council/staff" data-variantitemid="{CA1E3D5F-0D64-428D-BDCB-D39D23681F66}">Staff Portal</a></div>                    </li>
+            </ul>
+    </div>
+</div>
+    </div>
+</div>
+
+
+<div class="component container footer__other-sites">
+    <div class="component-content" >
+
+
+    <div class="component rich-text footer-logos">
+        <div class="component-content">
+        <!-- HIIIII1111 ----> 
+<h2>Our Other Sites</h2>
+<a rel="noopener noreferrer" href="https://www.cityofperthparking.com.au/" target="_blank"><img alt="" src="/-/media/Project/COP/COP/COP/Assets/Logos/City-of-Perth-Logos/cpp_parking_black.svg?modified=20220318031746" /></a><a rel="noopener noreferrer" href="https://www.visitperth.com" target="_blank"><img alt="" height="46" width="138" src="/-/media/Project/COP/COP/COP/Assets/Logos/City-of-Perth-Logos/PerthLogo_RGB-Black.png?h=46&amp;w=138&amp;hash=4A47DE910BA3907790ECE2F4F3057109" /></a>        </div>
+    </div>
+
+<div class="component link-list footer-social-links">
+    <div class="component-content">
+
+
+                            <ul>
+                    <li class="item0 odd first">
+<div class="field-link"><a class="tw" data-variantfieldname="Link" target="_blank" rel="noopener noreferrer" href="https://twitter.com/CityofPerth" data-variantitemid="{61D17EFC-61E9-416A-8D93-F698A3CEF3C8}">Twitter</a></div>                    </li>
+                    <li class="item1 even">
+<div class="field-link"><a class="linkedin" data-variantfieldname="Link" target="_blank" rel="noopener noreferrer" href="https://au.linkedin.com/company/city-of-perth" data-variantitemid="{188BB694-48BD-4887-A9A3-1E65DC61CF0E}">Linkedin</a></div>                    </li>
+                    <li class="item2 odd">
+<div class="field-link"><a class="ig" data-variantfieldname="Link" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/cityofperth" data-variantitemid="{A422ACD0-DBFE-4E9F-86F7-D13B2C0D85F8}">Instagram</a></div>                    </li>
+                    <li class="item3 even">
+<div class="field-link"><a class="yt" data-variantfieldname="Link" target="_blank" title="Follow us on YouTube" rel="noopener noreferrer" href="https://www.youtube.com/user/CityOfPerthWA" data-variantitemid="{1F957765-58C5-41A7-8602-4736B4E4E0AD}">YouTube</a></div>                    </li>
+                    <li class="item4 odd last">
+<div class="field-link"><a class="fb" data-variantfieldname="Link" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/CityofPerth/" data-variantitemid="{15738487-5301-4F8B-85F7-76EEBAEA7B43}">Facebook</a></div>                    </li>
+            </ul>
+    </div>
+</div>
+
+<div class="component link-list footer-terms">
+    <div class="component-content">
+
+
+                            <ul>
+                    <li class="item0 odd first">
+<div class="field-link"><a data-variantfieldname="Link" href="#" data-variantitemid="{384A0A8F-7CFA-416A-8205-5CD01853B0FB}">ABN: 83 780 118 628</a></div>                    </li>
+                    <li class="item1 even last">
+<div class="field-link"><a data-variantfieldname="Link" href="/website-use-and-collection-notice" data-variantitemid="{987A6863-E7BE-4694-9005-BEF2F3A47930}">Terms and Conditions</a></div>                    </li>
+            </ul>
+    </div>
+</div>
+    </div>
+</div>
+
+    <div class="component rich-text footer__acknowledgement">
+        <div class="component-content">
+        <!-- HIIIII1111 ----> 
+<h2>Acknowledgement of Country</h2>
+<p>The City of Perth acknowledges the Traditional Custodians of the Land we are situated on, the Whadjuk people of the Nyoongar nation and Aboriginal people from other Lands.</p>
+<p>We celebrate the continuing traditions, living culture, and the spiritual connection to Boorloo (Perth) and the Derbarl Yerrigan (Swan River).</p>
+<p>We offer our respects to Elders past and present.</p>
+<br />
+<h2>Cultural Sensitivity Warning</h2>
+<p>Aboriginal and Torres Strait Islander people are respectfully advised that this website contains names, images, voices and videos of deceased persons.</p>        </div>
+    </div>
+    </div>
+</div>
+
+                    
+                        <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="/sitecore modules/Web/COPModules/site-search/assets/index.js?v=639300003028906533"></script>
+                    
+                
+                    <link href="/sitecore modules/Web/COPModules/site-search/assets/index.css?v=639300003028627411" rel="stylesheet" />
+                
+                
+                    
+                
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- /#footer -->
+</div>
+
+
+<!-- /#wrapper -->
+
+    
+
+
+
+
+
+
+                
+                    <script src="/dist/cityofperth/js/main.min.js"></script>
+                
+
+
+    <!-- /#wrapper -->
+
+    
+    
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a713961a2b0b0d10',t:'MTc5ODQ5MjU4OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a713961a2b0b0d10',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
