@@ -13,7 +13,7 @@
   kind: reported_demand
   method: Read from the text ('circa 4.600 richieste') and the 2020 bar of Figure 1; Figure 1 plus Figure 2 for
     each year from 2016 to 2020 gives a value printed in Figure 5.
-  confidence: provisional
+  confidence: supported
   caveats: Counts what residents filed, not the state of the roads; claims depend on traffic, awareness of the procedure
     and the chance of payment. Compiled by the city's public services oversight agency (ACoS) from the city's annual
     accounts (rendiconto di gestione); the study was published in April 2022. The text gives the figure as approximate.
@@ -30,7 +30,7 @@
   period: 2019
   kind: reported_demand
   method: Read from the text ('massimo nel 2019 (5,400)') and the 2019 bar of Figure 1.
-  confidence: provisional
+  confidence: supported
   caveats: Counts what residents filed, not the state of the roads; claims depend on traffic, awareness of the procedure
     and the chance of payment. Compiled by the city's public services oversight agency (ACoS) from the city's annual
     accounts (rendiconto di gestione); the study was published in April 2022. A rounded figure, as are the other
@@ -46,7 +46,7 @@
   period: 2020
   kind: reported_demand
   method: Read from the text ('si attesta a 2,712 nel 2020') and the 2020 bar of Figure 2.
-  confidence: provisional
+  confidence: supported
   caveats: Counts what residents filed, not the state of the roads; claims depend on traffic, awareness of the procedure
     and the chance of payment. Compiled by the city's public services oversight agency (ACoS) from the city's annual
     accounts (rendiconto di gestione); the study was published in April 2022. The report says the rise from 2019
@@ -63,7 +63,7 @@
   period: 2015
   kind: reported_demand
   method: Read from the text ('picco di denunce raggiunto nel 2015 (3,615)') and the 2015 bar of Figure 2.
-  confidence: provisional
+  confidence: supported
   caveats: Counts what residents filed, not the state of the roads; claims depend on traffic, awareness of the procedure
     and the chance of payment. Compiled by the city's public services oversight agency (ACoS) from the city's annual
     accounts (rendiconto di gestione); the study was published in April 2022.
@@ -80,7 +80,7 @@
   kind: reported_demand
   method: The 2016 bar of Figure 1 (4,000) plus the 2016 bar of Figure 2 (2,844); the sum is the value printed for
     Roma Capitale in Figure 5 for 2016.
-  confidence: provisional
+  confidence: supported
   caveats: Counts what residents filed, not the state of the roads; claims depend on traffic, awareness of the procedure
     and the chance of payment. Compiled by the city's public services oversight agency (ACoS) from the city's annual
     accounts (rendiconto di gestione); the study was published in April 2022. Adds requests for information on the
@@ -99,7 +99,7 @@
   kind: reported_demand
   method: The 2020 bar of Figure 1 (4,600) plus the 2020 bar of Figure 2 (2,712); the sum is the value printed for
     Roma Capitale in Figure 5 for 2020.
-  confidence: provisional
+  confidence: supported
   caveats: Counts what residents filed, not the state of the roads; claims depend on traffic, awareness of the procedure
     and the chance of payment. Compiled by the city's public services oversight agency (ACoS) from the city's annual
     accounts (rendiconto di gestione); the study was published in April 2022. Adds requests for information on the
@@ -133,7 +133,7 @@
   kind: reported_demand
   method: Read from the text ('Nel 2021, a ADIR sono pervenute 1,199 denunce di sinistro') and the 2021 ADIR bar
     of Figure 5.
-  confidence: provisional
+  confidence: supported
   caveats: Claims reach the insurer only after the city's own review, sometimes years after the event, so a year's
     count does not match that year's claims to the city. Counts claims, not road condition. Compiled by the city's
     public services oversight agency (ACoS) from the city's annual accounts (rendiconto di gestione); the study

@@ -68,3 +68,7 @@ These are leads only; none was listed or fetched in this run.
 - The city's annual accounts (rendiconto di gestione), which the agency names as the source of the claim counts, for years after 2020.
 - Any survey of the main network's surface that the infrastructure department or its contractors run under the framework agreements.
 - The single reporting system's own statistics of road surface reports, by year.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_rome.py`. All eleven claims re-derive from `pdftotext -raw` lines, a different reading from Extract's layout columns. The agency's chart labels come out left to right above each year axis; each total equals both its Figure 5 label and the sum of the Figure 1 and Figure 2 labels for that year, and the insurer's 2021 label is repeated in the text. Seven claims are supported. Four stay provisional: the three from the mayor's report (the administration's own account, read from a trade press copy) and the road surface report count (rounded to thousands, span unclear).
