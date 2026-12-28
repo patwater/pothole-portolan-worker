@@ -65,3 +65,7 @@ Not found in the archives: any pavement condition measure, any count of resident
 - Oslo's own rows in SSB StatBank tables 11816 and 11822, which the KOSTRA page names as its source tables.
 - The budget proposal 2026 PDF, linked from the budget landing page, for Bymiljøetaten's road lines.
 - The Statens vegvesen county road backlog documents, if a fetch path that robots.txt allows exists.
+
+## Assess result (2026-12-28)
+
+`scripts/assess_oslo.py` re-derived both claims through the HTML parser: the patching practice is supported (the agency's own page); the four contract areas stay provisional (stated in a 2019 audit).

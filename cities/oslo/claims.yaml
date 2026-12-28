@@ -12,7 +12,7 @@
   kind: policy
   method: Read from the section 'Hva gjør vi med hull i asfalten?' of the page ('Hull i asfaltdekket lappes fortløpende
     hvis forholdene gjør det mulig').
-  confidence: provisional
+  confidence: supported
   caveats: A stated practice, not a target in days and not a measured repair time. The page also notes that many
     actors resurface municipal roads, including after excavation, and that Sporveien is responsible for tram tracks.
 - source_url: https://www.oslo.kommune.no/politikk/budsjett-regnskap-og-rapportering/rapporter-fra-kommunerevisjonen/rapport-10-2019-vinterdrift-av-veinettet/
