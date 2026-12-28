@@ -5,71 +5,99 @@
   publisher: City of Fort Worth Department of Internal Audit
   source_type: audit
   url: https://www.fortworthtexas.gov/files/assets/public/internal-audit/documents/archived/2018-07-06-street-maintenance-and-repairs-audit.pdf
-  status: listed
+  status: fetched
   notes: 'The internal audit of street maintenance; may give the condition rating and its scale, the share
     of streets in each condition band, pothole response standards and results, and spending. Kinds: measured_condition,
-    response_time, spending, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+    response_time, spending, policy. Listed by Discover 2026-12-26 from web search; not opened. Fetch
+    2026-12-28: HTTP 200, application/pdf, 863578 bytes, final URL https://www.fortworthtexas.gov/files/assets/public/v/5/internal-audit/documents/archived/2018-07-06-street-maintenance-and-repairs-audit.pdf.'
+  retrieved: '2026-12-28'
+  archive: sources/826da35987457daf210dde4dcc2cd3e56f753bb0e4b8838468f7dad885cdded0.pdf
+  robots_checked: true
 - id: fort-worth-audit-street-bridge-improvements-2021
   name: Street and bridge improvements audit report (February 2021)
   publisher: City of Fort Worth Department of Internal Audit
   source_type: audit
   url: https://www.fortworthtexas.gov/files/assets/public/internal-audit/documents/fy2021/2021-2-19-street-and-bridge-improvements-audit-report.pdf
-  status: listed
-  notes: 'An audit of street and bridge improvement projects, probably bond-funded; may give programme spending
-    and delivery against plan. Kinds: spending, program_output. Listed by Discover 2026-12-26 from web search;
-    not opened.'
+  status: fetched
+  notes: 'An audit of street and bridge improvement projects, probably bond-funded; may give programme
+    spending and delivery against plan. Kinds: spending, program_output. Listed by Discover 2026-12-26
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 543565 bytes, final URL
+    https://www.fortworthtexas.gov/files/assets/public/v/2/internal-audit/documents/fy2021/2021-2-19-street-and-bridge-improvements-audit-report.pdf.'
+  retrieved: '2026-12-28'
+  archive: sources/206357d57f5d649f46f621db5066549a908c13ba8bccc28b2c17a2280a5c3092.pdf
+  robots_checked: true
 - id: fort-worth-audit-concrete-restoration-2021
   name: Concrete street restoration audit (February 2021)
   publisher: City of Fort Worth Department of Internal Audit
   source_type: audit
   url: https://www.fortworthtexas.gov/files/assets/public/internal-audit/documents/fy2021/2021-2-19-concrete-street-restoration-audit.pdf
-  status: listed
+  status: fetched
   notes: 'An audit of a concrete street restoration contract; may give lane miles or blocks restored and
-    contract spending. Kinds: program_output, spending. Listed by Discover 2026-12-26 from web search; not
-    opened.'
+    contract spending. Kinds: program_output, spending. Listed by Discover 2026-12-26 from web search;
+    not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 682803 bytes, final URL https://www.fortworthtexas.gov/files/assets/public/v/2/internal-audit/documents/fy2021/2021-2-19-concrete-street-restoration-audit.pdf.'
+  retrieved: '2026-12-28'
+  archive: sources/ef5d2c632d9bd8eee33c5c43bfccbbcd53bc328b0f58bf70f76e8734dec50472.pdf
+  robots_checked: true
 - id: fort-worth-nctcog-street-presentation
   name: Fort Worth street presentation hosted by NCTCOG
   publisher: North Central Texas Council of Governments
   source_type: pavement_report
   url: https://www.nctcog.org/getmedia/be43e90f-e8b8-4b27-b422-da7bd88aecab/FortWorthStreet.pdf
-  status: listed
+  status: unavailable
   notes: 'A Fort Worth file on the regional council''s site that came up for the city''s pavement condition
     index; subject, author and year unconfirmed. May describe the pavement management programme and condition
-    by band. Kinds: measured_condition, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+    by band. Kinds: measured_condition, policy. Listed by Discover 2026-12-26 from web search; not opened.
+    Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: fort-worth-pavement-management-fee
   name: Pavement Management Fee
   publisher: City of Fort Worth Transportation and Public Works
   source_type: agency_page
   url: https://www.fortworthtexas.gov/departments/tpw/pavement_management_fee
-  status: listed
-  notes: 'TPW page on a pavement management fee; may describe the condition rating, the target and the funding
-    gap the fee would close. Kinds: policy, backlog, measured_condition. Listed by Discover 2026-12-26 from
-    web search; not opened.'
+  status: fetched
+  notes: 'TPW page on a pavement management fee; may describe the condition rating, the target and the
+    funding gap the fee would close. Kinds: policy, backlog, measured_condition. Listed by Discover 2026-12-26
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 145774 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/20eaaab9da5f83f5e908f11a02bf29f7e08703c8e05b8d0b1d44f20313d428af.html
+  robots_checked: true
 - id: fort-worth-street-maintenance-fee
   name: Street Maintenance Fee
   publisher: City of Fort Worth Transportation and Public Works
   source_type: agency_page
   url: https://www.fortworthtexas.gov/departments/tpw/street_maintenance_fee
-  status: listed
+  status: fetched
   notes: 'TPW page on the proposed street maintenance fee; may give the network size, condition and the
-    funding need. Kinds: policy, spending, backlog. Listed by Discover 2026-12-26 from web search; not opened.'
+    funding need. Kinds: policy, spending, backlog. Listed by Discover 2026-12-26 from web search; not
+    opened. Fetch 2026-12-28: HTTP 200, text/html, 145774 bytes, final URL https://www.fortworthtexas.gov/departments/tpw/pavement_management_fee.'
+  retrieved: '2026-12-28'
+  archive: sources/9d3ec0544dd0619a1b3c427825d27622ff34f124626b7cf93de1e941e11bd7fe.html
+  robots_checked: true
 - id: fort-worth-council-street-maintenance-fee-june
   name: Street maintenance fee presentation (June 5)
   publisher: City of Fort Worth
   source_type: council_document
   url: https://www.fortworthtexas.gov/files/assets/public/v/1/june_5_street_maintenance_fee.pdf
-  status: listed
+  status: fetched
   notes: 'A council presentation on the street maintenance fee; year unconfirmed. May give condition by
     band, the target share in good condition and the annual funding gap. Kinds: measured_condition, backlog,
-    spending. Listed by Discover 2026-12-26 from web search; not opened.'
+    spending. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf,
+    2076769 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/e266996a786467d743acd95f1509a479117f2925bf195e779fafc633473df590.pdf
+  robots_checked: true
 - id: fort-worth-budget-ws-street-maintenance-funding
   name: Budget work session, update on street maintenance funding and preliminary values
   publisher: City of Fort Worth
   source_type: council_document
   url: https://www.fortworthtexas.gov/files/assets/public/v/1/budget-ws-3-4.-update-on-street-maintenance-funding-and-preliminary-values.rev.2.pdf
-  status: listed
-  notes: 'A budget work session deck on street maintenance funding; date unconfirmed. Kinds: spending, backlog,
-    measured_condition. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'A budget work session deck on street maintenance funding; date unconfirmed. Kinds: spending,
+    backlog, measured_condition. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, application/pdf, 3164303 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/7927040e04e90978f7d5b9fee94aef4469279873db4e6ec2a6b2e4a25252ac17.pdf
+  robots_checked: true
 - id: fort-worth-budget-book-fy2025
   name: FY2025 adopted budget book
   publisher: City of Fort Worth
@@ -78,30 +106,43 @@
   status: listed
   notes: 'The adopted FY2025 budget; the Transportation and Public Works section may carry street maintenance
     spending and performance measures such as lane miles treated, potholes repaired and repair time. Kinds:
-    spending, program_output, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+    spending, program_output, response_time. Listed by Discover 2026-12-26 from web search; not opened.
+    Fetch 2026-12-28: ValueError, a temporary network failure; left listed to retry later (attempt 1 of
+    3).'
 - id: fort-worth-bond-2022-summary
   name: 2022 bond program summary list of projects (March 2022)
   publisher: City of Fort Worth
   source_type: budget
   url: https://www.fortworthtexas.gov/files/assets/public/planning-data-analytics/documents/budget-analysis/fy2022-budget/2022-bond-program-summary-list-projects-3-17-22-final.pdf
-  status: listed
+  status: fetched
   notes: 'The project list of the 2022 bond programme; the street and mobility proposition total and its
     lines. A multi-year programme total, not an annual figure. Kinds: spending. Listed by Discover 2026-12-26
-    from web search; not opened.'
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 831189 bytes, final URL
+    https://www.fortworthtexas.gov/files/assets/public/v/1/the-fwlab/documents/budget/fy2022-budget/2022-bond-program-summary-list-projects-3-17-22-final.pdf.'
+  retrieved: '2026-12-28'
+  archive: sources/4c4a7f07d802f9abb3ebb85d900e565b4e3685cd5a748cd859dc1fb7038ae4dd.pdf
+  robots_checked: true
 - id: fort-worth-tpw-services
   name: Transportation and Public Works services
   publisher: City of Fort Worth Transportation and Public Works
   source_type: agency_page
   url: https://fortworthtexas.gov/departments/tpw/services
-  status: listed
-  notes: 'TPW services page; may describe pothole reporting through MyFW and a repair standard. Kinds: policy,
-    response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'TPW services page; may describe pothole reporting through MyFW and a repair standard. Kinds:
+    policy, response_time. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, text/html, 153343 bytes, final URL https://www.fortworthtexas.gov/departments/tpw/services.'
+  retrieved: '2026-12-28'
+  archive: sources/1c710a2a36a8d5ebe8d9bc4e4d73ca3159ee7fc02b1b28df26e52cebd7529d51.html
+  robots_checked: true
 - id: fort-worth-cbs-potholes-two-days
   name: Fort Worth promises to fix potholes within 2 days (CBS Texas)
   publisher: CBS News Texas
   source_type: other
   url: https://www.cbsnews.com/texas/news/fort-worth-fix-potholes
-  status: listed
-  notes: 'Press on a city pledge to repair reported potholes within two days; date unconfirmed. A lead to
-    the city''s own repair standard. Press only. Kinds: policy, response_time. Listed by Discover 2026-12-26
-    from web search; not opened.'
+  status: fetched
+  notes: 'Press on a city pledge to repair reported potholes within two days; date unconfirmed. A lead
+    to the city''s own repair standard. Press only. Kinds: policy, response_time. Listed by Discover 2026-12-26
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 644702 bytes, final URL https://www.cbsnews.com/texas/news/fort-worth-fix-potholes/.'
+  retrieved: '2026-12-28'
+  archive: sources/7186c19ad4ee288fab136f31fd61bfde01efa77164331431a26786aabd8cb10b.html
+  robots_checked: true
