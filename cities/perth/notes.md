@@ -47,3 +47,25 @@ Open after this run:
 - The financial ratios page may link to a spreadsheet; Fetch takes only the listed page.
 
 No pothole request counts were found; the city's report-an-issue service publishes none in search. Condition may rest on a 2016 baseline and WALGA aggregates.
+
+## Extract result (2026-12-28)
+
+20 claims written by `scripts/extract_perth.py`. Nine of ten sources were archived; the long term financial plan narrative was disallowed by robots.txt at fetch.
+
+- **City documents.** The street maintenance page says the City inspects road condition every three years (policy) but publishes no results. The 2025/26 budget and the 2026/27 budget (in the minutes of the special council meeting of 22 July 2026) give the roads network renewal line and the road infrastructure acquisition line; the 2025/26 road line was amended during the year (5,250,000 in the 2025/26 budget, 6,247,013 as shown in the 2026/27 budget), noted in a caveat. The 2024/25 annual report's asset consumption and asset sustainability ratios cover all assets, not roads.
+- **WALGA Appendix 9, PERTH rows, 2023-24 and 2024-25.** State of the road asset (written down value over replacement value), sealed road sustainability (preservation spending over annual life cycle cost), maintenance and renewal spending, the modelled required preservation spending and the average pavement age. Work categories were checked to sum to the row total, maintenance plus renewal to actual preservation, and the 2024-25 age to the report's text. Row matching guards against the SOUTH PERTH row.
+- **Kinds.** The WALGA asset measures and the City's statutory ratios are written as backlog: they are accounting measures of consumed life or of spending against modelled need, computed from ages, unit costs and depreciation, not condition surveys. No claim is measured_condition.
+
+Not written:
+
+- **2016 Corporate Asset Management Plan.** Roads are rated on a 1 (good) to 5 (failed) scale in a pie chart whose slice labels are not in the text layer, so the percentages cannot be tied to grades. The plan's road quantities and lives are 2016 figures and were left out.
+- **State financial ratios page.** A guideline that defines the ratios; no council figures.
+- **2024/25 report card.** No road figures.
+- **Network length.** The street maintenance page, the annual report and WALGA give slightly different lengths; none is written.
+- **WALGA visual condition survey coverage.** Reported by region only, not for the City.
+
+## Leads for version 2
+
+- The City's current transport or road asset management plan, which would hold the results of the three-yearly condition inspections.
+- The long term financial plan narrative (robots.txt disallowed the archive; check another route the City permits).
+- The City's customer request system, for any published count of road defect reports.
