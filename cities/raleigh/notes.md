@@ -60,3 +60,7 @@ Open after this run: the current pavement condition rating, its scale and survey
 ## Assess result (2026-12-28)
 
 `scripts/assess_raleigh.py` re-derived both claims from `pdftotext -raw` lines, where Raleigh's row is split over five lines, re-adding the awards and halves. Supported (1): the certified street mileage. Provisional (1): the Powell Bill allocation, which is state aid allocated to the city and usable for more than resurfacing, not the city's own spending.
+
+## Draft result (2026-12-28)
+
+`dossier.md` written from the two claims. It says plainly that no condition rating, request count, repair target or city budget figure was archived, explains the Powell Bill allocation as state aid and the certified mileage as the size of the locally maintained network, and lists every refused source. The two archived PDFs were reviewed by hand for personal data: the allocation report is a public table of municipalities with a state office's public contact address; the whitepaper names its university project lead, which the dossier does not repeat.
