@@ -70,3 +70,7 @@ Open questions: whether data.sanjoseca.gov shares the main site's robots.txt ans
 ## Assess result (2026-12-28)
 
 `scripts/assess_san_jose.py` re-derived all 13 claims through the HTML parser, line by line. Supported (4): the county report's annual network PCI for 2023 and 2024, the regional goal, and the Bay Area 2024 average. Provisional (9): the 311 row count (rows of every type, and the page does not say a row is one request) and every figure restated by San Jose Spotlight. None demoted.
+
+## Draft result (2026-12-28)
+
+`dossier.md` written from the 13 claims, every number as a claim marker. It leads with the county report's annual network scores, keeps the regional average and goal as context only, puts the 311 row count under residents' reports with the disclaimer, and gives the 2021 press figures in one table marked provisional. The list of what could not be found names the robots.txt refusals on the city's and MTC's sites.
