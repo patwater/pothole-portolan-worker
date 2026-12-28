@@ -1,3 +1,5 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: kl-dbkl-annual-report-2022
   name: DBKL Annual Report 2022 (Laporan Tahunan DBKL 2022)
   publisher: Dewan Bandaraya Kuala Lumpur
@@ -6,7 +8,8 @@
   status: listed
   notes: 'City Hall''s annual report, in Malay; may give road length maintained, potholes patched, roads
     resurfaced, complaints handled and road spending. Kinds: program_output, reported_demand, spending.
-    Listed by Discover 2026-12-26 from web search; not opened.'
+    Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: ValueError, a temporary
+    network failure; left listed to retry later (attempt 1 of 3).'
 - id: kl-dbkl-annual-report-2021
   name: DBKL Annual Report 2021 (Laporan Tahunan DBKL 2021)
   publisher: Dewan Bandaraya Kuala Lumpur
@@ -14,81 +17,115 @@
   url: https://www.dbkl.gov.my/files/lt-dbkl-2021_full.pdf.1.3.23.pdf
   status: listed
   notes: 'The previous annual report, for a second year of the same measures. Kinds: program_output, spending.
-    Listed by Discover 2026-12-26 from web search; not opened.'
+    Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: ValueError, a temporary
+    network failure; left listed to retry later (attempt 1 of 3).'
 - id: kl-dbkl-client-charter-2023
   name: DBKL client charter achievement 2023 (Pencapaian Piagam Pelanggan)
   publisher: Dewan Bandaraya Kuala Lumpur
   source_type: council_document
   url: https://www.dbkl.gov.my/files/pencapaian-piagam-pelanggan/pencapaian-piagam-pelanggan-tahun-2023_latest.pdf
-  status: listed
+  status: fetched
   notes: 'City Hall''s report against its client charter; may state the target time to repair reported
     road damage and the share met. Kinds: response_time, policy. Listed by Discover 2026-12-26 from web
-    search; not opened.'
+    search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 375522 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/50f5749e31bc9f6397467b719f8c3e1909076baff37ef06a87addcda87fd7744.pdf
+  robots_checked: true
 - id: kl-dbkl-client-charter-h1-2024
   name: DBKL client charter achievement, first half of 2024
   publisher: Dewan Bandaraya Kuala Lumpur
   source_type: council_document
   url: https://www.dbkl.gov.my/files/pencapaian-piagam-pelanggan/pencapaian-setengah-tahun-2024.pdf
-  status: listed
+  status: fetched
   notes: 'The half-year client charter report, for a later period of the same measures. Kinds: response_time.
-    Listed by Discover 2026-12-26 from web search; not opened.'
+    Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf,
+    340414 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/c0f94b838c5eb40601bd002ca9af76905e4a76da4eb13af649f0103b95bb4ab2.pdf
+  robots_checked: true
 - id: kl-dbkl-budget-speech-2025
   name: DBKL 2025 budget speech (Ucapan Belanjawan 2025)
   publisher: Dewan Bandaraya Kuala Lumpur
   source_type: budget
   url: https://www.dbkl.gov.my/files/arkib-ucapan-belanjawan-dbkl/ucapan-belanjawan-2025.pdf
-  status: listed
+  status: fetched
   notes: 'The mayor''s budget speech; may give allocations for road maintenance and resurfacing. Kinds:
-    spending, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+    spending, program_output. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, application/pdf, 354260 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/243804cb9e311418ce492bbcf65f8c90a459c0a5c28c97f5cbbee3bf05879212.pdf
+  robots_checked: true
 - id: kl-dbkl-budget-speech-2024
   name: DBKL 2024 budget speech (Ucapan Belanjawan 2024)
   publisher: Dewan Bandaraya Kuala Lumpur
   source_type: budget
   url: https://www.dbkl.gov.my/files/arkib-ucapan-belanjawan-dbkl/ucapan-belanjawan-2024.pdf
-  status: listed
+  status: fetched
   notes: 'The previous year''s budget speech, for a second year of allocations. Kinds: spending. Listed
-    by Discover 2026-12-26 from web search; not opened.'
+    by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 216044
+    bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/394e25cfeb26e10d21a2519394c69cd6eed798ff325632d5994806af27c86469.pdf
+  robots_checked: true
 - id: kl-dbkl-strategic-plan-2021-2030
   name: DBKL Strategic Plan 2021 to 2030, 2024 revision
   publisher: Dewan Bandaraya Kuala Lumpur
   source_type: other
   url: https://www.dbkl.gov.my/files/buku-psdbkl-2021-2030-(pindaan-tahun-2024).pdf
-  status: listed
+  status: fetched
   notes: 'City Hall''s strategic plan; may set key performance indicators for road maintenance and complaint
-    handling. Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened.'
+    handling. Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, application/pdf, 3901733 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/f76aba86620d79c5f8a9ffa30b1b635c78f3fab4c0a3533ca0427a4c1210598a.pdf
+  robots_checked: true
 - id: kl-bernama-myjalan-14000
   name: Over 14,000 complaints received via MyJalan app so far
   publisher: Bernama
   source_type: other
   url: https://www.bernama.com/en/general/news.php?id=2291206
-  status: listed
+  status: fetched
   notes: 'The national news agency''s report of the Works Ministry''s road damage app counts; national,
-    not Kuala Lumpur, unless it breaks figures down. Journalism: a lead only. Kinds: reported_demand. Listed
-    by Discover 2026-12-26 from web search; not opened.'
+    not Kuala Lumpur, unless it breaks figures down. Journalism: a lead only. Kinds: reported_demand.
+    Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html,
+    63785 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/ec002863e1ee6c7fdbdd0c1ac8faba4c4e8ff80117e15f238abcd8da64222dac.html
+  robots_checked: true
 - id: kl-star-myjalan-24-hours
   name: Authorities must fix potholes reported via MyJalan app in 24 hours
   publisher: The Star
   source_type: other
   url: https://www.thestar.com.my/news/nation/2025/08/06/authorities-must-fix-potholes-reported-via-myjalan-app-in-24-hours-says-ahmad-maslan
-  status: listed
+  status: fetched
   notes: 'Press report of the Works Ministry''s 24-hour repair target for potholes reported on the app,
     in August 2025. Journalism: a lead to an official statement. Kinds: policy, response_time. Listed
-    by Discover 2026-12-26 from web search; not opened.'
+    by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 419390
+    bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/ee833941515970eec5fca85362927ba3e3bd120e503e665e347859f48d4dd9b5.html
+  robots_checked: true
 - id: kl-sun-dbkl-whatsapp-complaints
   name: DBKL receives 1,224 complaints via potholes complaint WhatsApp
   publisher: The Sun
   source_type: other
   url: https://www.thesundaily.my/home/dbkl-receives-1224-complaints-via-potholes-complaint-whatsapp-YE6897166
-  status: listed
+  status: fetched
   notes: 'Press report of complaints to City Hall''s pothole WhatsApp channel; the period is to be read
     from the article. Journalism: a lead only. Kinds: reported_demand. Listed by Discover 2026-12-26 from
-    web search; not opened.'
+    web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 7939 bytes, final URL https://thesun.my/home/dbkl-receives-1224-complaints-via-potholes-complaint-whatsapp-YE6897166/.'
+  retrieved: '2026-12-28'
+  archive: sources/7fbf760e7f332bd46ae890e28d3c1eca0143f0dd89234bc7e4aae855c832414a.html
+  robots_checked: true
 - id: kl-malaymail-resurface-59km
   name: DBKL to resurface 59km of KL roads in RM100m project
   publisher: Malay Mail
   source_type: other
   url: https://www.malaymail.com/amp/news/malaysia/2026/08/20/dbkl-to-resurface-59km-of-kl-roads-in-rm100m-project/231974
-  status: listed
+  status: fetched
   notes: 'Press report of a City Hall resurfacing programme from 2026; a lead to the official announcement.
     Journalism: a lead only. Kinds: program_output, spending. Listed by Discover 2026-12-26 from web search;
-    not opened.'
+    not opened. Fetch 2026-12-28: HTTP 200, text/html, 40632 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/340975e7093c635ae25a539d31dc1b3984ec6a664e3439a81b2d0674fc820f86.html
+  robots_checked: true
