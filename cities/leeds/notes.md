@@ -56,3 +56,7 @@ Twenty-five claims written by scripts/extract_leeds.py, all provisional, and two
 - DfT tables RDC0120 and RDC0130 (ODS), for Leeds's red shares on the national series, as the London dossier read them.
 - The 2024 scrutiny board review of the highway maintenance strategy, for measured repair performance against the category targets and the backlog.
 - The transparency report's unit costs of permanent and temporary pothole repairs and its funding sources, once sterling is accepted.
+
+## Assess result (2026-12-28)
+
+scripts/assess_leeds.py re-derived all twenty-five claims from html.parser table cells. Fourteen are supported (A and B and C road shares, potholes repaired, the threshold, the Category 2 target, lengths and areas treated); eleven stay provisional (unclassified road shares, the Category 3 target the report states two ways, the news release counts, the 2026-27 plan, the England-wide context).

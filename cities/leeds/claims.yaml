@@ -12,7 +12,7 @@
   kind: measured_condition
   method: 'Read from table A2.1 (A roads) of the September 2026 transparency report: the 2023 row reads 3% red,
     11% amber, 86% green, which sum to 100.'
-  confidence: provisional
+  confidence: supported
   caveats: In 2023 the table puts 11 percent amber and 86 percent green. The report does not say whether the year
     is a calendar year or the end of a financial year or survey period. Red shares are not comparable across road
     classes.
@@ -36,7 +36,7 @@
   kind: measured_condition
   method: 'Read from table A2.1 (A roads) of the September 2026 transparency report: the 2024 row reads 2% red,
     19% amber, 79% green, which sum to 100.'
-  confidence: provisional
+  confidence: supported
   caveats: In 2024 the table puts 19 percent amber and 79 percent green. The report does not say whether the year
     is a calendar year or the end of a financial year or survey period. Red shares are not comparable across road
     classes.
@@ -60,11 +60,11 @@
   kind: measured_condition
   method: 'Read from table A2.1 (A roads) of the September 2026 transparency report: the 2025 row reads 4% red,
     21% amber, 75% green, which sum to 100.'
-  confidence: provisional
+  confidence: supported
   caveats: In 2025 the table puts 21 percent amber and 75 percent green. The report does not say whether the year
     is a calendar year or the end of a financial year or survey period. Red shares are not comparable across road
     classes.
-  condition_index: &id001
+  condition_index:
     name: Road condition red, amber and green categories, as reported to DfT
     scale: 'three categories: green, good condition with no further investigation or treatment required; amber,
       may need maintenance soon; red, poor condition and should be considered for maintenance'
@@ -83,9 +83,16 @@
   period: '2025'
   kind: measured_condition
   method: 'Read from the same 2025 row of table A2.1: 75% green.'
-  confidence: provisional
+  confidence: supported
   caveats: Higher is better on this share, the reverse of a red share. Not comparable across road classes.
-  condition_index: *id001
+  condition_index:
+    name: Road condition red, amber and green categories, as reported to DfT
+    scale: 'three categories: green, good condition with no further investigation or treatment required; amber,
+      may need maintenance soon; red, poor condition and should be considered for maintenance'
+    survey_year: 2025
+    network_share_surveyed: not stated
+    survey_method: SCANNER laser survey of principal, distributor and some unclassified roads every two years (half
+      each year), as the report describes it
 - source_url: https://www.leeds.gov.uk/parking-roads-and-travel/road-improvement-schemes/annual-programme-of-works/highways-maintenance-transparency-report
   retrieved: '2026-12-28'
   archive: sources/b5774bcf5f32db193b618efa3df25223982c606a6af0a992e9dde106cd05a597.html
@@ -98,7 +105,7 @@
   kind: measured_condition
   method: 'Read from table A2.2 (B and C roads) of the September 2026 transparency report: the 2023 row reads 2%
     red, 12% amber, 86% green, which sum to 100.'
-  confidence: provisional
+  confidence: supported
   caveats: In 2023 the table puts 12 percent amber and 86 percent green. The report does not say whether the year
     is a calendar year or the end of a financial year or survey period. Red shares are not comparable across road
     classes.
@@ -122,7 +129,7 @@
   kind: measured_condition
   method: 'Read from table A2.2 (B and C roads) of the September 2026 transparency report: the 2024 row reads 2%
     red, 17% amber, 81% green, which sum to 100.'
-  confidence: provisional
+  confidence: supported
   caveats: In 2024 the table puts 17 percent amber and 81 percent green. The report does not say whether the year
     is a calendar year or the end of a financial year or survey period. Red shares are not comparable across road
     classes.
@@ -146,11 +153,11 @@
   kind: measured_condition
   method: 'Read from table A2.2 (B and C roads) of the September 2026 transparency report: the 2025 row reads 2%
     red, 19% amber, 79% green, which sum to 100.'
-  confidence: provisional
+  confidence: supported
   caveats: In 2025 the table puts 19 percent amber and 79 percent green. The report does not say whether the year
     is a calendar year or the end of a financial year or survey period. Red shares are not comparable across road
     classes.
-  condition_index: &id002
+  condition_index:
     name: Road condition red, amber and green categories, as reported to DfT
     scale: 'three categories: green, good condition with no further investigation or treatment required; amber,
       may need maintenance soon; red, poor condition and should be considered for maintenance'
@@ -169,9 +176,16 @@
   period: '2025'
   kind: measured_condition
   method: 'Read from the same 2025 row of table A2.2: 79% green.'
-  confidence: provisional
+  confidence: supported
   caveats: Higher is better on this share, the reverse of a red share. Not comparable across road classes.
-  condition_index: *id002
+  condition_index:
+    name: Road condition red, amber and green categories, as reported to DfT
+    scale: 'three categories: green, good condition with no further investigation or treatment required; amber,
+      may need maintenance soon; red, poor condition and should be considered for maintenance'
+    survey_year: 2025
+    network_share_surveyed: not stated
+    survey_method: SCANNER laser survey of principal, distributor and some unclassified roads every two years (half
+      each year), as the report describes it
 - source_url: https://www.leeds.gov.uk/parking-roads-and-travel/road-improvement-schemes/annual-programme-of-works/highways-maintenance-transparency-report
   retrieved: '2026-12-28'
   archive: sources/b5774bcf5f32db193b618efa3df25223982c606a6af0a992e9dde106cd05a597.html
@@ -249,7 +263,7 @@
   kind: program_output
   method: Read from section A3.2, 'In 2025/26 20,938 carriageway potholes were repaired', and table B3.2.1, which
     gives the same count; B3.2.2 puts the whole count under reactive repair by temporary methods.
-  confidence: provisional
+  confidence: supported
   caveats: Counts reactive repairs only; the report says planned patching and structural work are measured in kilometres,
     not potholes. It warns that authorities count potholes differently, so counts should not be summed or compared
     across authorities.
@@ -263,7 +277,7 @@
   period: September 2026 report
   kind: policy
   method: 'Read from table B3.1, row ''Pothole (Carriageway)'': minimum threshold ''Greater than 40mm''.'
-  confidence: provisional
+  confidence: supported
   caveats: An intervention threshold, weighed with location in the carriageway, size and nearness to a crossing.
 - source_url: https://www.leeds.gov.uk/parking-roads-and-travel/road-improvement-schemes/annual-programme-of-works/highways-maintenance-transparency-report
   retrieved: '2026-12-28'
@@ -275,7 +289,7 @@
   period: September 2026 report
   kind: policy
   method: Read from section A3.1, 'Category 2 repairs within 7 days', and table B3.1, 'CAT2 - 7 Calendar Days'.
-  confidence: provisional
+  confidence: supported
   caveats: A target, not a measured repair time. Category 1 defects are due by the end of the next working day.
     Some Category 2 and 3 repairs may be reassessed and delayed where a planned scheme is due.
 - source_url: https://www.leeds.gov.uk/parking-roads-and-travel/road-improvement-schemes/annual-programme-of-works/highways-maintenance-transparency-report
@@ -302,7 +316,7 @@
   kind: program_output
   method: 'Read from the 2025-26 row of table B2.1: 34.4km preventative treatment, 48.3km planned structural maintenance,
     32922m2 planned repair and patching.'
-  confidence: provisional
+  confidence: supported
   caveats: Lengths and areas of work done; they are not a measure of condition.
 - source_url: https://www.leeds.gov.uk/parking-roads-and-travel/road-improvement-schemes/annual-programme-of-works/highways-maintenance-transparency-report
   retrieved: '2026-12-28'
@@ -315,7 +329,7 @@
   kind: program_output
   method: 'Read from the 2025-26 row of table B2.1: 34.4km preventative treatment, 48.3km planned structural maintenance,
     32922m2 planned repair and patching.'
-  confidence: provisional
+  confidence: supported
   caveats: Lengths and areas of work done; they are not a measure of condition.
 - source_url: https://www.leeds.gov.uk/parking-roads-and-travel/road-improvement-schemes/annual-programme-of-works/highways-maintenance-transparency-report
   retrieved: '2026-12-28'
@@ -328,7 +342,7 @@
   kind: program_output
   method: 'Read from the 2025-26 row of table B2.1: 34.4km preventative treatment, 48.3km planned structural maintenance,
     32922m2 planned repair and patching.'
-  confidence: provisional
+  confidence: supported
   caveats: Lengths and areas of work done; they are not a measure of condition.
 - source_url: https://www.leeds.gov.uk/parking-roads-and-travel/road-improvement-schemes/annual-programme-of-works/highways-maintenance-transparency-report
   retrieved: '2026-12-28'
