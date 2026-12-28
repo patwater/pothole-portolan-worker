@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en-US">
+<!--<![endif]-->
+<head>
+	<!-- Published by OpenCities, 1.38.1.0 -->
+
+    
+        
+    
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="theme-color" content="#FFFFFF"/>
+    <title>Oklahoma City Council adopts 2026 budget | City of OKC</title>
+	<meta name="generator" content="OpenCities - https://granicus.com/product/opencities" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Using mobile-web-app-capable for now to enable full-screen experience on supported platforms -->
+    <!-- Note: This tag works mainly on Android Chrome. It does NOT enable full-screen mode on iOS Safari. -->
+    <!-- For iOS, the correct tag is: <meta name="apple-mobile-web-app-capable" content="yes"> -->
+    <!-- TODO: Monitor for updated meta tag standards from Apple or other browser vendors -->
+    <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="description" content="On Tuesday, the Oklahoma City Council adopted City Manager Craig Freeman’s 2026 budget." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://www.okc.gov/News-articles/Oklahoma-City-Council-adopts-2026-budget" />
+    <meta property="og:title" content="Oklahoma City Council adopts 2026 budget" />
+    <meta property="og:description" content="On Tuesday, the Oklahoma City Council adopted City Manager Craig Freeman’s 2026 budget." />
+    <meta property="twitter:card" content="summary" />
+    <meta property="twitter:title" content="Oklahoma City Council adopts 2026 budget" />
+    <meta property="twitter:description" content="On Tuesday, the Oklahoma City Council adopted City Manager Craig Freeman’s 2026 budget." />
+    <link rel="canonical" href="https://www.okc.gov/News-articles/Oklahoma-City-Council-adopts-2026-budget" />
+
+    
+    <link rel="icon" type="image/png" href="/files/ocfavicon/City/favicon-48x48.png" sizes="48x48" />
+<link rel="icon" type="image/svg+xml" href="/files/ocfavicon/City/favicon.svg" />
+<link rel="shortcut icon" href="/files/ocfavicon/City/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/files/ocfavicon/City/apple-touch-icon.png" />
+<link rel="manifest" href="/files/ocfavicon/City/site.webmanifest" />
+    <script>
+        (function () {
+            if (window.__UNLOAD_LAZY_PATCH__) return;
+            window.__UNLOAD_LAZY_PATCH__ = true;
+
+            var supportsPageHide = ("onpagehide" in window);
+            var mappedType = supportsPageHide ? "pagehide" : "beforeunload";
+            var nativeAdd = window.addEventListener;
+            var nativeRemove = window.removeEventListener;
+            var unloadMap = null;
+            var patched = false;
+
+            function ensurePatched() {
+                if (patched) return;
+                unloadMap = new WeakMap();
+
+                window.addEventListener = function (type, listener, options) {
+                    if (type === "unload") {
+                        var wrapped = function (evt) {
+                            if (supportsPageHide && evt.persisted) return;
+                            listener.call(this, evt);
+                        };
+                        unloadMap.set(listener, wrapped);
+                        return nativeAdd.call(this, mappedType, wrapped, options);
+                    }
+                    return nativeAdd.call(this, type, listener, options);
+                };
+
+                window.removeEventListener = function (type, listener, options) {
+                    if (type === "unload") {
+                        var wrapped = unloadMap.get(listener);
+                        if (wrapped) {
+                            nativeRemove.call(this, mappedType, wrapped, options);
+                            unloadMap.delete(listener);
+                        }
+                        return;
+                    }
+                    return nativeRemove.call(this, type, listener, options);
+                };
+
+                var orig = null;
+                Object.defineProperty(window, "onunload", {
+                    configurable: true, enumerable: true,
+                    get: function () { return orig; },
+                    set: function (h) {
+                        orig = h;
+                        if (typeof h === "function") window.addEventListener("unload", h);
+                    }
+                });
+                patched = true;
+            }
+
+            window.addEventListener = function (type, listener, options) {
+                if (type === "unload") {
+                    ensurePatched();
+                    return window.addEventListener(type, listener, options);
+                }
+                return nativeAdd.call(this, type, listener, options);
+            };
+
+            window.removeEventListener = function (type, listener, options) {
+                if (type === "unload" && !patched) {
+                    return;
+                }
+                return nativeRemove.call(this, type, listener, options);
+            };
+
+            function patchTelerik() {
+                ensurePatched();
+                var ns = window.RadAjaxNamespace;
+                if (!ns || !ns.EventManager || !ns.EventManager.Add || ns.EventManager.__UnloadPatched) return;
+                var origAdd = ns.EventManager.Add;
+                ns.EventManager.Add = function (el, evtName, handler, clientId) {
+                    if (el === window && evtName === "unload") {
+                        return window.addEventListener("unload", handler);
+                    }
+                    return origAdd.call(this, el, evtName, handler, clientId);
+                };
+                ns.EventManager.__UnloadPatched = true;
+            }
+
+            if (window.RadAjaxNamespace)
+                patchTelerik();
+            else (window.requestIdleCallback || function (cb)
+            {
+                setTimeout(cb, 120);
+            })(patchTelerik);
+        })();
+    </script>
+    <!-- Preconnecting to Google Fonts servers -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Defer Roboto font loading to avoid render-blocking -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const robotoLink = document.createElement('link');
+            robotoLink.rel = 'stylesheet';
+            robotoLink.href = 'https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap';
+            document.head.appendChild(robotoLink);
+        });
+    </script>
+
+    <style>
+        .gm-style, .gm-style * {
+            font-family: 'Roboto', system-ui, -apple-system, "Segoe UI", Arial, sans-serif !important;
+        }
+    </style>
+
+    <script>
+        document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, "js");
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital@0;1&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,0,0" />
+    
+        
+            <script type="text/javascript">
+                window.__oc_flags_ImprovedBreakpointEventHandling = true;
+            </script>
+            
+        
+    
+    
+    
+        <script type="text/javascript">
+            var __metaQueryBreakpoints = {
+                'sc-size-4': '(max-width: 480px)',
+                'sc-size-3': '(min-width: 480px) and (max-width: 768px)',
+                'sc-size-2': '(min-width: 768px) and (max-width: 992px)',
+                'sc-size-1': '(min-width: 992px)'
+            }
+
+            var __ocSizePoints = [
+                { min: 0, name: 'sc-size-4' },
+                { min: 480, name: 'sc-size-3' },
+                { min: 768, name: 'sc-size-2' },
+                { min: 992, name: 'sc-size-1' }
+            ];
+
+        </script>
+    
+
+    <!-- Framework Section -->
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>window.jQuery || document.write('<script src="/files/templates/00000000-0000-0000-0000-000000000000/6eb34e9f-1d8a-4ec7-bffc-4ad826a6791e/v/122/jquery-3.7.1.min.js?seamlessts=639311640269611537" ><\/script>')</script>
+
+    <!--Google Maps API Loader – Improved Version to avoid Warning
+    This script loads the Google Maps JavaScript API using a dynamic and async method.
+    It replaces the old static <script> tag to avoid performance warnings from Google.
+
+    Dynamically creates the <script> tag with loading = async for better performance
+    Builds the API URL with required libraries(places, geometry, marker, geocoding)
+    Uses a Promise and callback(google.maps.__ib__) to confirm when the script is ready
+
+    It Avoids Google’s warning about direct script loading
+    Improves page load speed by loading the API asynchronously-->
+
+    
+    <script src="/files/templates/00000000-0000-0000-0000-000000000000/6eb34e9f-1d8a-4ec7-bffc-4ad826a6791e/v/122/modernizr.custom.710f3bf.js?seamlessts=639311640269611537" defer></script>
+    
+    <!--// End Framework Section -->
+    <!-- OpenCities Section -->
+    <script>
+        var OpenCities = OpenCities || {};
+        OpenCities.Paths = {
+            SiteTemplate: '/files/templates/00000000-0000-0000-0000-000000000000/6eb34e9f-1d8a-4ec7-bffc-4ad826a6791e/v/122/',
+            ThemePath: '/files/templates/00000000-0000-0000-0000-000000000000/6eb34e9f-1d8a-4ec7-bffc-4ad826a6791e/v/122/'
+        };
+    </script>
+    <script src='/ocapi/cbe2ed90-ebbb-42c9-9798-4c73ec6d28b7/en-US/websitesettings.js'></script>
+    <script src="/files/templates/00000000-0000-0000-0000-000000000000/6eb34e9f-1d8a-4ec7-bffc-4ad826a6791e/v/122/oc_head.js?applied=20250626085751"></script>
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/6eb34e9f-1d8a-4ec7-bffc-4ad826a6791e/v/122/oc_grid.css~oc_style.css~oc_wizard_style.css~oc_main.css~oc_forms.css~oc_wizard.css~oc_wizard_menu.css~oc_main_s1.css~oc_wizard_s1.css~oc_wizard_menu_s1.css~oc_grid_s1.css~OcScriptCombine_Minify0?uniqueid=20250626085751" rel="stylesheet" type="text/css">
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/6eb34e9f-1d8a-4ec7-bffc-4ad826a6791e/v/122/client_style.css~client.css~client_menu.css~client_s1.css~client_menu_s1.css~client_forms.css~OcScriptCombine_Minify0?uniqueid=20250626085751" rel="stylesheet" type="text/css">
+    <script>
+(function (BackgroundSettings, $, undefined) {
+    BackgroundSettings.initialise = function () {
+        this.Application = {"CSSSelector":".content-outer-container","EnableFade":false,"MediaType":"image"};
+    };
+} (OpenCities.BackgroundSettings = OpenCities.BackgroundSettings || {}, jQuery));
+OpenCities.BackgroundSettings.initialise();
+</script>
+    
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/6eb34e9f-1d8a-4ec7-bffc-4ad826a6791e/v/122/oc_print.css~client_print.css~OcScriptCombine_Minify0?uniqueid=20250626085751" rel="stylesheet" type="text/css" media="print">
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<script src="/files/oc-templates/00000000-0000-0000-0000-000000000000/6eb34e9f-1d8a-4ec7-bffc-4ad826a6791e/v/122/external_plugins.js~oc_form_helper.js~oc_main.js~plugins.js~oc_main_init.js~OcScriptCombine_Minify0?uniqueid=20250626085751" defer="true"></script>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17934584731"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-17934584731');
+</script>
+    
+
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="DYTCK-JM9C8-ED4EP-C3GGK-Z575H",function(){function e(){if(!r){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.appendChild(e),r=!0}}function t(e){r=!0;var n,t,a,i,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",i=(a.frameElement||a).style,i.width=0,i.height=0,i.border=0,i.display="none",o.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void 0;",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=14,window.BOOMR.url=n+"DYTCK-JM9C8-ED4EP-C3GGK-Z575H";var i=document.currentScript||document.getElementsByTagName("script")[0],o=i.parentNode,r=!1,d=document.createElement("link");if(d.relList&&"function"==typeof d.relList.supports&&d.relList.supports("preload")&&"as"in d)window.BOOMR.snippetMethod="p",d.href=window.BOOMR.url,d.rel="preload",d.as="script",d.addEventListener("load",e),d.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!r)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.appendChild(d);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="amvj3kyx3rf2q2zs2k2q-f-7145457a1-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,o={"ak.v":"41","ak.cp":"1845071","ak.ai":parseInt("1075935",10),"ak.ol":"0","ak.cr":32,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"1bfde662","ak.r":46590,"ak.a2":n,"ak.m":"dscb","ak.n":"essl","ak.cport":56714,"ak.gh":"23.217.119.136","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1798492853","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==ZHzR7NPGAn1o1FKDiD7XdLpHeNU4wsn+9qkjiiFTCn+Z967d6UgOgstv7Me5q8//d0nzw08Av7JkGnjU3q7SIUzXojf/cDOvweWeAbPBT9i4gJ0f/B+49JnmwSbL7tUEeNYXQY6oYUbQddkLMbvFiBBPoBgJIjgy+d+6FifJquWb8kmk6kzZE5MLlsc1NvnSf/+fNresewGdD/2a/8filMHyuBW0u2CEG9I0KwBfa4WDLpr6/sInViziqpPZepkTYDC85Z/P0rh3KqaSNQBPcr/kWMTpKSZItwXBJ6L07+QoUbjgWjn+REfx//VB4+M3pTVwDMq9EmT1+01HAsZDEE773soSMgLfEvhea1Sx9vlS9J6FGhpCiCaITQ+wXi+CcppvM2lYqCNLaY00HYiI98uFBLTNzQmiEatuZMUEqTI=","ak.pv":"393","ak.dpoabenc":"","ak.tf":i};if(""!==t)o["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))o["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(o)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:o,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body class="body layout-modern  site-search-always-visble  content-type-oc-news-article content-template-oc-default group-template-oc-full-width-with-default-header page-name-oklahoma-city-council-adopts-2026-budget page-sequence-1313 page-depth-2 page-section-15 website-type-primary device-desktop homepage-show " id="body-top">
+    <div id="skip-to-content-container">
+        <a href="#main-content" class="visuallyhidden focusable" id="skip-to-content-link">Skip to main content</a>
+    </div>
+    <script>
+        // OCNOW-11988 (Cursor): Proactively focus skip link when returning from browser chrome.
+        // Must run inline (not deferred oc_main.js) so focus is intercepted before NVDA speaks footer.
+        (function () {
+            var awaitingReentry = false;
+            var inertSupported = 'inert' in HTMLElement.prototype;
+
+            function isExplicitlyOutsideDocument(node) {
+                return node != null && !document.documentElement.contains(node);
+            }
+
+            function getSkipContainer() {
+                return document.getElementById('skip-to-content-container');
+            }
+
+            function getSkipLink() {
+                return document.getElementById('skip-to-content-link');
+            }
+
+            function applyGuard() {
+                awaitingReentry = true;
+                if (!inertSupported) {
+                    return;
+                }
+                var skipContainer = getSkipContainer();
+                var children = document.body.children;
+                for (var i = 0; i < children.length; i++) {
+                    if (children[i] !== skipContainer) {
+                        children[i].setAttribute('inert', '');
+                    }
+                }
+            }
+
+            function clearGuard() {
+                awaitingReentry = false;
+                if (!inertSupported) {
+                    return;
+                }
+                var children = document.body.children;
+                for (var i = 0; i < children.length; i++) {
+                    children[i].removeAttribute('inert');
+                }
+            }
+
+            function isSkipLinkElement(target) {
+                if (!target) {
+                    return false;
+                }
+                var skipContainer = getSkipContainer();
+                return target.id === 'skip-to-content-link' ||
+                    (skipContainer && skipContainer.contains(target));
+            }
+
+            function focusSkipLink() {
+                var skipLink = getSkipLink();
+                if (!skipLink) {
+                    return;
+                }
+                if (window.scrollY > 0) {
+                    window.scrollTo(0, 0);
+                }
+                skipLink.focus({ preventScroll: true });
+            }
+
+            function scheduleGuardIfDocumentLostFocus() {
+                window.setTimeout(function () {
+                    if (!document.hasFocus()) {
+                        applyGuard();
+                    }
+                }, 0);
+            }
+
+            document.addEventListener('focusout', function (e) {
+                if (isExplicitlyOutsideDocument(e.relatedTarget)) {
+                    applyGuard();
+                }
+            }, true);
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Tab') {
+                    scheduleGuardIfDocumentLostFocus();
+                } else if (e.key === 'F6' || (e.key === 'l' && e.ctrlKey)) {
+                    scheduleGuardIfDocumentLostFocus();
+                }
+            }, true);
+
+            window.addEventListener('focus', function () {
+                if (!awaitingReentry) {
+                    return;
+                }
+                applyGuard();
+                focusSkipLink();
+            }, true);
+
+            document.addEventListener('focusin', function (e) {
+                var reentryFromChrome = awaitingReentry || isExplicitlyOutsideDocument(e.relatedTarget);
+                if (!reentryFromChrome) {
+                    return;
+                }
+                if (isSkipLinkElement(e.target)) {
+                    clearGuard();
+                    return;
+                }
+                applyGuard();
+                focusSkipLink();
+                clearGuard();
+            }, true);
+        })();
+    </script>
+    <form name="mainForm" method="post" action="/News-articles/Oklahoma-City-Council-adopts-2026-budget" id="mainForm">
+<input type="hidden" name="ctl04_seamless_script_manager_TSM" id="ctl04_seamless_script_manager_TSM" value="" />
+<input type="hidden" name="__SEAMLESSVIEWSTATE" id="__SEAMLESSVIEWSTATE" value="H4sIAAAAAAAEAAGACH/37v1uFIkiShnn/ZxnFgFVZuT4lqLNddjGld5ljyOjh0IEV7PLY5VwG06AbAeH97BD3awf0TgSq7AxG31Xg84umpW5GSN60QvU+DrbN+7clyzttxfD24ENCEiNeDuI4YQk2wibWgXEzyRISMFZ7R5aoGdlzSL/at09YmSI0YcsGitIQEwhwkzYrPaMUXWnsgt3vIVCSkz2vTUjiCtGU2fNdpp4HpA9g0GlIEK4lisyIMXv2K+a0Y/Z6Bn1IXnYk2iYaN8J/QXAkFva20RTN9LB7a3wnFROObnj5Hg6cXem5QCxN1BRiB3erK4Zofh3c9MlkTuti0jnyLsuZlNZq5ulba8rJ86+ZYbERM4y3x2HWOf5A9Q3opaatXxV62Gktp0uF1jUBcAXfmBLC3y3YeTGGtIbvoPSMw+D/u1yXk7lIRmro6GyAjWsAyV9HA9BXErB7nKn0ij+0QZEEDeLc5WQzTFHFPfIbjSwK7ssIuOPSe5AsHxGgK4iP4oUfXL1JJnrBsMU6KbRzYRYmgXaksc4QPjgYt7U7jeYn2uUsdekHzjlAp17whBQjn08ZGbpcTJfvn0nRTM6BcNThOGQdGXIioQDPUzHzbkEguhgbfln64Gnmz9DoYHQSZWl/KvPmX/DK0nPNsja99vdTcDMV2I3L/FCiI5pG4H3Y+y7dLkWu0z265J6aOX7MAgW/FJb6TuMg1WQIHB6be+jfok2hMog4z/l+yvPFPJ96ey7IV8C6SYlEq5mkGhQUpxyQSQ6/yERNgajTT1mE/a/JjWktet1nRopPItGXEht/BKtoLaE6of58VqR1SN2CI76UddM3jJ5ZisTkYunye8choD8By7hmBxfuNt1lcr96MZ/glVb6dBGfrdmNrC+9KXDUZHfWL5PP+6m5K4VP+IVPECWI9yA//yDOd/79G9QNDtomzl1yVyDZyCWkrSZfQfxorSCFSRj4KVOtKyD2rGMWz1wy7ezCdl7o6b89VzWk15MHIR1N2VQYaRX6Q4VfeHiGhLVzVOMtj9qX59AgbmoV4I31bQHENd29IMO9sV4ffCKZ2OJvgf2cEl0uyYrUvvCQmEIIqKnN7VgAwY6NhJqJ1kO+8zlvCESo5RcLP5Jbz/dGM5rEzL2BUVdz3PPt5BigERTZkUuU6d7TjuNPLUcTemLu1ufB9NDIZsVC8zl/3Lx/YUFpa3jPkaBCNdLq5KPplmarEnyQTPfjFxQMGXmNYD4oCVz28MnjL6ncncV4bkbj61GPzxYSh2ZafkNS5sl5wOEkSVn41gXuv80bT/BG6ghOczp73RI+3jDgARJkE7LkbkI/rmfYp1ORlX2nKPYqO7Rvz+HqYPJvylIlgpT5zK3e01dtkepwNfnh6tuzbWuFila2+wM282E6cVcOgLten76lVF9WmC06FBD4HOvovLIyD3sbgC0kHn0ZWGqYGO4ASro00zKxwkL+NBXmstR5XU/wtDO706uCKZfxQ8ugX1HEEtHgvB7ysFHfHC5IpMZNycMSjVn3XOo/yufrQWClCZJQeCLQ0h09YwH+IN9cMr4+Jbc1as3qpnrQBZDHhYC72/FCvpwRzWn280O5Gm4TKfsVjFrCKKyzYArpTNiMiLbZ9MMP1YyEIY0jc5kSXrkyW+o5Y8bBbadB3Xx0gkec+M8QYSXwkrWdpeVtNw8gNUUnSeZD7dVGXyr2leTMe/6FuYmr8SCcLI1Hi2k5/tVmmEaggmW7dP8ltMXlyvQub687FotsQDoF5R6ca6FO8CDQ9Uizxtl1aoqgyqSLmLMAbD13shGJBgjRL+iFqadz2ZHipqfjl0mUQ5oCma3bExBBgicnLxjAD3mt7bLsA8GjN5FrUy8jfgnMdshgP7DGcSFRFJp0N8IBSYIlmHujY1DIJvg5rIEiM1yw0ZlA/CClfNXQcKPFMaKkfpDqwknUt+p61c6q8OJi/BYkKkfWwNz7ow6c0ZOnyaupgCZSzn9NUjmTALObRSWxuNf57HPNiNdfQP/wwBe/ummRThAzYdVTe0xbEohOQPFBBTmXLIfKrzfCiEePK1lYUn0jGYfRNqTbBv103iB1YHZkCSdzIobP1ixxvoLy6VXSjUczetWSm+mlX0g1aU9KDnnQvCIwqN7vhnOIiFb7bU80YdM+MQCShsCzV7HWvsjb0Tn3JQy34YwfbdBnXp42qnGSt4VY7Indljx2k0grWN4Le8jllXAR6t9gwl4A4XkXLes+nItykDm+L5HhxRHMv3UktJxdd9yeql4+KYJqBwUjF76M33Eif5HFh7U58SxB0VeJ3vFT/wHOjzj61mWzl+YFhC8EVTYO/8RsYJBGI1XteXUY3xBvxST1T3tEjxZRMJN1vYJm+t6+GPd2OBRa35QMdo7vyGWm4zJbBP5aYkrSNvtFnvBzWP33uy/xNn+oBOHlK07CieKu623Harr3x5/7a7n88fSdUSsM5AbLDyVkC76wRCjN1aMvAM/dK9lMKE7JFu6CIsYkrmIwQH2AzLbYnfGmsxnOQk+1/87hdhi21Uq/3BSKFSuYvHgTi7gQMDlJye46rZ3RSXlwtLtHrdJHPQBVEYdUfgzLmj7H/4durjhinO1YhDnNoQ5zqfWjNKSXsX6V8dSdIEUOtnyhCq8ZR/QvUOCCZfcPW3VPVbjUn3mqvVZLSq8iauIcQyHqDrF0vTxxMV3zlmNce1O2Pjc5lM6co0Ug+wujG2mHzZq2aaBGtZcIM3DXm7+5zNbheV+0AN0Qp3B+iKpac5M4kJ6HSNGahGyWhL7E8TzfFH9EkEvTm5a0wKE/5B9sfB5x8+lu1CzxygaokoTbADnPVJWNsrIAB0WkSVbDLecB2A/31Rq4rgUNJqikto6on6H1+X4BHnUskt+ke1leuYfEb+WLOPrWsN3K4xfP61Yh8SACAAA" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="" />
+
+
+<script src="/Telerik.Web.UI.WebResource.axd?_TSM_HiddenField_=ctl04_seamless_script_manager_TSM&amp;compress=1&amp;_TSM_CombinedScripts_=%3b%3bSystem.Web.Extensions%2c+Version%3d4.0.0.0%2c+Culture%3dneutral%2c+PublicKeyToken%3d31bf3856ad364e35%3aen-GB%3a5be0f87d-5de1-47e7-ad47-5024518166a0%3aea597d4b%3bOpenCities.CustomControls%3aen-GB%3af97714c8-19f6-43a7-aa7b-897791a075ff%3a8e1d32bf" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=aR3HkSWfqBgdpbeizQT4l4zutKfjED9cdqBEksXAehj3o76rqWXXNZphyjto5Rx2m2hX_UOTFYRgss0y-V7fuF57ZgJJBncBEshCXqtjRvNnF6reG8G_q8HZIN9-S076CxQnqMbvFmOUB6O7Obb0ZPIWjNpx05v7tNux1-MZ7RlvA69aLIOKjogsa_56JojupztYV09J7eHMTA0olF1-naytudS2JT5up33oyfHh3m7ftt7yA0FuJp1OIhy6V6g7CD2MYVSI1VXUHhYmv3G9vMZBeUXwPDAd3jYOSuD_XmgKc09AkTnoQKch1Jts21XRpKh1_wW3y2BNa7oCxp_8wf-TgKAy0LE_Bm4uPaarNrKQveSD-1nauAADpZsqvujwgk0AGvuoy1_BQo0kZeLjw-GUQ_U8IHnjD2t1P9HRCsK9Wo6AjzA11fZuV0_xs6qV0" type="text/javascript"></script>
+    
+<script type="text/javascript">
+    try{
+        function SeamlessEndRequestHandler(sender, args) {
+            try {
+                var dataItems = args.get_dataItems();
+                if(dataItems.ctl04_seamless_script_manager)
+                    document.getElementById('__SEAMLESSVIEWSTATE').value = dataItems.ctl04_seamless_script_manager;
+            }
+            catch (e) { }
+        }
+
+        Sys.WebForms.PageRequestManager.getInstance().add_endRequest(SeamlessEndRequestHandler);
+    }
+    catch (e) { }
+</script>
+
+    <div class="unsupported-browser-warning js-element"></div>
+    
+    <div hidden>
+        <span id="new-window-0">opens in new tab or window </span>
+    </div>
+    <div class="overlay-container"></div>
+    
+    <div class="background-container">
+        <div class="page-container">
+            <!-- OC Layout Element GROUP TEMPLATE -->
+            <!--groupTemplateStart--><header>
+            <div class="toolbar-outer-container">
+  <div class="toolbar-inner-container clearfix">
+    <div class="toolbar-item toolbar-quicklinks toolbar-display-dropdown">
+	<button type="button" aria-controls="toolbar-quicklinks-drop-down" aria-expanded="false" class="toolbar-button toolbar-button-quicklinks js-element"><span>Quick Links</span><i aria-hidden="true"></i></button>	
+	<div id="toolbar-quicklinks-drop-down" class="toolbar-drop-down toolbar-quicklinks-drop-down clearfix">
+		<ul>
+		  <li><a href="https://www.okc.gov/Government/About-OKC/Contact-Us" class="oc-icon-b oc-i--none link-type-internal"><span>Contact Us</span></a></li><li><a href="https://x.com/cityofokc" class="oc-icon-b oc-i-x link-type-external link-hide-text"><span>X</span></a></li><li><a href="https://www.facebook.com/cityofokc/" class="oc-icon-b oc-i-facebook link-type-external"><span>Facebook</span></a></li><li><a href="https://www.youtube.com/user/cityofokc" class="oc-icon-b oc-i-youtube link-type-external" target="_blank"><span>YouTube</span></a></li><li><a href="https://www.instagram.com/cityofokc" class="oc-icon-b oc-i-link link-type-external"><span>Instagram</span></a></li>
+		</ul>
+	</div>
+</div><div class="toolbar-item toolbar-language notranslate toolbar-display-dropdown"><div class="no-js-element">
+		  <ul>
+		    <li id="toolbar-language-option-en-us-noscript"><a href="https://www.okc.gov/News-articles/Oklahoma-City-Council-adopts-2026-budget?oc_lang=en-US" class="lang-item lang-en-us" data-translate-to="en-us" lang="en-US">English<span class="visuallyhidden"> Select this as your preferred language</span></a></li>
+          </ul>
+		</div>
+	<button type="button" role="combobox" aria-controls="toolbar-language-drop-down" aria-expanded="false" aria-haspopup="listbox" aria-autocomplete="none" aria-labelledby="toolbar-language-label" class="toolbar-button toolbar-button-language js-element">  
+        <span class="toolbar-language-globe-icon" aria-hidden="true"></span>
+        <span id="toolbar-language-label" class="current-language">
+            Select a language to translate to
+		</span>
+		<i aria-hidden="true"></i>
+	</button>
+	<div id="toolbar-language-drop-down" role="listbox" aria-label="Available languages" class="toolbar-drop-down toolbar-language-drop-down js-element clearfix">
+		<ul role="group">
+		    <li role="presentation"><a id="toolbar-language-option-en-us" role="option" aria-selected="true" href="https://www.okc.gov/News-articles/Oklahoma-City-Council-adopts-2026-budget?oc_lang=en-US" class="lang-item lang-en-us" data-translate-to="en-us" lang="en-US">English<span class="visuallyhidden"> Select this as your preferred language</span></a></li>
+        </ul>
+	</div></div>
+  </div>
+</div>
+            <div class="header-outer-container">
+    <div class="header-container header-layout-2  clearfix">
+			<div class="header-site-logo">
+				<a href="https://www.okc.gov/Home" lang="en-US" aria-label="City of Oklahoma City - Home - Logo">
+				</a>
+			</div>
+		    <div class="header-website-settings">
+                <button id="btn-mob-nav" type="button" aria-expanded="false" aria-controls="nav">
+                    <i aria-hidden="true"></i><span class="side-menu-btn-text">Menu</span>
+                </button>
+        	</div>
+			
+			<div class="header-search-control-container" id="header-search">
+				<div class="search-inner-container">
+					<div class="sc-search-panel">
+	<label for="ctl07_txtSearch" id="ctl07_lblSearch" class="sc-search-label">Search</label><input name="ctl07$txtSearch" type="text" id="ctl07_txtSearch" class="sc-search-text" placeholder="What are you looking for?" /><input type="submit" name="ctl07$btnSearch" value="Search" id="ctl07_btnSearch" class="sc-search-button" />
+</div>
+					<div role="status" id="predictiveResults"></div>
+				</div>
+			</div>
+    </div>
+</div>
+<div class="navigation-outer-container">
+	<div id="nav" role="navigation" class="navigation-container navigation-container-option-1" data-menu-type="horizontal" aria-label="primary">
+        <div class="grid">
+            <div class="col-xs-12">                
+                <ul class="sf-menu" id="sc-main-menu"><li class="nav-section-quarters-1   first-item nav-item-seq-1">
+<a href="https://www.okc.gov/Government" class="nav-level-1 nav-has-children"  target="">
+	<i class="item-icon" aria-hidden="true"></i><span class="item-text">Government</span>
+</a>
+<button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow" aria-controls="sc-menu-second-level-nav-item-seq-1">
+              <i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-second-level-nav-item-seq-1">
+<li class="navigation-top-tasks-container"><section><h1 class="navigation-top-tasks-heading visuallyhidden">Navigation Top Tasks</h1><ul class="navigation-top-tasks-list"><li><a href="https://www.okc.gov/Government/About-OKC/Guide-to-City-Government" class="navigation-top-task-icon" target="_self" ><span>Guide to City Government</span></a></li></ul></section></li>
+          
+            <li class=" "><a  href="https://www.okc.gov/Government/About-OKC" class="nav-has-children"  target="">About OKC</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-1"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-1">
+          
+            <li  class=" "><a href="https://www.okc.gov/Government/About-OKC/Accessibility"  target="">Accessibility</a></li><li  class=" "><a href="https://www.okc.gov/Government/About-OKC/Español"  target="">Español</a></li><li  class=" "><a href="https://www.okc.gov/Government/About-OKC/Do-I-Live-in-Oklahoma-City"  target="">Do I Live in Oklahoma City?</a></li><li  class=" "><a href="https://www.okc.gov/Government/About-OKC/Guide-to-City-Government"  target="">Guide to City Government</a></li><li  class=" "><a href="https://www.okc.gov/Government/About-OKC/Legal-Notices-and-Publications"  target="">Legal Notices and Publications</a></li><li  class=" "><a href="https://www.okc.gov/Government/About-OKC/News"  target="">News</a></li><li  class=" "><a href="https://www.okc.gov/Government/About-OKC/Maps-and-Data"  target="_blank">Maps and Data</a></li><li  class=" "><a href="https://www.okc.gov/Government/About-OKC/Resident-Satisfaction"  target="">Resident Satisfaction</a></li><li  class=" "><a href="https://www.okc.gov/Government/About-OKC/Website-Privacy-Policy"  target="">Website and Text Messaging Privacy Policies</a></li><li  class=" "><a href="https://www.okc.gov/Government/About-OKC/Contact-Us"  target="">Contact Us</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Government/Administration" class="nav-has-children"  target="">Administration</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-2"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-2">
+          
+            <li  class=" "><a href="https://www.okc.gov/Government/Administration/Boards-Trusts-and-Commissions"  target="">Boards, Trusts and Commissions</a></li><li  class=" "><a href="https://www.okc.gov/Government/Administration/City-Manager"  target="">City Manager</a></li><li  class=" "><a href="https://www.okc.gov/Government/Administration/Government-Relations"  target="">Government Relations</a></li><li  class=" "><a href="https://www.okc.gov/Government/Administration/Key-to-Home-Partnership"  target="">Key to Home Partnership</a></li><li  class=" "><a href="https://www.okc.gov/Government/Administration/Law-Enforcement-Policy-Task-Force"  target="">Law Enforcement Policy Task Force</a></li><li  class=" "><a href="https://www.okc.gov/Government/Administration/Ward-Map"  target="">Ward Map</a></li><li  class=" "><a href="https://www.okc.gov/Government/Administration/City-Response-to-Homeland-Security-Property-Notice"  target="">City Response to Homeland Security Property Notice</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Government/Budget-and-Finance" class="nav-has-children"  target="">Budget and Finance</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-3"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-3">
+          
+            <li  class=" "><a href="https://www.okc.gov/Government/Budget-and-Finance/Taxes"  target="">Taxes</a></li><li  class=" "><a href="https://www.okc.gov/Government/Budget-and-Finance/Contact-Us"  target="">Contact Us</a></li><li  class=" "><a href="https://www.okc.gov/Government/Budget-and-Finance/Annual-Financial-Reports-Trusts"  target="">Annual Financial Reports & Trusts</a></li><li  class=" "><a href="https://www.okc.gov/Government/Budget-and-Finance/Budget-and-Tax-Reports"  target="">Budget and Tax Reports</a></li><li  class=" "><a href="https://www.okc.gov/Government/Budget-and-Finance/Claims-And-Payroll"  target="">Claims And Payroll</a></li><li  class=" "><a href="https://www.okc.gov/Government/Budget-and-Finance/Investor-Relations"  target="">Investor Relations</a></li><li  class=" "><a href="https://www.okc.gov/Government/Budget-and-Finance/Performance-Data"  target="">Performance Data</a></li><li  class=" "><a href="https://www.okc.gov/Government/Budget-and-Finance/Policies"  target="">Policies</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Government/Departments" class="nav-has-children"  target="">Departments</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-4"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-4">
+          
+            <li  class=" "><a href="https://www.okc.gov/Government/Departments/Airports"  target="">Airports</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Animal-Welfare"  target="_self">Animal Welfare</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/City-Auditor"  target="">City Auditor</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/City-Clerk"  target="">City Clerk</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Development-Services"  target="">Development Services</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Economic-Development"  target="_self">Economic Development</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/MAPS"  target="_self">MAPS</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Office-of-Culture-Engagement"  target="">Office of Culture & Engagement</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Finance"  target="_self">Finance</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Fire"  target="_self">Fire</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Human-Resources"  target="">Human Resources</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Information-Technology"  target="">Information Technology</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Office-of-Innovation"  target="">Office of Innovation</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Municipal-Counselor"  target="">Municipal Counselor</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Municipal-Court"  target="_self">Municipal Court</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Parks-Recreation"  target="_self">Parks & Recreation</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Planning"  target="">Planning</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Police"  target="_self">Police</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Public-Information-Marketing"  target="">Public Information & Marketing</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Public-Works"  target="_self">Public Works</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Public-Transportation-Parking"  target="_self">Public Transportation & Parking</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Utilities"  target="">Utilities</a></li><li  class=" "><a href="https://www.okc.gov/Government/Departments/Zoo"  target="_blank">Zoo</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Government/Elected-Officials" class="nav-has-children"  target="">Elected Officials</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-5"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-5">
+          
+            <li  class=" "><a href="https://www.okc.gov/Government/Elected-Officials/City-Council"  target="">City Council</a></li><li  class=" "><a href="https://www.okc.gov/Government/Elected-Officials/Mayor"  target="">David Holt</a></li><li  class=" "><a href="https://www.okc.gov/Government/Elected-Officials/Elections"  target="">Elections</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Government/Employment" class="nav-has-children"  target="">Employment</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-6"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-6">
+          
+            <li  class=" "><a href="https://www.okc.gov/Government/Employment/Career-Opportunities"  target="_blank">Career Opportunities</a></li><li  class=" "><a href="https://www.okc.gov/Government/Employment/Application-Process"  target="">Application Process</a></li><li  class=" "><a href="https://www.okc.gov/Government/Employment/Benefits"  target="">Benefits</a></li><li  class=" "><a href="https://www.okc.gov/Government/Employment/Careers-Open-to-City-Employees"  target="_self">Careers Open to City Employees</a></li><li  class=" "><a href="https://www.okc.gov/Government/Employment/Careers-Open-to-the-Public"  target="_self">Careers Open to the Public</a></li><li  class=" "><a href="https://www.okc.gov/Government/Employment/Fire-EMS-Careers"  target="_self">Fire & EMS Careers</a></li><li  class=" "><a href="https://www.okc.gov/Government/Employment/Join-OKCPD"  target="_self">Join OKCPD</a></li><li  class=" "><a href="https://www.okc.gov/Government/Employment/Retirees"  target="">Retirees</a></li><li  class=" "><a href="https://www.okc.gov/Government/Employment/Employees"  target="">Employees</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Government/Public-Meetings-and-Agendas" class="nav-has-children"  target="">Public Meetings and Agendas</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-7"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-7">
+          
+            <li  class=" "><a href="https://www.okc.gov/Government/Public-Meetings-and-Agendas/Meetings-and-Agendas-PrimeGov-Public-Portal"  target="_blank">Meetings and Agendas (PrimeGov Public Portal)</a></li><li  class=" "><a href="https://www.okc.gov/Government/Public-Meetings-and-Agendas/Public-Meeting-Calendar"  target="">Public Meeting Calendar</a></li><li  class=" "><a href="https://www.okc.gov/Government/Public-Meetings-and-Agendas/Open-Meetings-Act"  target="">Open Meetings Act</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Government/Records" class="nav-has-children"  target="">Records</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-8"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-8">
+          
+            <li  class=" "><a href="https://www.okc.gov/Government/Records/Records-Request"  target="">Records Request</a></li><li  class=" "><a href="https://www.okc.gov/Government/Records/Oklahoma-City-History"  target="">Oklahoma City History</a></li><li  class=" "><a href="https://www.okc.gov/Government/Records/Land-Documents"  target="">Land Documents</a></li><li  class=" "><a href="https://www.okc.gov/Government/Records/Municipal-Code"  target="">Municipal Code</a></li><li  class=" "><a href="https://www.okc.gov/Government/Records/About-Municipal-Records"  target="">About Municipal Records</a></li></ul></li></ul></li>
+          
+            <li class="nav-section-quarters-2   nav-item-seq-2">
+<a href="https://www.okc.gov/Services" class="nav-level-1 nav-has-children"  target="">Services</a>
+<button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow" aria-controls="sc-menu-second-level-nav-item-seq-2">
+              <i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-second-level-nav-item-seq-2">
+
+          
+            <li class=" "><a  href="https://www.okc.gov/Services/Action-Center" class="nav-has-children"  target="">Action Center</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-1"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-1">
+          
+            <li  class=" "><a href="https://www.okc.gov/Services/Action-Center/Report"  target="">Report</a></li><li  class=" "><a href="https://www.okc.gov/Services/Action-Center/Check-Report-Status"  target="_self">Check Report Status</a></li><li  class=" "><a href="https://www.okc.gov/Services/Action-Center/Helpful-Phone-Numbers"  target="">Helpful Phone Number</a></li><li  class=" "><a href="https://www.okc.gov/Services/Action-Center/File-a-Claim"  target="">File a Claim</a></li><li  class=" "><a href="https://www.okc.gov/Services/Action-Center/Neighborhood-Resources"  target="">Neighborhood Resources</a></li><li  class=" "><a href="https://www.okc.gov/Services/Action-Center/Register-Your-Storm-Shelter"  target="_self">Register Your Storm Shelter</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Services/Animal-Welfare" class="nav-has-children"  target="">Animal Welfare</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-2"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-2">
+          
+            <li  class=" "><a href="https://www.okc.gov/Services/Animal-Welfare/Adoptions"  target="">Adoptions</a></li><li  class=" "><a href="https://www.okc.gov/Services/Animal-Welfare/Animal-Control"  target="">Animal Control</a></li><li  class=" "><a href="https://www.okc.gov/Services/Animal-Welfare/Euthanasia"  target="">Euthanasia</a></li><li  class=" "><a href="https://www.okc.gov/Services/Animal-Welfare/Lost-and-Found"  target="">Lost and Found</a></li><li  class=" "><a href="https://www.okc.gov/Services/Animal-Welfare/Spaying-and-Neutering"  target="">Spaying and Neutering</a></li><li  class=" "><a href="https://www.okc.gov/Services/Animal-Welfare/Surrender-A-Pet"  target="">Surrender A Pet</a></li><li  class=" "><a href="https://www.okc.gov/Services/Animal-Welfare/Transfer-Program"  target="">Transfer Program</a></li><li  class=" "><a href="https://www.okc.gov/Services/Animal-Welfare/Education-and-Resources"  target="">Education and Resources</a></li><li  class=" "><a href="https://www.okc.gov/Services/Animal-Welfare/Get-Involved"  target="">Get Involved</a></li><li  class=" "><a href="https://www.okc.gov/Services/Animal-Welfare/Fees"  target="">Fees</a></li><li  class=" "><a href="https://www.okc.gov/Services/Animal-Welfare/Locations-and-Hours"  target="">Locations and Hours</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Services/EMSACare" class="nav-has-children"  target="">EMSACare</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-3"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-3">
+          
+            <li  class=" "><a href="https://www.okc.gov/Services/EMSACare/Ambulancia"  target="">El programa de EMSA: EMSACare</a></li><li  class=" "><a href="https://www.okc.gov/Services/EMSACare/Apartment-Owners"  target="">Apartment Owners</a></li><li  class=" "><a href="https://www.okc.gov/Services/EMSACare/Common-EMSACare-Questions"  target="">Common EMSACare Questions</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Services/Municipal-Court" class="nav-has-children"  target="">Municipal Court</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-4"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-4">
+          
+            <li  class=" "><a href="https://www.okc.gov/Services/Municipal-Court/Court-Records"  target="_blank">Court Records</a></li><li  class=" "><a href="https://www.okc.gov/Services/Municipal-Court/Pay-Ticket"  target="">Pay Ticket</a></li><li  class=" "><a href="https://www.okc.gov/Services/Municipal-Court/Bond-Information"  target="">Bond Information</a></li><li  class=" "><a href="https://www.okc.gov/Services/Municipal-Court/Driving-School"  target="">Driving School</a></li><li  class=" "><a href="https://www.okc.gov/Services/Municipal-Court/Fines-and-Fees"  target="">Fines and Fees</a></li><li  class=" "><a href="https://www.okc.gov/Services/Municipal-Court/General-Information"  target="">General Information</a></li><li  class=" "><a href="https://www.okc.gov/Services/Municipal-Court/Municipal-Court-Holiday-Schedule"  target="">Municipal Court Holiday Schedule</a></li><li  class=" "><a href="https://www.okc.gov/Services/Municipal-Court/Court-Forms"  target="">Court Forms</a></li><li  class=" "><a href="https://www.okc.gov/Services/Municipal-Court/FAQs"  target="">FAQs</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Services/Permits" class="nav-has-children"  target="">Permits</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-5"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-5">
+          
+            <li  class=" "><a href="https://www.okc.gov/Services/Permits/Alarm-Permit"  target="">Alarm Permit</a></li><li  class=" "><a href="https://www.okc.gov/Services/Permits/Building-Trade-Permits"  target="">Building & Trade Permits</a></li><li  class=" "><a href="https://www.okc.gov/Services/Permits/Office-of-Special-Events"  target="">Office of Special Events</a></li><li  class=" "><a href="https://www.okc.gov/Services/Permits/Garage-Sale-Permit"  target="">Garage Sale Permit</a></li><li  class=" "><a href="https://www.okc.gov/Services/Permits/Lake-Property-Access-Permits"  target="">Lake Property Access Permits</a></li><li  class=" "><a href="https://www.okc.gov/Services/Permits/Wastewater-Discharge-Permit"  target="">Wastewater Discharge Permit</a></li><li  class=" "><a href="https://www.okc.gov/Services/Permits/Storm-Shelter-Permit"  target="">Storm Shelter Permit</a></li><li  class=" "><a href="https://www.okc.gov/Services/Permits/Boat-Stall-Rental-Permits"  target="">Boat Stall Rental Permits</a></li><li  class=" "><a href="https://www.okc.gov/Services/Permits/Sign-Permits"  target="">Sign Permits</a></li><li  class=" "><a href="https://www.okc.gov/Services/Permits/Noise-Permit"  target="">Noise Permit</a></li><li  class=" "><a href="https://www.okc.gov/Services/Permits/Park-Events-Permits"  target="_self">Park Events Permits</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Services/Public-Safety" class="nav-has-children"  target="">Public Safety</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-6"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-6">
+          
+            <li  class=" "><a href="https://www.okc.gov/Services/Public-Safety/Police"  target="">Police</a></li><li  class=" "><a href="https://www.okc.gov/Services/Public-Safety/Fire"  target="">Fire</a></li><li  class=" "><a href="https://www.okc.gov/Services/Public-Safety/Emergency-Preparedness"  target="">Emergency Preparedness</a></li><li  class=" "><a href="https://www.okc.gov/Services/Public-Safety/OKC-Public-Safety-Partnership"  target="">OKC Public Safety Partnership</a></li><li  class=" "><a href="https://www.okc.gov/Services/Public-Safety/Response-Accident-Tracker"  target="">Response & Accident Tracker</a></li><li  class=" "><a href="https://www.okc.gov/Services/Public-Safety/Mental-Health-Services"  target="">Mental Health Services</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Services/Water-Trash-Recycling" class="nav-has-children"  target="">Water, Trash & Recycling</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-7"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-7">
+          
+            <li  class=" "><a href="https://www.okc.gov/Services/Water-Trash-Recycling/Pay-Bill"  target="">Pay Bill</a></li><li  class=" "><a href="https://www.okc.gov/Services/Water-Trash-Recycling/Water"  target="">Water</a></li><li  class=" "><a href="https://www.okc.gov/Services/Water-Trash-Recycling/Trash-Services"  target="">Trash Services</a></li><li  class=" "><a href="https://www.okc.gov/Services/Water-Trash-Recycling/Recycling"  target="">Recycling</a></li><li  class=" "><a href="https://www.okc.gov/Services/Water-Trash-Recycling/Bulky-Waste"  target="">Bulky Waste</a></li><li  class=" "><a href="https://www.okc.gov/Services/Water-Trash-Recycling/Free-Landfill-Day"  target="">Free Landfill Day</a></li><li  class=" "><a href="https://www.okc.gov/Services/Water-Trash-Recycling/Household-Hazardous-Waste-Collection-Center"  target="">Household Hazardous Waste Collection Center</a></li><li  class=" "><a href="https://www.okc.gov/Services/Water-Trash-Recycling/Storm-Debris-Collection"  target="">Storm Debris Collection</a></li><li  class=" "><a href="https://www.okc.gov/Services/Water-Trash-Recycling/News"  target="">News</a></li><li  class=" "><a href="https://www.okc.gov/Services/Water-Trash-Recycling/Wastewater-FOG-and-Pretreatment"  target="">Wastewater, FOG and Pretreatment</a></li><li  class=" "><a href="https://www.okc.gov/Services/Water-Trash-Recycling/Builders-Contractors"  target="">Builders & Contractors</a></li><li  class=" "><a href="https://www.okc.gov/Services/Water-Trash-Recycling/What-Goes-Where"  target="">What Goes Where</a></li></ul></li></ul></li>
+          
+            <li class="nav-section-quarters-3   nav-item-seq-3">
+<a href="https://www.okc.gov/Infrastructure-Development" class="nav-level-1 nav-has-children"  target="">Infrastructure & Development</a>
+<button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow" aria-controls="sc-menu-second-level-nav-item-seq-3">
+              <i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-second-level-nav-item-seq-3">
+
+          
+            <li class=" "><a  href="https://www.okc.gov/Infrastructure-Development/2025-GO-Bond" class=""  target="">2025 GO Bond</a></li><li class=" "><a  href="https://www.okc.gov/Infrastructure-Development/Bids-Auctions-and-Sales" class="nav-has-children"  target="">Bids, Auctions, and Sales</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-2"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-2">
+          
+            <li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Bids-Auctions-and-Sales/Bidding"  target="">Bidding</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Bids-Auctions-and-Sales/Bid-Results"  target="">Bid Results</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Bids-Auctions-and-Sales/How-to-Do-Business-with-the-City-of-OKC"  target="">How to Do Business with the City of Oklahoma City</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Bids-Auctions-and-Sales/Contact-Us"  target="">Contact Us</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Bids-Auctions-and-Sales/Purchase-Agreement-Listing"  target="">Purchase Agreement Listing</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Infrastructure-Development/Business-Licensing" class="nav-has-children"  target="">Business Licensing</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-3"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-3">
+          
+            <li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Business-Licensing/Alcoholic-Beverage-License"  target="">Alcoholic Beverage License</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Business-Licensing/Certificate-of-Compliance-Alcohol"  target="">Certificate of Compliance (Alcohol)</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Business-Licensing/Certificate-of-Compliance-Medical-Marijuana"  target="">Certificate of Compliance (Medical Marijuana)</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Business-Licensing/Contractor-Registration"  target="">Contractor Registration</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Business-Licensing/Food-Service-Establishment"  target="">Food Service Establishment</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Business-Licensing/Home-Sharing-License"  target="">Home Sharing License</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Business-Licensing/Occupational-Licenses"  target="">Occupational Licenses</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Business-Licensing/Vehicles-for-Hire"  target="">Vehicles for Hire</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Infrastructure-Development/Current-Infrastructure-Projects" class="nav-has-children"  target="">Current Infrastructure Projects</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-4"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-4">
+          
+            <li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Current-Infrastructure-Projects/Better-Streets-Safer-City-Projects"  target="">Better Streets, Safer City Projects</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Current-Infrastructure-Projects/MAPS-4"  target="">MAPS 4</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Current-Infrastructure-Projects/Vision-Zero"  target="">Vision Zero</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Current-Infrastructure-Projects/Active-Bike-Projects"  target="">Active Bike Projects</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Current-Infrastructure-Projects/MAPS-History"  target="">MAPS History</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Infrastructure-Development/Design-Review-and-Historic-Preservation" class="nav-has-children"  target="">Design Review and Historic Preservation</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-5"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-5">
+          
+            <li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Design-Review-and-Historic-Preservation/Bricktown-Urban-Design-District"  target="">Bricktown Urban Design District</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Design-Review-and-Historic-Preservation/Design-Review-Process"  target="">Design Review Process</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Design-Review-and-Historic-Preservation/Downtown-Design-District"  target="">Downtown Design District</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Design-Review-and-Historic-Preservation/Historic-Preservation"  target="">Historic Preservation</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Design-Review-and-Historic-Preservation/Notice-of-Administrative-Approvals"  target="">Notice of Administrative Approvals</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Design-Review-and-Historic-Preservation/Scenic-River-Overlay-Design-District"  target="">Scenic River Overlay Design District</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Design-Review-and-Historic-Preservation/Stockyards-City-Urban-Design-District"  target="">Stockyards City Urban Design District</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Design-Review-and-Historic-Preservation/Urban-Design-Districts"  target="">Urban Design Districts</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Infrastructure-Development/Economic-Development" class="nav-has-children"  target="">Economic Development</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-6"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-6">
+          
+            <li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Economic-Development/Tax-Increment-Financing"  target="">Tax Increment Financing</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Economic-Development/Economic-Development-Trust"  target="">Economic Development Trust</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Economic-Development/Job-Creation-Program"  target="">Job Creation Program</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Economic-Development/Retail-Incentives"  target="">Retail Incentives</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Infrastructure-Development/Development-Planning" class="nav-has-children"  target="">Development Planning</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-7"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-7">
+          
+            <li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Development-Planning/Development-Center"  target="">Development Center</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Development-Planning/Subdivision-Zoning"  target="">Subdivision & Zoning</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Development-Planning/Code-Update"  target="">Code Update</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Development-Planning/Housing-Neighborhood-Programs"  target="">Housing & Neighborhood Programs</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Development-Planning/Financial-Assistance"  target="">Financial Assistance</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Development-Planning/Zoning-Map"  target="">Zoning Map</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Development-Planning/Comprehensive-Plan"  target="">Comprehensive Plan</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Infrastructure-Development/Public-Works" class="nav-has-children"  target="">Public Works</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-8"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-8">
+          
+            <li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Public-Works/Flood-Information"  target="">Flood Information</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Public-Works/Traffic-and-Transportation-Commission"  target="">Traffic and Transportation Commission</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Public-Works/Private-Development"  target="">Private Development</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Public-Works/Engineer-Architect-Resources"  target="">Engineer & Architect Resources</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Public-Works/Contractor-Resources"  target="">Contractor Resources</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Public-Works/Resident-and-Community-Resources"  target="">Resident and Community Resources</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Public-Works/Small-Local-and-Minority-Owned-Business-Utilization-Program"  target="">Small, Local, and Minority Owned Business Utilization Program</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Public-Works/Street-and-Drainage-Maintenance"  target="">Street and Drainage Maintenance</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Public-Works/Storm-Water-Quality"  target="">Storm Water Quality</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Public-Works/Traffic-Advisories"  target="">Traffic Advisories</a></li><li  class=" "><a href="https://www.okc.gov/Infrastructure-Development/Public-Works/Traffic-Services"  target="">Traffic Services</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Infrastructure-Development/Infrastructure-Project-Updates" class=""  target="">Infrastructure Project Updates</a></li></ul></li>
+          
+            <li class="nav-section-quarters-4   nav-item-seq-4">
+<a href="https://www.okc.gov/Community-Recreation" class="nav-level-1 nav-has-children"  target="">Community & Recreation</a>
+<button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow" aria-controls="sc-menu-second-level-nav-item-seq-4">
+              <i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-second-level-nav-item-seq-4">
+
+          
+            <li class=" "><a  href="https://www.okc.gov/Community-Recreation/OKC-Parks" class="nav-has-children"  target="">OKC Parks</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-1"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-1">
+          
+            <li  class=" "><a href="https://www.okc.gov/Community-Recreation/OKC-Parks/Martin-Park-Nature-Center"  target="">Martin Park Nature Center</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/OKC-Parks/Will-Rogers-Gardens"  target="">Will Rogers Gardens</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/OKC-Parks/Skate-Parks"  target="">Skate Parks</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/OKC-Parks/Trails"  target="">Trails</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/OKC-Parks/Lakes-Camping"  target="">Lakes & Camping</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/OKC-Parks/Park-Locations"  target="">Park Locations</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/OKC-Parks/Support-OKC-Parks"  target="">Support OKC Parks</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Community-Recreation/Rentals-Reservations" class="nav-has-children"  target="">Rentals & Reservations</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-2"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-2">
+          
+            <li  class=" "><a href="https://www.okc.gov/Community-Recreation/Rentals-Reservations/Ball-Field-Rentals"  target="">Ball Field Rentals</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Rentals-Reservations/Pavilions-and-Shelters"  target="">Pavilions and Shelters</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Rentals-Reservations/Event-Centers"  target="">Event Centers</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Rentals-Reservations/Golf-Facilities-Event-Centers"  target="_blank">Golf Facilities & Event Centers</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Rentals-Reservations/Boat-Stall-Rentals"  target="">Boat Stall Rentals</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Community-Recreation/Recreation-Activities" class="nav-has-children"  target="">Recreation Activities</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-3"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-3">
+          
+            <li  class=" "><a href="https://www.okc.gov/Community-Recreation/Recreation-Activities/Boating-Kayaking"  target="">Boating & Kayaking</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Recreation-Activities/Fishing"  target="">Fishing</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Recreation-Activities/Hunting"  target="">Hunting</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Recreation-Activities/Fitness"  target="">Fitness</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Recreation-Activities/Public-Golf-Courses"  target="">Public Golf Courses</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Recreation-Activities/Recreation-Centers"  target="">Recreation Centers</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Recreation-Activities/Performing-Arts"  target="">Performing Arts</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Recreation-Activities/Disc-Golf"  target="">Disc Golf</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Recreation-Activities/Seniors"  target="">Seniors</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Community-Recreation/Pools-and-Aquatic-Centers" class="nav-has-children"  target="">Pools and Aquatic Centers</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-4"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-4">
+          
+            <li  class=" "><a href="https://www.okc.gov/Community-Recreation/Pools-and-Aquatic-Centers/Northeast-Community-Pool"  target="">Northeast Community Pool</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Pools-and-Aquatic-Centers/Family-Aquatic-Centers"  target="">Family Aquatic Centers</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Pools-and-Aquatic-Centers/Spraygrounds"  target="">Spraygrounds</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Pools-and-Aquatic-Centers/Lifeguarding"  target="">Lifeguarding</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Community-Recreation/Public-Art" class="nav-has-children"  target="">Public Art</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-5"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-5">
+          
+            <li  class=" "><a href="https://www.okc.gov/Community-Recreation/Public-Art/Interactive-Art-Map"  target="_blank">Interactive Art Map</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Public-Art/SkyDance-Bridge"  target="">SkyDance Bridge</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Community-Recreation/Sports" class=""  target="">Sports</a></li><li class=" "><a  href="https://www.okc.gov/Community-Recreation/Route-66" class="nav-has-children"  target="">Route 66</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-7"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-7">
+          
+            <li  class=" "><a href="https://www.okc.gov/Community-Recreation/Route-66/History-of-Route-66-and-Oklahoma-City"  target="">History of Route 66 and Oklahoma City</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Route-66/U.S.-Highway-66-Designation"  target="">U.S. Highway 66 Designation</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Route-66/World-War-II-and-the-Post-War-Impacts-on-Route-66"  target="">World War II and the Post-War Impacts on Route 66</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Route-66/Built-Environment-Associated-with-Route-66-Following-World-War-II"  target="">Built Environment Associated with Route 66 Following World War II</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Route-66/The-Interstate-Bypasses-of-Route-66"  target="">The Interstate Bypasses of Route 66</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Route-66/Rebirth-of-Route-66"  target="">Rebirth of Route 66</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Community-Recreation/Public-Transportation-and-Parking" class=""  target="">Public Transportation and Parking</a></li><li class=" "><a  href="https://www.okc.gov/Community-Recreation/Homelessness" class="nav-has-children"  target="">Homelessness</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-9"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-9">
+          
+            <li  class=" "><a href="https://www.okc.gov/Community-Recreation/Homelessness/HOME-ARP"  target="">HOME ARP</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Homelessness/Homeless-Assistance-Programs"  target="">Homeless Assistance Programs</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Homelessness/Strategies-to-Address-Homelessness-in-Oklahoma-City"  target="">Strategies to Address Homelessness in Oklahoma City</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Homelessness/Studies-and-Reports"  target="">Studies and Reports</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Community-Recreation/Office-of-Arts-Cultural-Affairs" class="nav-has-children"  target="">Office of Arts & Cultural Affairs</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-10"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-10">
+          
+            <li  class=" "><a href="https://www.okc.gov/Community-Recreation/Office-of-Arts-Cultural-Affairs/Artist-Registry"  target="">Artist Registry</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Office-of-Arts-Cultural-Affairs/Opportunities-Announcements"  target="">Opportunities & Announcements</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Office-of-Arts-Cultural-Affairs/Resources"  target="">Resources</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Office-of-Arts-Cultural-Affairs/Oklahoma-City-Arts-Commission"  target="">Oklahoma City Arts Commission</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Community-Recreation/Office-of-Sustainability" class=""  target="_self">Office of Sustainability</a></li><li class=" "><a  href="https://www.okc.gov/Community-Recreation/Volunteer" class="nav-has-children"  target="">Volunteer</a><button aria-label="Expand" aria-haspopup="true" class="mobnav-subarrow-child" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-12"><i aria-hidden="true"></i>
+              </button>
+<ul id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-12">
+          
+            <li  class=" "><a href="https://www.okc.gov/Community-Recreation/Volunteer/Adopt-A-City-Street-Program"  target="">Adopt-A-City Street Program</a></li><li  class=" "><a href="https://www.okc.gov/Community-Recreation/Volunteer/Waterway-Clean-Sweep-Program"  target="">Waterway Clean Sweep Program</a></li></ul></li><li class=" "><a  href="https://www.okc.gov/Community-Recreation/Bike-Lane-Safety" class=""  target="">Bike Lane Safety</a></li></ul></li>
+          
+            </ul>
+            </div>
+        </div>
+    </div>
+</div>
+            </header>
+            <div class="content-outer-container">
+                <div id="main" role="main" class="main-outer-container clearfix">
+                        
+                        <div class="content-main-container">
+                            <div class="grid">
+					            <div class="col-xs-12">
+						            <nav id="breadcrumbs-container" aria-label="You Are Here :">
+							            <span role="list">
+<span role="listitem">
+	<a href="https://www.okc.gov/Home"  lang="en-US">Home</a>
+	<span class="nav-separator" aria-hidden="true" role="presentation">/</span>
+</span>
+          <span class="current-page" role="listitem" aria-current="page" >Oklahoma City Council adopts 2026 budget</span></span>
+						            </nav>
+					            </div>
+                      
+					            <div class="col-xs-12">
+						            <div class="main-inner-container">
+							            <div id="main-content" class="main-container clearfix">
+							              
+                            <!-- OC Layout Element Conent Template -->
+							              <!--normalTemplateStart--><div class="grid">
+    <div class="col-xs-12 col-m-8">
+        <h1 class='oc-page-title '>Oklahoma City Council adopts 2026 budget</h1>
+        <p class="published-on small-text">Published on June 03, 2025</p>
+        
+        <div>
+<p><a title="FY26-Proposed-Budget.pdf" href="/files/assets/city/v/1/finance/documents/budget/fy26/fy26-proposed-budget.pdf" target="_self" class="document ext-pdf"><i aria-hidden="true"></i>Link to 2026 budget book<span class="file-info">(PDF,&nbsp;85MB)</span></a></p>
+<p>On Tuesday, the&nbsp;<a href="https://www.okc.gov/Government/Elected-Officials/City-Council">Oklahoma City Council</a>&nbsp;adopted City Manager Craig Freeman&rsquo;s 2026 budget.</p>
+<p>The budget book can be reviewed at&nbsp;<a href="https://www.okc.gov/Government/Budget-and-Finance/Budget-and-Tax-Reports/Budget-Book-Breakdown">okc.gov/budget</a>.</p>
+<p>Due to slow revenue growth, the Police Department and Fire Department were directed to propose a 1.5% budget reduction, and most other City departments proposed a 4.5% reduction.</p>
+<p>&ldquo;This is the second year in a row that sluggish revenue growth triggered a budget reduction,&rdquo; City Manager Craig Freeman said. &ldquo;Despite this, I&rsquo;m encouraged that departments could make adjustments to stay within available resources while continuing to focus on services for our residents.&rdquo;</p>
+<h3>Budget Overview</h3>
+<p>The operating budget is $930 million and pays for day-to-day operations. The proposed budget includes funding for 5,090 full-time positions, a decrease of 27 from FY 25.</p>
+<h3>Budget highlights</h3>
+<p><strong>Fire Department</strong></p>
+<ul>
+<li>Deletes 15 vacant uniform positions, removing the 2nd engine from station 1 from service.</li>
+<li>Adds two Recovery Support Specialists and two Mobile Integrated Health Responders to further implement the Alternative Response Team Program.</li>
+<li>Adds one Human Resources Business Partner to support employee training and related needs.</li>
+<li>Adds $1.7 million for a new fire station and remodeling costs from the Fire Sales Tax Fund.</li>
+</ul>
+<p><strong>Police Department</strong></p>
+<ul>
+<li>Freezes 20 vacant uniform positions.</li>
+<li>Adds $8.6 million in funding toward capital construction and additional funding for services and supplies from the Police Sales Tax Fund.</li>
+</ul>
+<p><strong>Municipal Court</strong></p>
+<ul>
+<li>Deletes Lead Customer Service Representative.</li>
+<li>Deletes Office Clerk and Municipal Court Clerk.</li>
+<li>Deletes two Senior Customer Service Representatives.</li>
+</ul>
+<p><strong>Public Works</strong></p>
+<ul>
+<li>Deletes a net of 2 vacant positions.
+<ul>
+<li>Office Administrator from Traffic Services.</li>
+<li>Construction Project Manager from the Infrastructure Program.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Development Services</strong></p>
+<ul>
+<li>Deletes 2 vacant positions.
+<ul>
+<li>Code Technician from the Plan Review Program.</li>
+<li>Lead Customer Service Representative from the Permits and Licensing Program.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Public Transportation and Parking</strong></p>
+<ul>
+<li>$1.4 million in savings achieved by insourcing the operation and maintenance of the Streetcar.</li>
+</ul>
+<p><strong>Utilities</strong></p>
+<ul>
+<li>Adds 2 Facilities &amp; Plant Mechanic II positions.</li>
+<li>Increases the services and supplies budget by $2.1 million.</li>
+</ul>
+<p><strong>Parks and Recreation</strong></p>
+<ul>
+<li>Deletes net of 2 vacant positions from the Recreation Program.</li>
+<li>Deletes 1 vacant Municipal Accountant.</li>
+<li>Decreases athletic field maintenance supplies by $255,209.</li>
+<li>Decreases contract labor in the Grounds Management Division by $245,000.</li>
+<li>Decreases Public-Private Partnership support with Myriad Gardens, Scissortail Park, and First Americans Museum by $515,123.</li>
+</ul>
+<p><strong>General Services</strong></p>
+<ul>
+<li>Deletes a net of 2 positions.
+<ul>
+<li>Building Maintenance Mechanic.</li>
+<li>Fuel Systems Technician.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Finance</strong></p>
+<ul>
+<li>Deletes a vacant Training and Safety Specialist in Risk Management.</li>
+<li>Deletes a vacant Municipal Accountant II in Accounting.</li>
+</ul>
+<p><strong>Human Resources</strong></p>
+<ul>
+<li>Deletes a vacant Public Information and Marketing Specialist in the Talent Acquisition program.</li>
+</ul>
+<p><strong>Municipal Counselor&rsquo;s Office</strong></p>
+<ul>
+<li>Deletes a vacant Legal Secretary II position.</li>
+</ul>
+<h3>Funding</h3>
+<p>Oklahoma City&rsquo;s largest single source of revenue is sales tax, which pays for day-to-day services. Every time people shop in Oklahoma City or buy something online, they invest in our community.</p>
+<p>The City gets 4.125% of taxable sales made in Oklahoma City or when people from Oklahoma City buy something online. Of that, 2.25% goes to the General Fund that pays for day-to-day operations. About 60% of the General Fund goes to our Police and Fire Departments.</p>
+<p>Police and Fire also have a dedicated public safety sales tax of &frac34; of a cent. The&nbsp;<a href="https://www.okczoo.org/" target="_blank">OKC Zoo</a>&nbsp;gets 1/8th of a cent, and finally, there&rsquo;s the MAPS 4 temporary penny sales tax.</p>
+<p>The City also gets about 13% of residents&rsquo; total property tax bill. OKC&rsquo;s share pays off the general obligation bonds we use for bond projects in the Better Streets, Safer City program. That funds improvements to streets, parks, Police and Fire facilities and other needs for the next several years. Check them out at&nbsp;<a href="https://www.okc.gov/Infrastructure-Development/Current-Infrastructure-Projects/Better-Streets-Safer-City-Projects" target="_blank">okc.gov/BetterSafer</a>. The rest of people&rsquo;s property tax goes elsewhere &ndash; public schools, libraries, vocational schools and the county government.</p>
+<p>Another significant source of tax revenue is the hotel tax, which is charged on hotel room stays. This tax is dedicated to promoting tourism and capital improvements at the OKC Fairgrounds.</p>
+<p>The City also gets some revenue from franchise fees, building permits, business licenses, fines, service charges and fees. Visit&nbsp;<a href="https://www.okc.gov/Government/Budget-and-Finance/Taxes" target="_blank">okc.gov/tax</a>&nbsp;for an overview of our revenue.</p>
+<h3>Budget background</h3>
+<p>The budget is guided by feedback received from the&nbsp;annual&nbsp;<a href="https://www.okc.gov/Government/About-OKC/Resident-Satisfaction">resident survey results</a>. Information from the survey also helps the City Council set&nbsp;priorities. Those priorities are:</p>
+<ul type="disc">
+<li>Promote safe, secure and thriving neighborhoods.</li>
+<li>Develop a transportation system that works for all residents.</li>
+<li>Maintain strong financial management.</li>
+<li>Enhance recreational opportunities and community wellness.</li>
+<li>Encourage a robust local economy.</li>
+<li>Uphold high standards for all City services.</li>
+<li>Continue to pursue social and criminal justice reforms.</li>
+</ul>
+<p>Find your Council member&rsquo;s contact information at&nbsp;<a href="https://www.okc.gov/Government/Elected-Officials/City-Council" target="_blank">okc.gov/council</a>. Visit&nbsp;<a href="https://www.okc.gov/Government/Administration/Ward-Map" target="_blank">okc.gov/WardMap</a>&nbsp;to see who represents you. Find Council agendas, including instructions on how to watch or sign up to speak for meetings held by teleconference, at&nbsp;<a href="https://www.okc.gov/Government/Public-Meetings-and-Agendas" target="_blank">okc.gov/agenda</a>.</p>
+<p>The budget process begins each February with a City Council budget workshop. The budget hearings in the spring and budget adoption in June finish the budget process every year. When necessary, the Council adopts amendments to the budget in the middle of the fiscal year.</p>
+<p>Visit&nbsp;<a href="https://www.okc.gov/Government/Public-Meetings-and-Agendas" target="_blank">okc.gov/agenda</a>&nbsp;for City Council meeting agendas, including instructions on how to sign up to speak.</p>
+</div>
+
+
+    </div>
+	<div class="col-xs-12 col-m-4">
+        
+		
+	</div>
+	<div class="col-xs-12 col-m-8">
+		<div class="grid">
+			<div class="col-xs-12">
+				<div class="categories-list-container"><span role="heading" aria-level="2">Tagged as:</span><ul class="categories-list clearfix">
+	<li><a href="https://www.okc.gov/News-articles?dlv_OC%20CL%20City%20News%20Listing=(dd_OC News Categories=Finance)">Finance</a></li></ul></div>
+            </div>
+            
+            
+             
+            
+		</div>
+	</div>
+</div>
+<!--normalTemplateEnd-->
+                            
+                            
+                            
+							            </div>
+						            </div>
+					            </div>
+                        
+                            </div>
+                        </div>
+                        <div class="back-to-top-container text-center">
+                            <a href="#body-top" id="back-to-top"><i aria-hidden="true"></i><span class="js-visuallyhidden">Back to top</span></a>
+                        </div>
+                </div>
+            </div><!--groupTemplateEnd-->
+            <footer>
+                
+                    <div class="footer-outer-container footer-first-row">
+                        <div class="footer-container clearfix">
+                            <div class="grid grid-pad">
+                                <div class="col-xs-12 col-s-6 col-m-3 col-lg-3" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">City of Oklahoma City</h3>
+			
+	<p>City Hall<br />
+200 North Walker<br />
+Oklahoma City, OK 73102<br />
+<a href="https://maps.app.goo.gl/AXK3tDGbXbRiTSfy7" target="_blank">View on Map</a></p>
+<p>P <a href="tel:4052972535">(405) 297-2535</a><br />
+E <a href="mailto:action.center@okc.gov?subject=A%20message%20from%20OKC.gov%20" title="This email address is not monitored 24/7.">action.center@okc.gov</a></p>
+
+
+	
+	
+</div><div class="col-xs-12 col-s-6 col-m-3 col-lg-3" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Share &amp; Connect</h3>
+			
+	
+	<ul class="footer-links with-icons social-media-links">  <li class="footer-link-facebook">
+	<a href="https://www.facebook.com/cityofokc/" target="_blank"  >
+<i aria-hidden="true"></i>Like us on Facebook
+</a>
+</li>
+          <li class="footer-link-twitter">
+	<a href="https://x.com/cityofokc" target="_blank"  >
+<i aria-hidden="true"></i>Follow us on X
+</a>
+</li>
+          <li class="footer-link-youtube">
+	<a href="https://www.youtube.com/user/cityofokc" target="_blank"  >
+<i aria-hidden="true"></i>Watch us on YouTube
+</a>
+</li>
+          <li class="footer-link-instagram">
+	<a href="https://www.instagram.com/cityofokc" target="_blank"  >
+<i aria-hidden="true"></i>Add us on Instagram
+</a>
+</li>
+          <li class="footer-link-nextdoor">
+	<a href="https://nextdoor.com/agency-detail/ok/oklahoma-city/city-of-oklahoma-city" target="_blank"  >
+<i aria-hidden="true"></i>Follow our Nextdoor Page
+</a>
+</li>
+          <li class="footer-link-okcapp">
+	<a href="https://www.okc.gov/Services/Action-Center/Report" target="_blank"  >
+<i aria-hidden="true"></i>Download the OKC Connect App
+</a>
+</li>
+           </ul>
+	
+</div><div class="col-xs-12 col-s-6 col-m-3 col-lg-3" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Get Involved</h3>
+			
+	
+	<ul class="footer-links without-icons footer-links">  <li>
+<a href="https://www.okc.gov/Government/About-OKC/Guide-to-City-Government" target="_self"  >Guide to City Gov</a>
+</li>
+          <li>
+<a href="https://www.okc.gov/Government/Employment" target="_self"  >Work for OKC</a>
+</li>
+          <li>
+<a href="https://www.okc.gov/Services/Action-Center" target="_self"  >Action Center</a>
+</li>
+          <li>
+<a href="https://www.okc.gov/Government/Elected-Officials/Mayor" target="_self"  >Mayor</a>
+</li>
+          <li>
+<a href="https://www.okc.gov/Government/Elected-Officials/City-Council" target="_self"  >City Council</a>
+</li>
+          <li>
+<a href="https://www.okc.gov/Home" target="_self"  >Prepare OKC</a>
+</li>
+           </ul>
+	
+</div><div class="col-xs-12 col-s-6 col-m-3 col-lg-3" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Quick Links</h3>
+			
+	
+	<ul class="footer-links without-icons footer-links">  <li>
+<a href="https://www.okc.gov/Government/About-OKC/Contact-Us" target="_self"  >Contact Us</a>
+</li>
+          <li>
+<a href="https://www.okc.gov/Services/Water-Trash-Recycling/Pay-Bill" target="_self"  >Utility Bill Pay</a>
+</li>
+          <li>
+<a href="https://www.okc.gov/Services/Municipal-Court/Pay-Ticket" target="_self"  >Pay a Ticket</a>
+</li>
+          <li>
+<a href="https://www.okc.gov/News-articles" target="_self"  >News</a>
+</li>
+          <li>
+<a href="https://www.okc.gov/Government/Public-Meetings-and-Agendas" target="_self"  >Public Meetings</a>
+</li>
+           </ul>
+	
+</div>
+                            </div>
+                        </div>
+                    </div>
+                
+                <div class="footer-outer-container footer-second-row">
+                    <div class="footer-container clearfix">
+                        <div class="grid grid-pad footer-secondary-links">
+                            <div class="col-xs-12 col-m-7">
+                                
+                                    <div><a href="https://www.okc.gov/Home" target="_self"  >Disclaimer & Copyright</a>&nbsp;| <a href="https://www.okc.gov/Government/About-OKC/Website-Privacy-Policy" target="_self"  >Privacy Statement</a>&nbsp;| <a href="https://www.okc.gov/sitemap.xml" target="_self"  >Sitemap</a>&nbsp;| <a href="https://www.okc.gov/Government/Records/Municipal-Code" target="_self"  >Municipal Code</a></div>
+                                
+                            </div>
+                            <div class="col-xs-12 col-m-5 powered-by">
+                                <div class="right">
+                                    &copy; 2026 City of Oklahoma City&nbsp;|&nbsp;<span class="powered-by">Powered by <a href="https://granicus.com/solution/govaccess/opencities/" target="_blank">Granicus</a></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="/files/oc-resources/19252d89-59d9-4b86-84ec-b3f5fe921d32/JsTextSnippets.js?ocsvclang=en-US" type="text/javascript"></script><script></script>
+    
+    
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QJZMQ79KHZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-QJZMQ79KHZ');
+</script>
+    
+    
+
+<script type="text/javascript">
+//<![CDATA[
+window.__TsmHiddenField = $get('ctl04_seamless_script_manager_TSM');//]]>
+</script>
+</form>
+</body>
+</html>
