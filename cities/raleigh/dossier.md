@@ -9,7 +9,7 @@ ledger: claims.yaml
 
 ## Summary
 
-Almost nothing about Raleigh's streets could be archived in this round: every page on the city's website refused the fetcher, so no pavement condition rating, pothole request count, repair target or city budget figure is given here. What the archives do show comes from the state. North Carolina's transportation department allocated Raleigh {{claim:raleigh-powell-bill-allocation-fy2026}} in state street aid for the 2025/2026 fiscal year, on a certified network of {{claim:raleigh-certified-street-miles-2025}}.
+Almost nothing about Raleigh's streets could be archived in this round: every page on the city's website refused the fetcher, so no pavement condition rating, pothole request count, repair target or city budget figure is given here. What the archives do show comes from the state. North Carolina's transportation department allocated Raleigh {{claim:raleigh-powell-bill-allocation-fy2026}} for the 2025/2026 fiscal year, on a certified network of {{claim:raleigh-certified-street-miles-2025}}.
 
 Every number below carries a footnote with its source address, retrieval date, archived copy, method and caveats. What the sources do not say is listed near the end.
 
