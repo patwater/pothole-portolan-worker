@@ -1,84 +1,149 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: lou-paving-plan-fy22
   name: FY22 three-year paving plan
   publisher: Louisville Metro Public Works
   source_type: pavement_report
   url: https://content.govdelivery.com/attachments/KYLOUISVILLE/2021/10/07/file_attachments/1960153/fy22-3-year-paving-plan-final.pdf
-  status: listed
-  notes: 'The three-year paving plan released in 2021 through the city''s mailing service; may describe how streets are rated and picked, give network condition ratings, miles planned and funding. Kinds: measured_condition, program_output, spending, policy. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'The three-year paving plan released in 2021 through the city''s mailing service; may describe
+    how streets are rated and picked, give network condition ratings, miles planned and funding. Kinds:
+    measured_condition, program_output, spending, policy. Listed by Discover 2026-12-27 from web search;
+    not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 5283693 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/dc4f16b825278eedb76eb77167fcc4d2ab20487de851cd405d1a804aece69f8c.pdf
+  robots_checked: true
 - id: lou-resurfacing-protocol-2025
   name: 2025 street resurfacing protocol
   publisher: Louisville Metro Public Works
   source_type: pavement_report
   url: https://www.louisvilleco.gov/media/3fzlgto1/2025-street-resurfacing-protocol.pdf
-  status: listed
-  notes: 'How Public Works chooses streets for resurfacing in 2025; may name the condition index, its scale and the survey method. Kinds: policy, measured_condition. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'How Public Works chooses streets for resurfacing in 2025; may name the condition index, its
+    scale and the survey method. Kinds: policy, measured_condition. Listed by Discover 2026-12-27 from
+    web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 634919 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/877a3741bbfbc54b3fa23f424b4130b2222881ae5680324b90332438cad3442e.pdf
+  robots_checked: true
 - id: lou-paving-budget-six-year
   name: Six-year paving budget update for 2025-26
   publisher: Louisville Metro Public Works
   source_type: budget
   url: https://www.louisvilleco.gov/media/qzsjsect/2526-budget-6year_5mil-per-yr_update.pdf
-  status: listed
-  notes: 'A paving budget update for 2025-26 with a six-year horizon, apparently at five million dollars a year; may give planned paving spending and miles by year, and possibly projected condition. Kinds: spending, program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'A paving budget update for 2025-26 with a six-year horizon, apparently at five million dollars
+    a year; may give planned paving spending and miles by year, and possibly projected condition. Kinds:
+    spending, program_output. Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, application/pdf, 1443354 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/1790c047cfd79347bebeb960baf6853eb1fb6430554265ae447e94c98c531afd.pdf
+  robots_checked: true
 - id: lou-street-maintenance-plans
   name: Street maintenance plans
   publisher: Louisville Metro Public Works
   source_type: agency_page
   url: https://www.louisvilleco.gov/departments/public-works/street-maintenance/
-  status: listed
-  notes: 'Public Works page that links the paving plans and protocol; may give miles paved by year. Kinds: program_output, policy. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'Public Works page that links the paving plans and protocol; may give miles paved by year. Kinds:
+    program_output, policy. Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, text/html, 155335 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/01f7de94cc60f60dfbb0d3cf8317034ab8df47a68440fa6b8c999c9e777d89be.html
+  robots_checked: true
 - id: lou-report-pothole
   name: Report a pothole
   publisher: Louisville Metro Public Works
   source_type: agency_page
   url: https://www.louisvilleco.gov/departments/public-works/report-a-pothole/
-  status: listed
-  notes: 'How to report a pothole through Metro311; may state a repair target in days. Kinds: policy, response_time. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'How to report a pothole through Metro311; may state a repair target in days. Kinds: policy,
+    response_time. Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28: HTTP 200,
+    text/html, 155209 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/42af1151f5f3b5589ab3a1a58c0911bdd7a1a3ce1db3a6299aff74e54eb36e1f.html
+  robots_checked: true
 - id: lou-311-requests-2025
   name: Louisville Metro KY - Metro 311 Service Requests 2025 (dataset landing page)
   publisher: Louisville Metro Government, listed on Data.gov
   source_type: open_data_portal
   url: https://catalog.data.gov/dataset/louisville-metro-ky-metro-311-service-request-2025
-  status: listed
-  notes: 'Human landing page describing the 2025 Metro311 dataset; one of a series of yearly datasets back to 1997. Record-level data; Fetch should archive only this page. A pothole count needs a grouped query on the Louisville portal, which is not on the fetcher''s aggregate-only list. Kinds: reported_demand, response_time. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'Human landing page describing the 2025 Metro311 dataset; one of a series of yearly datasets
+    back to 1997. Record-level data; Fetch should archive only this page. A pothole count needs a grouped
+    query on the Louisville portal, which is not on the fetcher''s aggregate-only list. Kinds: reported_demand,
+    response_time. Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28: HTTP 200,
+    text/html, 202080 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/d6e8377376600d8631422acff36b5ee700416fac7243de7add70c9742d0096e7.html
+  robots_checked: true
 - id: lou-budgets-financial-reports
   name: Budgets and financial reports
   publisher: Louisville Metro Government
   source_type: budget
   url: https://www.louisvilleco.gov/local-government/government/departments/finance-and-utility-billing/budgets-and-financial-reports
-  status: listed
-  notes: 'Index of approved operating and capital budgets; may link budget books with Public Works paving lines. Kinds: spending. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: unavailable
+  notes: 'Index of approved operating and capital budgets; may link budget books with Public Works paving
+    lines. Kinds: spending. Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28:
+    HTTP 404 Not Found.'
+  retrieved: '2026-12-28'
 - id: lou-council-budget-fy2026-27
   name: Metro Council approves amended fiscal year 2026-2027 capital and operating budgets
   publisher: Louisville Metro Council
   source_type: council_document
   url: https://content.govdelivery.com/accounts/KYLOUISVILLE/bulletins/41dd16b
-  status: listed
-  notes: 'Council release on the adopted budget; may give the paving appropriation for the year. Kinds: spending. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'Council release on the adopted budget; may give the paving appropriation for the year. Kinds:
+    spending. Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html,
+    25100 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/a7d604b739b0079270515235b87a96eaba6063c9431aecf000144b227460e497.html
+  robots_checked: true
 - id: lou-kytc-county-supplement-fy23
   name: Maintenance condition of Kentucky highways, FY23 county supplement
   publisher: Kentucky Transportation Cabinet
   source_type: statistics_body
   url: https://Transportation.ky.gov/Maintenance/Documents/Annual%20Reports/FY23%20-%20County%20Supplement%20-%20Report.pdf
-  status: listed
-  notes: 'State report of maintenance condition by county; may give pavement condition for state-maintained roads in Jefferson County. These are state routes, not Metro streets; record whose network each figure covers. Kinds: measured_condition. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'State report of maintenance condition by county; may give pavement condition for state-maintained
+    roads in Jefferson County. These are state routes, not Metro streets; record whose network each figure
+    covers. Kinds: measured_condition. Listed by Discover 2026-12-27 from web search; not opened. Fetch
+    2026-12-28: HTTP 200, application/pdf, 1533739 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/4ccd5f52d5942f0ef08b06e060a994eee0599a4ae0e43b8c07646c7a71d17e67.pdf
+  robots_checked: true
 - id: lou-kytc-pavement-conditions
   name: Pavement conditions data
   publisher: Kentucky Transportation Cabinet
   source_type: statistics_body
   url: https://transportation.ky.gov/Maintenance/Pages/Pavement-Conditions-Data.aspx
-  status: listed
-  notes: 'State page describing pavement condition data for the state network; context for state routes in the county. Kinds: measured_condition. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'State page describing pavement condition data for the state network; context for state routes
+    in the county. Kinds: measured_condition. Listed by Discover 2026-12-27 from web search; not opened.
+    Fetch 2026-12-28: HTTP 200, text/html, 107138 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/6e2e087a233886bda466cceb220b65584284990d176b7dae30e8474467610a2f.html
+  robots_checked: true
 - id: lou-spectrum-pothole-repairs-2026
   name: Louisville pothole repairs (March 2026)
   publisher: Spectrum News 1
   source_type: other
   url: https://spectrumnews1.com/ky/louisville/news/2026/03/20/louisville-pothole-repairs
-  status: listed
-  notes: 'Press report on the 2026 pothole season; may quote Public Works figures for potholes filled or requests received. Use only with a primary source. Kinds: program_output, reported_demand. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'Press report on the 2026 pothole season; may quote Public Works figures for potholes filled
+    or requests received. Use only with a primary source. Kinds: program_output, reported_demand. Listed
+    by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 99348 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/76f9822ef228b435e3c32df6fdadb8963483a1888d6b64312a2aad121d27ce9b.html
+  robots_checked: true
 - id: lou-lpm-repaving-suburbs-2016
   name: Push to repave roads yields results, but mostly in the suburbs
   publisher: Louisville Public Media
   source_type: other
   url: https://www.lpm.org/news/2016-02-04/push-to-repave-roads-yields-results-but-mostly-in-the-suburbs
-  status: listed
-  notes: 'Press analysis from 2016 of where paving went; may give miles paved by district and a condition rating source. Older; use only with a primary source. Kinds: program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'Press analysis from 2016 of where paving went; may give miles paved by district and a condition
+    rating source. Older; use only with a primary source. Kinds: program_output. Listed by Discover 2026-12-27
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 187909 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/812901861544f51d0b21187b16431afa77032e0dd5799d48969063025b2ff5e1.html
+  robots_checked: true
