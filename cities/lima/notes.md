@@ -46,3 +46,33 @@ Open after this run:
 - The Gerencia de Movilidad Urbana resolutions on gob.pe that the search returned look like traffic permits naming companies; none were listed.
 
 This city will likely be thin: no condition index, no request counts, and most figures will be spending or oversight.
+
+## Extract result (2026-12-28)
+
+One claim written by `scripts/extract_lima.py`, three held. Lima is as thin as Discover expected.
+
+What the archives hold:
+
+- **Unavailable at fetch (404):** the Congress oversight session on the MML bond issue, the Congress budget committee summary for Lima Metropolitana, and PLANMET.
+- **Fetched but empty:** the Mesa de Concertación spending analysis archived as a bot-verification page ("Please wait while your request is being verified"), with no content.
+- **Andina on a Contraloría audit of EMAPE (2018 works).** The count of interventions in one 2018 pavement service contract is written as program_output, provisional because it is a news agency's report of the audit. The contract amount and the audit's loss figure, both in soles, are held.
+- **Caretas on the 2026 transfer to EMAPE.** The amount transferred for maintenance of the Panamericana Norte, Panamericana Sur and the Ramiro Prialé expressway is in soles and held.
+- **Defensoría del Pueblo press note 086-2025.** Names damaged metropolitan roads in Lima Norte and asks the MML to maintain them; no count. Cited in prose only, without the street locations.
+- **Expreso.** Engineers on why pavements fail; no official figure.
+- **Lima Cómo Vamos 2023 and 2024.** Each asks residents how satisfied they are with the state of streets and plazas (on a 1 to 5 scale, household survey by DATUM, about 1,100 interviews). That is perception: not a count of requests and not a measure of the pavement. The ledger has no kind for perception surveys, so no claim was written; the dossier describes the question without its figures.
+
+Held, not written: three spending figures in Peruvian soles (PEN), because the kind_units check does not yet accept them (proposal 2026-12-13-001).
+
+Note: EMAPE is named "Empresa Municipal Administradora de Peaje de Lima" in the Andina item and "Empresa Municipal de Apoyo a Proyectos Estratégicos" in the 2026 Caretas item.
+
+## Leads for version 2
+
+- The Contraloría's own copy of Informe de Auditoría de Cumplimiento N° 044-2019-2-0434-AC, from its report search.
+- The Congress documents and PLANMET at working addresses.
+- Peru's public spending portal (Consulta Amigable) for MML and EMAPE road maintenance lines by year.
+- A ledger kind for perception surveys, so the Lima Cómo Vamos satisfaction shares can be recorded as perception and never as condition or demand; that would need a supervisor proposal.
+- Any IRI or condition survey of the metropolitan network, for example in the JICA transport studies.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_lima.py`. The one claim re-derives from html.parser lines by a word-level read; it stays provisional as a news agency report of the audit.
