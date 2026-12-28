@@ -575,3 +575,4 @@ timestamp_utc,behavior,model_tier,input_tokens,output_tokens,usd,note
 2026-12-28T22:31:03Z,publish,small,,,,city=perth; turns=None; session=duet; cache_read=; cache_creation=; run=duet-20261228; outcome=ok
 2026-12-28T22:33:16Z,extract,medium,,,,city=wellington; turns=None; session=duet; cache_read=; cache_creation=; run=duet-20261228; outcome=ok
 2026-12-28T22:34:20Z,assess,large,,,,city=wellington; turns=None; session=duet; cache_read=; cache_creation=; run=duet-20261228; outcome=ok
+2026-12-28T22:35:48Z,draft,large,,,,city=wellington; turns=None; session=duet; cache_read=; cache_creation=; run=duet-20261228; outcome=ok
