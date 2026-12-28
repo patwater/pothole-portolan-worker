@@ -111,7 +111,7 @@
   period: 2013 to July 2018
   kind: program_output
   method: Read from the report's executive summary.
-  confidence: provisional
+  confidence: supported
   caveats: Improvements range from preservation seals to reconstruction; the figure does not separate them.
 - source_url: https://www.tucsonaz.gov/files/sharedassets/public/v/1/transportation-and-mobility/documents/boc_annual_report_2018.pdf
   retrieved: '2026-12-28'
@@ -124,7 +124,7 @@
   period: 2013 to July 2018
   kind: program_output
   method: Read from the report's executive summary.
-  confidence: provisional
+  confidence: supported
   caveats: Improvements range from preservation seals to reconstruction; the figure does not separate them.
 - source_url: https://www.tucsonaz.gov/files/sharedassets/public/v/1/transportation-and-mobility/documents/boc_annual_report_2018.pdf
   retrieved: '2026-12-28'
@@ -165,7 +165,7 @@
   period: 2023 to the 2025 report
   kind: program_output
   method: Read from the 'Prop 411 Project Status' page.
-  confidence: provisional
+  confidence: supported
   caveats: From the commission's 2025 annual report (city document 42049); the page gives no as-of date, and the
     report covers meetings through December 2025. The page's two-column layout pairs each figure with its label.
 - source_url: https://assets.tucsonaz.gov/share/bcc/42049.pdf
@@ -194,7 +194,7 @@
   period: 2023 to the 2025 report
   kind: program_output
   method: Read from the 'Prop 411 Project Status' page.
-  confidence: provisional
+  confidence: supported
   caveats: From the commission's 2025 annual report (city document 42049); the page gives no as-of date, and the
     report covers meetings through December 2025. The page's two-column layout pairs each figure with its label.
 - source_url: https://www.wtsinternational.org/sites/default/files/2024-01/City%20of%20Tucson%20WTS%202024_State%20of%20the%20Streets.pdf

@@ -60,3 +60,7 @@ Not added to sources.yaml in this run.
 - The Tucson Delivers Better Streets website and its map, linked from the commission's report.
 - The FY 2026 budget book's street maintenance and performance pages, behind the landing page.
 - A city pavement management report giving a network OCI and the share surveyed, if one exists.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_tucson.py`. All 17 claims re-derived from raw PDF lines or parsed HTML, with cross-checks: the Proposition 411 split against its total, the bond's two parts against its total, the local-streets need against the 2017 presentation, and the commission's status page by pairing values with labels in raw column order. 4 supported (bond-programme lane miles to 2018, and Proposition 411 lane miles repaved and collector lane miles from the commission's report), 13 provisional: everything from slides hosted by WTS International, the MAP Dashboard's restated federal data, the press figure, the two need estimates recorded as remarks, the bond (two sources split it differently) and the resurfaced share (basis not stated). None speculative.
