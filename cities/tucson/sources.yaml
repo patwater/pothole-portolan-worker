@@ -1,99 +1,136 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: tuc-street-maintenance
   name: Street Maintenance
   publisher: City of Tucson Department of Transportation and Mobility
   source_type: agency_page
   url: https://www.tucsonaz.gov/Departments/Transportation-Mobility/Street-Maintenance
-  status: listed
+  status: fetched
   notes: 'The street maintenance page; may describe pothole repair, the repair standard and the pavement
     preservation programme. Kinds: policy, program_output. Listed by Discover 2026-12-26 from web search;
-    not opened.'
+    not opened. Fetch 2026-12-28: HTTP 200, text/html, 118948 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/dbdcf7170be77cbfeb6812e47d1a9518672f5a336fdc988712e70523dd38f84b.html
+  robots_checked: true
 - id: tuc-report-a-concern
   name: Report a Concern
   publisher: City of Tucson Department of Transportation and Mobility
   source_type: agency_page
   url: https://tucsonaz.gov/Departments/Transportation-Mobility/Report-a-Concern
-  status: listed
+  status: fetched
   notes: 'How residents report potholes (311 and the reporting app); may state a response target. Kinds:
-    policy, reported_demand. Listed by Discover 2026-12-26 from web search; not opened.'
+    policy, reported_demand. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, text/html, 120035 bytes, final URL https://www.tucsonaz.gov/Departments/Transportation-Mobility/Report-a-Concern.'
+  retrieved: '2026-12-28'
+  archive: sources/71c6c10c73e3312954dc6d330ea96f8798efe1dc957161b0ab60e1625dd120b4.html
+  robots_checked: true
 - id: tuc-better-streets-2017
   name: Better Streets open house presentation (August 2017)
   publisher: City of Tucson Department of Transportation and Mobility
   source_type: council_document
   url: https://www.tucsonaz.gov/files/sharedassets/public/v/1/transportation-and-mobility/documents/betterstreetsopenhouseppoint082117_1.pdf
-  status: listed
+  status: fetched
   notes: 'Public presentation for the 2017 street repair sales tax; may give network condition shares
     and the repair backlog of the time. Kinds: measured_condition, backlog, spending. Listed by Discover
-    2026-12-26 from web search; not opened.'
+    2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 2943955 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/75e5a8b833e1b4f5654878b7546bc9818b18e117c0a805132b9bb60acbdeb6a0.pdf
+  robots_checked: true
 - id: tuc-boc-report-2016
   name: Bond Oversight Commission report (March 2016)
   publisher: City of Tucson Bond Oversight Commission
   source_type: council_document
   url: https://www.tucsonaz.gov/files/sharedassets/public/v/1/transportation-and-mobility/documents/boc_report_0316_sm_3.pdf
-  status: listed
+  status: fetched
   notes: 'Oversight report on the 2012 road bond programme; may give miles repaired, dollars spent and
     condition before and after. Kinds: program_output, spending, measured_condition. Listed by Discover
-    2026-12-26 from web search; not opened.'
+    2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 1523072 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/d4f04ecbee11074b0a3e6a9ee547ac3a3cb500815eb31802988b6b81edbfe52c.pdf
+  robots_checked: true
 - id: tuc-boc-annual-2018
   name: Bond Oversight Commission annual report 2018
   publisher: City of Tucson Bond Oversight Commission
   source_type: council_document
   url: https://www.tucsonaz.gov/files/sharedassets/public/v/1/transportation-and-mobility/documents/boc_annual_report_2018.pdf
-  status: listed
-  notes: 'Later oversight report on the road bond and the 2017 sales tax programme; a second year of
-    the same measures. Kinds: program_output, spending. Listed by Discover 2026-12-26 from web search;
-    not opened.'
+  status: fetched
+  notes: 'Later oversight report on the road bond and the 2017 sales tax programme; a second year of the
+    same measures. Kinds: program_output, spending. Listed by Discover 2026-12-26 from web search; not
+    opened. Fetch 2026-12-28: HTTP 200, application/pdf, 7982339 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/a04d07966d8b1e2f97d9ef7cedfd2a01c14b9a83462097f4a0e7066e20416c64.pdf
+  robots_checked: true
 - id: tuc-bcc-42049
   name: City of Tucson board and commission document 42049
   publisher: City of Tucson
   source_type: council_document
   url: https://assets.tucsonaz.gov/share/bcc/42049.pdf
-  status: listed
-  notes: 'Subject unconfirmed; came up repeatedly in searches for Proposition 411, street audits and
-    pavement condition, so likely a recent oversight or programme report. Read the title first. Kinds:
-    program_output, spending, measured_condition. Listed by Discover 2026-12-26 from web search; not
-    opened.'
+  status: fetched
+  notes: 'Subject unconfirmed; came up repeatedly in searches for Proposition 411, street audits and pavement
+    condition, so likely a recent oversight or programme report. Read the title first. Kinds: program_output,
+    spending, measured_condition. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, application/pdf, 22240048 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/4618558787bdd92245b1f840326f29a8921324dca8ab1e31de2f6091f690b42d.pdf
+  robots_checked: true
 - id: tuc-state-of-streets-2024
   name: City of Tucson State of the Streets (2024 presentation)
   publisher: City of Tucson Department of Transportation and Mobility (hosted by WTS International)
   source_type: other
   url: https://www.wtsinternational.org/sites/default/files/2024-01/City%20of%20Tucson%20WTS%202024_State%20of%20the%20Streets.pdf
-  status: listed
+  status: fetched
   notes: 'A city presentation to a professional association; may give network condition, the pavement
     index and its scale, and the Proposition 411 plan. Check that the slides are the city''s own. Kinds:
-    measured_condition, backlog, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+    measured_condition, backlog, spending. Listed by Discover 2026-12-26 from web search; not opened.
+    Fetch 2026-12-28: HTTP 200, application/pdf, 11678578 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/95c3f9af474e664c9fbfeb11fee7954b69db00000ee036c17ba9566687fbadc9.pdf
+  robots_checked: true
 - id: tuc-prop-411-update-2024
   name: Proposition 411 update (2024 presentation)
   publisher: City of Tucson Department of Transportation and Mobility (hosted by WTS International)
   source_type: other
   url: https://www.wtsinternational.org/sites/default/files/2024-04/WTS%20PPT%20411%20Update_0.pdf
-  status: listed
-  notes: 'Programme update on the 2022 street improvement sales tax; may give lane miles treated and
-    dollars by year. Kinds: program_output, spending. Listed by Discover 2026-12-26 from web search; not
-    opened.'
+  status: fetched
+  notes: 'Programme update on the 2022 street improvement sales tax; may give lane miles treated and dollars
+    by year. Kinds: program_output, spending. Listed by Discover 2026-12-26 from web search; not opened.
+    Fetch 2026-12-28: HTTP 200, application/pdf, 8260593 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/ca3c8db3c7beabfe16f9c0bb748982b8fd7f2375badc9409dda65fb6c1afdbbe.pdf
+  robots_checked: true
 - id: tuc-fy26-budget-book
   name: FY 2026 Budget Book
   publisher: City of Tucson Business Services Department
   source_type: budget
   url: https://www.tucsonaz.gov/Departments/Business-Services-Department/FY-26-Budget-Book
-  status: listed
+  status: fetched
   notes: 'Landing page for the digital budget book; may link street maintenance and Proposition 411 lines
     and department performance measures. Kinds: spending, program_output. Listed by Discover 2026-12-26
-    from web search; not opened.'
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 134302 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/cb5704099bf8d07e3ce9cc8aac2945333ebec2e82c1557f83d036b593ff87453.html
+  robots_checked: true
 - id: tuc-mapaz-road-conditions
   name: Road Conditions (Arizona indicator)
   publisher: MAP Dashboard, University of Arizona Economic and Business Research Center
   source_type: statistics_body
   url: https://mapazdashboard.arizona.edu/infrastructure/road-conditions
-  status: listed
-  notes: 'A statewide indicator page comparing road condition in Arizona metros, likely from federal
-    highway data on major roads only. Secondhand; not the city network. Kinds: measured_condition. Listed
-    by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'A statewide indicator page comparing road condition in Arizona metros, likely from federal highway
+    data on major roads only. Secondhand; not the city network. Kinds: measured_condition. Listed by Discover
+    2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 144759 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/598324ede261a11b45b876b8803cde10a9c2759a6d4c1bb8a20735aa5af64ec1.html
+  robots_checked: true
 - id: tuc-kold-pothole-patrol-2024
   name: Tucson's pothole patrol dealing with 400 reports daily (March 2024)
   publisher: KOLD News 13
   source_type: other
   url: https://www.kold.com/2024/03/15/tucsons-pothole-patrol-dealing-with-400-reports-daily/?outputType=amp
-  status: listed
+  status: fetched
   notes: 'Press report with a daily pothole report figure after winter rains, attributed to the city.
     Press, last resort; a lead for the city''s own figure. Kinds: reported_demand. Listed by Discover
-    2026-12-26 from web search; not opened.'
+    2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 132837 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/13c888b7fcc7f8405b04838038bdc1c99253233f92be3d332b972665026297f0.html
+  robots_checked: true
