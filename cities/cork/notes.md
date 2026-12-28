@@ -68,3 +68,7 @@ These are leads only; none was listed or fetched in this run.
 - The council's annual reports for 2020 to 2025, linked from the archived list page; their NOAC indicator appendix would give the share of regional and local roads rated on the PSCI and the share in each band, and kilometres strengthened and resealed, as Dublin City Council's did.
 - A noac.ie copy of the NOAC performance indicators report for 2023 or a later year.
 - The council's own Freedom of Information release on pothole complaints, or its service delivery plan reports, for a recent count.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_cork.py`. All six claims re-derive. The three road lengths are read from `pdftotext -raw` lines of both budget books, where each maintenance heading is followed by its payroll, overheads and non-pay lines and then the length; they are supported. The two Echo figures and the Examiner's planned area re-derive from the html.parser text and stay provisional, because each is a newspaper's report of a council record or tender that was not itself archived.

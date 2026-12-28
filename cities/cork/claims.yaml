@@ -12,7 +12,7 @@
   kind: policy
   method: Read from the line '37km of Road to be maintained' under 'B01 NP ROAD - MAINTENANCE & IMPROVEMENT' in
     the Service Division B pages of the 2026 budget; the 2025 adopted budget gives the same length.
-  confidence: provisional
+  confidence: supported
   caveats: The length of road the line covers, not a measure of its condition. The budget does not say whether the
     figure is road length or lane length, or when it was last counted; the same figure in two budgets may be carried
     forward. National roads are funded by Transport Infrastructure Ireland.
@@ -28,7 +28,7 @@
   kind: policy
   method: Read from the line '103km of Road to be maintained' under 'B03 REGIONAL ROAD - MAINTENANCE & IMPROVEMENT'
     in the Service Division B pages of the 2026 budget; the 2025 adopted budget gives the same length.
-  confidence: provisional
+  confidence: supported
   caveats: The length of road the line covers, not a measure of its condition. The budget does not say whether the
     figure is road length or lane length, or when it was last counted; the same figure in two budgets may be carried
     forward.
@@ -44,7 +44,7 @@
   kind: policy
   method: Read from the line '806km of Road to be maintained' under 'B04 LOCAL ROAD - MAINTENANCE & IMPROVEMENT'
     in the Service Division B pages of the 2026 budget; the 2025 adopted budget gives the same length.
-  confidence: provisional
+  confidence: supported
   caveats: The length of road the line covers, not a measure of its condition. The budget does not say whether the
     figure is road length or lane length, or when it was last counted; the same figure in two budgets may be carried
     forward.
