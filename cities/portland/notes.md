@@ -69,3 +69,7 @@ Not added to sources.yaml in this run, so the draft can go ahead.
 ## Assess result (2026-12-28)
 
 Script: `scripts/assess_portland.py`. All 24 claims re-derived by a second reading (raw PDF lines, parsed HTML), with internal cross-checks where a source allows: the map's citywide PCI against the lane-mile weighted average of its two classes, the 2021 unmet need against its ten-year annualised column, the 2018 repair gap against the appendix total, the 2025 lane miles against the district columns, and ODOT's row against its total. 12 supported, 12 provisional: everything from the Fixing Our Streets report marked as a draft, ODOT's unverified city-submitted miles, the 2008 and March 2024 PCI from a news release, the 2018 poor share (no survey date or basis), the undated two-week report count, and two rounded prose figures. None speculative.
+
+## Draft result (2026-12-28)
+
+`dossier.md` written from all 24 claims (12 supported, 12 provisional). The bureau's index, the ODOT bands and the 2018 share are kept apart and not converted. The one report count sits alone under residents' reports with its disclaimer. Gaps listed: survey method and coverage, a recent condition distribution, report counts over time, achieved repair times, yearly potholes filled, audited pavement spending, and the full audit reports.
