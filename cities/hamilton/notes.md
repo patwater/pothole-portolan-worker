@@ -44,3 +44,30 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Thin spots. The full roads audit PDFs did not turn up in search, only the city's releases. The 2022 asset management plan appears twice (2022-09 and 2022-12 uploads); only the later one is listed. No dashboard or open data view of pothole service requests turned up, and none was listed. The second audit's release and the freeze-thaw releases carry no year in their addresses; Extract must read the date from the page.
 
 Open after this run: the pavement index, scale and survey year; whether the audit reports give repair times against the Minimum Maintenance Standards; whether a newer (2024 or 2025) roads asset management plan exists.
+
+## Extract result (2026-12-28)
+
+Twenty-two claims. Script: `scripts/extract_hamilton.py`.
+
+- **Condition (the June 2022 transportation asset management plan).** The average Overall Condition Index (OCI), Hamilton's own index built from a Roughness Index and a Surface Condition Index on a 0 to 100 scale, for the network and for each of eight road classes, from the 2019 assessment deteriorated to the end of 2021. The class lengths plus alleyways sum to the subtotal, the length-weighted average of the classes comes within 0.1 of the subtotal, and the level of service table repeats it. The plan rates its own confidence in these values as medium, because the method was under review after the 2021 audit.
+- **Targets and performance (same plan).** The internal OCI target; the inspection cycles (two years for expressways and arterials, four for collectors and locals); the share of potholes repaired within the provincial Minimum Maintenance Standards' times, with the text's rounded figure as a check; the yearly pothole repair cost; the backlog of deferred renewal; the replacement value of road pavement.
+- **Funding gap (2025 summary of assets).** The roads portfolio's yearly funding gap, checked against its ten-year total.
+- **Audit (City Auditor's July 2021 release).** Five-year rehabilitation and reconstruction spending and the implied renewal cycle at the current rate.
+- **Repairs (maintenance page and March 2025 release).** Between seventy and ninety thousand road repairs a year.
+- **Network (2025 budget).** Lane kilometres of roadway.
+- **MBNCanada 2021 (copy published by Windsor).** Hamilton's share of paved lane km rated good to very good, and its total cost per paved lane km, read from the HAM column only. Other members' figures are not used and Hamilton is not compared with them.
+
+Not written:
+
+- **No count of pothole reports** was archived; the maintenance page and the releases say how to report but give no count.
+- **The plan's survey result** that a majority of respondents thought potholes were not fixed in a reasonable time is opinion, neither condition nor requests, so no figure is taken.
+- **The corporate asset management overview** has no road figures beyond the plan's; the 2026 budget book describes pothole repair in words; the 2018 freeze-thaw release, the supplementary audit release and the audit reports list carry no pothole figures.
+
+## Leads for version 2
+
+These are leads only; none was listed or fetched in this run.
+
+- The full Roads Value for Money audit report (2021) and the Roads Quality Assurance Supplementary Audit (2022), linked from the releases.
+- The results of the network-wide condition assessment the plan said would run from 2022 into 2023, and any revised OCI method.
+- A count of pothole service requests from the Customer Service Contact Centre, as aggregates by year.
+- MBNCanada reports after 2021.
