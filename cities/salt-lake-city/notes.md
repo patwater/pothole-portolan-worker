@@ -68,3 +68,7 @@ Not added to sources.yaml in this run.
 Script: `scripts/assess_salt_lake_city.py`. All 15 claims re-derived from raw PDF lines or parsed HTML, repeating the internal checks (bands sum to 100, coverage against miles, surface averages against the budgeting figure, the scenario's five rows, the reconstruction total against the CIP funding sources). 9 supported: the 2017 OCI figures and Poor-or-worse share, and the FY2026 budget figures. 6 provisional: the pothole share of asphalt distress (base not stated), the modelled scenario budget, and the four press figures. None speculative.
 
 Appendix A of the 2017 report lists every surveyed segment by street and address range; it was not used, and no segment-level figure appears in the claims or the dossier.
+
+## Draft result (2026-12-28)
+
+`dossier.md` written from all 15 claims (9 supported, 6 provisional). The 2017 OCI figures carry the report's own explanation of its two network averages. Press figures are labelled as such, and the unreconciled 2023 count is said plainly. Gaps listed: a survey newer than 2017, report counts, a published repair standard and achieved times, the bond's results, an audit, and total pothole spending.
