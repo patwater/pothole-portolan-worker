@@ -1,98 +1,127 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: man-highways-condition-2022-23
   name: Highways Condition of the City Annual Report 2022/23
   publisher: Manchester City Council
   source_type: pavement_report
   url: https://democracy.manchester.gov.uk/documents/s44693/Highways%20Condition%20of%20the%20City%20Annual%20Report%20202223.pdf
-  status: listed
+  status: unavailable
   notes: 'The council''s annual highways condition report to scrutiny; likely gives road condition by
     class, potholes repaired, response performance and the investment programme. Kinds: measured_condition,
-    program_output, response_time, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+    program_output, response_time, spending. Listed by Discover 2026-12-26 from web search; not opened.
+    Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: man-highways-state-2021-22
   name: Highways State of the City Annual Report 2021/22
   publisher: Manchester City Council
   source_type: pavement_report
   url: https://democracy.manchester.gov.uk/documents/s37708/Highways%20State%20of%20the%20City%20Annual%20Report%20202122.pdf
-  status: listed
+  status: unavailable
   notes: 'The previous year''s annual report, for a second year of the same measures. Kinds: measured_condition,
-    program_output, response_time, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+    program_output, response_time, spending. Listed by Discover 2026-12-26 from web search; not opened.
+    Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: man-highways-state-addendum
   name: Addendum to Highways State of the City annual report
   publisher: Manchester City Council
   source_type: council_document
   url: https://democracy.manchester.gov.uk/documents/s37802/Addendum%20to%20Highways%20State%20of%20the%20City%20annual%20report.pdf
-  status: listed
+  status: unavailable
   notes: 'An addendum to the 2021/22 report; may correct or add figures. Kinds: measured_condition, program_output.
-    Listed by Discover 2026-12-26 from web search; not opened.'
+    Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: not retrieved, robots.txt
+    returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: man-planned-maintenance-2025-26
   name: Planned maintenance 2025-26, delegated powers report
   publisher: Manchester City Council
   source_type: council_document
   url: https://www.manchester.gov.uk/download/downloads/id/30190/planned_maintenance_2025-26_delegated_powers_report_-_signed.pdf
-  status: listed
+  status: unavailable
   notes: 'The decision approving the 2025/26 planned maintenance programme; may give its budget and the
-    length or number of schemes. Kinds: spending, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+    length or number of schemes. Kinds: spending, program_output. Listed by Discover 2026-12-26 from web
+    search; not opened. Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: man-customer-report-annex-a
   name: Manchester City Council customer report, Annex A
   publisher: Manchester City Council
   source_type: other
   url: https://www.manchester.gov.uk/download/downloads/id/30116/manchester_city_council_customer_report_-_annex_a.pdf
-  status: listed
+  status: unavailable
   notes: 'Came up for the local highways maintenance transparency report; possibly a public satisfaction
     survey annex rather than condition data. Read the title first; a satisfaction survey is not a measure
-    of the road. Kinds: other, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+    of the road. Kinds: other, policy. Listed by Discover 2026-12-26 from web search; not opened. Fetch
+    2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: man-audit-committee-highways-2017
   name: Highways follow up report, Audit Committee 27 June 2017
   publisher: Manchester City Council Internal Audit
   source_type: audit
   url: https://democracy.manchester.gov.uk/Data/Audit%20Committee/20170627/Agenda/8.0_Audit_Committee_27_June_2017_Highways_Follow_Up_Report.pdf
-  status: listed
+  status: unavailable
   notes: 'Internal audit follow-up on the highways service; may say what an earlier audit found and whether
-    recommendations were met. Kinds: policy, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+    recommendations were met. Kinds: policy, response_time. Listed by Discover 2026-12-26 from web search;
+    not opened. Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: man-reactive-maintenance-programme
   name: Reactive Maintenance Programme
   publisher: Manchester City Council
   source_type: council_document
   url: https://democracy.manchester.gov.uk/documents/s2286/Reactive%20Maintenance%20Programme.pdf
-  status: listed
+  status: unavailable
   notes: 'A scrutiny paper on reactive repairs; date unconfirmed. May give potholes repaired and repair
-    times against target. Kinds: program_output, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+    times against target. Kinds: program_output, response_time. Listed by Discover 2026-12-26 from web
+    search; not opened. Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: man-asset-management-policy-strategy
   name: Highways asset management policy and strategy
   publisher: Manchester City Council
   source_type: council_document
   url: https://www.manchester.gov.uk/download/downloads/id/30326/am_policy_and_strategy.pdf
-  status: listed
+  status: unavailable
   notes: 'The highways asset management policy and strategy; may state condition targets and the approach
-    to backlog. Kinds: policy, backlog. Listed by Discover 2026-12-26 from web search; not opened.'
+    to backlog. Kinds: policy, backlog. Listed by Discover 2026-12-26 from web search; not opened. Fetch
+    2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: man-looking-after-roads
   name: How we're looking after Manchester's roads
   publisher: Manchester City Council
   source_type: agency_page
   url: https://www.manchester.gov.uk/roads-and-transport/how-were-looking-after-manchesters-roads
-  status: listed
+  status: unavailable
   notes: 'The council''s summary page on road maintenance and investment; may give headline figures and
-    link the transparency report. Kinds: spending, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+    link the transparency report. Kinds: spending, program_output. Listed by Discover 2026-12-26 from
+    web search; not opened. Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: man-planned-maintenance-page
   name: Planned maintenance
   publisher: Manchester City Council
   source_type: agency_page
   url: https://www.manchester.gov.uk/roads-and-transport/planned-maintenance
-  status: listed
-  notes: 'The planned maintenance programme page. Kinds: program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: unavailable
+  notes: 'The planned maintenance programme page. Kinds: program_output. Listed by Discover 2026-12-26
+    from web search; not opened. Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: man-road-problem-immediate
   name: Road problem that is an immediate threat to safety
   publisher: Manchester City Council
   source_type: agency_page
   url: https://www.manchester.gov.uk/info/500283/road_and_pavement_problems/6146/road_problem_that_is_an_immediate_threat_to_safety
-  status: listed
+  status: unavailable
   notes: 'How to report a dangerous road defect; may state response times. Kinds: policy, response_time.
-    Listed by Discover 2026-12-26 from web search; not opened.'
+    Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: not retrieved, robots.txt
+    returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: man-dft-road-condition-tables
   name: Road condition statistics data tables (RDC)
   publisher: UK Department for Transport
   source_type: statistics_body
   url: https://www.gov.uk/government/statistical-data-sets/road-condition-statistics-data-tables-rdc
-  status: listed
-  notes: 'National tables by local highway authority; likely include Manchester''s share of principal and
-    non-principal classified roads where maintenance should be considered, by financial year. The page
-    links spreadsheet tables; the landing page is listed, not a download. Kinds: measured_condition. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'National tables by local highway authority; likely include Manchester''s share of principal
+    and non-principal classified roads where maintenance should be considered, by financial year. The
+    page links spreadsheet tables; the landing page is listed, not a download. Kinds: measured_condition.
+    Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html,
+    92220 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/0dcf88a300aacbe6242b19b3018df7d86ab50f48ff12174ac2c9f79d28fd73f0.html
+  robots_checked: true
