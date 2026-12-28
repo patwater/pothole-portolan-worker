@@ -72,3 +72,7 @@ Note: EMAPE is named "Empresa Municipal Administradora de Peaje de Lima" in the 
 - Peru's public spending portal (Consulta Amigable) for MML and EMAPE road maintenance lines by year.
 - A ledger kind for perception surveys, so the Lima Cómo Vamos satisfaction shares can be recorded as perception and never as condition or demand; that would need a supervisor proposal.
 - Any IRI or condition survey of the metropolitan network, for example in the JICA transport studies.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_lima.py`. The one claim re-derives from html.parser lines by a word-level read; it stays provisional as a news agency report of the audit.
