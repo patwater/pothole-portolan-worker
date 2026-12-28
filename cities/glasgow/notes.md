@@ -54,3 +54,7 @@ Eleven claims written by scripts/extract_glasgow.py, all provisional; four spend
 - The Improvement Service's LGBF data for Glasgow (share of roads that should be considered for maintenance, cost per kilometre), from a host that allows the fetcher.
 - Annex A of EIR 202600506797 (trunk road potholes on the M8 in the city centre), a PDF on gov.scot.
 - The council's own release of the freedom of information figures on pothole reports.
+
+## Assess result (2026-12-28)
+
+scripts/assess_glasgow.py re-derived all eleven claims by a second reading path (html.parser lines split on fixed words). All stay provisional: nine rest on STV News reports of council documents that were not archived, and the two Road Condition Indicator shares are Scotland-wide, not Glasgow's.

@@ -32,7 +32,7 @@
   caveats: A press report of a council document that was not archived; the figure is the reporter's account of it,
     not the council's own publication. Footways, not carriageways. The article does not say how or when the footways
     were surveyed, or whether the shares are of length or of sections.
-  condition_index: &id001
+  condition_index:
     name: Footway condition categories in the council's road infrastructure condition report, as reported by STV
       News
     scale: good or fair; minor deterioration such as cracking; major or structural deterioration
@@ -53,7 +53,13 @@
   confidence: provisional
   caveats: A press report of a council document that was not archived; the figure is the reporter's account of it,
     not the council's own publication. Footways, not carriageways. Survey method and coverage not stated.
-  condition_index: *id001
+  condition_index:
+    name: Footway condition categories in the council's road infrastructure condition report, as reported by STV
+      News
+    scale: good or fair; minor deterioration such as cracking; major or structural deterioration
+    survey_year: not stated (report published November 2023)
+    network_share_surveyed: not stated
+    survey_method: not stated
 - source_url: https://news.stv.tv/west-central/glasgow-city-council-receives-over-17000-pothole-complaints-in-less-than-a-year
   retrieved: '2026-12-28'
   archive: sources/52159435ebf5ba0e69cd58f088e6438e4937b7ec66988f6b8afeb33eed32ff34.html
@@ -168,7 +174,7 @@
   confidence: provisional
   caveats: A figure for all of Scotland's local authority roads, not for Glasgow; the chapter's council-by-council
     tables are in a spreadsheet that was not archived. The share counts the red and amber categories together.
-  condition_index: &id002
+  condition_index:
     name: Road Condition Indicator (RCI), the UK standard indicator used for Scotland's statutory road performance
       indicator; share of length in the red and amber categories
     scale: 'amber: further investigation should establish whether treatment is required; red: repairs to prolong
@@ -192,4 +198,11 @@
   caveats: A figure for all of Scotland's local authority roads, not for Glasgow; the chapter's council-by-council
     tables are in a spreadsheet that was not archived. The chapter says the whole-network RCI cannot be compared
     with the earlier series because unclassified roads lacked cracking data before the change of indicator.
-  condition_index: *id002
+  condition_index:
+    name: Road Condition Indicator (RCI), the UK standard indicator used for Scotland's statutory road performance
+      indicator; share of length in the red and amber categories
+    scale: 'amber: further investigation should establish whether treatment is required; red: repairs to prolong
+      the road''s life are likely to be needed'
+    survey_year: 2022-23
+    network_share_surveyed: not stated
+    survey_method: not stated on the page; the chapter refers to its user guide
