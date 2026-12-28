@@ -44,3 +44,27 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Thin spots. No noac.ie copy of a recent indicators report came up, and no 2024 or 2025 edition was found by title; Fetch should prefer a noac.ie copy if a later Discover finds one. No council page for reporting potholes, no pothole count from the council itself, and no roads programme or schedule of works for the city turned up; council meeting agendas may hold the roads programme but none was identified by subject. Many results were Cork County Council's (corkcoco.ie), a separate authority, and none was listed. The Irish Examiner and the Echo may refuse bots or sit behind a paywall. MapRoad data itself is not public as far as searches show.
 
 Open after this run: which PSCI bands and years the NOAC reports give for Cork City; whether the indicators split the network before and after the 2019 boundary extension; whether any council source gives a pothole count or repair target.
+
+## Extract result (2026-12-28)
+
+Six claims written; four euro spending claims built and held until the publish check accepts euros (proposal 2026-12-13-001). Script: `scripts/extract_cork.py`.
+
+- **Road lengths (policy).** The 2026 adopted budget gives the length of road to be maintained under each maintenance line: national primary (B01), regional (B03) and local (B04). The 2025 adopted budget gives the same three lengths, which may be carried forward rather than recounted.
+- **Complaints and liability claims, January 2019 to June 2020 (reported demand).** From an Echo report of September 2020 based on council records released under the Freedom of Information Act: complaints about potholes, and public liability claims relating to potholes. Secondhand.
+- **The 2026 resurfacing tender (program output, planned).** From an Irish Examiner report of January 2026 on the council's invitation to tender: the area to be resurfaced and the number of roads. Secondhand and planned, not done.
+- **Held (euros):** the 2026 budget for local road maintenance and improvement (the B04 block, which sums to its summary row) and for local road surface restoration (B0402); the amount paid on the pothole liability claims; the tender ceiling.
+
+Not written:
+
+- **No condition figure for Cork City.** The national performance indicator trend report for 2014 to 2019 describes the PSCI scale and the reporting bands but gives national figures only, as the Dublin run also found. The NOAC 2023 indicators report, which would give Cork City Council's own PSCI shares, was refused (HTTP 403).
+- **The Echo's June 2025 report** of over 14,000 pothole complaints in three years combines Cork City Council and Cork County Council, separate authorities, so no city figure can be read from it.
+- **The 2024 audited annual financial statement** gives euro amounts only (held category). The 2026 budget release and the annual reports page carry no road figures; the annual reports themselves were not archived.
+- **The statutory audit report and the Department of Transport's 2026 grant announcement** were refused under robots.txt.
+
+## Leads for version 2
+
+These are leads only; none was listed or fetched in this run.
+
+- The council's annual reports for 2020 to 2025, linked from the archived list page; their NOAC indicator appendix would give the share of regional and local roads rated on the PSCI and the share in each band, and kilometres strengthened and resealed, as Dublin City Council's did.
+- A noac.ie copy of the NOAC performance indicators report for 2023 or a later year.
+- The council's own Freedom of Information release on pothole complaints, or its service delivery plan reports, for a recent count.
