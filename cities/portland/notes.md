@@ -42,3 +42,26 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 No 311 or pothole request dataset turned up, so the demand strand is likely empty for version 1. Many search results were documents on efiles.portlandoregon.gov with no title in the result; none was listed because their subject could not be confirmed. The two audit entries are news pages; the full reports may be linked from them and would be listed in a later run.
 
 Open after this run: whether the 2021 asset report gives a numeric index or condition bands, and on what survey; whether a newer asset status and condition report exists; whether PBOT states a pothole repair target.
+
+## Extract result (2026-12-28)
+
+24 claims. Script: `scripts/extract_portland.py`. Every source but the report-a-pothole page was opened; all archives are real documents, none a block page.
+
+- **Condition, 2024.** The citywide pavement map ("Pavement Condition, 2024", updated February 2025) gives an average PCI for busy streets, local streets and the city. The lane-mile weighted average of the two classes rounds to the citywide figure. The map gives the 0 to 100 scale and the Poor and Very Poor bands, but no survey method or share surveyed.
+- **Condition, other years.** The bureau's March 2024 news release gives the PCI in 2008, when tracking began, and a network figure one point off the map's. The 2018 Citywide Assets Report gives a share of improved pavement in poor or very poor condition. ODOT's 2025 report lists Portland's own federal-aid road miles by good, fair and poor, unverified by ODOT.
+- **Need and backlog.** Pavement unmet need by street class as of June 30, 2021 (busy plus local equals the paving total in the text); the 2025 Fixing Our Streets report's annual need to reach a state of good repair; the 2018 repair, rehabilitation and replacement gap for all transportation assets.
+- **Spending.** Paving maintenance funding 2008 to 2024 and the unit cost of a pothole (news release); the annual pavement allocation (a range) and the Fixing Our Streets pothole budget and spending to the end of 2025; first-cycle pavement repair (2021 report); the 2013 audit's cut in contract paving.
+- **Outputs and demand.** Potholes filled in the March 2024 campaign and in the winter before it; lane-miles paved with the fund in 2025 (district figures sum to the total); early fund outputs from the 2018 report. One count of pothole reports in two weeks of 2024, after a public appeal, kept as reported demand.
+- **Policy.** A 30-day goal from report to repair, stated in the news release.
+
+Not written: the asset management page (a document list and asset quantities); the 2019 audit release (8 of 59 projects done before 2019, kept for prose); the 2025 audit release (citywide, not pavement, funding gaps); the FY 2024-25 road maintenance page (a list of street segments, not aggregated); the report-a-pothole page (says repair times vary, states no target).
+
+The Fixing Our Streets 2025 report is marked "Revised Draft - September 8, 2026"; its claims carry that caveat.
+
+### Leads for version 2
+
+Not added to sources.yaml in this run, so the draft can go ahead.
+
+- The asset management page links the 2025-26, 2024 and 2023 Citywide Assets Reports, the 2022 maturity and funding assessment, the Asset Status and Condition Report FY19/20, and four district pavement maps. The newer asset reports would give a recent condition distribution and unmet need.
+- The bureau's pothole map and PDX Reporter, linked from the news release, may give counts of reports; any such count stays reported demand.
+- The full 2019 and 2025 audit reports, linked from the news pages.
