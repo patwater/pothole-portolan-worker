@@ -5,104 +5,139 @@
   publisher: The City of Edinburgh Council, Transport and Environment Committee
   source_type: pavement_report
   url: https://democracy.edinburgh.gov.uk/documents/s65415/Item%208.4%20-%20Transport%20Asset%20Management%20Plan%20TAMP.pdf
-  status: listed
-  notes: 'The council''s current transport asset management plan; likely gives the Road Condition Index by
-    road class, the carriageway backlog, steady state investment and inspection and repair standards. Committee
-    date to be read from the document. The search returned the address with literal spaces; they are written
-    here as %20 with nothing else changed. Kinds: measured_condition, backlog, spending, policy. Listed by
-    Discover 2026-12-26 from web search; not opened.'
+  status: unavailable
+  notes: 'The council''s current transport asset management plan; likely gives the Road Condition Index
+    by road class, the carriageway backlog, steady state investment and inspection and repair standards.
+    Committee date to be read from the document. The search returned the address with literal spaces;
+    they are written here as %20 with nothing else changed. Kinds: measured_condition, backlog, spending,
+    policy. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: not retrieved,
+    robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: edinburgh-ramp-2018
   name: Road asset management plan (RAMP), March 2018
   publisher: The City of Edinburgh Council, Transport and Environment Committee
   source_type: pavement_report
   url: https://democracy.edinburgh.gov.uk/Data/Transport%20and%20Environment%20Committee/20180309/Agenda/item_75_-_road_asset_management_plan_ramp.pdf
-  status: listed
-  notes: 'The earlier road asset management plan, for the trend in condition and backlog. Spaces in the search
-    result''s address are written as %20. Kinds: measured_condition, backlog. Listed by Discover 2026-12-26
-    from web search; not opened.'
+  status: unavailable
+  notes: 'The earlier road asset management plan, for the trend in condition and backlog. Spaces in the
+    search result''s address are written as %20. Kinds: measured_condition, backlog. Listed by Discover
+    2026-12-26 from web search; not opened. Fetch 2026-12-28: not retrieved, robots.txt returned HTTP
+    403.'
+  retrieved: '2026-12-28'
 - id: edinburgh-capital-priorities-2024-25
   name: Roads and infrastructure investment, capital delivery priorities 2024-25 (committee item 7.6)
   publisher: The City of Edinburgh Council, Transport and Environment Committee
   source_type: council_document
   url: https://democracy.edinburgh.gov.uk/documents/s69295/Item%207.6%20-%20Roads%20and%20Infrastructure%20Investment%20-%20Capital%20Delivery%20Priorities%202024-25.pdf
-  status: listed
-  notes: 'The annual roads capital programme report; likely gives the carriageway and footway budget, the
-    road condition index and the schemes selected. Kinds: spending, measured_condition, program_output. Listed
-    by Discover 2026-12-26 from web search; not opened.'
+  status: unavailable
+  notes: 'The annual roads capital programme report; likely gives the carriageway and footway budget,
+    the road condition index and the schemes selected. Kinds: spending, measured_condition, program_output.
+    Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: not retrieved, robots.txt
+    returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: edinburgh-roads-transport-investment
   name: Roads and transport infrastructure investment (committee item 7.3)
   publisher: The City of Edinburgh Council, Transport and Environment Committee
   source_type: council_document
   url: https://democracy.edinburgh.gov.uk/documents/s60985/Item%207.3%20-%20Roads%20and%20Transport%20Infrastructure%20Investment.pdf
-  status: listed
-  notes: 'An earlier capital programme report, probably for 2023-24; a second year of the same lines. Spaces
-    in the search result''s address are written as %20. Kinds: spending, measured_condition. Listed by Discover
-    2026-12-26 from web search; not opened.'
+  status: unavailable
+  notes: 'An earlier capital programme report, probably for 2023-24; a second year of the same lines.
+    Spaces in the search result''s address are written as %20. Kinds: spending, measured_condition. Listed
+    by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: not retrieved, robots.txt returned
+    HTTP 403.'
+  retrieved: '2026-12-28'
 - id: edinburgh-investing-millions-news
   name: Investing millions in safety and infrastructure on our roads for the year ahead
   publisher: The City of Edinburgh Council
   source_type: agency_page
   url: https://www.edinburgh.gov.uk/news/article/14186/investing-millions-in-safety-and-infrastructure-on-our-roads-for-the-year-ahead
-  status: listed
-  notes: 'The council''s release on the current year''s roads capital programme (press puts it at over 30
-    million pounds for 2025-26); may state the total and the carriageway share. Kinds: spending. Listed by
-    Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'The council''s release on the current year''s roads capital programme (press puts it at over
+    30 million pounds for 2025-26); may state the total and the carriageway share. Kinds: spending. Listed
+    by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 47688 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/6c523cd8e003042c9427aa50c64b37c1aab1ccaeb7c6a7d52be40b091f337479.html
+  robots_checked: true
 - id: edinburgh-capital-strategy-2026-36
   name: Capital strategy 2026-36
   publisher: The City of Edinburgh Council
   source_type: budget
   url: https://www.edinburgh.gov.uk/downloads/file/41277/capital-strategy
-  status: listed
+  status: fetched
   notes: 'The ten-year capital strategy; may give the roads and footways capital allocation by year. Kinds:
-    spending. Listed by Discover 2026-12-26 from web search; not opened.'
+    spending. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf,
+    597559 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/fe33b5cd9a6e8136678680971e4063feb678933db0363a9570a59aa4d0b91749.pdf
+  robots_checked: true
 - id: edinburgh-annual-performance-2022-23
   name: Annual performance report 2022-23 (committee item 7.8)
   publisher: The City of Edinburgh Council
   source_type: council_document
   url: https://democracy.edinburgh.gov.uk/documents/s60140/7.8%20Annual%20Performance%20Report%202022-23.pdf
-  status: listed
-  notes: 'The council''s annual performance report; may give potholes repaired and the share made safe within
-    target. Spaces in the search result''s address are written as %20. Kinds: program_output, response_time,
-    measured_condition. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: unavailable
+  notes: 'The council''s annual performance report; may give potholes repaired and the share made safe
+    within target. Spaces in the search result''s address are written as %20. Kinds: program_output, response_time,
+    measured_condition. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: not
+    retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: edinburgh-lgbf-environment-2024-25
   name: Environment indicators, Local Government Benchmarking Framework 2024-25
   publisher: The City of Edinburgh Council (LGBF data from the Improvement Service)
   source_type: statistics_body
   url: https://www.edinburgh.gov.uk/downloads/file/40593/environment-lgbf-2024-25
-  status: listed
-  notes: 'The council''s LGBF environment indicators; likely gives the share of A, B, C and unclassified roads
-    that should be considered for maintenance, and road cost per kilometre, with the Scottish average. Secondhand
-    from SRMCS. Kinds: measured_condition, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'The council''s LGBF environment indicators; likely gives the share of A, B, C and unclassified
+    roads that should be considered for maintenance, and road cost per kilometre, with the Scottish average.
+    Secondhand from SRMCS. Kinds: measured_condition, spending. Listed by Discover 2026-12-26 from web
+    search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 286642 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/57108b560251cb25a72443fefd2370798110b3484093e61221230167db4df92b.pdf
+  robots_checked: true
 - id: edinburgh-report-road-problem
   name: Report a road or pavement problem
   publisher: The City of Edinburgh Council
   source_type: agency_page
   url: https://edinburgh.gov.uk/report-problem-road/report-road-pavement-problem
-  status: listed
-  notes: 'How to report a pothole; may state the defect categories and repair times by priority. Kinds: policy,
-    response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'How to report a pothole; may state the defect categories and repair times by priority. Kinds:
+    policy, response_time. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, text/html, 48918 bytes, final URL https://www.edinburgh.gov.uk/report-problem-road/report-road-pavement-problem.'
+  retrieved: '2026-12-28'
+  archive: sources/c1231b092f792332886a3f2a0b1536fc1cd5b4ce7f11136be00dc10c5b1a31d5.html
+  robots_checked: true
 - id: edinburgh-audit-scotland-roads-2016
   name: Maintaining Scotland's roads, a follow-up report (2016)
   publisher: Audit Scotland and the Accounts Commission
   source_type: audit
   url: https://audit.scot/uploads/docs/report/2016/nr_160804_maintaining_roads.pdf
-  status: listed
+  status: fetched
   notes: 'The national follow-up audit of council road maintenance; likely gives road condition and spending
     by council or in aggregate. Kinds: measured_condition, spending, backlog. Listed by Discover 2026-12-26
-    from web search; not opened.'
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 1489260 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/f1569469b0b50561afd12f6195a1560c1b627e9a65d59aada1f0e0e6465151d4.pdf
+  robots_checked: true
 - id: edinburgh-audit-scotland-roads-supp-2016
   name: Maintaining Scotland's roads, supplement (2016)
   publisher: Audit Scotland and the Accounts Commission
   source_type: audit
   url: https://audit.scot/uploads/docs/report/2016/nr_160804_maintaining_roads_supp.pdf
-  status: listed
+  status: fetched
   notes: 'The supplement to the 2016 report; may hold the council-by-council tables of condition and spending.
-    Kinds: measured_condition, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+    Kinds: measured_condition, spending. Listed by Discover 2026-12-26 from web search; not opened. Fetch
+    2026-12-28: HTTP 200, application/pdf, 97534 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/58693cf1ea3525fad92704ca4cdd995027a63ef5ce7d3357419df4e37918b777.pdf
+  robots_checked: true
 - id: edinburgh-audit-scotland-roads-impact-2018
   name: Maintaining Scotland's roads, impact report (2018)
   publisher: Audit Scotland and the Accounts Commission
   source_type: audit
   url: https://audit.scot/uploads/docs/report/2016/ir_180626_maintaining_roads.pdf
-  status: listed
-  notes: 'The impact report on what councils did after the 2016 audit. Kinds: policy. Listed by Discover 2026-12-26
-    from web search; not opened.'
+  status: fetched
+  notes: 'The impact report on what councils did after the 2016 audit. Kinds: policy. Listed by Discover
+    2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 909812 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/de84282e53859b617d8ebcc10952b6ea16a4a7227275f3aeae87ded82f85035d.pdf
+  robots_checked: true
