@@ -65,3 +65,7 @@ Not written:
 - An official copy of the street selection page (now on the new city site) for the rating used to rank streets.
 - An aggregate count of 311 pothole requests, if the city publishes one as a dashboard rather than as point features.
 - The adopted 2026 operating budget, to replace the proposed figures.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_columbus.py`. All six claims re-derived by a second path: the resurfacing capital category from its funding-source lines rather than its project totals, the Infrastructure Management figures from the all-funds summary table rather than the department's table, the 2014 count from the headline. Two supported (2024 actual Infrastructure Management spending, 2025 resurfacing capital budget). Four provisional: the fill rate (undated self-description with no data), the two 2026 figures (proposed budget) and the 2014 press figure.

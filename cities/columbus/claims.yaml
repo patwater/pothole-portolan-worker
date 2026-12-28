@@ -28,7 +28,7 @@
   kind: spending
   method: Read from the Resurfacing Projects category total in the Department of Public Service section of the 2025
     Capital Improvement Budget dated July 28, 2025; the six project totals add up to it.
-  confidence: provisional
+  confidence: supported
   caveats: A budget authority, not money spent, and it includes carryover from earlier years alongside new bond
     funding. It covers resurfacing, not pothole patching.
 - source_url: https://www.columbus.gov/files/sharedassets/city/v/2/finance/budget/2026/fy2026-proposed-operating-budget.pdf
@@ -43,7 +43,7 @@
   kind: spending
   method: Read from the 2024 Actual column of the Infrastructure Management row under the Street Construction, Maintenance,
     and Repair Fund in the Public Service financial summary by fund.
-  confidence: provisional
+  confidence: supported
   caveats: The division also does snow and ice removal, street sweeping and other street work, so the figure is
     not a pothole budget; it is the division's spending in the street construction, maintenance and repair fund
     only.
