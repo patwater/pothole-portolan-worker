@@ -44,3 +44,31 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Thin spots. No city road condition index or pavement management report turned up; the province's road condition reports (bilan des chaussées) cover the provincial network, not city streets, and were not listed. The provincial guide for local road intervention plans (PIIRL) concerns smaller municipalities' local roads and was not listed. The pothole datasets on Données Québec that came up are Montreal's (dataset names beginning vmtl), not Quebec City's, and were not listed; one dataset with the same title (id 944e3221) is of unconfirmed publisher and was left out. Whether the auditor general has ever covered streets is unconfirmed.
 
 Open after this run: whether the request statistics pages give pothole counts by year; whether the budget or PTI states a road condition figure, an infrastructure deficit or a repair target; whether an auditor general report covers roads.
+
+## Extract result (2026-12-28)
+
+Six claims. Script: `scripts/extract_quebec_city.py`.
+
+- **Roadway inventory, value and needs (the 2026 asset portrait).** The length of roadway (chaussée) in the inventory, checked against the 2027 detailed budget's figure for the 2025 inventory; its replacement value (policy) and its ten-year investment needs (backlog), each the same in the portrait's summary table and the engineering department's table, in millions of Canadian dollars.
+- **Inspection method (policy).** The portrait says roadway, sidewalk and cycle network condition rests on periodic inspections every three to five years, rating cracking, rutting, structural capacity and ride comfort. It publishes no index, score or share of roadway by condition.
+- **Paving increase (spending).** The 2027 budget's increase for more roadway paving and sidewalk repair, in Canadian dollars.
+- **311 volume (reported demand).** More than a thousand telephone requests and more than seven hundred email requests a day, all subjects.
+
+Not written:
+
+- **No pothole count.** The two pages of residents' requests by season and by neighbourhood describe a summary of the subjects that draw the most requests over three years, but the summaries themselves (likely dashboards) were not archived.
+- **The spring 2026 satisfaction survey** scores residents' satisfaction with pothole repair; opinion is neither condition nor requests, so no figure is taken.
+- **The pre-budget brief** gives the city's ten-year maintenance need and investment gap for all assets together, not for roads. The capital plan page and the detailed budget's ten-year plan group road rehabilitation with bridges and water works.
+- **The auditor general's 2025 report** and the list of the auditor general's reports show no audit of streets.
+
+## Leads for version 2
+
+These are leads only; none was listed or fetched in this run.
+
+- The summaries behind the two request statistics pages, for a yearly count of pothole requests to 311.
+- The city's 2025 infrastructure inventory (bilan des infrastructures 2025) of the engineering department, which may give roadway condition by class.
+- The operating budget line for roadway repair (réparation et entretien des chaussées) in the public works budget.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_quebec_city.py`. All six claims re-derive from `pdftotext -raw` lines (each table row is one line) and the html.parser text of the 311 page. The roadway length equals the budget's 2025 inventory line, the value and needs agree between Tables 2 and 6, and the paving increase appears twice in the budget with the same amount. All six are supported: each is the city's own publication, read directly. Their caveats carry the limits (no condition index; the 311 volume covers all subjects).
