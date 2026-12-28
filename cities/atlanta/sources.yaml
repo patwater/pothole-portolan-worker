@@ -1,77 +1,132 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: atl-atldot-asset-management
   name: ATLDOT asset management (2025)
   publisher: City of Atlanta Department of Transportation
   source_type: pavement_report
   url: https://atldot.atlantaga.gov/wp-content/uploads/2025/09/Asset_Management_compressed.pdf
-  status: listed
-  notes: 'ATLDOT asset management document posted in 2025; the most likely place for a network pavement condition index, its scale, survey year and method, and any backlog. Kinds: measured_condition, backlog, policy. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'ATLDOT asset management document posted in 2025; the most likely place for a network pavement
+    condition index, its scale, survey year and method, and any backlog. Kinds: measured_condition, backlog,
+    policy. Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf,
+    737077 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/c0b1159034dbd25e425e112ffe9458f792d400c63cb5a5d40422964bb978b3d8.pdf
+  robots_checked: true
 - id: atl-atldot-audits-reports
   name: ATLDOT audits and reports
   publisher: City of Atlanta Department of Transportation
   source_type: agency_page
   url: https://atldot.atlantaga.gov/resources-2/audits-reports
-  status: listed
-  notes: 'Index of audits and reports on the transportation department site; may link the City Auditor reports and any pavement condition report. Kinds: policy. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: unavailable
+  notes: 'Index of audits and reports on the transportation department site; may link the City Auditor
+    reports and any pavement condition report. Kinds: policy. Listed by Discover 2026-12-27 from web search;
+    not opened. Fetch 2026-12-28: HTTP 404 Not Found.'
+  retrieved: '2026-12-28'
 - id: atl-renew-resurfacing-audit-2017
   name: Renew Atlanta roadway resurfacing audit (2017)
   publisher: Atlanta City Auditor's Office (copy hosted by SaportaReport)
   source_type: audit
   url: https://saportakinsta.s3.amazonaws.com/wp-content/uploads/2017/11/renew_atlanta_roadway_resurfacing_.pdf
-  status: listed
-  notes: 'The City Auditor''s audit of resurfacing under the Renew Atlanta bond programme, in a copy posted by a local news site; may give miles resurfaced, contract oversight findings and any condition data used to pick streets. Prefer an official copy if the ATLDOT audits page links one. Kinds: program_output, spending, policy. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'The City Auditor''s audit of resurfacing under the Renew Atlanta bond programme, in a copy posted
+    by a local news site; may give miles resurfaced, contract oversight findings and any condition data
+    used to pick streets. Prefer an official copy if the ATLDOT audits page links one. Kinds: program_output,
+    spending, policy. Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28: HTTP
+    200, application/pdf, 1089312 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/827489ac68c8197e0b199dcdb1f78c2c64142bb6b77733d11b2164e00d17bb3a.pdf
+  robots_checked: true
 - id: atl-paving-audit-2022-response
   name: Audit of road paving improvements and maintenance, with management's response (2022)
   publisher: Atlanta City Auditor's Office (copy hosted on DocumentCloud)
   source_type: audit
   url: https://s3.documentcloud.org/documents/21210965/2022-audit-of-road-paving-improvements-and-maintenance_managements-response.pdf
-  status: listed
-  notes: 'A 2022 audit of road paving and maintenance with the department''s response, in a press-hosted copy; may give pavement condition, paving backlog, pothole repair performance and spending. Kinds: measured_condition, backlog, response_time, spending, policy. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: unavailable
+  notes: 'A 2022 audit of road paving and maintenance with the department''s response, in a press-hosted
+    copy; may give pavement condition, paving backlog, pothole repair performance and spending. Kinds:
+    measured_condition, backlog, response_time, spending, policy. Listed by Discover 2026-12-27 from web
+    search; not opened. Fetch 2026-12-28: HTTP 403 Forbidden.'
+  retrieved: '2026-12-28'
 - id: atl-council-auditor-doc-2019
   name: City Council published document 1792 (2019)
   publisher: Atlanta City Council
   source_type: council_document
   url: https://citycouncil.atlantaga.gov/home/showpublisheddocument/1792/636947384651200000
-  status: listed
-  notes: 'Subject unconfirmed; came up repeatedly in searches for City Auditor resurfacing audits and may be an auditor report posted on the council site. Read the title first. Kinds: policy, program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: unavailable
+  notes: 'Subject unconfirmed; came up repeatedly in searches for City Auditor resurfacing audits and
+    may be an auditor report posted on the council site. Read the title first. Kinds: policy, program_output.
+    Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28: not retrieved, robots.txt
+    returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: atl-potholes
   name: Potholes
   publisher: City of Atlanta Department of Transportation
   source_type: agency_page
   url: https://atldot.atlantaga.gov/services-2/potholes/
-  status: listed
-  notes: 'The department''s pothole service page; may state the repair target, how to report through ATL311 and any repair totals. Kinds: policy, response_time, program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'The department''s pothole service page; may state the repair target, how to report through ATL311
+    and any repair totals. Kinds: policy, response_time, program_output. Listed by Discover 2026-12-27
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 828521 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/d7eb15d3639f494f09586322eed3b265296d4efa027a3dfc91b33298d1a78f3e.html
+  robots_checked: true
 - id: atl-resurfacing-dashboard
   name: Road resurfacing dashboard
   publisher: City of Atlanta Department of Transportation
   source_type: agency_page
   url: https://atldot.atlantaga.gov/?p=4304
-  status: listed
-  notes: 'Resurfacing dashboard page; may give lane miles resurfaced by year or programme. It may be an embedded map that a static fetch cannot read. Kinds: program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'Resurfacing dashboard page; may give lane miles resurfaced by year or programme. It may be an
+    embedded map that a static fetch cannot read. Kinds: program_output. Listed by Discover 2026-12-27
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 827876 bytes, final URL https://atldot.atlantaga.gov/services-2/permits-2/road-resurfacing-information/.'
+  retrieved: '2026-12-28'
+  archive: sources/4df876d6fcbd1463f9308ee2d176cdb10a78226de565d42f2e4529028b6593a5.html
+  robots_checked: true
 - id: atl-lmig-resurfacing-2026
   name: 2026 LMIG resurfacing project
   publisher: City of Atlanta Department of Transportation
   source_type: agency_page
   url: https://atldot.atlantaga.gov/projects/2026-lmig-resurfacing/
-  status: listed
-  notes: 'Resurfacing funded through the state Local Maintenance and Improvement Grant; may give miles and the grant amount. Kinds: program_output, spending. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'Resurfacing funded through the state Local Maintenance and Improvement Grant; may give miles
+    and the grant amount. Kinds: program_output, spending. Listed by Discover 2026-12-27 from web search;
+    not opened. Fetch 2026-12-28: HTTP 200, text/html, 434298 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/bbea9c72758083e5b0a06fb32d604f03662a6ef4ad2aaa6d743fb9363224306c.html
+  robots_checked: true
 - id: atl-fy2026-proposed-budget
   name: Fiscal Year 2026 proposed budget
   publisher: City of Atlanta Mayor's Office
   source_type: budget
   url: https://www.atlantaga.gov/government/mayor-s-office/fy2026-proposed-budget
-  status: listed
-  notes: 'Budget page; may link the budget book with ATLDOT street maintenance and resurfacing lines. The page may only link documents. Kinds: spending. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: unavailable
+  notes: 'Budget page; may link the budget book with ATLDOT street maintenance and resurfacing lines.
+    The page may only link documents. Kinds: spending. Listed by Discover 2026-12-27 from web search;
+    not opened. Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: atl-wsb-downtown-potholes
   name: Atlanta reports 60 percent fewer downtown potholes after World Cup infrastructure push
   publisher: WSB-TV
   source_type: other
   url: https://www.wsbtv.com/news/local/atlanta-reports-60-fewer-downtown-potholes-after-world-cup-infrastructure-push/UP7GW2SRYRGDPP7W2WCZBSUZVY/
-  status: listed
-  notes: 'Press report of a city figure for downtown pothole reduction; a count of observed or reported potholes, not a condition index. Use only with a primary source. Kinds: program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'Press report of a city figure for downtown pothole reduction; a count of observed or reported
+    potholes, not a condition index. Use only with a primary source. Kinds: program_output. Listed by
+    Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 277582 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/f908aeb31f06a391de24e6292594eb2081144a525f7a8bbc869e353881c9fbd4.html
+  robots_checked: true
 - id: atl-asce-georgia-2024
   name: 2024 Report Card for Georgia's Infrastructure
   publisher: American Society of Civil Engineers, Georgia Section
   source_type: other
   url: https://infrastructurereportcard.org/wp-content/uploads/2016/10/2024-Report-Card-For-Georgias-Infrastructure.pdf
-  status: listed
-  notes: 'State infrastructure report card; may give statewide local road condition and funding context, and possibly figures for the Atlanta region. Context only, not a city survey. Kinds: measured_condition, spending. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'State infrastructure report card; may give statewide local road condition and funding context,
+    and possibly figures for the Atlanta region. Context only, not a city survey. Kinds: measured_condition,
+    spending. Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf,
+    4959637 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/571f3e99a460d40aebfb40817d90bd3db9fc984db6d7b6a5bfbc2a18daa83e36.pdf
+  robots_checked: true
