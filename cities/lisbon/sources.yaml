@@ -8,7 +8,9 @@
   status: listed
   notes: 'The city''s open data catalog; may hold Na Minha Rua reports or road work data. Kinds: reported_demand.
     Listed by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: robots.txt could not
-    be read (temporary network failure); left listed to retry later (attempt 1 of 3).'
+    be read (temporary network failure); left listed to retry later (attempt 1 of 3). Fetch 2026-12-28:
+    robots.txt could not be read (temporary network failure); left listed to retry later (attempt 2 of
+    3).'
 - id: lis-pda-2023-2027
   name: Open data plan 2023 to 2027
   publisher: Câmara Municipal de Lisboa
