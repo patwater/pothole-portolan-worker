@@ -21,7 +21,7 @@
       June-July 2017; distresses rated from the images and roughness normalised to 0-100, combined into the OCI
   method: Read from the executive summary and section 6.4. The survey rated 585.33 of 591.21 centerline miles (99.01
     percent, 1,184 lane miles); the rest did not exist, was inaccessible or was unsurfaced.
-  confidence: provisional
+  confidence: supported
   caveats: A consultant's report prepared for the city (Data Transfer Solutions), hosted on the city's document
     site. The survey is from 2017; no newer survey was readable in this run. This is a plain average of segment
     values, not weighted by length; section 7.2 gives a different network figure for budgeting (see the surface-type
@@ -47,7 +47,7 @@
       June-July 2017; distresses rated from the images and roughness normalised to 0-100, combined into the OCI
   method: Read from section 7.2, which also gives 58.23 as the simple average of the asphalt and concrete figures
     used for budgeting; the two figures average to it.
-  confidence: provisional
+  confidence: supported
   caveats: A consultant's report prepared for the city (Data Transfer Solutions), hosted on the city's document
     site. The survey is from 2017; no newer survey was readable in this run. By the report's own table, asphalt
     is about 91 percent of the surveyed centerline miles and concrete about 8 percent, so the budgeting average
@@ -73,7 +73,7 @@
       June-July 2017; distresses rated from the images and roughness normalised to 0-100, combined into the OCI
   method: Read from section 7.2, which also gives 58.23 as the simple average of the asphalt and concrete figures
     used for budgeting; the two figures average to it.
-  confidence: provisional
+  confidence: supported
   caveats: A consultant's report prepared for the city (Data Transfer Solutions), hosted on the city's document
     site. The survey is from 2017; no newer survey was readable in this run. By the report's own table, asphalt
     is about 91 percent of the surveyed centerline miles and concrete about 8 percent, so the budgeting average
@@ -98,7 +98,7 @@
     survey_method: automated survey by a Mobile Asset Collection vehicle recording pavement and right-of-way images,
       June-July 2017; distresses rated from the images and roughness normalised to 0-100, combined into the OCI
   method: Read from section 7.3, which also gives asphalt and concrete averages for arterials and collectors.
-  confidence: provisional
+  confidence: supported
   caveats: A consultant's report prepared for the city (Data Transfer Solutions), hosted on the city's document
     site. The survey is from 2017; no newer survey was readable in this run. Calculated in the budgeting software;
     the report does not say whether it is weighted by length or a simple average of the surface-type figures.
@@ -123,7 +123,7 @@
       June-July 2017; distresses rated from the images and roughness normalised to 0-100, combined into the OCI
   method: Sum of the Poor, Very Poor, Serious and Failed shares in the 'All' row of the surface-type table; the
     seven shares in that row sum to 100 within rounding and match the OCI range table.
-  confidence: provisional
+  confidence: supported
   caveats: A consultant's report prepared for the city (Data Transfer Solutions), hosted on the city's document
     site. The survey is from 2017; no newer survey was readable in this run. The report does not say whether the
     shares are by length or by area.
@@ -181,7 +181,7 @@
   method: Read from the list of Mayor-recommended projects in the council staff overview. The FY2026 Capital Improvement
     Program book's funding table for the project gives Mayor-column amounts of $2,790,676 (Class C), $1,000,000
     (Funding our Future streets) and $600,000 (a further tax source), which sum to the same total.
-  confidence: provisional
+  confidence: supported
   caveats: A recommendation, not the adopted budget or spending; the council's column in the book is blank.
 - source_url: https://www.slcdocs.com/council/WebDoc/FY26_Budget/CouncilStaffReport_Overview.pdf
   retrieved: '2026-12-28'
@@ -195,7 +195,7 @@
   kind: spending
   method: Read from the list of Mayor-recommended projects in the council staff overview; the FY2026 Capital Improvement
     Program book gives the same amount from the county quarter-cent transportation tax.
-  confidence: provisional
+  confidence: supported
   caveats: A recommendation, not the adopted budget or spending.
 - source_url: https://www.slcdocs.com/council/WebDoc/FY26_Budget/CouncilStaffReport_Overview.pdf
   retrieved: '2026-12-28'
@@ -209,7 +209,7 @@
   kind: spending
   method: Read from the list of expense items under 'Taking care of existing City assets'; the overview's list of
     one-time revenue sources shows the same amount from the Transportation Fund allocated to pothole repair.
-  confidence: provisional
+  confidence: supported
   caveats: An addition funded from one-time revenue, not the Streets Division's whole pothole budget, which is not
     given.
 - source_url: https://www.slcdocs.com/council/WebDoc/FY26_Budget/CouncilStaffReport_Overview.pdf
@@ -223,7 +223,7 @@
   period: bond authorised by voters (year not stated in this source)
   kind: spending
   method: Read from the overview's section on Funding our Future.
-  confidence: provisional
+  confidence: supported
   caveats: An authorisation, not spending. The overview does not give the year of the vote or what the bond delivered;
     the city's close-out announcement was refused at fetch.
 - source_url: https://www.deseret.com/utah/2025/04/10/salt-lake-city-relaunches-palooza-to-tackle-pesky-spring-potholes

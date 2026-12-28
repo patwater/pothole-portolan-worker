@@ -62,3 +62,9 @@ Not added to sources.yaml in this run.
 - The seven sources refused with HTTP 403 should be retried; the six-year plans may give a condition trend after 2017.
 - The Funding our Future site, named in the council staff overview, for the streets bond's results.
 - The city's pothole tracking website, mentioned by the Deseret News, for counts of reports (which would stay reported demand).
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_salt_lake_city.py`. All 15 claims re-derived from raw PDF lines or parsed HTML, repeating the internal checks (bands sum to 100, coverage against miles, surface averages against the budgeting figure, the scenario's five rows, the reconstruction total against the CIP funding sources). 9 supported: the 2017 OCI figures and Poor-or-worse share, and the FY2026 budget figures. 6 provisional: the pothole share of asphalt distress (base not stated), the modelled scenario budget, and the four press figures. None speculative.
+
+Appendix A of the 2017 report lists every surveyed segment by street and address range; it was not used, and no segment-level figure appears in the claims or the dossier.
