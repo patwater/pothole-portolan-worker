@@ -12,7 +12,7 @@
   period: '2021'
   kind: policy
   method: Read from the audit office's overall assessment in the 2021 annual report ('inte reviderad sedan år').
-  confidence: provisional
+  confidence: supported
   caveats: An audit office's finding about the traffic committee's management, not a measure of street condition.
     The 2022 report says a revised strategy was being completed; whether it was adopted is not known from the sources.
 - source_url: https://start.stockholm.se/globalassets/start/om-stockholms-stad/politik-och-demokrati/revision/revisionsrapporter/arsrapporter/arsrapport-namnder-2021/trafiknamnden_arsrapport_2021.pdf
@@ -46,7 +46,7 @@
   method: Counted the recommendations marked 'Rekommendation kvarstår' in the follow-up table's row for the 2021
     review of street and bridge maintenance (read in reading order), numbered 1 to 7, against the seven recommendations
     in the 2021 report.
-  confidence: provisional
+  confidence: supported
   caveats: An audit office's finding about the traffic committee's management, not a measure of street condition.
     The table marks the measures taken as 'Delvis' (partly) and lists work in progress on each recommendation.
 - source_url: https://start.stockholm.se/globalassets/start/om-stockholms-stad/politik-och-demokrati/revision/revisionsrapporter/arsrapporter/arsrapport-namnder-2023/trafiknamnden-arsrapport-2023.pdf
@@ -61,7 +61,7 @@
   period: '2023'
   kind: policy
   method: Read from the follow-up review of street and bridge maintenance in the 2023 annual report.
-  confidence: provisional
+  confidence: supported
   caveats: An audit office's finding about the traffic committee's management, not a measure of street condition.
     The report says condition assessment of streets had been included in a development project for scanning and
     analysing streets, which would allow maintenance plans.
@@ -77,7 +77,7 @@
   period: '2023'
   kind: policy
   method: Counted the recommendations after 'Trafiknämnden rekommenderas att' in the follow-up review.
-  confidence: provisional
+  confidence: supported
   caveats: An audit office's finding about the traffic committee's management, not a measure of street condition.
     The three cover completing a maintenance strategy with key figures, completing a planning system, and having
     maintenance plans for all the city's streets.

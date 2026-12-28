@@ -64,3 +64,7 @@ Not found in the archives: any street condition measure (the audit office says n
 - The traffic committee's own operating report (verksamhetsberättelse) and committee papers on meetingspublic.stockholm.se.
 - The audit office's 2024 annual report on the traffic committee, which would show whether the three 2023 recommendations were acted on.
 - The adopted 2026 city budget, in place of the proposal that answered 404.
+
+## Assess result (2026-12-28)
+
+`scripts/assess_stockholm.py` re-derived all 5 claims from `pdftotext -raw` text: 4 supported, 1 provisional (the 2021 finding of no handling-time target, which covers all customer cases and predates the new case system).
