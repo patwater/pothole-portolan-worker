@@ -44,3 +44,20 @@ Open questions after this run:
 1. Is the 2024/25 annual report published on wellington.govt.nz? The search found only the 2023/24 edition and other councils' 2024/25 reports.
 2. Which body publishes the 2020 combined report, and is there a later edition?
 3. Does the council publish a transport asset management plan with condition data separate from the long-term plan?
+
+## Extract result (2026-12-28)
+
+Six claims written by `scripts/extract_wellington.py`. Wellington is thin because the council's own sources could not be fetched.
+
+- **Unavailable at fetch.** All six wellington.govt.nz sources (three annual reports, the long-term plan landing page and two road maintenance pages) and the 2020 combined report on transportprojects.org.nz were refused because each site's robots.txt returned HTTP 403. These are the sources that would carry New Zealand's mandatory road measures (smooth travel exposure, the share of the sealed network resurfaced, and the share of customer requests answered in time).
+- **Figure.NZ chart of Stats NZ data.** Wellington City Council's total operating expenditure on roading for the years ended June 2015, 2023, 2024 and 2025, read from the page's data table and checked against the chart's embedded data. Spending, provisional (Stats NZ via Figure.NZ). Operating income is not written: it is not spending.
+- **Auditor-General, 2014.** The council's estimate that its assets were decaying at about two million dollars a week (all assets). Backlog, provisional.
+- **Auditor-General, 2023.** The national ratio of roading renewals to depreciation for all councils, written as context and labelled national. The report also says smooth travel exposure is a mandatory measure for every council and that three councils (not Wellington) received qualified opinions on it in 2022/23; Wellington's qualified opinion that year concerned greenhouse gas reporting, not roads. Neither is a claim.
+
+Not written: no condition figure, no request count and no response time for Wellington is in any archived source.
+
+## Leads for version 2
+
+- The council's annual reports and long-term plan from a host that permits automated retrieval, or a request to the council; the mandatory road measures are the core of a New Zealand dossier.
+- NZTA Waka Kotahi's road efficiency group (REG) performance reports, which publish smooth travel exposure and condition measures for each council.
+- Stats NZ's Local Authority Financial Statistics CSV itself, for capital expenditure on roading as well as operating.
