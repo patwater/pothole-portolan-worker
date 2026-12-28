@@ -55,3 +55,7 @@ Nine claims written by scripts/extract_edinburgh.py, all provisional, and three 
 - The Improvement Service's LGBF data for Edinburgh in a machine-readable form (the bulletin's charts carry no numbers).
 - The council's annual performance report for a later year, for potholes repaired against the category timescales.
 - The Scottish Transport Statistics chapter 4 reference tables, which give the Road Condition Indicator by council.
+
+## Assess result (2026-12-28)
+
+scripts/assess_edinburgh.py re-derived all nine claims by a second path. The council's stated inspection timescale and its Category 1 and Category 2 repair timescales are supported; the other six stay provisional (an "up to" timescale, a release that does not define its period, and Scotland-wide figures from 2016).

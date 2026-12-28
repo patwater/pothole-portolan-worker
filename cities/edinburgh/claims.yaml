@@ -42,7 +42,7 @@
   kind: policy
   method: 'Read from the council''s report page: ''an inspector will visit the location to assess it within five
     working days, excluding public holidays''.'
-  confidence: provisional
+  confidence: supported
   caveats: A stated timescale, not a measured one. The page says inspections and repairs may take longer at busy
     times.
 - source_url: https://edinburgh.gov.uk/report-problem-road/report-road-pavement-problem
@@ -57,7 +57,7 @@
   method: Read from the list of risk categories on the council's report page (Category 1 critical, repaired within
     24 hours; Category 2 high, within five working days; Category 3 medium, up to 60 working days in busy periods;
     Category 4 low, no timescale; Category 5 no action).
-  confidence: provisional
+  confidence: supported
   caveats: A stated timescale, not a measured repair time. Most pothole repairs are temporary or semi-permanent
     until a permanent repair, which depends on budget.
 - source_url: https://edinburgh.gov.uk/report-problem-road/report-road-pavement-problem
@@ -72,7 +72,7 @@
   method: Read from the list of risk categories on the council's report page (Category 1 critical, repaired within
     24 hours; Category 2 high, within five working days; Category 3 medium, up to 60 working days in busy periods;
     Category 4 low, no timescale; Category 5 no action).
-  confidence: provisional
+  confidence: supported
   caveats: A stated timescale, not a measured repair time. Most pothole repairs are temporary or semi-permanent
     until a permanent repair, which depends on budget.
 - source_url: https://edinburgh.gov.uk/report-problem-road/report-road-pavement-problem
