@@ -21,7 +21,7 @@ Louisville Metro is the merged government of the city and Jefferson County, Kent
 
 Residents report potholes through Metro311, whose service requests are published as yearly datasets following an Open311 bulk format and updated weekly, according to the federal data catalog's page for the 2025 dataset. Those records show what residents report and do not measure the pavement.
 
-Four of the sources listed for this dossier, on the louisvilleco.gov domain, turned out to be publications of the City of Louisville, Colorado, a different and much smaller city. They appear in the source list below but were not used for any figure.
+Five sources first listed for this dossier turned out to belong to the City of Louisville, Colorado, a different and much smaller city. They were removed from the source list and were not used for any figure.
 
 ## What the pavement survey measures
 
@@ -66,7 +66,7 @@ The planning budget was an assumption of steady funding, not an appropriation. T
 - **A survey newer than 2020.** No later Metro pavement survey was fetched. The plan suggested re-measuring arterials and collectors every two or three years and local roads every five.
 - **A network-wide index.** The plan reports the index by road class and council district only.
 - **Spending outcomes.** No record of what was actually spent on paving, or of lane miles actually paved after 2015, was fetched. The budgets and financial reports page returned not found.
-- **Sources for another city.** The 2025 street resurfacing protocol, the six-year paving budget map, the street maintenance page and the report-a-pothole page that were listed belong to Louisville, Colorado, and say nothing about Louisville Metro.
+- **Sources for another city.** A street resurfacing protocol, a six-year paving budget map, a street maintenance page, a pothole reporting page and a budgets page that were first listed belong to Louisville, Colorado, and say nothing about Louisville Metro. They were removed.
 
 ## Sources
 
