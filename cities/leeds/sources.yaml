@@ -1,100 +1,127 @@
+# Maintained by scripts/fetch_source.py (Fetch) from Discover's list. Status values:
+# listed (not yet fetched), fetched (archived under sources/), unavailable (reason in notes).
 - id: leeds-transparency-report
   name: Highways maintenance transparency report
   publisher: Leeds City Council
   source_type: agency_page
   url: https://www.leeds.gov.uk/parking-roads-and-travel/road-improvement-schemes/annual-programme-of-works/highways-maintenance-transparency-report
-  status: listed
+  status: fetched
   notes: 'The local highways maintenance transparency report that DfT funding requires, published as a
     council web page; likely gives road condition by class, spend, and potholes repaired. Kinds: measured_condition,
-    spending, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+    spending, program_output. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, text/html, 115152 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/b5774bcf5f32db193b618efa3df25223982c606a6af0a992e9dde106cd05a597.html
+  robots_checked: true
 - id: leeds-scrutiny-highway-maintenance-review
   name: 'Scrutiny report: Highway Maintenance Strategy review'
   publisher: Leeds City Council Scrutiny Board (Infrastructure, Investment and Inclusive Growth)
   source_type: council_document
   url: https://democracy.leeds.gov.uk/documents/s259815/Scrutiny%20Report%20-%20Highway%20Maintenance%20Strategy%20Review%20V3.pdf
-  status: listed
-  notes: 'The scrutiny board''s review of the highway maintenance strategy (2024); may give condition trends,
-    the funding gap, pothole repair volumes and response against target, with recommendations. Kinds:
-    measured_condition, backlog, spending, response_time, policy. Listed by Discover 2026-12-26 from web
-    search; not opened.'
+  status: unavailable
+  notes: 'The scrutiny board''s review of the highway maintenance strategy (2024); may give condition
+    trends, the funding gap, pothole repair volumes and response against target, with recommendations.
+    Kinds: measured_condition, backlog, spending, response_time, policy. Listed by Discover 2026-12-26
+    from web search; not opened. Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: leeds-hiam-strategy-2022-2027
   name: Highways Infrastructure Asset Management Strategy 2022-2027 (Appendix B)
   publisher: Leeds City Council
   source_type: pavement_report
   url: https://democracy.leeds.gov.uk/documents/s235636/Appendix%20B%20-%20HIAM%20Strategy%202022-2027.pdf
-  status: listed
+  status: unavailable
   notes: 'The asset management strategy; may state network length, condition by class, performance targets
     and the maintenance backlog. Kinds: measured_condition, backlog, policy. Listed by Discover 2026-12-26
-    from web search; not opened.'
+    from web search; not opened. Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: leeds-hiam-decision-report
   name: Report to the Chief Officer Highways and Transportation (HIAM policy and strategy)
   publisher: Leeds City Council
   source_type: council_document
   url: https://democracy.leeds.gov.uk/documents/s235633/Report%20to%20the%20Chief%20Officer%20Highways%20Transportation.pdf
-  status: listed
+  status: unavailable
   notes: 'The delegated decision report that came with the 2022-2027 policy and strategy appendices; may
     summarise condition and funding. Kinds: policy, spending. Listed by Discover 2026-12-26 from web search;
-    not opened.'
+    not opened. Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: leeds-hiam-plan-page
   name: Highways Infrastructure Asset Management Plan
   publisher: Leeds City Council
   source_type: agency_page
   url: https://www.leeds.gov.uk/parking-roads-and-travel/road-improvement-schemes/highways-infrastructure-asset-management-plan
-  status: listed
+  status: unavailable
   notes: 'The council''s page for the asset management plan; may give network size and condition headlines
     and link the plan. Kinds: measured_condition, policy. Listed by Discover 2026-12-26 from web search;
-    not opened.'
+    not opened. Fetch 2026-12-28: HTTP 404 Not Found.'
+  retrieved: '2026-12-28'
 - id: leeds-capital-programme-2025
   name: Capital Programme cover report and appendices (February 2025)
   publisher: Leeds City Council Executive Board
   source_type: budget
   url: https://democracy.leeds.gov.uk/documents/s267541/Capital+Programme+Cover+Report+Appendices+030225.pdf
-  status: listed
+  status: unavailable
   notes: 'The capital programme for 2025/26 onward; likely has a highways maintenance line with its funding
     sources (DfT grant and council borrowing). Large document. Kinds: spending. Listed by Discover 2026-12-26
-    from web search; not opened.'
+    from web search; not opened. Fetch 2026-12-28: not retrieved, robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: leeds-budget-book-2025-26
   name: Final Budget Book 2025-26
   publisher: Leeds City Council
   source_type: budget
   url: https://democracy.leeds.gov.uk/documents/s267932/1a+Final+Budget+Book+2025-26.pdf
-  status: listed
+  status: unavailable
   notes: 'The revenue budget book; may give the highways maintenance revenue budget by service line. Kinds:
-    spending. Listed by Discover 2026-12-26 from web search; not opened.'
+    spending. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: not retrieved,
+    robots.txt returned HTTP 403.'
+  retrieved: '2026-12-28'
 - id: leeds-pothole-repair-speed-news
-  name: Speed of pothole repair in Leeds dramatically increases following challenging climatic start to the year
+  name: Speed of pothole repair in Leeds dramatically increases following challenging climatic start to
+    the year
   publisher: Leeds City Council News
   source_type: agency_page
   url: https://news.leeds.gov.uk/news/speed-of-pothole-repair-in-leeds-dramatically-increases-following-challenging-climatic-start-to-the-year
-  status: listed
+  status: fetched
   notes: 'The council''s own news release (2026, from the APSE repost) on pothole repair numbers and speed
     in the first months of the year. Kinds: program_output, response_time. Listed by Discover 2026-12-26
-    from web search; not opened.'
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 21729 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/5b926b903e081a5dcc7029077867cb8e0a48b537533268d38fe790127bf3f6d6.html
+  robots_checked: true
 - id: leeds-dmn-potholes-expenditure
   name: Potholes and expenditure (dataset page)
   publisher: Data Mill North (Leeds City Council data)
   source_type: agency_page
   url: https://datamillnorth.org/dataset/potholes-and-expenditure
-  status: listed
+  status: fetched
   notes: 'Human landing page for a Leeds dataset that appears to give pothole numbers and spend by period;
-    the resource is probably aggregate, but only the page is listed, not a download. Read what period it
-    covers before using it. Kinds: program_output, spending. Listed by Discover 2026-12-26 from web search;
-    not opened.'
+    the resource is probably aggregate, but only the page is listed, not a download. Read what period
+    it covers before using it. Kinds: program_output, spending. Listed by Discover 2026-12-26 from web
+    search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 91924 bytes, final URL https://datamillnorth.org/dataset/potholes-and-expenditure-20zqk.'
+  retrieved: '2026-12-28'
+  archive: sources/745fcdbb38bc0a6ad3b2ccacd7aac34f1a996381360cc1e063773c004db6f4c9.html
+  robots_checked: true
 - id: leeds-dft-road-condition-tables
   name: Road condition statistics data tables (RDC)
   publisher: UK Department for Transport
   source_type: statistics_body
   url: https://www.gov.uk/government/statistical-data-sets/road-condition-statistics-data-tables-rdc
-  status: listed
+  status: fetched
   notes: 'National tables by local highway authority; likely include Leeds''s share of principal and non-principal
     classified roads where maintenance should be considered, by financial year. The landing page is listed,
-    not a download. Kinds: measured_condition. Listed by Discover 2026-12-26 from web search; not opened.'
+    not a download. Kinds: measured_condition. Listed by Discover 2026-12-26 from web search; not opened.
+    Fetch 2026-12-28: HTTP 200, text/html, 92220 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/a41ccb2d08a06404573b678ae31388e498845ffae1444eb07c9d92d373d6fa65.html
+  robots_checked: true
 - id: leeds-dft-road-conditions-2026
   name: Road conditions in England to March 2026
   publisher: UK Department for Transport
   source_type: statistics_body
   url: https://www.gov.uk/government/statistics/road-conditions-in-england-to-march-2026/road-conditions-in-england-to-march-2026
-  status: listed
+  status: fetched
   notes: 'The national statistical release for the latest year; gives the definitions and the England
     figures to set Leeds''s against, and the method notes. Kinds: measured_condition. Listed by Discover
-    2026-12-26 from web search; not opened.'
+    2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 183759 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/3af0fd8ab86ddce7dcc2dff75571e7fb10008484c56ab1f74b5f203caf06c385.html
+  robots_checked: true
