@@ -5,105 +5,150 @@
   publisher: City of Hamilton
   source_type: pavement_report
   url: https://www.hamilton.ca/sites/default/files/2022-12/strategy-transportation-asset-management-plan-jun2022.pdf
-  status: listed
+  status: fetched
   notes: 'The O. Reg. 588/17 asset management plan for roads; likely gives the pavement index, its scale
     and survey year, the share of roads by condition band, levels of service, replacement value and the
     renewal funding gap. A second copy of a plan with the same name was posted in 2022-09 and may be the
     same document. Kinds: measured_condition, backlog, spending, policy. Listed by Discover 2026-12-26
-    from web search; not opened.'
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 4538477 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/0bcfab762bda73badf3db6eced4f83bd5194aa0dc1947e7aaa5f624c34011867.pdf
+  robots_checked: true
 - id: hamilton-amp-overview-2022
   name: Asset management plan overview (June 2022)
   publisher: City of Hamilton
   source_type: pavement_report
   url: https://www.Hamilton.Ca/sites/default/files/2022-12/strategy-asset-management-plan-overview-jun2022.pdf
-  status: listed
+  status: fetched
   notes: 'The corporate overview of the asset management plans; may summarise road condition and the infrastructure
     deficit across assets. The host was returned in mixed case by the search and is left as given. Kinds:
-    measured_condition, backlog. Listed by Discover 2026-12-26 from web search; not opened.'
+    measured_condition, backlog. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, application/pdf, 3850462 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/eb70fc57405f039513f3df8261350b8dcea112109e07d15eea17392a11a16216.pdf
+  robots_checked: true
 - id: hamilton-summary-of-assets-2025
   name: Summary of assets (2025)
   publisher: City of Hamilton
   source_type: pavement_report
   url: https://www.hamilton.ca/sites/default/files/2025-11/strategies_Summary-of-Assets-Final.pdf
-  status: listed
+  status: fetched
   notes: 'A newer summary from the corporate asset management programme; may give current road condition
-    and replacement value, for a second year beside the 2022 plan. Kinds: measured_condition, backlog. Listed
-    by Discover 2026-12-26 from web search; not opened.'
+    and replacement value, for a second year beside the 2022 plan. Kinds: measured_condition, backlog.
+    Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf,
+    302870 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/d362baaa2d4e349388acd58b376b36660f39b3c8e775bd997961b034cb3a234b.pdf
+  robots_checked: true
 - id: hamilton-auditor-roads-vfm
   name: City Auditor releases Roads Value for Money Audit
   publisher: City of Hamilton Office of the City Auditor
   source_type: audit
   url: https://hamilton.ca/city-council/news-notices/news-releases/city-auditor-releases-roads-value-money-audit
-  status: listed
-  notes: 'The city''s release on the auditor''s value for money audit of roads (press coverage dates it to
-    2021); may summarise findings on condition data, contractor quality and spending, and link the report.
-    Kinds: measured_condition, spending, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'The city''s release on the auditor''s value for money audit of roads (press coverage dates it
+    to 2021); may summarise findings on condition data, contractor quality and spending, and link the
+    report. Kinds: measured_condition, spending, policy. Listed by Discover 2026-12-26 from web search;
+    not opened. Fetch 2026-12-28: HTTP 200, text/html, 1008543 bytes, final URL https://www.hamilton.ca/city-council/news-notices/news-releases/city-auditor-releases-roads-value-money-audit.'
+  retrieved: '2026-12-28'
+  archive: sources/d41392be1bf32884f7c528694db0d06a0cfff76b4e025e6f65b0ba7d2a3f8b51.html
+  robots_checked: true
 - id: hamilton-auditor-roads-qa-supplementary
   name: City Auditor releases Roads Quality Assurance Supplementary Audit
   publisher: City of Hamilton Office of the City Auditor
   source_type: audit
   url: https://hamilton.ca/city-council/news-notices/news-releases/city-auditor-releases-roads-quality-assurance-supplementary
-  status: listed
-  notes: 'The follow-on audit on quality assurance of road work; may give inspection and defect figures. Kinds:
-    policy, program_output. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'The follow-on audit on quality assurance of road work; may give inspection and defect figures.
+    Kinds: policy, program_output. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, text/html, 1010952 bytes, final URL https://www.hamilton.ca/city-council/news-notices/news-releases/city-auditor-releases-roads-quality-assurance-supplementary.'
+  retrieved: '2026-12-28'
+  archive: sources/90611e6eac8378c1614261ae1e82c3932ec9a454dc4011d6f3de1b488b9e00f5.html
+  robots_checked: true
 - id: hamilton-audit-reports-committees
   name: Audit reports to committees
   publisher: City of Hamilton Office of the Auditor General
   source_type: audit
   url: https://www.hamilton.ca/city-council/accountability-transparency/office-auditor-general/audit-reports-committees
-  status: listed
+  status: fetched
   notes: 'The list of audit reports; a lead to the full roads audit PDFs. Not likely to hold figures itself.
-    Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened.'
+    Kinds: policy. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200,
+    text/html, 1111207 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/d1e53475e9d25663c9be2329f8d1993e660e3503e7b6595b59f0bfb69dabad1d.html
+  robots_checked: true
 - id: hamilton-budget-2026-adopted
   name: 2026 adopted budget book
   publisher: City of Hamilton
   source_type: budget
   url: https://www.hamilton.ca/sites/default/files/2026-06/2026-Adopted-Budget-Book-final.pdf
-  status: listed
+  status: fetched
   notes: 'The adopted budget; the transportation and roads sections likely carry the roads capital programme,
-    road maintenance operating costs and service measures such as potholes repaired. Kinds: spending, program_output,
-    measured_condition. Listed by Discover 2026-12-26 from web search; not opened.'
+    road maintenance operating costs and service measures such as potholes repaired. Kinds: spending,
+    program_output, measured_condition. Listed by Discover 2026-12-26 from web search; not opened. Fetch
+    2026-12-28: HTTP 200, application/pdf, 36179467 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/3af28943b6d0d320d23dd11e65f847db95a5616f876b9635a14b06043081f114.pdf
+  robots_checked: true
 - id: hamilton-budget-2025-financing-plan
   name: 2025 budget and financing plan
   publisher: City of Hamilton
   source_type: budget
   url: https://www.hamilton.ca/sites/default/files/2025-05/budget-2025-Budget-and-Financing-Plan.pdf
-  status: listed
+  status: fetched
   notes: 'The prior year''s adopted budget and financing plan, for a second year of the same lines. Kinds:
-    spending. Listed by Discover 2026-12-26 from web search; not opened.'
+    spending. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf,
+    13190630 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/826ec761588f7a1a589987b458544331262c3ef415af52c4e32d607385a43d32.pdf
+  robots_checked: true
 - id: hamilton-road-sidewalk-maintenance
   name: Road and sidewalk maintenance
   publisher: City of Hamilton
   source_type: agency_page
   url: https://hamilton.ca/home-neighbourhood/getting-around/streets-sidewalks/road-sidewalk-maintenance
-  status: listed
-  notes: 'The city''s road maintenance page; may describe pothole reporting, repair standards under the Minimum
-    Maintenance Standards and the resurfacing programme. Kinds: policy, response_time. Listed by Discover
-    2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'The city''s road maintenance page; may describe pothole reporting, repair standards under the
+    Minimum Maintenance Standards and the resurfacing programme. Kinds: policy, response_time. Listed
+    by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 1025864
+    bytes, final URL https://www.hamilton.ca/home-neighbourhood/getting-around/streets-sidewalks/road-sidewalk-maintenance.'
+  retrieved: '2026-12-28'
+  archive: sources/94c96276cddbce9f2854ca5e7be3ff3852fe2d42ec8113e6307e7853e9f41f14.html
+  robots_checked: true
 - id: hamilton-freeze-thaw-repairs-news
   name: City prioritizing road repairs after damage caused by freeze-thaw cycles
   publisher: City of Hamilton
   source_type: agency_page
   url: https://hamilton.ca/city-council/news-notices/news-releases/city-prioritizing-road-repairs-after-damage-caused-by
-  status: listed
-  notes: 'One of a series of city releases on winter road damage; may give potholes filled in a period and
-    crew numbers. Year to be read from the page. Kinds: program_output. Listed by Discover 2026-12-26 from
-    web search; not opened.'
+  status: fetched
+  notes: 'One of a series of city releases on winter road damage; may give potholes filled in a period
+    and crew numbers. Year to be read from the page. Kinds: program_output. Listed by Discover 2026-12-26
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 1007276 bytes, final URL https://www.hamilton.ca/city-council/news-notices/news-releases/city-prioritizing-road-repairs-after-damage-caused-by.'
+  retrieved: '2026-12-28'
+  archive: sources/b64f0968a05862a06346287ea7111c57e356f481f71be80eee41991cd1e5a570.html
+  robots_checked: true
 - id: hamilton-freeze-thaw-continuing-news
   name: City continuing repairs after further freeze-thaw cycles cause damage to roads
   publisher: City of Hamilton
   source_type: agency_page
   url: https://hamilton.ca/city-council/news-notices/news-releases/city-continuing-repairs-after-further-freeze-thaw-cycles
-  status: listed
-  notes: 'A follow-up release in the same series; may give a running count of potholes repaired. Kinds: program_output.
-    Listed by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'A follow-up release in the same series; may give a running count of potholes repaired. Kinds:
+    program_output. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP
+    200, text/html, 1006468 bytes, final URL https://www.hamilton.ca/city-council/news-notices/news-releases/city-continuing-repairs-after-further-freeze-thaw-cycles.'
+  retrieved: '2026-12-28'
+  archive: sources/938c42f3c399bbc00efc39a23a16aed693e98a76914d6236dba230f00b5e2d76.html
+  robots_checked: true
 - id: hamilton-mbncanada-2021
   name: 2021 MBNCanada annual performance report (copy published by the City of Windsor)
   publisher: Municipal Benchmarking Network Canada
   source_type: statistics_body
   url: https://www.citywindsor.ca/Documents/city-hall/financial-documents/2021-MBNCanada-Annual-Performance-Report.pdf
-  status: listed
-  notes: 'Comparative measures for member municipalities, likely including Hamilton''s share of paved lane
-    km rated good or very good and road maintenance cost per lane km. Secondhand where the city''s own figure
-    exists; prefer the city''s report. Kinds: measured_condition, spending. Listed by Discover 2026-12-26
-    from web search; not opened.'
+  status: fetched
+  notes: 'Comparative measures for member municipalities, likely including Hamilton''s share of paved
+    lane km rated good or very good and road maintenance cost per lane km. Secondhand where the city''s
+    own figure exists; prefer the city''s report. Kinds: measured_condition, spending. Listed by Discover
+    2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 9846059 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/14d3c543fa68c305a16e30a5a53bf6689ff75e570e34aeb0c8568b685c63629f.pdf
+  robots_checked: true
