@@ -146,7 +146,8 @@ def build(root):
     claims.append(led.base(
         WRTV, id="indianapolis-pothole-reports-increase-2025",
         statement=f"The Indianapolis Department of Public Works said it had received about {more:,} more pothole "
-                  "reports by mid-April 2025 than at the same point in 2024, WRTV reported.",
+                  "reports, that is requests from residents, by mid-April 2025 than at the same point in 2024, WRTV "
+                  "reported.",
         value=more, unit="more pothole reports than at the same point a year earlier", period="2025 against 2024, to mid-April",
         kind="reported_demand",
         method="Read from the WRTV report posted April 15, 2025 (DPW has received about N more reports of potholes "

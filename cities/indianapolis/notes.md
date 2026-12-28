@@ -60,3 +60,7 @@ Not written: Purdue LTAP's Indiana Local Road and Bridge Report (August 2024) ra
 - The MPO's local road conditions deck with its DPW section, if robots.txt allows a later fetch, and Indianapolis's own pavement asset management plan as filed with Purdue LTAP.
 - An aggregate count of Mayor's Action Center pothole requests, if published as a count rather than as map points.
 - The adopted 2026 budget and the DPW capital plan from indy.gov.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_indianapolis.py`. All ten claims re-derived from the parsed pages, the pavement need from the article's itemised list and the pothole count from the WRTV headline. All stay provisional: no city publication was archived. The reported-demand statement was reworded in Extract to say plainly that it counts requests.
