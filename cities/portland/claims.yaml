@@ -18,7 +18,7 @@
     survey_method: not stated
   method: Read from the 'Citywide average PCI' box on the map. The average of the busy-street (55) and local-street
     (50) figures weighted by their lane miles (1,896 and 2,982) is 51.9, which rounds to the citywide figure.
-  confidence: provisional
+  confidence: supported
   caveats: The map gives no survey method or share of the network surveyed. It is dated 'Pavement Condition, 2024'
     and was updated February 6, 2025; whether every street was rated in 2024 or older ratings were carried forward
     is not stated.
@@ -39,7 +39,7 @@
     network_share_surveyed: not stated
     survey_method: not stated
   method: Read from the 'Busy streets' row of the map's table (total miles, average PCI).
-  confidence: provisional
+  confidence: supported
   caveats: The map gives no survey method or share of the network surveyed. It is dated 'Pavement Condition, 2024'
     and was updated February 6, 2025; whether every street was rated in 2024 or older ratings were carried forward
     is not stated. The map says busier streets have been prioritised for investment.
@@ -60,7 +60,7 @@
     network_share_surveyed: not stated
     survey_method: not stated
   method: Read from the 'Local streets' row of the map's table (total miles, average PCI).
-  confidence: provisional
+  confidence: supported
   caveats: The map gives no survey method or share of the network surveyed. It is dated 'Pavement Condition, 2024'
     and was updated February 6, 2025; whether every street was rated in 2024 or older ratings were carried forward
     is not stated. The map says busier streets have been prioritised for investment.
@@ -75,7 +75,7 @@
   period: 2024-03-04 to 2024-03-15
   kind: program_output
   method: Read from the release's first paragraph; the campaign dates are given later in the release.
-  confidence: provisional
+  confidence: supported
   caveats: The bureau's own announcement of a special campaign, which diverted crews from other work; not a normal
     two weeks. Four of the seven crews swept streets east of 82nd Avenue rather than responding to reports.
 - source_url: https://www.portland.gov/transportation/news/2024/3/21/pbots-two-week-march-madness-campaign-fills-1800-potholes-repairing
@@ -89,7 +89,7 @@
   period: 2024-01-24 to 2024-02-26
   kind: program_output
   method: Read from the release's paragraph on the January winter storm.
-  confidence: provisional
+  confidence: supported
   caveats: The release says 'almost', so the figure is rounded.
 - source_url: https://www.portland.gov/transportation/news/2024/3/21/pbots-two-week-march-madness-campaign-fills-1800-potholes-repairing
   retrieved: '2026-12-28'
@@ -118,7 +118,7 @@
   period: stated March 2024
   kind: policy
   method: Read from the release, which states the goal twice.
-  confidence: provisional
+  confidence: supported
   caveats: A goal, not a measured repair time. No record of how often it is met was found. The bureau's report-a-pothole
     page says only that repair times vary.
 - source_url: https://www.portland.gov/transportation/news/2024/3/21/pbots-two-week-march-madness-campaign-fills-1800-potholes-repairing
@@ -185,7 +185,7 @@
   period: stated March 2024
   kind: spending
   method: Read from the release's paragraph on pavement condition and funding.
-  confidence: provisional
+  confidence: supported
   caveats: An approximate unit cost stated by the bureau; the release does not say how it was computed.
 - source_url: https://www.portland.gov/transportation/fixing-our-streets/oversight/documents/revised-draftfos-2025-annual-report/download
   retrieved: '2026-12-28'
@@ -273,7 +273,7 @@
   kind: backlog
   method: Read from the 'Pavement - Busy Streets' row of the 'Unmet Need by Asset Class' table; the busy and local
     rows sum to the $3.36 billion the text gives for paving.
-  confidence: provisional
+  confidence: supported
   caveats: 'An unmet need estimated by the bureau: the cost to bring assets to its target condition. The report
     says confidence in funding gap estimates varies by bureau and asset class.'
 - source_url: https://www.portland.gov/transportation/documents/2021-citywide-asset-management-report/download
@@ -288,7 +288,7 @@
   kind: backlog
   method: Read from the 'Pavement - Local Streets' row of the 'Unmet Need by Asset Class' table; the busy and local
     rows sum to the $3.36 billion the text gives for paving.
-  confidence: provisional
+  confidence: supported
   caveats: 'An unmet need estimated by the bureau: the cost to bring assets to its target condition. The report
     says confidence in funding gap estimates varies by bureau and asset class.'
 - source_url: https://www.portland.gov/transportation/documents/2021-citywide-asset-management-report/download
@@ -335,7 +335,7 @@
   period: 2016 to 2018 report
   kind: program_output
   method: Read from the 'New Funding Sources' paragraph of the Transportation section.
-  confidence: provisional
+  confidence: supported
   caveats: A lower bound ('more than') stated in prose.
 - source_url: https://www.portland.gov/budget/performance/documents/2018-citywide-assets-report/download
   retrieved: '2026-12-28'
@@ -348,7 +348,7 @@
   period: 2018 report, over 10 years
   kind: backlog
   method: Read from the 'Annual Funding Gap' paragraph of the Transportation section.
-  confidence: provisional
+  confidence: supported
   caveats: Covers all transportation assets, not pavement alone.
 - source_url: https://www.portland.gov/sites/default/files/2021/436-transportation-funding-published-2.pdf
   retrieved: '2026-12-28'
@@ -362,7 +362,7 @@
   kind: spending
   method: Read from the audit section 'Despite increased revenue, spending for many services reduced', which compares
     budgeted spending in the two years.
-  confidence: provisional
+  confidence: supported
   caveats: Budgeted, not actual, spending. The audit's figures for this comparison are in 2012 dollars; the sentence
     itself does not restate the base.
 - source_url: https://www.oregon.gov/odot/About/GR/2025_Oregon_Transportation_Infrastructure_Condition_Report.pdf

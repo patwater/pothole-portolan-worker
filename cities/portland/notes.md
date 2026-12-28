@@ -65,3 +65,7 @@ Not added to sources.yaml in this run, so the draft can go ahead.
 - The asset management page links the 2025-26, 2024 and 2023 Citywide Assets Reports, the 2022 maturity and funding assessment, the Asset Status and Condition Report FY19/20, and four district pavement maps. The newer asset reports would give a recent condition distribution and unmet need.
 - The bureau's pothole map and PDX Reporter, linked from the news release, may give counts of reports; any such count stays reported demand.
 - The full 2019 and 2025 audit reports, linked from the news pages.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_portland.py`. All 24 claims re-derived by a second reading (raw PDF lines, parsed HTML), with internal cross-checks where a source allows: the map's citywide PCI against the lane-mile weighted average of its two classes, the 2021 unmet need against its ten-year annualised column, the 2018 repair gap against the appendix total, the 2025 lane miles against the district columns, and ODOT's row against its total. 12 supported, 12 provisional: everything from the Fixing Our Streets report marked as a draft, ODOT's unverified city-submitted miles, the 2008 and March 2024 PCI from a news release, the 2018 poor share (no survey date or basis), the undated two-week report count, and two rounded prose figures. None speculative.
