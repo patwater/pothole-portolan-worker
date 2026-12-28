@@ -42,3 +42,17 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Thin spots. No city pavement condition report or survey PDF turned up; the rating may live only in the budget book or on the resurfacing page. No adopted FY2026 or FY2027 budget book turned up, only the proposed FY2027 book. A 2022 paving audit appeared on DocumentCloud without a publisher shown; it was not listed because it could not be tied to Raleigh. Service requests appear to go through SeeClickFix, whose pages are individual reports; none were listed (rule 7). The Powell Bill PDF's address had spaces in the search result; they are encoded as %20 with nothing else changed.
 
 Open after this run: the current pavement condition rating, its scale and survey year; whether Raleigh is in the UNC benchmarking project; whether the city states a pothole repair time.
+
+## Extract result (2026-12-28)
+
+2 claims written by `scripts/extract_raleigh.py`. Ten of the twelve sources Discover listed were unavailable on 2026-12-28: every raleighnc.gov page answered HTTP 403 (the resurfacing page and releases, the streets maintenance page, the three budget documents, the bond referendum page and the internal audit list), and the UNC School of Government benchmarking page answered HTTP 404.
+
+- NCDOT's 2025 Powell Bill allocation report: Raleigh's total State Street-Aid allocation for fiscal year 2025/2026 and its certified mileage of locally maintained streets. The population and mileage awards add to the total and the October and January halves equal it. Raleigh is above the 400,000 population threshold for which a 2023 session law sets the amount, and its mileage award does not follow the general per mile rate, which the script checks.
+- The NC State smart cities whitepaper is a project proposal on pavement condition mapping with the city. It holds no measurement, target or figure about Raleigh's streets and names a researcher; no claim was written from it.
+- No condition rating, request count, repair time, budget line or paving output was archived.
+
+## Leads for version 2
+
+- The city's pages on raleighnc.gov, if the 403 answer turns out to be a bot block that a supervisor can resolve: the annual street resurfacing page (rating method and condition goal), the 2024 resurfacing close-out, the budget books and the internal audit list.
+- The UNC School of Government benchmarking report at a current address, since the listed one answered 404.
+- The city's open data portal for an aggregate count of pothole service requests, and Powell Bill expenditure reports, which the allocation report says each municipality must file.
