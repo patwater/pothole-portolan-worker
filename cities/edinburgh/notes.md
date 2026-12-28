@@ -59,3 +59,7 @@ Nine claims written by scripts/extract_edinburgh.py, all provisional, and three 
 ## Assess result (2026-12-28)
 
 scripts/assess_edinburgh.py re-derived all nine claims by a second path. The council's stated inspection timescale and its Category 1 and Category 2 repair timescales are supported; the other six stay provisional (an "up to" timescale, a release that does not define its period, and Scotland-wide figures from 2016).
+
+## Draft result (2026-12-28)
+
+dossier.md written from the nine claims. It says plainly that Edinburgh's own Road Condition Indicator, pothole report counts, measured repair times, backlog and the sterling spending figures are missing.
