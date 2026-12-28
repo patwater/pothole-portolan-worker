@@ -63,3 +63,7 @@ Not written: indicator 4.1.1.1 (urban roads built and improved) is construction;
 - SGVial itself, if any part is public, for the score's bands and lengths.
 - ReportesMed or the city's request system on MEData, for yearly counts of road reports.
 - A Contraloría General de Medellín audit of the road maintenance contracts, still not found.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_medellin.py`. All 19 claims re-derive. The plan follow-ups were re-read as `pdftotext -raw` lines, where each indicator row breaks into the four-year target, the code line (baseline, year target, percentages) and a results line; every value was checked against the row's own printed percentages. Seven are supported: the 2027 score target and the six kilometre figures from the follow-ups. Twelve stay provisional: the four score values (the city's own index, updated as works are recorded, with no stated field survey date) and every press-room figure.

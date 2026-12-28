@@ -122,7 +122,7 @@
   kind: policy
   method: Indicator 4.1.3 row of the plan as formulated (baseline, four-year target and the targets for 2024 to
     2027); the follow-ups repeat the baseline and four-year target, and their 2025 and 2026 targets match.
-  confidence: provisional
+  confidence: supported
   caveats: A target, not a measurement. The score is the city's own composite of roughness bands, not a PCI, and
     the follow-ups say it is updated when maintenance works are recorded, so a rise can reflect recorded work rather
     than a new survey. A December 2025 city news item says the road inventory and diagnosis had not been updated
@@ -138,7 +138,7 @@
   kind: program_output
   method: 'Indicator 4.1.1.2 is cumulative (FC ''A''): each column is the running total since 1 January 2024. Read
     from the ''Logro 2024'' column of the 4.1.1.2 row; the October 2026 follow-up gives the same.'
-  confidence: provisional
+  confidence: supported
   caveats: Kilometres of road on which the city recorded work, as reported by the Secretaría de Infraestructura
     Física; the follow-ups do not say whether a kilometre is of road or of lane, or what share of it was resurfaced
     rather than patched. A count of work, not a measure of the road network's state.
@@ -153,7 +153,7 @@
   kind: program_output
   method: 'Indicator 4.1.1.2 is cumulative (FC ''A''): each column is the running total since 1 January 2024. The
     2025 running total (70.63) less the 2024 total (35.8); the observation states the same 34.83 km for 2025.'
-  confidence: provisional
+  confidence: supported
   caveats: Kilometres of road on which the city recorded work, as reported by the Secretaría de Infraestructura
     Física; the follow-ups do not say whether a kilometre is of road or of lane, or what share of it was resurfaced
     rather than patched. A count of work, not a measure of the road network's state.
@@ -170,7 +170,7 @@
   method: 'Indicator 4.1.1.2 is cumulative (FC ''A''): each column is the running total since 1 January 2024. Read
     from the ''Logro Acumulado'' column of the 4.1.1.2 row of the October 2026 follow-up; the four-year target is
     the ''Meta 2024-2027'' column.'
-  confidence: provisional
+  confidence: supported
   caveats: Kilometres of road on which the city recorded work, as reported by the Secretaría de Infraestructura
     Física; the follow-ups do not say whether a kilometre is of road or of lane, or what share of it was resurfaced
     rather than patched. A count of work, not a measure of the road network's state.
@@ -185,7 +185,7 @@
   kind: program_output
   method: 'Indicator 4.1.1.3 is cumulative (FC ''A''): each column is the running total since 1 January 2024. Read
     from the ''Logro 2024'' column of the 4.1.1.3 row; the October 2026 follow-up gives the same.'
-  confidence: provisional
+  confidence: supported
   caveats: Kilometres of road on which the city recorded work, as reported by the Secretaría de Infraestructura
     Física; the follow-ups do not say whether a kilometre is of road or of lane, or what share of it was resurfaced
     rather than patched. A count of work, not a measure of the road network's state.
@@ -200,7 +200,7 @@
   kind: program_output
   method: 'Indicator 4.1.1.3 is cumulative (FC ''A''): each column is the running total since 1 January 2024. The
     2025 running total (11.25) less the 2024 total (2); the observation states the same 9.25 km for 2025.'
-  confidence: provisional
+  confidence: supported
   caveats: Kilometres of road on which the city recorded work, as reported by the Secretaría de Infraestructura
     Física; the follow-ups do not say whether a kilometre is of road or of lane, or what share of it was resurfaced
     rather than patched. A count of work, not a measure of the road network's state.
@@ -217,7 +217,7 @@
   method: 'Indicator 4.1.1.3 is cumulative (FC ''A''): each column is the running total since 1 January 2024. Read
     from the ''Logro Acumulado'' column of the 4.1.1.3 row of the October 2026 follow-up; the four-year target is
     the ''Meta 2024-2027'' column.'
-  confidence: provisional
+  confidence: supported
   caveats: Kilometres of road on which the city recorded work, as reported by the Secretaría de Infraestructura
     Física; the follow-ups do not say whether a kilometre is of road or of lane, or what share of it was resurfaced
     rather than patched. A count of work, not a measure of the road network's state.
