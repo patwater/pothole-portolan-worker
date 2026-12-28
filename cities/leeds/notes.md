@@ -45,3 +45,22 @@ Eleven sources listed, found by web search only; no page was opened. Leeds's cou
 Passed over: several democracy.leeds.gov.uk results came only with a session segment in the path (the September 2024 scrutiny board pack, the board's statement on highways maintenance, its 2023/24 end of year statement, a cover report appendix of October 2024, quarterly capital updates), and a preview-link copy of the transparency report; none was listed with that segment. Data Mill North also lists historic pothole and pothole claims datasets, which are probably record-level and were not listed.
 
 Open questions: which year the transparency report covers; whether the scrutiny statement and the October 2024 strategy appendix can be found at a clean address; whether the Data Mill North resource is aggregate and current. Not known whether Data Mill North blocks bots.
+
+## Extract result (2026-12-28)
+
+Twenty-five claims written by scripts/extract_leeds.py, all provisional, and two spending claims in pounds (total and carriageway highways maintenance spend for 2025-26) extracted and held by extract_common until the kind_units check accepts sterling. The September 2026 transparency report, a council web page, carries most of them: red, amber and green road condition shares by class for 2023 to 2025, potholes repaired in 2025-26 (the core report and the annex agree), the 40 mm pothole threshold, Category 2 and 3 targets, lengths and areas treated in 2025-26 and the 2026-27 structural plan. Its Category 3 target is 28 days in section A3.1 but 30 calendar days in table B3.1; the table figure was written and the disagreement noted in the caveat. The March 2026 news release gives weekly and year-to-date pothole repairs for early 2026. DfT's 2026 release gives England-wide red shares as context. The Data Mill North page describes a potholes and expenditure dataset for April 2009 to April 2018 but holds no figures; the data file itself was not archived. DfT's tables page is only a list of spreadsheet links. Six council committee documents and the asset management plan page could not be fetched (robots.txt refused on democracy.leeds.gov.uk; the plan page returned HTTP 404).
+
+## Leads for version 2
+
+- The Data Mill North file behind the potholes and expenditure page (294 bytes, April 2009 to April 2018), if it proves to be aggregate only.
+- DfT tables RDC0120 and RDC0130 (ODS), for Leeds's red shares on the national series, as the London dossier read them.
+- The 2024 scrutiny board review of the highway maintenance strategy, for measured repair performance against the category targets and the backlog.
+- The transparency report's unit costs of permanent and temporary pothole repairs and its funding sources, once sterling is accepted.
+
+## Assess result (2026-12-28)
+
+scripts/assess_leeds.py re-derived all twenty-five claims from html.parser table cells. Fourteen are supported (A and B and C road shares, potholes repaired, the threshold, the Category 2 target, lengths and areas treated); eleven stay provisional (unclassified road shares, the Category 3 target the report states two ways, the news release counts, the 2026-27 plan, the England-wide context).
+
+## Draft result (2026-12-28)
+
+dossier.md written from the twenty-five claims. It lists the missing pothole report counts, measured repair times, committee papers, the Data Mill North file, Leeds's DfT table figures and the held sterling spending.

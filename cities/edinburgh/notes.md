@@ -44,3 +44,22 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Thin spots. The 2025-26 capital delivery priorities report turned up only as a copy on a local news site (nen.press), not on the council's site, and was not listed. Five council committee PDFs had spaces in the search result's address; they are encoded as %20 with nothing else changed. The TAMP's committee date is not in its address. No dashboard of pothole reports turned up; FixMyStreet holds individual reports and none were listed (rule 7). A Scottish Government EIR release on potholes reported and repair times turned up but appears to cover trunk roads, not the council network, and was not listed.
 
 Open after this run: which SRMCS years and road classes the TAMP and LGBF figures cover; whether the council reports pothole repair times against its own targets after 2022-23; a council-by-council table in the Audit Scotland supplement.
+
+## Extract result (2026-12-28)
+
+Nine claims written by scripts/extract_edinburgh.py, all provisional, and three spending claims in pounds (the 2025-26 roads capital budget and its carriageway and footway share, and the 2026-36 capital strategy's roads and transport line) extracted and held by extract_common until the kind_units check accepts sterling. Five council committee PDFs (the TAMP, the 2018 RAMP, two capital delivery priorities reports and the 2022-23 annual performance report) could not be fetched; the council's democracy site returned HTTP 403 for robots.txt. The LGBF environment bulletin for 2024-25 was fetched, but its road condition figures are charts with no extractable numbers; its text says only that condition declined for A, B and C roads and improved for unclassified roads, with no figure. The April 2025 news release likewise says the council's Road Condition Indicator improved in 2024-25 without a figure. The 2016 Audit Scotland report gives the national survey's design and Scotland-wide shares, not Edinburgh's; its chart of councils could not be read. The 2016 supplement holds no figures, and the 2018 impact report notes only that the council had not considered the 2016 report at committee.
+
+## Leads for version 2
+
+- The Transport Asset Management Plan and the 2025-26 capital delivery priorities report on democracy.edinburgh.gov.uk, from a fetcher the site allows; likely the council's own Road Condition Indicator by class.
+- The Improvement Service's LGBF data for Edinburgh in a machine-readable form (the bulletin's charts carry no numbers).
+- The council's annual performance report for a later year, for potholes repaired against the category timescales.
+- The Scottish Transport Statistics chapter 4 reference tables, which give the Road Condition Indicator by council.
+
+## Assess result (2026-12-28)
+
+scripts/assess_edinburgh.py re-derived all nine claims by a second path. The council's stated inspection timescale and its Category 1 and Category 2 repair timescales are supported; the other six stay provisional (an "up to" timescale, a release that does not define its period, and Scotland-wide figures from 2016).
+
+## Draft result (2026-12-28)
+
+dossier.md written from the nine claims. It says plainly that Edinburgh's own Road Condition Indicator, pothole report counts, measured repair times, backlog and the sterling spending figures are missing.

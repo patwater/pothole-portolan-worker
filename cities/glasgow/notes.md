@@ -42,3 +42,23 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 Twelve sources listed, found by web search only; no page was opened. Four council pages (roads maintenance, road fault reporting, a news release on first time permanent repairs, and an infrastructure page), the council's Local Government Benchmarking Framework page, Transport Scotland's 2023 statistics chapter on the road network, a 2026 Transport Scotland environmental information release on deteriorating road conditions (scope unconfirmed, may be trunk roads only), two Audit Scotland and Accounts Commission national audits of road maintenance (2011 and 2016), and three STV News reports with figures on a funding shortfall, pothole complaints and a 119m investment programme.
 
 Open questions: no Glasgow Roads Asset Management Plan or annual status and options report turned up, though neighbouring councils (Argyll and Bute, East Lothian) publish theirs, and the STV shortfall story suggests one exists; Glasgow's committee papers did not appear in search results, so the council's own report is the main gap. Whether the LGBF page holds Glasgow's road condition figures or only links to the Improvement Service. FixMyStreet report pages came up and were not listed (record level). inkl.com reposts of Glasgow Times stories were passed over as secondhand.
+
+## Extract result (2026-12-28)
+
+Eleven claims written by scripts/extract_glasgow.py, all provisional; four spending claims in pounds (the 2023 carriageway and road infrastructure investment, the 2023-24 carriageway maintenance budget and the 2026 three-year programme) were extracted and held by extract_common until the kind_units check accepts sterling. None of the five council pages could be fetched (robots.txt returned HTTP 403), so the council's own roads condition report, its benchmarking page and its repair policy pages are missing. Most figures come from three STV News reports, which quote the council's November 2023 road infrastructure condition report, freedom of information counts of pothole reports, and the council's February 2026 investment announcement; they stay provisional as secondhand. Transport Scotland's 2023 statistics chapter gives the Road Condition Indicator for all of Scotland's local authority roads, not for Glasgow; its council tables are in a spreadsheet that was not archived. The Transport Scotland EIR release covers only trunk roads in the city centre (the M8 between junctions 10 and 23), and its Annex A with the pothole figures was not archived. The 2011 audit names Glasgow only for a winter maintenance overspend in percent; the 2016 audit and supplement give no Glasgow figure.
+
+## Leads for version 2
+
+- The council's annual road infrastructure condition report (status and options report) of November 2023 and later years, quoted by STV; likely on the council's committee papers site.
+- The Scottish Transport Statistics chapter 4 reference tables (spreadsheet linked from the archived chapter page), which should give Glasgow's Road Condition Indicator by year.
+- The Improvement Service's LGBF data for Glasgow (share of roads that should be considered for maintenance, cost per kilometre), from a host that allows the fetcher.
+- Annex A of EIR 202600506797 (trunk road potholes on the M8 in the city centre), a PDF on gov.scot.
+- The council's own release of the freedom of information figures on pothole reports.
+
+## Assess result (2026-12-28)
+
+scripts/assess_glasgow.py re-derived all eleven claims by a second reading path (html.parser lines split on fixed words). All stay provisional: nine rest on STV News reports of council documents that were not archived, and the two Road Condition Indicator shares are Scotland-wide, not Glasgow's.
+
+## Draft result (2026-12-28)
+
+dossier.md written from the eleven provisional claims. It says plainly that Glasgow's own Road Condition Indicator, the council's reports, repair times and the sterling spending figures are missing.

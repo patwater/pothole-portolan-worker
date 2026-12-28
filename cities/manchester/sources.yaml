@@ -125,3 +125,37 @@
   retrieved: '2026-12-28'
   archive: sources/0dcf88a300aacbe6242b19b3018df7d86ab50f48ff12174ac2c9f79d28fd73f0.html
   robots_checked: true
+- id: man-dft-rdc0120-red-classified-by-la
+  name: 'RDC0120: local authority managed classified road categorised as red, by local authority in England'
+  publisher: Department for Transport
+  source_type: statistics_body
+  url: https://assets.publishing.service.gov.uk/media/6acd14dfec9d3aba1e013c81/rdc0120.ods
+  status: listed
+  notes: 'Listed by Extract 2026-12-28 from the link in the archived RDC data tables page (man-dft-road-condition-tables),
+    where it is the first table under RDC01, by local authority. Should give Manchester City Council''s red share
+    for A roads and for B and C roads by year. Kind: measured_condition.'
+- id: man-dft-rdc0122-rag-classified-by-la
+  name: 'RDC0122: red, amber and green categories for local authority classified roads, by local authority in England'
+  publisher: Department for Transport
+  source_type: statistics_body
+  url: https://assets.publishing.service.gov.uk/media/6accaf9fec9d3aba1e013be1/rdc0122.ods
+  status: listed
+  notes: 'Listed by Extract 2026-12-28 from the link in the archived RDC data tables page. Amber and green shares
+    are voluntary returns, so Manchester may be missing in some years. Kind: measured_condition.'
+- id: man-dft-rdc0130-red-unclassified-by-la
+  name: 'RDC0130: unclassified road categorised as red, by local authority in England'
+  publisher: Department for Transport
+  source_type: statistics_body
+  url: https://assets.publishing.service.gov.uk/media/6accaf26a57ddfe32196aab9/rdc0130.ods
+  status: listed
+  notes: 'Listed by Extract 2026-12-28 from the link in the archived RDC data tables page. Should give Manchester''s
+    unclassified road red share by year; DfT says unclassified data are less robust and may use other survey methods.
+    Kind: measured_condition.'
+- id: man-dft-rdc0321-treatment-lengths-by-la
+  name: 'RDC0321: road lengths receiving maintenance treatment by road class and type of treatment, by local authority in England'
+  publisher: Department for Transport
+  source_type: statistics_body
+  url: https://assets.publishing.service.gov.uk/media/6acd14f0ec9d3aba1e013c82/rdc0321.ods
+  status: listed
+  notes: 'Listed by Extract 2026-12-28 from the link in the archived RDC data tables page. Should give the length
+    of Manchester''s roads treated, by class and treatment type. Kind: program_output.'
