@@ -50,3 +50,7 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 - The full Mobility status reports for 2020 to 2025 (the page links each one), for longer series and any paving output.
 - The monthly 311 service request summary reports, or an aggregate count by service type from the city's open data portal, for pothole requests by month.
 - Council's decision on the pavement level of service (expected in the November 2024 budget deliberations) and the budget's road rehabilitation lines.
+
+## Assess result (2026-12-28)
+
+`scripts/assess_calgary.py` re-derived all 18 claims through the HTML parser. Supported (11): the three condition shares (re-added to 100), the network size, the repair timelines and inspection range, and the four request counts. Provisional (7): the three target shares by road class (the level of service is still being developed) and the four repair counts (their row sits under a header that counts requests). None demoted. While assessing, the parser showed that the collector target sentence is whole ("in good or greater condition"); Extract had read a line break as its end, so its pattern and caveat were corrected and claims.yaml regenerated.

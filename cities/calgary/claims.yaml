@@ -10,7 +10,7 @@
   unit: percent of roadways
   period: '2025'
   kind: measured_condition
-  condition_index: &id001
+  condition_index:
     name: Pavement Quality Index (PQI)
     scale: 'Bands only: below 4 poor, 4 to under 6 fair, 6 and above good; the page does not state the full range'
     survey_year: 2025 (end of the construction season)
@@ -20,7 +20,7 @@
       every 4 years
   method: Read from the pavement quality page's paragraph on what the PQI rating means; the good, fair and poor
     shares (38, 35, 27) add to 100.
-  confidence: provisional
+  confidence: supported
   caveats: The page does not say whether the shares are of lane kilometres or of road segments, or what share of
     the network was inspected in 2025 rather than carried forward from earlier inspections. The PQI is Calgary's
     own index and is not converted to any other.
@@ -34,10 +34,17 @@
   unit: percent of roadways
   period: '2025'
   kind: measured_condition
-  condition_index: *id001
+  condition_index:
+    name: Pavement Quality Index (PQI)
+    scale: 'Bands only: below 4 poor, 4 to under 6 fair, 6 and above good; the page does not state the full range'
+    survey_year: 2025 (end of the construction season)
+    network_share_surveyed: not stated
+    survey_method: A condition assessment capturing the road surface and the structure beneath it, tracked in a
+      pavement management data system; the page says major roads are typically inspected bi-annually and local roads
+      every 4 years
   method: Read from the pavement quality page's paragraph on what the PQI rating means; the good, fair and poor
     shares (38, 35, 27) add to 100.
-  confidence: provisional
+  confidence: supported
   caveats: The page does not say whether the shares are of lane kilometres or of road segments, or what share of
     the network was inspected in 2025 rather than carried forward from earlier inspections. The PQI is Calgary's
     own index and is not converted to any other.
@@ -51,10 +58,17 @@
   unit: percent of roadways
   period: '2025'
   kind: measured_condition
-  condition_index: *id001
+  condition_index:
+    name: Pavement Quality Index (PQI)
+    scale: 'Bands only: below 4 poor, 4 to under 6 fair, 6 and above good; the page does not state the full range'
+    survey_year: 2025 (end of the construction season)
+    network_share_surveyed: not stated
+    survey_method: A condition assessment capturing the road surface and the structure beneath it, tracked in a
+      pavement management data system; the page says major roads are typically inspected bi-annually and local roads
+      every 4 years
   method: Read from the pavement quality page's paragraph on what the PQI rating means; the good, fair and poor
     shares (38, 35, 27) add to 100.
-  confidence: provisional
+  confidence: supported
   caveats: The page does not say whether the shares are of lane kilometres or of road segments, or what share of
     the network was inspected in 2025 rather than carried forward from earlier inspections. The PQI is Calgary's
     own index and is not converted to any other.
@@ -69,7 +83,7 @@
   period: stated December 2026
   kind: policy
   method: Read from the pavement quality page's opening paragraph.
-  confidence: provisional
+  confidence: supported
   caveats: A rounded size of the network ('nearly'), for context. Not a measure of condition or of work done.
 - source_url: https://www.calgary.ca/roads/maintenance/pavement-quality.html
   retrieved: '2026-12-21'
@@ -100,8 +114,7 @@
   confidence: provisional
   caveats: The page says the city is still developing this level of service, in response to a Notice of Motion of
     2023, and that it was expected back at Council during budget deliberations in November 2024; the page does not
-    say whether Council adopted it. A target, not a measurement. The page's sentence for collectors breaks off after
-    'in good'.
+    say whether Council adopted it. A target, not a measurement.
 - source_url: https://www.calgary.ca/roads/maintenance/pavement-quality.html
   retrieved: '2026-12-21'
   archive: sources/59dc5bc87472a0e630d000a924482cd375d355f505342b735ed17be6a146b71d.html
@@ -129,7 +142,7 @@
   kind: policy
   method: Read from the pothole repair page's list of repair timelines by priority; the page writes the number as
     a word.
-  confidence: provisional
+  confidence: supported
   caveats: A targeted timeline that the page says can vary with weather, resource capacity, equipment and service
     priorities; it starts at inspection, not at the resident's report. No achieved repair time is published in the
     sources fetched.
@@ -145,7 +158,7 @@
   kind: policy
   method: Read from the pothole repair page's list of repair timelines by priority. The value is the low end of
     the stated range.
-  confidence: provisional
+  confidence: supported
   caveats: A targeted timeline that can vary, as the page says. Alleys and priority 4 and 5 potholes have no timeline;
     their repair depends on the volume of higher priority work.
 - source_url: https://www.calgary.ca/roads/maintenance/pothole-repair.html
@@ -160,7 +173,7 @@
   kind: response_time
   method: Read from the note under the repair timelines on the pothole repair page. The value is the low end of
     the stated range.
-  confidence: provisional
+  confidence: supported
   caveats: A typical range stated by the city, not a measured distribution of inspection times, and it does not
     say from what point it is counted. Added to the repair targets, it gives the time a resident might wait, but
     the page does not add them.
@@ -176,7 +189,7 @@
   kind: reported_demand
   method: Read from the Pothole maintenance row of the page's service requests table (2022, 2023, 2024 and January
     to October 2025).
-  confidence: provisional
+  confidence: supported
   caveats: A count of requests residents made through 311, which depends on how many people report and how they
     report, not a measure of the streets. The page does not say whether duplicate requests are removed.
 - source_url: https://calgary.ca/roads/mobility-status-reports.html
@@ -206,7 +219,7 @@
   kind: reported_demand
   method: Read from the Pothole maintenance row of the page's service requests table (2022, 2023, 2024 and January
     to October 2025).
-  confidence: provisional
+  confidence: supported
   caveats: A count of requests residents made through 311, which depends on how many people report and how they
     report, not a measure of the streets. The page does not say whether duplicate requests are removed.
 - source_url: https://calgary.ca/roads/mobility-status-reports.html
@@ -236,7 +249,7 @@
   kind: reported_demand
   method: Read from the Pothole maintenance row of the page's service requests table (2022, 2023, 2024 and January
     to October 2025).
-  confidence: provisional
+  confidence: supported
   caveats: A count of requests residents made through 311, which depends on how many people report and how they
     report, not a measure of the streets. The page does not say whether duplicate requests are removed.
 - source_url: https://calgary.ca/roads/mobility-status-reports.html
@@ -266,7 +279,7 @@
   kind: reported_demand
   method: Read from the Pothole maintenance row of the page's service requests table (2022, 2023, 2024 and January
     to October 2025).
-  confidence: provisional
+  confidence: supported
   caveats: A count of requests residents made through 311, which depends on how many people report and how they
     report, not a measure of the streets. The page does not say whether duplicate requests are removed. Ten months
     only, so not comparable with full years.

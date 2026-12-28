@@ -88,7 +88,7 @@ def build(root):
     motion = pq.get(r"in response to a Notice of Motion put forward in (\d{4})", "notice of motion")
     pq.require(r"The City continues work to develop a level of service for our roadways", "level of service in progress")
     targets = (("arterial", r"(\d+)% of arterial roads in good or greater condition"),
-               ("collector", r"(\d+)% of collector roads in good"),
+               ("collector", r"(\d+)% of collector roads in good or greater condition"),
                ("local", r"(\d+)% of local roads in good or greater condition"))
     for cls, pat in targets:
         val = int(pq.get(pat, f"{cls} target"))
@@ -103,8 +103,7 @@ def build(root):
             confidence="provisional",
             caveats=f"The page says the city is still developing this level of service, in response to a Notice of "
                     f"Motion of {motion}, and that it was expected back at Council during budget deliberations in "
-                    "November 2024; the page does not say whether Council adopted it. A target, not a measurement."
-                    + (" The page's sentence for collectors breaks off after 'in good'." if cls == "collector" else "")))
+                    "November 2024; the page does not say whether Council adopted it. A target, not a measurement."))
 
     pr = led.arc(PR)
     pr.require(r"these are targeted timelines based on factors such as weather, resource capacity", "targets caveat")
