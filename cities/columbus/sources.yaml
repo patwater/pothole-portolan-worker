@@ -5,89 +5,123 @@
   publisher: City of Columbus Department of Public Service
   source_type: agency_page
   url: https://www.columbus.gov/publicservice/streets/Street-Selection-for-Resurfacing/
-  status: listed
+  status: unavailable
   notes: 'How streets are chosen for resurfacing; may name the condition rating, its scale and how often
     streets are surveyed. An old-site address that may redirect. Kinds: policy, measured_condition. Listed
-    by Discover 2026-12-26 from web search; not opened.'
+    by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 404 Not Found.'
+  retrieved: '2026-12-28'
 - id: cbus-resurfacing-projects
   name: Street resurfacing projects
   publisher: City of Columbus
   source_type: agency_page
   url: https://columbus.gov/Business-Development/Design-Construction/Street-Road-Projects/Street-Resurfacing-Projects
-  status: listed
-  notes: 'The resurfacing programme page; may give lane miles resurfaced by year and programme funding. Kinds:
-    program_output, spending. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'The resurfacing programme page; may give lane miles resurfaced by year and programme funding.
+    Kinds: program_output, spending. Listed by Discover 2026-12-26 from web search; not opened. Fetch
+    2026-12-28: HTTP 200, text/html, 87730 bytes, final URL https://www.columbus.gov/Business-Development/Design-Construction/Street-Road-Projects/Street-Resurfacing-Projects.'
+  retrieved: '2026-12-28'
+  archive: sources/1c007386c462c54bafd7d32d999250d8d6ddeff516f9f3b186c88e8af08b6079.html
+  robots_checked: true
 - id: cbus-report-pothole
   name: Report a pothole
   publisher: City of Columbus
   source_type: agency_page
   url: https://columbus.gov/Services/Parking-Street-Services/Report-a-Pothole
-  status: listed
+  status: fetched
   notes: 'How residents report potholes through 311; may state a repair target. Kinds: policy, response_time.
-    Listed by Discover 2026-12-26 from web search; not opened.'
+    Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html,
+    84020 bytes, final URL https://www.columbus.gov/Services/Parking-Street-Services/Report-a-Pothole.'
+  retrieved: '2026-12-28'
+  archive: sources/d071caa84c1ea3f3b74a347c911022f2378a93730af8fce011a359e99dd19f09.html
+  robots_checked: true
 - id: cbus-public-service-questions
   name: Public Service common questions
   publisher: City of Columbus Department of Public Service
   source_type: agency_page
   url: https://www.columbus.gov/Government/Departments/Public-Service-3/Public-Service-Common-Questions
-  status: listed
+  status: fetched
   notes: 'Department FAQ; may cover pothole repair times and which roads the city maintains. Kinds: policy,
-    response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+    response_time. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200,
+    text/html, 87919 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/b769aec75d7daf0254408847f74c8b85dce963c0bc269e254b155d9ebd2b3acf.html
+  robots_checked: true
 - id: cbus-cip-2025-2030
   name: 2025-2030 Capital Improvements Program
   publisher: City of Columbus Department of Finance and Management
   source_type: budget
   url: https://www.columbus.gov/files/sharedassets/city/v/3/finance/document-library/capital-improvements/2025-2030-cip.pdf
-  status: listed
-  notes: 'Six-year capital plan; likely has resurfacing and street rehabilitation lines by year. Kinds: spending.
-    Listed by Discover 2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'Six-year capital plan; likely has resurfacing and street rehabilitation lines by year. Kinds:
+    spending. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf,
+    481328 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/8a1ce1d00068c60f4bc50795f5e0a77361f7a959943c456c5d48eb11c006b3d0.pdf
+  robots_checked: true
 - id: cbus-capital-budget-2025
   name: 2025 Capital Improvement Budget
   publisher: City of Columbus Department of Finance and Management
   source_type: budget
   url: https://www.columbus.gov/files/sharedassets/city/v/3/finance/document-library/capital-improvements/2025-capital-improvement-budget.pdf
-  status: listed
-  notes: 'The adopted capital budget for 2025; resurfacing appropriations. Kinds: spending. Listed by Discover
-    2026-12-26 from web search; not opened.'
+  status: fetched
+  notes: 'The adopted capital budget for 2025; resurfacing appropriations. Kinds: spending. Listed by
+    Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 306399
+    bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/1614c2d014a090becf76c0a08e564f9d0014e858b31c4cad55e42f9e3c32d0b6.pdf
+  robots_checked: true
 - id: cbus-operating-budget-2026-proposed
   name: FY2026 proposed operating budget
   publisher: City of Columbus Department of Finance and Management
   source_type: budget
   url: https://www.columbus.gov/files/sharedassets/city/v/2/finance/budget/2026/fy2026-proposed-operating-budget.pdf
-  status: listed
+  status: fetched
   notes: 'The full proposed operating budget; the Public Service section may carry performance measures
     such as potholes filled, lane miles resurfaced or pothole response time. Proposed, not adopted. Kinds:
-    spending, program_output, response_time. Listed by Discover 2026-12-26 from web search; not opened.'
+    spending, program_output, response_time. Listed by Discover 2026-12-26 from web search; not opened.
+    Fetch 2026-12-28: HTTP 200, application/pdf, 30371064 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/e95d7ce330abdab4aaee714d302a094d4424383f14ac2d612856021c438259ba.pdf
+  robots_checked: true
 - id: cbus-intensified-pothole-repair
   name: City of Columbus to start intensified pothole repair effort
   publisher: City of Columbus
   source_type: agency_page
   url: https://www.columbus.gov/Templates/Detail.aspx?id=58496
-  status: listed
-  notes: 'An old city news release on a repair push; date unconfirmed, and the old-site address may be gone.
-    Kinds: program_output, policy. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: unavailable
+  notes: 'An old city news release on a repair push; date unconfirmed, and the old-site address may be
+    gone. Kinds: program_output, policy. Listed by Discover 2026-12-26 from web search; not opened. Fetch
+    2026-12-28: HTTP 404 Not Found.'
+  retrieved: '2026-12-28'
 - id: cbus-axios-street-survey-2023
   name: Cities turn to high-tech street surveys (Axios Columbus, September 2023)
   publisher: Axios
   source_type: other
   url: https://www.axios.com/local/columbus/2023/09/25/columbus-high-tech-street-survey
-  status: listed
-  notes: 'Press on a citywide pavement survey; a lead to the city''s own condition figures and survey method.
-    Press only; use to find the primary source. Kinds: measured_condition. Listed by Discover 2026-12-26 from
-    web search; not opened.'
+  status: unavailable
+  notes: 'Press on a citywide pavement survey; a lead to the city''s own condition figures and survey
+    method. Press only; use to find the primary source. Kinds: measured_condition. Listed by Discover
+    2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 403 Forbidden.'
+  retrieved: '2026-12-28'
 - id: cbus-axios-potholes-counted-2024
   name: All those pesky Columbus potholes, counted (Axios Columbus, April 2024)
   publisher: Axios
   source_type: other
   url: https://www.axios.com/local/columbus/2024/04/12/local-potholes-odot-report
-  status: listed
-  notes: 'Press on pothole counts, apparently from an ODOT report; may mix state and city roads. Press only.
-    Kinds: program_output, reported_demand. Listed by Discover 2026-12-26 from web search; not opened.'
+  status: unavailable
+  notes: 'Press on pothole counts, apparently from an ODOT report; may mix state and city roads. Press
+    only. Kinds: program_output, reported_demand. Listed by Discover 2026-12-26 from web search; not opened.
+    Fetch 2026-12-28: HTTP 403 Forbidden.'
+  retrieved: '2026-12-28'
 - id: cbus-wosu-87000-potholes-2014
   name: Columbus road crews fix 87,000 potholes (WOSU, April 2014)
   publisher: WOSU Public Media
   source_type: other
   url: https://www.wosu.org/news/2014-04-15/columbus-road-crews-fix-87-000-potholes
-  status: listed
+  status: fetched
   notes: 'Press on a season''s pothole repairs, for the historical trend. Press only. Kinds: program_output.
-    Listed by Discover 2026-12-26 from web search; not opened.'
+    Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html,
+    160432 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/7e80b8cbf5c15303d9b434ec5682a05245ab04641ba94266b3449fade0e0e78d.html
+  robots_checked: true

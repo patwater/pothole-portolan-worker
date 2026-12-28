@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en-US">
+<!--<![endif]-->
+<head>
+	<!-- Published by OpenCities, 1.38.1.0 -->
+
+    
+        
+    
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    
+    <title>Report a Pothole - City of Columbus, Ohio</title>
+	<meta name="generator" content="OpenCities - https://granicus.com/product/opencities" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Using mobile-web-app-capable for now to enable full-screen experience on supported platforms -->
+    <!-- Note: This tag works mainly on Android Chrome. It does NOT enable full-screen mode on iOS Safari. -->
+    <!-- For iOS, the correct tag is: <meta name="apple-mobile-web-app-capable" content="yes"> -->
+    <!-- TODO: Monitor for updated meta tag standards from Apple or other browser vendors -->
+    <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="description" content=" The City of Columbus patches potholes across a network of roadways that consists of over 6,000 lane miles. This includes all city roadways as well as portions of State Routes 315, 33 and 104 that lie within the boundaries of the city. What is a lane mile? A lane mile is..." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://www.columbus.gov/Services/Parking-Street-Services/Report-a-Pothole" />
+    <meta property="og:title" content="Report a Pothole" />
+    <meta property="og:description" content=" The City of Columbus patches potholes across a network of roadways that consists of over 6,000 lane miles. This includes all city roadways as well as portions of State Routes 315, 33 and 104 that lie within the boundaries of the city. What is a lane mile? A lane mile is..." />
+    <meta property="og:image" content="https://www.columbus.gov/files/sharedassets/city/v/1/services/construction-sign.jpg?w=1200" />
+    <meta property="twitter:card" content="summary" />
+    <meta property="twitter:title" content="Report a Pothole" />
+    <meta property="twitter:description" content=" The City of Columbus patches potholes across a network of roadways that consists of over 6,000 lane miles. This includes all city roadways as well as portions of State Routes 315, 33 and 104 that lie within the boundaries of the city. What is a lane mile? A lane mile is..." />
+    <meta property="twitter:image" content="https://www.columbus.gov/files/sharedassets/city/v/1/services/construction-sign.jpg?w=1080" />
+    <link rel="canonical" href="https://www.columbus.gov/Services/Parking-Street-Services/Report-a-Pothole" />
+
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="/files/ocfavicon/City/apple-touch-icon.png?V=638245850234448667">
+<link rel="icon" type="image/png" sizes="32x32" href="/files/ocfavicon/City/favicon-32x32.png?V=638245850234448667">
+<link rel="icon" type="image/png" sizes="16x16" href="/files/ocfavicon/City/favicon-16x16.png?V=638245850234448667">
+<link rel="manifest" href="/files/ocfavicon/City/site.webmanifest?V=638245850234448667">
+<link rel="shortcut icon" href="/files/ocfavicon/City/favicon.ico?V=638245850234448667">
+<meta name="msapplication-TileColor" content="#000000">
+<meta name="msapplication-config" content="/files/ocfavicon/City/browserconfig.xml?V=638245850234448667">
+    <script>
+        (function () {
+            if (window.__UNLOAD_LAZY_PATCH__) return;
+            window.__UNLOAD_LAZY_PATCH__ = true;
+
+            var supportsPageHide = ("onpagehide" in window);
+            var mappedType = supportsPageHide ? "pagehide" : "beforeunload";
+            var nativeAdd = window.addEventListener;
+            var nativeRemove = window.removeEventListener;
+            var unloadMap = null;
+            var patched = false;
+
+            function ensurePatched() {
+                if (patched) return;
+                unloadMap = new WeakMap();
+
+                window.addEventListener = function (type, listener, options) {
+                    if (type === "unload") {
+                        var wrapped = function (evt) {
+                            if (supportsPageHide && evt.persisted) return;
+                            listener.call(this, evt);
+                        };
+                        unloadMap.set(listener, wrapped);
+                        return nativeAdd.call(this, mappedType, wrapped, options);
+                    }
+                    return nativeAdd.call(this, type, listener, options);
+                };
+
+                window.removeEventListener = function (type, listener, options) {
+                    if (type === "unload") {
+                        var wrapped = unloadMap.get(listener);
+                        if (wrapped) {
+                            nativeRemove.call(this, mappedType, wrapped, options);
+                            unloadMap.delete(listener);
+                        }
+                        return;
+                    }
+                    return nativeRemove.call(this, type, listener, options);
+                };
+
+                var orig = null;
+                Object.defineProperty(window, "onunload", {
+                    configurable: true, enumerable: true,
+                    get: function () { return orig; },
+                    set: function (h) {
+                        orig = h;
+                        if (typeof h === "function") window.addEventListener("unload", h);
+                    }
+                });
+                patched = true;
+            }
+
+            window.addEventListener = function (type, listener, options) {
+                if (type === "unload") {
+                    ensurePatched();
+                    return window.addEventListener(type, listener, options);
+                }
+                return nativeAdd.call(this, type, listener, options);
+            };
+
+            window.removeEventListener = function (type, listener, options) {
+                if (type === "unload" && !patched) {
+                    return;
+                }
+                return nativeRemove.call(this, type, listener, options);
+            };
+
+            function patchTelerik() {
+                ensurePatched();
+                var ns = window.RadAjaxNamespace;
+                if (!ns || !ns.EventManager || !ns.EventManager.Add || ns.EventManager.__UnloadPatched) return;
+                var origAdd = ns.EventManager.Add;
+                ns.EventManager.Add = function (el, evtName, handler, clientId) {
+                    if (el === window && evtName === "unload") {
+                        return window.addEventListener("unload", handler);
+                    }
+                    return origAdd.call(this, el, evtName, handler, clientId);
+                };
+                ns.EventManager.__UnloadPatched = true;
+            }
+
+            if (window.RadAjaxNamespace)
+                patchTelerik();
+            else (window.requestIdleCallback || function (cb)
+            {
+                setTimeout(cb, 120);
+            })(patchTelerik);
+        })();
+    </script>
+    <!-- Preconnecting to Google Fonts servers -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Defer Roboto font loading to avoid render-blocking -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const robotoLink = document.createElement('link');
+            robotoLink.rel = 'stylesheet';
+            robotoLink.href = 'https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap';
+            document.head.appendChild(robotoLink);
+        });
+    </script>
+
+    <style>
+        .gm-style, .gm-style * {
+            font-family: 'Roboto', system-ui, -apple-system, "Segoe UI", Arial, sans-serif !important;
+        }
+    </style>
+
+    <script>
+        document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, "js");
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    
+        
+            <script type="text/javascript">
+                window.__oc_flags_ImprovedBreakpointEventHandling = true;
+            </script>
+            
+        
+    
+    
+    
+        <script type="text/javascript">
+            var __metaQueryBreakpoints = {
+                'sc-size-4': '(max-width: 480px)',
+                'sc-size-3': '(min-width: 480px) and (max-width: 768px)',
+                'sc-size-2': '(min-width: 768px) and (max-width: 992px)',
+                'sc-size-1': '(min-width: 992px)'
+            }
+
+            var __ocSizePoints = [
+                { min: 0, name: 'sc-size-4' },
+                { min: 480, name: 'sc-size-3' },
+                { min: 768, name: 'sc-size-2' },
+                { min: 992, name: 'sc-size-1' }
+            ];
+
+        </script>
+    
+
+    <!-- Framework Section -->
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script>window.jQuery || document.write('<script src="/files/templates/00000000-0000-0000-0000-000000000000/ea9fc424-5a5f-49b8-87bf-6008b2e39a08/v/291/jquery-1.12.4.min.js?seamlessts=639317294601382481" ><\/script>')</script>
+
+    <!--Google Maps API Loader – Improved Version to avoid Warning
+    This script loads the Google Maps JavaScript API using a dynamic and async method.
+    It replaces the old static <script> tag to avoid performance warnings from Google.
+
+    Dynamically creates the <script> tag with loading = async for better performance
+    Builds the API URL with required libraries(places, geometry, marker, geocoding)
+    Uses a Promise and callback(google.maps.__ib__) to confirm when the script is ready
+
+    It Avoids Google’s warning about direct script loading
+    Improves page load speed by loading the API asynchronously-->
+
+    
+    <script src="/files/templates/00000000-0000-0000-0000-000000000000/ea9fc424-5a5f-49b8-87bf-6008b2e39a08/v/291/modernizr.custom.710f3bf.js?seamlessts=639317294601382481" defer></script>
+    
+    <!--// End Framework Section -->
+    <!-- OpenCities Section -->
+    <script>
+        var OpenCities = OpenCities || {};
+        OpenCities.Paths = {
+            SiteTemplate: '/files/templates/00000000-0000-0000-0000-000000000000/ea9fc424-5a5f-49b8-87bf-6008b2e39a08/v/291/',
+            ThemePath: '/files/templates/00000000-0000-0000-0000-000000000000/ea9fc424-5a5f-49b8-87bf-6008b2e39a08/v/291/'
+        };
+    </script>
+    <script src='/ocapi/b13a24ae-ec33-4082-8596-345c6a9544ee/en-US/websitesettings.js'></script>
+    <script src="/files/templates/00000000-0000-0000-0000-000000000000/ea9fc424-5a5f-49b8-87bf-6008b2e39a08/v/291/oc_head.js?applied=20261201064351"></script>
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/ea9fc424-5a5f-49b8-87bf-6008b2e39a08/v/291/oc_grid.css~oc_style.css~oc_wizard_style.css~oc_main.css~oc_forms.css~oc_wizard.css~oc_wizard_menu.css~oc_main_s1.css~oc_wizard_s1.css~oc_wizard_menu_s1.css~oc_grid_s1.css~OcScriptCombine_Minify0?uniqueid=20261201064351" rel="stylesheet" type="text/css">
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/ea9fc424-5a5f-49b8-87bf-6008b2e39a08/v/291/client_style.css~client.css~client_menu.css~client_s1.css~client_menu_s1.css~client_forms.css~OcScriptCombine_Minify0?uniqueid=20261201064351" rel="stylesheet" type="text/css">
+    <script>
+(function (BackgroundSettings, $, undefined) {
+    BackgroundSettings.initialise = function () {
+        this.Application = {"CSSSelector":".background-container","EnableFade":false,"MediaType":"image"};
+    };
+} (OpenCities.BackgroundSettings = OpenCities.BackgroundSettings || {}, jQuery));
+OpenCities.BackgroundSettings.initialise();
+</script>
+    
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/ea9fc424-5a5f-49b8-87bf-6008b2e39a08/v/291/oc_print.css~client_print.css~OcScriptCombine_Minify0?uniqueid=20261201064351" rel="stylesheet" type="text/css" media="print">
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<script src="/files/oc-templates/00000000-0000-0000-0000-000000000000/ea9fc424-5a5f-49b8-87bf-6008b2e39a08/v/291/external_plugins.js~oc_form_helper.js~oc_main.js~plugins.js~oc_main_init.js~OcScriptCombine_Minify0?uniqueid=20261201064351" defer="true"></script>
+    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-M9RLX4');</script>
+<!-- End Google Tag Manager -->
+<script defer src="https://analytics.silktide.com/696c9891bd5c5fd8a3a1b2387c8eb1f5.js"></script>
+<script>
+  (function (s,i,l,k,y) {
+    s[i] = s[i] || y;
+    s[l] = s[l] || [];
+    s[k] = function(e, p) { p = p || {}; p.event = e; p.time = Date.now(); s[l].push(p); };
+    s[k]('page_load');
+  })(window, 'stConfig', 'stEvents', 'silktide', {});
+</script>
+    
+
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="DYTCK-JM9C8-ED4EP-C3GGK-Z575H",function(){function e(){if(!r){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.appendChild(e),r=!0}}function t(e){r=!0;var n,t,a,i,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",i=(a.frameElement||a).style,i.width=0,i.height=0,i.border=0,i.display="none",o.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void 0;",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=14,window.BOOMR.url=n+"DYTCK-JM9C8-ED4EP-C3GGK-Z575H";var i=document.currentScript||document.getElementsByTagName("script")[0],o=i.parentNode,r=!1,d=document.createElement("link");if(d.relList&&"function"==typeof d.relList.supports&&d.relList.supports("preload")&&"as"in d)window.BOOMR.snippetMethod="p",d.href=window.BOOMR.url,d.rel="preload",d.as="script",d.addEventListener("load",e),d.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!r)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.appendChild(d);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="amvj3kyxfmz2o2zszsvq-f-4be381d60-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,o={"ak.v":"41","ak.cp":"1682221","ak.ai":parseInt("1075935",10),"ak.ol":"0","ak.cr":32,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"5c2d6c17","ak.r":47448,"ak.a2":n,"ak.m":"dscb","ak.n":"essl","ak.cport":41704,"ak.gh":"23.220.165.196","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1798491307","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==QKAvMXRI73nR3M4uoJUFq9KNdKPqD057NzcNQBJO1cTh2AXa6gNKn+xm9G+EifOSSfjvXnZ28Vsieo4VTYeqR5f4jafVigMOr18QTHPixxVMBILz5I/IZMrpdDCGse+j2d/6J8+T1rMnwM137/POqXP+Mr7mpZTfwOeMaEtcFBSdiI62NFNkr2N1B+b+mQP7FE5jmOqhcV3lBB08lUtBIIPcRwXwes9qh2aFCKnEVXlPEJwqSneKKnsxUTxy7UcePlvBxlmjXi4DlV2M9zlXstPtV3lYunqkTq2sgLQQCcStwBSb/dFkgE9sjOsXC6/mSvvJ0EqhPFjrfVISKXT2KfjLS3/aFtdhY5I3RlEOha+FsVCYatyOvRrol6Frgh5h9gKaVcjIpoNXjB2C+6dQWvl58AJl1kRcMh3lT3Nbmy8=","ak.pv":"393","ak.dpoabenc":"","ak.tf":i};if(""!==t)o["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))o["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(o)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:o,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body class="body layout-modern  site-search-always-visble  content-type-oc-general content-template-oc-full-width group-template-oc-full-width-with-default-header page-name-report-a-pothole page-sequence-7 page-depth-3 page-section-22 website-type-primary device-desktop " id="body-top">
+    <div id="skip-to-content-container">
+        <a href="#main-content" class="visuallyhidden focusable" id="skip-to-content-link">Skip to main content</a>
+    </div>
+    <script>
+        // OCNOW-11988 (Cursor): Proactively focus skip link when returning from browser chrome.
+        // Must run inline (not deferred oc_main.js) so focus is intercepted before NVDA speaks footer.
+        (function () {
+            var awaitingReentry = false;
+            var inertSupported = 'inert' in HTMLElement.prototype;
+
+            function isExplicitlyOutsideDocument(node) {
+                return node != null && !document.documentElement.contains(node);
+            }
+
+            function getSkipContainer() {
+                return document.getElementById('skip-to-content-container');
+            }
+
+            function getSkipLink() {
+                return document.getElementById('skip-to-content-link');
+            }
+
+            function applyGuard() {
+                awaitingReentry = true;
+                if (!inertSupported) {
+                    return;
+                }
+                var skipContainer = getSkipContainer();
+                var children = document.body.children;
+                for (var i = 0; i < children.length; i++) {
+                    if (children[i] !== skipContainer) {
+                        children[i].setAttribute('inert', '');
+                    }
+                }
+            }
+
+            function clearGuard() {
+                awaitingReentry = false;
+                if (!inertSupported) {
+                    return;
+                }
+                var children = document.body.children;
+                for (var i = 0; i < children.length; i++) {
+                    children[i].removeAttribute('inert');
+                }
+            }
+
+            function isSkipLinkElement(target) {
+                if (!target) {
+                    return false;
+                }
+                var skipContainer = getSkipContainer();
+                return target.id === 'skip-to-content-link' ||
+                    (skipContainer && skipContainer.contains(target));
+            }
+
+            function focusSkipLink() {
+                var skipLink = getSkipLink();
+                if (!skipLink) {
+                    return;
+                }
+                if (window.scrollY > 0) {
+                    window.scrollTo(0, 0);
+                }
+                skipLink.focus({ preventScroll: true });
+            }
+
+            function scheduleGuardIfDocumentLostFocus() {
+                window.setTimeout(function () {
+                    if (!document.hasFocus()) {
+                        applyGuard();
+                    }
+                }, 0);
+            }
+
+            document.addEventListener('focusout', function (e) {
+                if (isExplicitlyOutsideDocument(e.relatedTarget)) {
+                    applyGuard();
+                }
+            }, true);
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Tab') {
+                    scheduleGuardIfDocumentLostFocus();
+                } else if (e.key === 'F6' || (e.key === 'l' && e.ctrlKey)) {
+                    scheduleGuardIfDocumentLostFocus();
+                }
+            }, true);
+
+            window.addEventListener('focus', function () {
+                if (!awaitingReentry) {
+                    return;
+                }
+                applyGuard();
+                focusSkipLink();
+            }, true);
+
+            document.addEventListener('focusin', function (e) {
+                var reentryFromChrome = awaitingReentry || isExplicitlyOutsideDocument(e.relatedTarget);
+                if (!reentryFromChrome) {
+                    return;
+                }
+                if (isSkipLinkElement(e.target)) {
+                    clearGuard();
+                    return;
+                }
+                applyGuard();
+                focusSkipLink();
+                clearGuard();
+            }, true);
+        })();
+    </script>
+    <form name="mainForm" method="post" action="/Services/Parking-Street-Services/Report-a-Pothole" id="mainForm">
+<input type="hidden" name="ctl04_seamless_script_manager_TSM" id="ctl04_seamless_script_manager_TSM" value="" />
+<input type="hidden" name="__SEAMLESSVIEWSTATE" id="__SEAMLESSVIEWSTATE" value="H4sIAAAAAAAEAAGwCE/33HBpaanXjibLQ6gSahZYpctcXDNzdmaHbOo4wtc1qIHXtijYZUOick8XFcASFnrjTkpJ0Iwg/BQYEoeWXQdzsRnTeDEmGkduvxJFYbApTFLPhOycLVFUOibsP1tqNZ0ZtLArpaEe0PN/NQvWHTUL319e/tLii2P+Ph0fsNGDRmb+lkmxatcp4GfDJYuCCW9AyHo+hEaOCuCwyeM19yDZ1tSNZZ0ul+iIDGS/w9t9min7vPk333wCb3lYc/MMVnwbPYGgCGluN8wXFBOz5/OJv4fhPxnqUZibkSEb6cCQRcnMdzVdSA5tRbGMXlce41wekibQORlNzRfEhUqicucxK+1c1WOOA3+dfkqUAHrwqNayk9Z4b9gv2cSCLB0+Vu/gVGp9E9kV7OolJ2F0T//G+mJL4sAT/8IO0Lkqr/S5jmQN5Flr0B6aDrH/u1JhCKayvBYFJflxKmN1gGLmbj6cxZMdMgWCzaWhwK9TpZfp4yv9kMUFTFy2ztee84k0AhLwb2nOXNKM9kLpWmBwkxK32sLB6b0YRYREhpC8aqXrRl9wmVA6AzUWxUFdbBNIwZQH1IoZ27cXkNZI+By0MH6D1PN3hM9R2nTVBeLGhSEAgSLT8fDggcoz2e9jzVxGW4UqEPrVPZUS8ZlKd1oGLZo2uCCAP1ootmuFxWPQ1JY/UGiuP8Be8dhUtpP6rIAb/ry+n7eiOY9Uqn0WB7aMcvntBWu/naZl1IZtgxjoUnDJa806uhqtcGx7rqSsXa8Ufy0BdnqYP4pMav0rRL5ad8Hn4azpQxrM6Mi3WgtAF4HfxcZEu0YRbJANUZdbYutw5n70QcPQLpAWJA+/M8Wl1Bqv2NQB3BfVo6ivDpGheeoEQjXjNZfbpAweM3xJMVCKlvuxxvrXePw3fbHW8WA9DqFRnZ0VpSMc54MYGFoUTzfJz24guWTjKOxrKDhNri4OHoPm487dL62qLZEdjeJYvcD6CqXyn505V8bvwSknaDRX5/9xz+5JRdQCAE9TyzHIL1JDe8km2iz8i2gyaOTWcRrz/y4O/pOGEKF0yNICeAepv8kJZH1D9s4yntsM1tPhFu2emXrVwhQ7F4iiWLzF34nIUTnwPPVJXJD37zJeF7w0dFO5Di/QKAZyRHBYtCOyV0k+ZYs9sk1dAPKCg5pQv5mYy97Sx4i2d8WTvXX6aYlSlReQ63Kk6QAcaowUGh+vNjUZvnpcTNLGe+jhgbjRsaeCsMmOL7+QrBXLqkagw/xS6CgPC6cZWz7V5szh2s1uhAzSMmlxg3FkorsigiNCaLBJ1D2YV9D2oYLvXpw24epMZ7BOlZDo6j+krz7vnuCN/xSimCHgQdpTcXb1bnNbGwQqFx644YKldgc+7yHq4w+s2neyovaBp/vgygBUWHEr5hu6N6hQic1IWT2SJR6snHbXkgPjsd1hRJcotibU4OaDuZfs+VOUr8jAS1xUDbmEK4JkvoGvnb+4iIL4Ir+MlT1zBS5NNh8TEGi3zdGEkOZ1hzmpIjFKAujbsnHNlhnLhCNrah89x9pSq/Hv599ILDCFCZU/N8oBNUcxVmewzDWX1XxVV5rTnMB+R0gHlguVVM9bWMs03Z86drosdgNpEx1dmN/+KbNaocMXgiIwrb0nJguHBDu4wBu3C5PWCeqzIKD3SBPel7HHBCWio1I3U1A5M42d1w/lSeqrl5SsG7wdq8uyt+jwP9kOh2uY2TvLVJdpEtXb4CqFWPUX/N36J1G6nmPq+Y60M6GOPb7JqIqxotfR8HO4iG0i120OF5iMuv8Ygpv1Q5gHF7H2yKWhDMF22Pgkfpd6Mk2HzhiccirIIILQbsrve4fqWhVvTP2sW5DxsFZfkQDLQ0x6r025scziGhH3pa2Wq02If9vSI8vLRtZ45uSdYq6AdfJVJ6cvFdVlusR3ipH4DZPjQb6j88QTHdoZzgJt6XUAF/lFPNH4Q9RmjTkVU/CTFWA5/BebxNXoQ+2D8Xr4RXZ0FJwN28JnFtYMmO6pjyzkC3+Il9hiBlzzXtv4eSB3A7m9PPsD6L9nUEyFC4FzdL82faQLb3CUirq3XWqjxK8M1/GigMbn7JGC2Q27V0VYKe2Nu4kj+i1AkhY3ESEsxCivY5E7W4Ga8j1mPF+EJK0mmmBzllygeRZUgXQu7nZzuqzwyVjVZV5QSQzr/KJNvdrmFbSWTBoAq1LuZgyClEc/i/3IptnDHAT/QRrpQ3v2XBOhn/oR9kofVAkQWYYWYHxmGB8x1Hmtw0a+tQ9DT7AFpixXabui3u51Lr9pc89arqp4J6E9UuGLW9s7oLZKeRYrOQRPI+vrmSZp9d5fPH+mMiNWJx9Ab6S71RUX0UuG2z9uCO9s5YUstPulUjJy6PqWUuLzliuW4giPKqOlaI5O53J6N4P53tlo6emmfEeofg68mFlCgmR2JDL7d7WenKteAm9AFXpKybLcSskIzuf9ZRCN5ayqoRIxCgPoHZrRY7oFHpTJZYAEVsRb/oxt7ApLK+OcL59x8LqKR+vmcodnJ6Hv0Z426oRGD31lonprvltOURqGps/plRWlydq3qkrxCho0dEenl7jM9SDwansy1bB6KtK6eawYF6v/9wDAnpwqkDo5P0IzWLWFqQ/YSgQgcXhe8Ei+lcJ6gWBxowNAIoDnDfbQ3NW7ky89vH+4WJz2O2CmPTg+BF55I6N0MYzemZ4L4gYdZRFB7eujEzlD2d4GkLpt/j8FrnnSwSMQDm8GaPaF/bHdQkPT36vYlK/wWbInwSitFyX2TEWEEgfoWp9nP4yUvH6w3capgRYq+fKKRVYB6n+CCwKim/1Z5uGgscJBG7alc0GiM1ZFGhok9C0Kaosfa87kSJUTMxs7sPzsc7AKqHTkwOgPPOIlgZrKoPexGUFEdpytD0EJMA90f21Oe/kcNPuOdpki6aZB2n+VgoxaZyLwODISC6fTtJBx8qzlv3SD4d1BCzCwCAAA" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="" />
+
+
+<script src="/Telerik.Web.UI.WebResource.axd?_TSM_HiddenField_=ctl04_seamless_script_manager_TSM&amp;compress=1&amp;_TSM_CombinedScripts_=%3b%3bSystem.Web.Extensions%2c+Version%3d4.0.0.0%2c+Culture%3dneutral%2c+PublicKeyToken%3d31bf3856ad364e35%3aen-GB%3a5be0f87d-5de1-47e7-ad47-5024518166a0%3aea597d4b%3bOpenCities.CustomControls%3aen-GB%3af97714c8-19f6-43a7-aa7b-897791a075ff%3a8e1d32bf" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=aR3HkSWfqBgdpbeizQT4l4zutKfjED9cdqBEksXAehj3o76rqWXXNZphyjto5Rx2m2hX_UOTFYRgss0y-V7fuF57ZgJJBncBEshCXqtjRvNnF6reG8G_q8HZIN9-S076CxQnqMbvFmOUB6O7Obb0ZPIWjNpx05v7tNux1-MZ7RlvA69aLIOKjogsa_56JojupztYV09J7eHMTA0olF1-naytudS2JT5up33oyfHh3m7ftt7yA0FuJp1OIhy6V6g7CD2MYVSI1VXUHhYmv3G9vMZBeUXwPDAd3jYOSuD_XmgKc09AkTnoQKch1Jts21XRpKh1_wW3y2BNa7oCxp_8wf-TgKAy0LE_Bm4uPaarNrKQveSD-1nauAADpZsqvujwgk0AGvuoy1_BQo0kZeLjw-GUQ_U8IHnjD2t1P9HRCsK9Wo6AjzA11fZuV0_xs6qV0" type="text/javascript"></script>
+    
+<script type="text/javascript">
+    try{
+        function SeamlessEndRequestHandler(sender, args) {
+            try {
+                var dataItems = args.get_dataItems();
+                if(dataItems.ctl04_seamless_script_manager)
+                    document.getElementById('__SEAMLESSVIEWSTATE').value = dataItems.ctl04_seamless_script_manager;
+            }
+            catch (e) { }
+        }
+
+        Sys.WebForms.PageRequestManager.getInstance().add_endRequest(SeamlessEndRequestHandler);
+    }
+    catch (e) { }
+</script>
+
+    <div class="unsupported-browser-warning js-element"></div>
+    
+    <div hidden>
+        <span id="new-window-0">opens in new tab or window </span>
+    </div>
+    <div class="overlay-container"></div>
+    
+    <div class="background-container">
+        <div class="page-container">
+            <!-- OC Layout Element GROUP TEMPLATE -->
+            <!--groupTemplateStart--><header><div class="print-header-outer-container print-element">
+<img src="/files/templates/00000000-0000-0000-0000-000000000000/ea9fc424-5a5f-49b8-87bf-6008b2e39a08/v/290/logo-sprite-col-MN1-072123.svg" alt="City of Columbus, Ohio - Logo" />
+</div>
+            <div class="toolbar-outer-container">
+  <div class="toolbar-inner-container clearfix">
+    <div class="toolbar-item toolbar-quicklinks toolbar-display-dropdown">
+	<button type="button" aria-controls="toolbar-quicklinks-drop-down" aria-expanded="false" class="toolbar-button toolbar-button-quicklinks js-element"><span>Quick Links</span><i aria-hidden="true"></i></button>	
+	<div id="toolbar-quicklinks-drop-down" class="toolbar-drop-down toolbar-quicklinks-drop-down clearfix">
+		<ul>
+		  <li><a href="https://www.columbus.gov/Government/Jobs" class="oc-icon-b oc-i--none link-type-internal"><span>Careers</span></a></li><li><a href="https://www.columbus.gov/311-Customer-Service-Center" class="oc-icon-b oc-i-phone link-type-internal"><span>311</span></a></li><li><a href="https://www.facebook.com/ColumbusGov/" class="oc-icon-b oc-i-facebook link-type-external" target="_blank"><span>Facebook</span></a></li><li><a href="https://www.youtube.com/cityofcolumbus" class="oc-icon-b oc-i--none link-type-external" target="_blank"><span>Youtube</span></a></li><li><a href="https://twitter.com/ColumbusGov?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" class="oc-icon-b oc-i-x-020723-mn link-type-external" target="_blank"><span>X</span></a></li><li><a href="https://www.instagram.com/columbusgov/" class="oc-icon-b oc-i-instagram-020723-mn link-type-external" target="_blank"><span>Instagram</span></a></li>
+		</ul>
+	</div>
+</div><div class="toolbar-item toolbar-language notranslate toolbar-display-dropdown"><div class="no-js-element">
+		  <ul>
+		    <li id="toolbar-language-option-en-us-noscript"><a href="https://www.columbus.gov/Services/Parking-Street-Services/Report-a-Pothole?oc_lang=en-US" class="lang-item lang-en-us" data-translate-to="en-us" lang="en-US">English (United States)<span class="visuallyhidden"> Select this as your preferred language</span></a></li>
+          </ul>
+		</div>
+	<button type="button" role="combobox" aria-controls="toolbar-language-drop-down" aria-expanded="false" aria-haspopup="listbox" aria-autocomplete="none" aria-labelledby="toolbar-language-label" class="toolbar-button toolbar-button-language js-element">  
+        <span class="toolbar-language-globe-icon" aria-hidden="true"></span>
+        <span id="toolbar-language-label" class="current-language">
+            Select a language to translate to
+		</span>
+		<i aria-hidden="true"></i>
+	</button>
+	<div id="toolbar-language-drop-down" role="listbox" aria-label="Available languages" class="toolbar-drop-down toolbar-language-drop-down js-element clearfix">
+		<ul role="group">
+		    <li role="presentation"><a id="toolbar-language-option-en-us" role="option" aria-selected="true" href="https://www.columbus.gov/Services/Parking-Street-Services/Report-a-Pothole?oc_lang=en-US" class="lang-item lang-en-us" data-translate-to="en-us" lang="en-US">English (United States)<span class="visuallyhidden"> Select this as your preferred language</span></a></li>
+        </ul>
+	</div></div>
+  </div>
+</div>
+            <div class="header-outer-container">
+    <div class="header-container header-layout-3  clearfix">
+			<div class="header-site-logo">
+				<a href="https://www.columbus.gov/Home" lang="en-US" aria-label="City of Columbus, Ohio - Home - Logo">
+				</a>
+			</div>
+      
+		    <div class="mobile-search-btn js-element">
+		        <button><i aria-hidden="true"></i><span class="mobile-search-btn-text"><span class="visuallyhidden">Open </span>Search</span></button>
+		    </div>
+		    <div class="header-website-settings">
+                <button id="btn-mob-nav" type="button" aria-expanded="false" aria-controls="nav">
+                    <i aria-hidden="true"></i><span class="side-menu-btn-text">Menu</span>
+                </button>
+        	</div>
+          <div class="navigation-outer-container">
+	<div id="nav" role="navigation" class="navigation-container  navigation-container-option-7" data-menu-type="horizontal" aria-label="primary">
+        <div class="grid">
+            <div class="col-xs-12">              
+                <ul class="sf-menu mega-menu" id="sc-main-menu"><li class="nav-section-quarters-1 nav-active-path  first-item nav-item-seq-1">
+<a href="https://www.columbus.gov/Services" class="nav-level-1 nav-has-children"  target="">
+	<i class="item-icon" aria-hidden="true"></i><span class="item-text">Services</span>
+</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-1" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-1" class="second-level-container ch-10">
+
+          
+            <li class="second-level-item  "><a href="https://www.columbus.gov/Services/Food-Protection-Program" class=""  target="">Food Protection Program</a></li><li class="second-level-item  "><a href="https://www.columbus.gov/Services/Cybersecurity" class=""  target="">Cybersecurity</a></li><li class="second-level-item  "><a href="https://www.columbus.gov/Services/Make-a-Payment" class="nav-has-children"  target="">Make a Payment</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-3" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-3" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Make-a-Payment/Pay-a-Healthcare-Bill"  target="_blank">Pay a Healthcare Bill</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Make-a-Payment/Parking-Kiosks-and-Mobile-Payment"  target="">Pay for Parking</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Make-a-Payment/Pay-for-a-Permit-or-License"  target="_blank">Pay for a Permit or License</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Make-a-Payment/Pay-Taxes"  target="_self">Pay Taxes</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection" class="nav-has-children"  target="">Trash, Recycling & Bulk Collection</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-4" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-4" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/Find-My-Collection-Day"  target="">Find My Collection Day</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/Household-Trash-Collection"  target="">Household Trash Collection</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/Bulk-Collection"  target="">Bulk Collection</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/Yard-Waste-Collection"  target="">Yard Waste Collection</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/Plan-Your-Own-Litter-Cleanup"  target="">Plan Your Own Litter Cleanup</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/Recycling"  target="">Recycling</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Trash-Recycling-Bulk-Collection/How-to-Dispose-or-Recycle"  target="">How to Dispose or Recycle</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Services/Housing-Assistance-Programs" class="nav-has-children"  target="">Housing & Assistance Programs</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-5" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-5" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Housing-Assistance-Programs/Housing-Programs-Investments"  target="">Housing Programs & Investments</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Housing-Assistance-Programs/Apply-for-Residential-Tax-Incentives"  target="">Apply for Residential Tax Incentives</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Housing-Assistance-Programs/Apply-for-a-Short-Term-Rental-Permit"  target="_self">Apply for a Short Term Rental Permit</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Services/Columbus-Water-Power" class="nav-has-children"  target="">Columbus Water & Power</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-6" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-6" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Columbus-Water-Power/Power-Outage-Map"  target="">Power Outage Map</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Columbus-Water-Power/Report-a-Water-Main-Break"  target="">Report a Water Main Break</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Columbus-Water-Power/About-Columbus-Water-Power"  target="">About Columbus Water & Power</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Columbus-Water-Power/General-Archive-Template-CWP"  target="">General Archive Template CWP</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Services/Public-Health" class="nav-has-children"  target="">Public Health</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-7" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-7" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Health/Get-a-Birth-or-Death-Certificate"  target="">Get a Birth or Death Certificate</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Health/Patient-Portal-and-Records"  target="">Patient Portal and Records</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Health/Make-a-Payment"  target="_blank">Make a Payment</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Health/Report-an-Illness"  target="">Report an Illness</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Health/Health-Clinics-and-Services"  target="">Health Clinics and Services</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Health/Environmental-Health"  target="">Environmental Health</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Health/Health-Inspection-Results"  target="">Health Inspection Results</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Health/Public-Health-Careers"  target="_self">Public Health Careers</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Health/About-Public-Health"  target="">About Public Health</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Health/Healthy-Moms-and-Babies"  target="">Healthy Moms and Babies</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Services/Public-Safety" class="nav-has-children"  target="">Public Safety</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-8" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-8" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Safety/File-a-Police-Report"  target="">File a Police Report</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Safety/Find-a-Police-Report"  target="">Find a Police Report</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Safety/Police"  target="">Division of Police</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Safety/Fire"  target="">Division of Fire</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Safety/Police-Fire-Careers"  target="">Police & Fire Careers</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Safety/Alternative-Crisis-Response"  target="">Alternative Crisis Response</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Safety/Emergency-Communications-Center"  target="">Emergency Communications Center</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Safety/Department-of-Public-Safety-Resources"  target="">Department of Public Safety Resources</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Services/Public-Safety/Press-Releases"  target="">Press Releases</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Services/Submit-a-Request-or-Report-311" class=""  target="">Submit a Request or Report (311)</a></li><li class="second-level-item  "><a href="https://www.columbus.gov/Services/Look-Up-311-Request" class=""  target="">Look Up 311 Request</a></li></ul></li>
+          
+            <li class="nav-section-quarters-1   nav-item-seq-2">
+<a href="https://www.columbus.gov/Community" class="nav-level-1 nav-has-children"  target="">Community</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-2" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-2" class="second-level-container ch-8">
+
+          
+            <li class="second-level-item  "><a href="https://www.columbus.gov/Community/Recreation-and-Parks" class="nav-has-children"  target="">Recreation and Parks</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-1" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-1" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Recreation-and-Parks/City-of-Columbus-Recreation-Parks"  target="_blank">City of Columbus Recreation & Parks</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Recreation-and-Parks/Parks-Trails"  target="">Parks & Trails</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Community/Activities-Events" class="nav-has-children"  target="">Activities & Events</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-2" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-2" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Activities-Events/Activities-Events"  target="_blank">Activities & Events</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Activities-Events/Upcoming-Events"  target="">Upcoming Events</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Activities-Events/Find-a-Program"  target="_self">Find a Program</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Community/Facilities-Venues" class="nav-has-children"  target="">Facilities & Venues</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-3" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-3" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Facilities-Venues/Facilities-Venues"  target="_blank">Facilities & Venues</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Facilities-Venues/Reserve-a-Shelter"  target="_blank">Reserve a Shelter</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Community/Animals-Pets" class="nav-has-children"  target="">Animals & Pets</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-4" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-4" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Animals-Pets/Get-an-Animal-Permit"  target="_self">Get an Animal Permit</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Animals-Pets/Dog-Tag-Search"  target="_self">Dog Tag Search</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Animals-Pets/Ticks"  target="_self">Ticks</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Community/Department-of-Neighborhoods" class="nav-has-children"  target="">Neighborhoods</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-5" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-5" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Department-of-Neighborhoods/Search-the-Knowledge-Base"  target="">Search the Knowledge Base</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Department-of-Neighborhoods/Keep-Columbus-Beautiful"  target="">Keep Columbus Beautiful</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Department-of-Neighborhoods/Community-Gardens"  target="">Community Gardens</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Department-of-Neighborhoods/Whats-in-My-Neighborhood"  target="_blank">What's in My Neighborhood?</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Department-of-Neighborhoods/Libraries"  target="_blank">Libraries</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Department-of-Neighborhoods/Education-Resources"  target="">Education</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Department-of-Neighborhoods/New-Resident-Information"  target="">New Resident Information</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Department-of-Neighborhoods/Neighborhoods-Press-Releases"  target="">Neighborhoods Press Releases</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Department-of-Neighborhoods/Commission-on-Black-Girls"  target="">Commission on Black Girls</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Department-of-Neighborhoods/My-Brothers-Keeper"  target="">My Brother's Keeper</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Department-of-Neighborhoods/Neighborhood-Liaisons"  target="">Neighborhood Liaisons</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Community/Getting-Around" class="nav-has-children"  target="">Getting Around</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-2-nav-item-seq-6" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-2-nav-item-seq-6" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Getting-Around/Public-Transportation"  target="_blank">Public Transportation</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Getting-Around/Biking"  target="">Biking</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Community/Getting-Around/Bicycle-Registration"  target="">Bicycle Registration</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Community/Tourism" class=""  target="_blank">Tourism</a></li><li class="second-level-item  "><a href="https://www.columbus.gov/Community/Interactive-Maps" class=""  target="">Data and Interactive Maps (GIS)</a></li></ul></li>
+          
+            <li class="nav-section-quarters-2   nav-item-seq-3">
+<a href="https://www.columbus.gov/Business-Development" class="nav-level-1 nav-has-children"  target="">Business & Development</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-3" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-3" class="second-level-container ch-9">
+
+          
+            <li class="second-level-item  "><a href="https://www.columbus.gov/Business-Development/Get-a-Permit" class="nav-has-children"  target="">Get a Permit</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-1" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-1" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Get-a-Permit/Get-or-Track-a-Building-Permit"  target="">Get or Track a Building Permit</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Get-a-Permit/Get-a-Right-of-Way-Permit"  target="">Get a Right of Way Permit</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Get-a-Permit/Get-a-Short-Term-Rental-Permit"  target="">Get a Short Term Rental Permit</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Get-a-Permit/ROW-Code-Enforcement"  target="">ROW Code Enforcement</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Business-Development/Building-Zoning-Services" class="nav-has-children"  target="">Building & Zoning Services</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-2" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-2" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Building-Zoning-Services/Online-Services"  target="">Online Services</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Building-Zoning-Services/Documents-Forms"  target="">Documents & Forms</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Building-Zoning-Services/Code-Enforcement"  target="">Code Enforcement</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Building-Zoning-Services/Frequently-Asked-Questions"  target="">BZS Frequently Asked Questions</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Building-Zoning-Services/Zoning"  target="">Zoning</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Building-Zoning-Services/Boards-and-Commissions"  target="">Boards and Commissions</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Building-Zoning-Services/Division-of-Weights-Measures"  target="">Division of Weights & Measures</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Building-Zoning-Services/BZS-News"  target="">BZS News</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Building-Zoning-Services/Rental-Registry"  target="">Rental Registry</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Business-Development/Business-Licenses-Resources" class="nav-has-children"  target="">Business License Section</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-3" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-3" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Business-Licenses-Resources/Contractor-Licenses"  target="">Contractor Licenses</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Business-Licenses-Resources/Business-Resources"  target="">Business Resources</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Business-Development/Bids-Solicitations" class="nav-has-children"  target="">Bids & Solicitations</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-4" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-4" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Bids-Solicitations/Notices-to-Bid"  target="_blank">Notices to Bid</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Bids-Solicitations/RFPs"  target="_blank">RFPs</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Bids-Solicitations/Vendor-Resources"  target="">Vendor Resources</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Business-Development/Economic-Development" class="nav-has-children"  target="">Economic Development</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-5" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-5" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Economic-Development/Smart-Columbus"  target="_blank">Smart Columbus</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Economic-Development/Planning-Division"  target="">Planning Division</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Economic-Development/Business-Attraction-Expansion"  target="">Business Attraction & Expansion</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Economic-Development/Infrastructure-Improvement"  target="">Infrastructure Improvement</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Economic-Development/Small-Business"  target="">Small Business</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Economic-Development/Site-Selection-Webpage"  target="">Site Selection Webpage</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Business-Development/Citizen-Access-Portal" class=""  target="_blank">Citizen Access Portal</a></li><li class="second-level-item  "><a href="https://www.columbus.gov/Business-Development/Capital-Improvement-Projects" class="nav-has-children"  target="">Capital Improvement Projects</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-7" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-7" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Capital-Improvement-Projects/Enhanced-Meter-Project"  target="">Enhanced Meter Project</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Capital-Improvement-Projects/Power-Circuit-Project"  target="">Power Circuit Project</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Capital-Improvement-Projects/Neighborhood-Water-CIPs"  target="">Neighborhood Water CIPs</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Capital-Improvement-Projects/Neighborhood-Sewer-CIPs"  target="">Neighborhood Sewer CIPs</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Capital-Improvement-Projects/Stormwater-CIPs"  target="">Stormwater CIPs</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Capital-Improvement-Projects/Blueprint-CIPs"  target="">Blueprint CIPs</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Capital-Improvement-Projects/Power-CIPs"  target="">Power CIPs</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Business-Development/City-Codes-Regulations" class=""  target="_blank">City Codes & Regulations</a></li><li class="second-level-item  "><a href="https://www.columbus.gov/Business-Development/Design-Construction" class="nav-has-children"  target="">Design & Construction</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-3-nav-item-seq-9" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-3-nav-item-seq-9" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Design-Construction/Street-Road-Projects"  target="">Street & Road Projects</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Business-Development/Design-Construction/Current-Public-Service-Projects"  target="">Public Service Project Fact Sheets</a></li></ul></li></ul></li>
+          
+            <li class="nav-section-quarters-2   nav-item-seq-4">
+<a href="https://www.columbus.gov/Government" class="nav-level-1 nav-has-children"  target="">Government</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-4" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-4" class="second-level-container ch-12">
+
+          
+            <li class="second-level-item  "><a href="https://www.columbus.gov/Government/Mayors-Office" class="nav-has-children"  target="">Mayor's Office</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-1" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-1" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Mayors-Office/About-Mayor-Andrew-J.-Ginther"  target="">About Mayor Andrew J. Ginther</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Mayors-Office/Press-Releases"  target="">Press Releases</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Mayors-Office/City-Boards-Commissions-Committees"  target="">City Boards, Commissions & Committees</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Mayors-Office/Initiatives"  target="">Initiatives</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Mayors-Office/Cabinet"  target="">Cabinet</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Mayors-Office/Office-of-Diversity-and-Inclusion"  target="">Office of Diversity and Inclusion</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Mayors-Office/Executive-Orders"  target="">Executive Orders</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Mayors-Office/State-of-the-City"  target="">State of the City</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Mayors-Office/Warming-Centers-During-Cold-Weather"  target="">Warming Centers During Cold Weather</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Mayors-Office/All-of-Us"  target="">All of Us</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Mayors-Office/City-of-Columbus-Funding-Allocations"  target="">City of Columbus Funding Allocations</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Mayors-Office/Extreme-Weather-August-2026"  target="">Extreme Weather August 2026</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Government/City-Council" class="nav-has-children"  target="">Columbus City Council</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-2" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-2" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Council/Council-Meeting-Resources"  target="">Council Meeting Resources</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Council/Common-Requests-Services"  target="">Common Requests & Services</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Council/Councilmembers"  target="_self">Councilmembers</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Council/Commissions-Committees"  target="">Commissions & Committees</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Council/Programs-Initiatives"  target="">Programs & Initiatives</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Council/City-Bulletins"  target="">City Bulletins</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Council/Community-Engagement"  target="">Community Engagement</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Council/Council-Residential-Districts"  target="">Council Residential Districts</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Council/Directory"  target="">Directory</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Government/City-Auditor" class="nav-has-children"  target="">City Auditor</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-3" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-3" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Auditor/About-the-City-Auditor"  target="">About the City Auditor</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Auditor/About-This-Office"  target="">About This Office</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Auditor/AAA-Bond-Rating"  target="">AAA Bond Rating</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Auditor/Bond-and-Note-Reports"  target="">Bond and Note Reports</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Auditor/Resources-and-Reports"  target="">Resources and Reports</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Auditor/PAFR-Reports"  target="">PAFR Reports</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Auditor/Annual-Financial-Reports"  target="">Annual Financial Reports</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Auditor/Income-Tax-Division"  target="">Income Tax Division</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/City-Auditor/CITY-AUDITOR-ARCHIVE"  target="">CITY AUDITOR ARCHIVE</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Government/Inspector-General" class="nav-has-children"  target="">Inspector General</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-4" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-4" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Inspector-General/Civilian-Police-Review-Board"  target="">Civilian Police Review Board</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Government/Municipal-Court" class=""  target="_self">Municipal Court</a></li><li class="second-level-item  "><a href="https://www.columbus.gov/Government/Jobs" class="nav-has-children"  target="">Jobs: Join US!</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-6" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-6" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Jobs/Exam-Information"  target="">Civil Service Exam Information</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Jobs/Police-Officer-Recruitment"  target="">Police Officer Recruitment</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Jobs/Firefighter-Jobs"  target="">Firefighter Jobs</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Jobs/All-Public-Service-Jobs"  target="">All Public Service Jobs</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Jobs/Public-Health-Jobs"  target="">Public Health Jobs</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Government/Municipal-Court-Clerk" class=""  target="_self">Municipal Court Clerk</a></li><li class="second-level-item  "><a href="https://www.columbus.gov/Government/Columbus-City-Attorney" class="nav-has-children"  target="">Columbus City Attorney</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-8" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-8" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Columbus-City-Attorney/Civil-Rights-Violations"  target="">Civil Rights Violations</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Columbus-City-Attorney/Protection-Orders"  target="">Protection Orders</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Columbus-City-Attorney/File-a-Claim"  target="">File a Claim</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Columbus-City-Attorney/About-the-City-Attorney"  target="">About the City Attorney</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Columbus-City-Attorney/FAQ"  target="">FAQ</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Columbus-City-Attorney/Porch-Protection-Program"  target="">Porch Protection Program</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Government/Departments" class="nav-has-children"  target="">Departments</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-4-nav-item-seq-9" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-4-nav-item-seq-9" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Departments/Citywide-Training-Development"  target="">Citywide Training & Development</a></li><li  class="third-level-item  "><a href="https://www.columbus.gov/Government/Departments/Technology"  target="">Department of Technology</a></li></ul></li><li class="second-level-item  "><a href="https://www.columbus.gov/Government/Watch-CTV-Live-Stream" class=""  target="">Watch CTV Live Stream</a></li><li class="second-level-item  "><a href="https://www.columbus.gov/Government/Office-of-Ethics-Campaign-Finance" class=""  target="">Ethics & Campaign Finance</a></li><li class="second-level-item  "><a href="https://www.columbus.gov/Government/Bonds" class=""  target="">Bonds</a></li></ul></li>
+          
+            <li class="nav-section-quarters-3   nav-item-seq-5">
+<a href="https://www.columbus.gov/311-Customer-Service-Center" class="nav-level-1 nav-has-children"  target="">311</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-5" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-5" class="second-level-container ch-3">
+
+          
+            <li class="second-level-item  "><a href="https://www.columbus.gov/311-Customer-Service-Center/Download-the-Mobile-App" class=""  target="">Download the Mobile App</a></li><li class="second-level-item  "><a href="https://www.columbus.gov/311-Customer-Service-Center/Account-Services" class=""  target="">Account Services</a></li><li class="second-level-item  "><a href="https://www.columbus.gov/311-Customer-Service-Center/Updates" class=""  target="">Updates</a></li></ul></li>
+          
+            </ul>
+            </div>
+        </div>
+    </div>
+</div>
+			
+			<div class="header-search-control-container" id="header-search">
+				<div class="search-inner-container">
+					<div class="sc-search-panel">
+	<label for="ctl08_txtSearch" id="ctl08_lblSearch" class="sc-search-label">Search</label><input name="ctl08$txtSearch" type="text" id="ctl08_txtSearch" class="sc-search-text" placeholder="How can we help you?" /><input type="submit" name="ctl08$btnSearch" value="Search" id="ctl08_btnSearch" class="sc-search-button" />
+</div>
+					<div role="status" id="predictiveResults"></div>
+				</div>
+			</div>
+    </div>
+</div>
+
+            </header>
+            <div class="content-outer-container">
+                <div id="main" role="main" class="main-outer-container clearfix">
+                        
+                        <div class="content-main-container">
+                            <div class="grid">
+					            <div class="col-xs-12">
+						            <nav id="breadcrumbs-container" aria-label="You Are Here :">
+							            <span role="list">
+<span role="listitem">
+	<a href="https://www.columbus.gov/Home"  lang="en-US">Home</a>
+	<span class="nav-separator" aria-hidden="true" role="presentation">/</span>
+</span>
+          <span role="listitem"><a href="https://www.columbus.gov/Services" >Services</a><span class='nav-separator' aria-hidden="true" role="presentation">/</span></span><span class="current-page" role="listitem" aria-current="page" >Report a Pothole</span></span>
+						            </nav>
+					            </div>
+                      
+					            <div class="col-xs-12">
+						            <div class="main-inner-container">
+							            <div id="main-content" class="main-container clearfix">
+							              
+                            <!-- OC Layout Element Conent Template -->
+							              <!--normalTemplateStart--><div class="grid">
+    <div class="col-xs-12 col-m-8">
+        <h1 class='oc-page-title '>Report a Pothole</h1>
+        
+        
+       <picture>
+  <source media="(min-width: 992px)" srcset="/files/sharedassets/city/v/1/services/construction-sign.jpg?dimension=pageimage&w=480">
+  <source media="(min-width: 768px)" srcset="/files/sharedassets/city/v/1/services/construction-sign.jpg?dimension=pageimage&w=480">
+  <source srcset="/files/sharedassets/city/v/1/services/construction-sign.jpg?dimension=pageimage&w=480">
+  <img class="main-page-image" src="/files/sharedassets/city/v/1/services/construction-sign.jpg?dimension=pageimage&w=480" alt="Road Work Ahead" />
+</picture> 
+      
+        <p>The City of Columbus patches potholes across a network of roadways that consists of over 6,000 lane miles. This includes all city roadways as well as portions of State Routes 315, 33 and 104 that lie within the boundaries of the city.</p>
+<h2>What is a lane mile?</h2>
+<p>A lane mile is defined as one mile of roadway multiplied by the number of lanes in the roadway. For example, a 1-mile stretch of roadway with a total of 5 lanes would equal a total of 5 lane miles.</p>
+<h2>Pothole Patching Policy and Practice</h2>
+<p>The process for patching potholes occurs in two different ways:</p>
+<ol style="margin-left: 40px;">
+<li>Residents contact the <a href="https://www.columbus.gov/311-Customer-Service-Center" target="_self">311 Service Center</a> and notify the location of a pothole. It is important that the resident give a nearby address or intersection as this will help our crews better identify the pothole. Once the service request is made is will be forwarded to our Street Maintenance Section for scheduling and filling.</li>
+<li>Separate from 311 Service Requests, our Department deploys Street Maintenance Investigators to locate and report potholes along city roadways. This proactive approach works in tandem with the 311 Service Requests placed by residents.</li>
+</ol>
+<p>The Street Maintenance Section prides itself on quick and efficient response to reported potholes with an average of over 90% being filled within 3 days of being reported. It is important to remember that the staff who are responsible for filling potholes are the same individuals who plow the streets, sweep the streets, mow the right-of-way, and much more.</p>
+<h2>Cold Patch vs. Hot Patch</h2>
+<p><strong>Hot Patching</strong> potholes is less effective in the winter months due to the extreme temperature difference between the roadway and the patching asphalt. There are some instances in the winter months where hotpatch may be more effective than the traditional cold patch but it is used more during the warmer months of the year. Used during the warmer months, hot patch is a more permanent fix to roadway potholes.</p>
+<p><strong>Cold Patching</strong> is a temporary fix and is predominantly used in the winter months until the pothole can be hot patched in the warmer, summer months. The lifespan of a cold patch varies and is affected by traffic volume and speed of the roadway.</p>
+
+
+      
+        
+    </div>
+    
+        <div class="col-xs-12 col-m-4">
+            <div class="side-box consultation-snapshot">
+		
+			<h2 class="side-box-title">
+				Contact
+			</h2>
+		
+		
+		<div class="side-box-content">
+			<div class="side-box-section body-content">
+				<p style="margin-bottom: 1em;"><strong>Department of Public Service</strong><br />
+111 N. Front Street<br />
+Columbus, OH 43215</p>
+<p style="margin-bottom: 1em;">(614) 645-3111<br />
+(614) 645-7805 Fax<br />
+<a href="mailto:311@columbus.gov" target="_blank">Email</a></p>
+<p><strong><a href="https://www.columbus.gov/311-Customer-Service-Center" target="_self">311</a></strong><br />
+(614) 645-3111</p>
+
+
+			</div>
+		</div>
+		
+	</div>
+            
+        </div>
+    
+    
+</div><!--normalTemplateEnd-->
+                            
+                            
+                            
+							            </div>
+						            </div>
+					            </div>
+                        
+                            </div>
+                        </div>
+                        <div class="back-to-top-container text-center">
+                            <a href="#body-top" id="back-to-top"><i aria-hidden="true"></i><span class="js-visuallyhidden">Back to top</span></a>
+                        </div>
+                </div>
+            </div><!--groupTemplateEnd-->
+            <footer>
+                
+                    <div class="footer-outer-container footer-first-row">
+                        <div class="footer-container clearfix">
+                            <div class="grid grid-pad">
+                                <div class="col-xs-12 col-s-6 col-m-4 col-lg-4 visuallyhidden" >
+	
+	<h2>Site Footer</h2>
+
+
+	
+	
+</div><div class="col-xs-12 col-s-6 col-m-3 col-lg-3 footer_contact" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Contact Us</h3>
+			
+	<p><strong><span style="font-size: 125%;">City Hall</span></strong><br />
+90 West Broad Street<br />
+Columbus, Ohio 43215<br />
+<a href="https://maps.google.com">View on Map</a><br />
+Phone: <a href="tel:614-645-3111">(614) 645-3111</a></p>
+
+
+	<ul class="footer-links with-icons ">   </ul>
+	
+</div><div class="col-xs-12 col-s-6 col-m-3 col-lg-3" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Get Involved</h3>
+			
+	
+	<ul class="footer-links with-icons ">  <li class="footer-link-">
+	<a href="https://www.columbus.gov/Services" target="_self"  >
+<i aria-hidden="true"></i>Services
+</a>
+</li>
+          <li class="footer-link-">
+	<a href="https://www.columbus.gov/Community" target="_self"  >
+<i aria-hidden="true"></i>Community
+</a>
+</li>
+          <li class="footer-link-">
+	<a href="https://www.columbus.gov/Business-Development" target="_self"  >
+<i aria-hidden="true"></i>Business & Development
+</a>
+</li>
+          <li class="footer-link-">
+	<a href="https://www.columbus.gov/Government" target="_self"  >
+<i aria-hidden="true"></i>Government
+</a>
+</li>
+           </ul>
+	
+</div><div class="col-xs-12 col-s-6 col-m-3 col-lg-3" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Quick Links</h3>
+			
+	
+	<ul class="footer-links with-icons ">  <li class="footer-link-">
+	<a href="https://www.columbus.gov/311-Customer-Service-Center" target="_self"  >
+<i aria-hidden="true"></i>311
+</a>
+</li>
+          <li class="footer-link-">
+	<a href="https://www.columbus.gov/Government/Jobs" target="_self"  >
+<i aria-hidden="true"></i>Jobs
+</a>
+</li>
+          <li class="footer-link-">
+	<a href="https://www.columbus.gov/Services/Make-a-Payment" target="_self"  >
+<i aria-hidden="true"></i>Pay Bills
+</a>
+</li>
+          <li class="footer-link-">
+	<a href="https://public.govdelivery.com/accounts/OHCCC/subscriber/new?" target="_blank"  >
+<i aria-hidden="true"></i>Sign Up For Email Updates
+</a>
+</li>
+          <li class="footer-link-">
+	<a href="https://library.municode.com/oh/columbus/codes/code_of_ordinances" target="_blank"  >
+<i aria-hidden="true"></i>City Ordinances
+</a>
+</li>
+           </ul>
+	
+</div><div class="col-xs-12 col-s-6 col-m-3 col-lg-3 social-media-links" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Get Social</h3>
+			
+	
+	<ul class="footer-links with-icons ">  <li class="footer-link-facebook">
+	<a href="https://www.facebook.com/ColumbusGov" target="_blank"  >
+<i aria-hidden="true"></i>Facebook
+</a>
+</li>
+          <li class="footer-link-twitter">
+	<a href="https://twitter.com/columbusgov" target="_blank"  >
+<i aria-hidden="true"></i>Twitter
+</a>
+</li>
+          <li class="footer-link-youtube">
+	<a href="https://www.youtube.com/cityofcolumbus" target="_blank"  >
+<i aria-hidden="true"></i>Youtube
+</a>
+</li>
+          <li class="footer-link-ctv">
+	<a href="https://www.columbus.gov/Government/Watch-CTV-Live-Stream" target="_self"  >
+<i aria-hidden="true"></i>CTV
+</a>
+</li>
+           </ul>
+	
+</div>
+                            </div>
+                        </div>
+                    </div>
+                
+                <div class="footer-outer-container footer-second-row">
+                    <div class="footer-container clearfix">
+                        <div class="grid grid-pad footer-secondary-links">
+                            <div class="col-xs-12 col-m-7">
+                                
+                                    <div><a href="https://new.columbus.gov/Privacy-Policy" target="_blank"  >Disclaimer & Copyright</a>&nbsp;| <a href="https://new.columbus.gov/Privacy-Policy" target="_blank"  >Privacy Statement</a>&nbsp;| <a href="https://www.columbus.gov/Government/Departments/Technology/Accessibility-and-Accommodations" target="_blank"  >Accessibility & Accommodations</a>&nbsp;| <a href="https://www.columbus.gov/Visual-Sitemap" target="_self"  >Sitemap</a></div>
+                                
+                            </div>
+                            <div class="col-xs-12 col-m-5 powered-by">
+                                <div class="right">
+                                    &copy; 2026 City of Columbus, Ohio&nbsp;|&nbsp;<span class="powered-by">Powered by <a href="https://granicus.com/solution/govaccess/opencities/" target="_blank">Granicus</a></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="/files/oc-resources/b9015858-988c-48a4-9473-7c193df083e4/JsTextSnippets.js?ocsvclang=en-US" type="text/javascript"></script><script></script>
+    
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9RLX4"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FRQ0T1X059"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-FRQ0T1X059');
+</script>
+    
+    
+
+<script type="text/javascript">
+//<![CDATA[
+window.__TsmHiddenField = $get('ctl04_seamless_script_manager_TSM');//]]>
+</script>
+</form>
+</body>
+</html>
