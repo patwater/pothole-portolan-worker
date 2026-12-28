@@ -67,3 +67,7 @@ Not found in the archives: any condition survey after 2016 (the 2018 paper promi
 - The separate 2018 paper 14-20 / V 12839 that asked for the maintenance budget increase, and whether the council adopted it.
 - The 2020 cycle path condition survey that the 2019 paper said was being prepared.
 - The Baureferat budget volume's road maintenance product and indicators.
+
+## Assess result (2026-12-28)
+
+`scripts/assess_munich.py` re-derived all 19 claims from `pdftotext -raw` lines and the parsed HTML: 14 supported, 5 provisional, none speculative. Kept provisional: the main-street share of maintenance funds ('knapp', no years named), the three 2015 cycle path shares (classes named but not defined; two are approximate) and the kilometres of cycle paths renovated (rounded, dated both from 2014 and from 2015).
