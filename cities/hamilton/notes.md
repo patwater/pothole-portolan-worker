@@ -71,3 +71,7 @@ These are leads only; none was listed or fetched in this run.
 - The results of the network-wide condition assessment the plan said would run from 2022 into 2023, and any revised OCI method.
 - A count of pothole service requests from the Customer Service Contact Centre, as aggregates by year.
 - MBNCanada reports after 2021.
+
+## Assess result (2026-12-28)
+
+Script: `scripts/assess_hamilton.py`. All twenty-two claims re-derive from `pdftotext -raw` lines (each Table 5 and level of service row is one line), from html.parser text of the HTML pages, and, for the one-page summary of assets whose raw lines separate values from labels, from the third value row checked against the layout line above the roads label. Ten are supported. Twelve stay provisional: the nine OCI figures (the plan rates its own confidence as medium, and the values are 2019 results deteriorated by model to the end of 2021), the funding gap (rated low confidence in the summary) and the two MBNCanada figures (a compilation read from a copy on another city's site). The road repairs statement was reworded in `scripts/extract_hamilton.py` so that its value, a range, appears in it word for word.

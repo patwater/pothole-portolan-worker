@@ -219,7 +219,7 @@ def build(root):
     ft.require(rf"Each year, crews typically complete between {lo} and {hi} road repairs", "release repeats the range")
     claims.append(led.base(
         PAGE, id="hamilton-road-repairs-per-year",
-        statement=f"Hamilton's road crews complete between {lo} and {hi} road repairs a year on average, according to "
+        statement=f"Hamilton's road crews complete {lo} to {hi} road repairs a year on average, according to "
                   "the city's road and sidewalk maintenance page.",
         value=f"{lo} to {hi}", unit="road repairs a year", period="stated December 2026 (also March 2025)",
         kind="program_output",

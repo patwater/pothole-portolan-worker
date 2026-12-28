@@ -232,7 +232,7 @@
   kind: policy
   method: Read from the 'Overall Road OCI' row of Table 21, Technical Levels of Service, column Target (marked 'Current
     internal target').
-  confidence: provisional
+  confidence: supported
   caveats: A target, not a measurement.
 - source_url: https://www.hamilton.ca/sites/default/files/2022-12/strategy-transportation-asset-management-plan-jun2022.pdf
   retrieved: '2026-12-28'
@@ -245,7 +245,7 @@
   period: stated June 2022
   kind: policy
   method: Read from Table 7, Inspection and Condition Information, which also gives 2019 as the last inspection.
-  confidence: provisional
+  confidence: supported
   caveats: A stated cycle. The plan says a condition assessment of the entire network was to run from 2022 into
     2023; no later result was archived.
 - source_url: https://www.hamilton.ca/sites/default/files/2022-12/strategy-transportation-asset-management-plan-jun2022.pdf
@@ -262,7 +262,7 @@
   method: Read from Table 21, Technical Levels of Service ('% potholes repaired to MMS standards 95.92%', target
     100%); the plan's text says 'approximately 96% of potholes per the MMS size and depth within the required timeframe
     based on the functional class'.
-  confidence: provisional
+  confidence: supported
   caveats: The plan does not give the year or the number of potholes behind the share. The standards set a minimum;
     the plan notes that residents surveyed expected faster repair.
 - source_url: https://www.hamilton.ca/sites/default/files/2022-12/strategy-transportation-asset-management-plan-jun2022.pdf
@@ -277,7 +277,7 @@
   kind: spending
   method: Read from the road row 'Maintenance, Pothole Repair, Per MMS' of the plan's table of operations and maintenance
     activities and their yearly cost.
-  confidence: provisional
+  confidence: supported
   caveats: A planned yearly cost in the plan, not audited spending.
 - source_url: https://www.hamilton.ca/sites/default/files/2022-12/strategy-transportation-asset-management-plan-jun2022.pdf
   retrieved: '2026-12-28'
@@ -291,7 +291,7 @@
   kind: backlog
   method: Read from 'This back log represents nearly $820,000,000 of deferred works that have accumulated over multiple
     decades', describing the 2022 bar of the renewal forecast chart.
-  confidence: provisional
+  confidence: supported
   caveats: Identified from estimated condition or from age where condition was not available. A need estimate, not
     money budgeted or spent; the plan says it covers the road linear service area.
 - source_url: https://www.hamilton.ca/sites/default/files/2022-12/strategy-transportation-asset-management-plan-jun2022.pdf
@@ -305,7 +305,7 @@
   period: inventory as of January 2022
   kind: policy
   method: Read from the road pavement subtotal row of Table 5.
-  confidence: provisional
+  confidence: supported
   caveats: A valuation, not spending; the plan rates its confidence in the replacement values as low.
 - source_url: https://www.hamilton.ca/sites/default/files/2025-11/strategies_Summary-of-Assets-Final.pdf
   retrieved: '2026-12-28'
@@ -334,7 +334,7 @@
   kind: spending
   method: 'Read from the release''s quick facts: ''$203.7 million has been spent on rehabilitation and reconstruction
     of City road infrastructure in the past five years''.'
-  confidence: provisional
+  confidence: supported
   caveats: From the City's release on the Office of the City Auditor's Roads Value for Money audit (July 2021);
     the full report was not archived. The release does not name the five years.
 - source_url: https://hamilton.ca/city-council/news-notices/news-releases/city-auditor-releases-roads-value-money-audit
@@ -349,22 +349,22 @@
   kind: backlog
   method: 'Read from the release''s quick facts: ''it would take 240 years to recycle the roads network through
     the current reconstruction approach''.'
-  confidence: provisional
+  confidence: supported
   caveats: From the City's release on the Office of the City Auditor's Roads Value for Money audit (July 2021);
     the full report was not archived. An implied renewal cycle, not a measured backlog.
 - source_url: https://hamilton.ca/home-neighbourhood/getting-around/streets-sidewalks/road-sidewalk-maintenance
   retrieved: '2026-12-28'
   archive: sources/94c96276cddbce9f2854ca5e7be3ff3852fe2d42ec8113e6307e7853e9f41f14.html
   id: hamilton-road-repairs-per-year
-  statement: Hamilton's road crews complete between 70,000 and 90,000 road repairs a year on average, according
-    to the city's road and sidewalk maintenance page.
+  statement: Hamilton's road crews complete 70,000 to 90,000 road repairs a year on average, according to the city's
+    road and sidewalk maintenance page.
   value: 70,000 to 90,000
   unit: road repairs a year
   period: stated December 2026 (also March 2025)
   kind: program_output
   method: Read from 'On average, the City responds to between 70,000 and 90,000 road repairs each year'; the City's
     March 2025 release on freeze-thaw damage gives the same range.
-  confidence: provisional
+  confidence: supported
   caveats: A rounded range, not a yearly count, and road repairs include more than potholes. A count of work done,
     not of requests or of road condition.
 - source_url: https://www.hamilton.ca/sites/default/files/2025-05/budget-2025-Budget-and-Financing-Plan.pdf
@@ -378,7 +378,7 @@
   period: 2025
   kind: policy
   method: Read from the Transportation Division's description in the 2025 budget and financing plan.
-  confidence: provisional
+  confidence: supported
   caveats: The road and sidewalk maintenance page rounds the same network to 6,500 lane km; the asset plan's Table
     5 gives a similar total in km without saying whether it counts lanes.
 - source_url: https://www.citywindsor.ca/Documents/city-hall/financial-documents/2021-MBNCanada-Annual-Performance-Report.pdf
