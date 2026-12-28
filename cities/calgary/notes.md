@@ -35,3 +35,18 @@ No sources listed, none fetched, no claims written. `claims.yaml` and `sources.y
 ## Discover result (2026-12-14)
 
 6 sources listed, found by web search only; no page was opened. Calgary has pages on pavement quality and pothole repair, mobility status reports, and a 311 dashboard with documented monthly summaries. The search did not return a 311 dataset on the city's open data portal. Open after this run: that dataset's address, and the pavement index's name and scale.
+
+## Extract result (2026-12-28)
+
+18 claims written by `scripts/extract_calgary.py` from three archived city pages.
+
+- Pavement quality page: the shares of roadways in good, fair and poor condition on the city's Pavement Quality Index at the end of the 2025 construction season (they add to 100), the band cut points, the inspection cycle, the network's size, and target shares of good roads by road class that the city says it is still developing as a level of service. The page's national comparison was not written: it rests on other municipalities' data and nothing says they use the same index.
+- Pothole repair page: targeted repair timelines by priority (high, medium) and the typical time to inspect. These are targets and a stated range, not measured times.
+- Mobility status reports page (the 2025 report): pothole maintenance service requests and potholes repaired for 2022, 2023, 2024 and January to October 2025. The repaired row sits in a table headed as a count of requests; it is written as program_output with that caveat. The page says the largest increases in requests were for potholes, while its ten-month 2025 figure is below the full 2024 figure; a partial year is not compared with full years.
+- Not used: the 311 dashboard page draws its figures in a frame that was not archived; the 311 summary report reference has no figures. The CBC article was unavailable after three temporary network failures. No budget or spending figure is in any archived page.
+
+## Leads for version 2
+
+- The full Mobility status reports for 2020 to 2025 (the page links each one), for longer series and any paving output.
+- The monthly 311 service request summary reports, or an aggregate count by service type from the city's open data portal, for pothole requests by month.
+- Council's decision on the pavement level of service (expected in the November 2024 budget deliberations) and the budget's road rehabilitation lines.
