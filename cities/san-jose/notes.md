@@ -66,3 +66,7 @@ Open questions: whether data.sanjoseca.gov shares the main site's robots.txt ans
 - The city's own pavement condition report, annual infrastructure backlog report and budget documents, if sanjoseca.gov's robots.txt answer changes.
 - MTC's jurisdiction PCI tables (2021 and 2022 data) and its latest release, refused on 2026-12-28 for the same reason.
 - The California statewide local streets and roads needs assessment report itself, linked from the CSAC page.
+
+## Assess result (2026-12-28)
+
+`scripts/assess_san_jose.py` re-derived all 13 claims through the HTML parser, line by line. Supported (4): the county report's annual network PCI for 2023 and 2024, the regional goal, and the Bay Area 2024 average. Provisional (9): the 311 row count (rows of every type, and the page does not say a row is one request) and every figure restated by San Jose Spotlight. None demoted.

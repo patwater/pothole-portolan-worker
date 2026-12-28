@@ -20,7 +20,7 @@
       and estimated by an algorithm in the years between
   method: Read from San Jose's row of Table 1 (annual network PCI for 2023 and 2024 and the change); 74 minus 73
     reproduces the change column of 1.
-  confidence: provisional
+  confidence: supported
   caveats: Compiled by the county congestion management agency from MTC data and MTC staff, not published by the
     city in the sources fetched. The column is labelled annual, unlike MTC's three-year moving average, and the
     report does not say how a single year's score is formed for streets not surveyed that year. The report's text
@@ -45,7 +45,7 @@
       and estimated by an algorithm in the years between
   method: Read from San Jose's row of Table 1 (annual network PCI for 2023 and 2024 and the change); 74 minus 73
     reproduces the change column of 1.
-  confidence: provisional
+  confidence: supported
   caveats: Compiled by the county congestion management agency from MTC data and MTC staff, not published by the
     city in the sources fetched. The column is labelled annual, unlike MTC's three-year moving average, and the
     report does not say how a single year's score is formed for streets not surveyed that year. The report's text
@@ -62,7 +62,7 @@
   kind: policy
   method: Read from the report's peer county comparison sentence, cross-checked against the earlier sentence naming
     the goal of 75 (Good).
-  confidence: provisional
+  confidence: supported
   caveats: A regional goal, not a San Jose target, and not a measurement. The report does not say who established
     it or when.
 - source_url: https://vitalsigns.mtc.ca.gov/indicators/street-pavement-condition
@@ -82,7 +82,7 @@
     survey_method: A three-year moving average. Segment PCI is collected on a rolling basis and imputed for interim
       years from facility age and treatments using MTC StreetSaver.
   method: Read from the page headline for the region, cross-checked against the regional performance sentence.
-  confidence: provisional
+  confidence: supported
   caveats: Regional context only, not a comparison between cities. A three-year moving average, unlike the annual
     network score in the county report.
 - source_url: https://data.sanjoseca.gov/dataset/311-service-request-data
