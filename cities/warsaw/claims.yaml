@@ -13,7 +13,7 @@
   kind: reported_demand
   method: Read from the legend of the chart 'Liczba zgłoszeń poprzez MCK 19115' in the section on serving residents;
     each year's figure was checked against the English edition's legend.
-  confidence: provisional
+  confidence: supported
   caveats: Counts reports on every subject ZDM handles (streetlights, traffic lights, footways and more), not potholes
     alone. The count reflects how much residents use the 19115 channels, which grew over the period, and does not
     measure the roads.
@@ -30,7 +30,7 @@
   kind: reported_demand
   method: Read from the legend of the chart 'Liczba zgłoszeń poprzez MCK 19115' in the section on serving residents;
     each year's figure was checked against the English edition's legend.
-  confidence: provisional
+  confidence: supported
   caveats: Counts reports on every subject ZDM handles (streetlights, traffic lights, footways and more), not potholes
     alone. The count reflects how much residents use the 19115 channels, which grew over the period, and does not
     measure the roads.
@@ -47,7 +47,7 @@
   kind: reported_demand
   method: Read from the legend of the chart 'Liczba zgłoszeń poprzez MCK 19115' in the section on serving residents;
     each year's figure was checked against the English edition's legend.
-  confidence: provisional
+  confidence: supported
   caveats: Counts reports on every subject ZDM handles (streetlights, traffic lights, footways and more), not potholes
     alone. The count reflects how much residents use the 19115 channels, which grew over the period, and does not
     measure the roads.
@@ -64,7 +64,7 @@
   kind: reported_demand
   method: Read from the legend of the chart 'Liczba zgłoszeń poprzez MCK 19115' in the section on serving residents;
     each year's figure was checked against the English edition's legend.
-  confidence: provisional
+  confidence: supported
   caveats: Counts reports on every subject ZDM handles (streetlights, traffic lights, footways and more), not potholes
     alone. The count reflects how much residents use the 19115 channels, which grew over the period, and does not
     measure the roads.
@@ -81,7 +81,7 @@
   kind: reported_demand
   method: Read from the legend of the chart 'Liczba zgłoszeń poprzez MCK 19115' in the section on serving residents;
     each year's figure was checked against the English edition's legend.
-  confidence: provisional
+  confidence: supported
   caveats: Counts reports on every subject ZDM handles (streetlights, traffic lights, footways and more), not potholes
     alone. The count reflects how much residents use the 19115 channels, which grew over the period, and does not
     measure the roads.
@@ -98,7 +98,7 @@
   kind: reported_demand
   method: Read from the legend of the chart 'Liczba zgłoszeń poprzez MCK 19115' in the section on serving residents;
     each year's figure was checked against the English edition's legend.
-  confidence: provisional
+  confidence: supported
   caveats: Counts reports on every subject ZDM handles (streetlights, traffic lights, footways and more), not potholes
     alone. The count reflects how much residents use the 19115 channels, which grew over the period, and does not
     measure the roads.
@@ -115,7 +115,7 @@
   kind: reported_demand
   method: Read from the legend of the chart 'Liczba zgłoszeń poprzez MCK 19115' in the section on serving residents;
     each year's figure was checked against the English edition's legend.
-  confidence: provisional
+  confidence: supported
   caveats: Counts reports on every subject ZDM handles (streetlights, traffic lights, footways and more), not potholes
     alone. The count reflects how much residents use the 19115 channels, which grew over the period, and does not
     measure the roads.
@@ -132,7 +132,7 @@
   kind: reported_demand
   method: Read from the legend of the chart 'Liczba zgłoszeń poprzez MCK 19115' in the section on serving residents;
     each year's figure was checked against the English edition's legend.
-  confidence: provisional
+  confidence: supported
   caveats: Counts reports on every subject ZDM handles (streetlights, traffic lights, footways and more), not potholes
     alone. The count reflects how much residents use the 19115 channels, which grew over the period, and does not
     measure the roads.
@@ -149,7 +149,7 @@
   kind: reported_demand
   method: Read from the legend of the chart 'Liczba zgłoszeń poprzez MCK 19115' in the section on serving residents;
     each year's figure was checked against the English edition's legend.
-  confidence: provisional
+  confidence: supported
   caveats: Counts reports on every subject ZDM handles (streetlights, traffic lights, footways and more), not potholes
     alone. The count reflects how much residents use the 19115 channels, which grew over the period, and does not
     measure the roads.
@@ -165,7 +165,7 @@
   period: '2025'
   kind: reported_demand
   method: Read from the text of the section on serving residents; the English edition gives the same figure.
-  confidence: provisional
+  confidence: supported
   caveats: Footways, cycle paths and carriageways together; the report does not separate potholes. A count of what
     residents reported, not a measure of the roads.
 - source_url: https://zdm.waw.pl/wp-content/uploads/2023/06/Raport-ZDM_2022__PL__Online.pdf
@@ -181,7 +181,7 @@
   kind: program_output
   method: Read from the infographic of the road emergency service (Pogotowie drogowe) section and checked against
     the same figure in the text.
-  confidence: provisional
+  confidence: supported
   caveats: 'Cases registered by ZDM''s road emergency service come from its own daily patrols as well as from residents
     and other city units, so they are neither a count of residents'' requests nor a survey of the roads. The service
     also handles cases on roads ZDM does not manage, which it passes on. All kinds of fault are counted: streetlights
@@ -199,7 +199,7 @@
   kind: program_output
   method: Read from the text of the road emergency service section; the report's count of 623 bags of 25 kg gives
     15,575 kg, within one bag.
-  confidence: provisional
+  confidence: supported
   caveats: Cold mix is a stopgap; the report says permanent repairs use mastic asphalt, which is not counted here.
     A quantity of material, not a count of potholes or of area repaired, and it depends on winter weather as well
     as on the roads.
@@ -215,7 +215,7 @@
   period: '2023'
   kind: program_output
   method: Read from the infographic of the road emergency service (Pogotowie drogowe) section.
-  confidence: provisional
+  confidence: supported
   caveats: 'Cases registered by ZDM''s road emergency service come from its own daily patrols as well as from residents
     and other city units, so they are neither a count of residents'' requests nor a survey of the roads. The service
     also handles cases on roads ZDM does not manage, which it passes on. All kinds of fault are counted: streetlights
@@ -233,7 +233,7 @@
   kind: program_output
   method: Read from the text of the road emergency service section; the report's count of 884 bags of 25 kg gives
     22,100 kg, within one bag.
-  confidence: provisional
+  confidence: supported
   caveats: Cold mix is a stopgap; the report says permanent repairs use mastic asphalt, which is not counted here.
     A quantity of material, not a count of potholes or of area repaired, and it depends on winter weather as well
     as on the roads.
@@ -249,7 +249,7 @@
   period: '2024'
   kind: program_output
   method: Read from the infographic of the road emergency service (Pogotowie drogowe) section.
-  confidence: provisional
+  confidence: supported
   caveats: 'Cases registered by ZDM''s road emergency service come from its own daily patrols as well as from residents
     and other city units, so they are neither a count of residents'' requests nor a survey of the roads. The service
     also handles cases on roads ZDM does not manage, which it passes on. All kinds of fault are counted: streetlights
@@ -267,7 +267,7 @@
   kind: program_output
   method: Read from the text of the road emergency service section; the report's count of 710 bags of 25 kg gives
     17,750 kg, within one bag.
-  confidence: provisional
+  confidence: supported
   caveats: Cold mix is a stopgap; the report says permanent repairs use mastic asphalt, which is not counted here.
     A quantity of material, not a count of potholes or of area repaired, and it depends on winter weather as well
     as on the roads.
@@ -284,7 +284,7 @@
   kind: program_output
   method: Read from the infographic of the road emergency service (Pogotowie drogowe) section; the English edition
     gives the same figure.
-  confidence: provisional
+  confidence: supported
   caveats: 'Cases registered by ZDM''s road emergency service come from its own daily patrols as well as from residents
     and other city units, so they are neither a count of residents'' requests nor a survey of the roads. The service
     also handles cases on roads ZDM does not manage, which it passes on. All kinds of fault are counted: streetlights
@@ -302,7 +302,7 @@
   kind: program_output
   method: Read from the text of the road emergency service section; the report's count of 369 bags of 25 kg gives
     9,225 kg, within one bag.
-  confidence: provisional
+  confidence: supported
   caveats: Cold mix is a stopgap; the report says permanent repairs use mastic asphalt, which is not counted here.
     A quantity of material, not a count of potholes or of area repaired, and it depends on winter weather as well
     as on the roads.
@@ -318,7 +318,7 @@
   kind: program_output
   method: Read from the infographic of the road emergency service section ('uszkodzona jezdnia'); the English edition
     gives the same figure.
-  confidence: provisional
+  confidence: supported
   caveats: Cases registered by ZDM's road emergency service come from its own daily patrols as well as from residents
     and other city units, so they are neither a count of residents' requests nor a survey of the roads. The service
     also handles cases on roads ZDM does not manage, which it passes on. Damaged carriageway is one category among
@@ -353,6 +353,6 @@
   kind: program_output
   method: Read from the mobile road scanning section (the report, published early in 2026, says 'w zeszłym roku');
     its infographic gives the same length for 2025.
-  confidence: provisional
+  confidence: supported
   caveats: An inventory of the road and its furniture, not a condition survey; the report says the models show unevenness
     in the surface but publishes no condition measure from them.

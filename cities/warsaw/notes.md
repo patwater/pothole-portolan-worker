@@ -67,3 +67,7 @@ Not found in the archives: any pavement condition survey or index (the 3D scanni
 - Whether ZDM or the city publishes a condition assessment from the ZDM View scans, which the 2025 report says can measure surface unevenness.
 - The damaged-carriageway counts for 2022 to 2024 from the infographics, read page by page.
 - The district offices' reports on local streets, which ZDM does not manage.
+
+## Assess result (2026-12-28)
+
+`scripts/assess_warsaw.py` re-derived all 21 claims from `pdftotext -raw` lines, where each infographic label stands on its own lines: 20 supported, 1 provisional (the resurfaced length, approximate and stated differently in the English edition's text). The 2022 report's raw text has lost its spaces, so the cold mix derivation reads text with spaces removed.
