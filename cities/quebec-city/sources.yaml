@@ -5,95 +5,135 @@
   publisher: Ville de Québec
   source_type: agency_page
   url: https://www.ville.quebec.qc.ca/citoyens/travaux_entretien_rues/nids_poule/index.aspx
-  status: listed
+  status: fetched
   notes: 'The city''s pothole page, in French; may give how reports are taken, a repair delay or target,
-    the season''s repair effort (potholes or tonnes of asphalt) and the claims process. Kinds: policy, response_time,
-    program_output. Listed by Discover 2026-12-27 from web search; not opened.'
+    the season''s repair effort (potholes or tonnes of asphalt) and the claims process. Kinds: policy,
+    response_time, program_output. Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, text/html, 33325 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/25bd383640f8f96fb0ab58be75370f3f1210a84e2b23be1ef5c85c988cc4d20b.html
+  robots_checked: true
 - id: quebec-city-travaux-entretien-rues
   name: Travaux et entretien des rues
   publisher: Ville de Québec
   source_type: agency_page
   url: https://www.ville.quebec.qc.ca/citoyens/travaux_entretien_rues/index.aspx
-  status: listed
+  status: fetched
   notes: 'The street works and maintenance hub; may describe the yearly repaving programme and link the
-    road condition or major works pages. Kinds: policy, program_output. Listed by Discover 2026-12-27 from
-    web search; not opened.'
+    road condition or major works pages. Kinds: policy, program_output. Listed by Discover 2026-12-27
+    from web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 33525 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/b37ee20da1a88d97a4ab5203b6b0c2927fd59b3c87e35054625830a0899a93ce.html
+  robots_checked: true
 - id: quebec-city-demandes-citoyens-saison
   name: Demandes des citoyens par saison
   publisher: Ville de Québec
   source_type: agency_page
   url: https://www.ville.quebec.qc.ca/apropos/acces-information/rapports-statistiques/demandes-citoyens.aspx
-  status: listed
-  notes: 'A statistics page of residents'' requests by season, published by the city; likely aggregate counts
-    by request type, which may include potholes. Confirm it shows counts, not individual requests. Kinds:
-    reported_demand. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'A statistics page of residents'' requests by season, published by the city; likely aggregate
+    counts by request type, which may include potholes. Confirm it shows counts, not individual requests.
+    Kinds: reported_demand. Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, text/html, 31575 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/447e65f4af779b828abfc35c16828ecdfd31b683f740666f0e37e171e6948985.html
+  robots_checked: true
 - id: quebec-city-demandes-citoyens-quartier
   name: Demandes des citoyens par quartier
   publisher: Ville de Québec
   source_type: agency_page
   url: https://www.ville.quebec.qc.ca/apropos/acces-information/rapports-statistiques/demandes-citoyens-quartier.aspx
-  status: listed
-  notes: 'Companion statistics page of residents'' requests by neighbourhood; likely aggregate counts by
-    type and district. Kinds: reported_demand. Listed by Discover 2026-12-27 from web search; not opened.'
+  status: fetched
+  notes: 'Companion statistics page of residents'' requests by neighbourhood; likely aggregate counts
+    by type and district. Kinds: reported_demand. Listed by Discover 2026-12-27 from web search; not opened.
+    Fetch 2026-12-28: HTTP 200, text/html, 31525 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/2b1de5c1a90f3734a5ffb11b428eb71d78c4528964e768eeb9f2512ebe1babfd.html
+  robots_checked: true
 - id: quebec-city-pti
   name: Programme triennal d'immobilisations (capital plan page)
   publisher: Ville de Québec
   source_type: budget
   url: https://www.ville.quebec.qc.ca/apropos/profil-financier/pti.aspx
-  status: listed
+  status: fetched
   notes: 'The three-year capital plan page; may give planned investment in road rehabilitation and repaving
-    and link the plan document. Planned, not spent. Kinds: spending. Listed by Discover 2026-12-27 from web
-    search; not opened.'
+    and link the plan document. Planned, not spent. Kinds: spending. Listed by Discover 2026-12-27 from
+    web search; not opened. Fetch 2026-12-28: HTTP 200, text/html, 35512 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/3c0181ee93e6e7ead837ace52b95a2a982588d515075235bdb148f7df6003fd6.html
+  robots_checked: true
 - id: quebec-city-budget-2027-detaille
   name: Budget 2027, version détaillée
   publisher: Ville de Québec
   source_type: budget
   url: https://www.ville.quebec.qc.ca/apropos/profil-financier/docs/budget2027-Detaille.pdf
-  status: listed
+  status: fetched
   notes: 'The detailed 2027 budget, in French; may give the operating budget for road maintenance (entretien
     des chaussées), the capital lines for repaving and service indicators. Kinds: spending, program_output.
-    Listed by Discover 2026-12-27 from web search; not opened.'
+    Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf,
+    21314251 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/cb400a7d71e1d2da2e777b0a69398310dfe012f328f827d52d7ee3ffaaddd6cc.pdf
+  robots_checked: true
 - id: quebec-city-budget-2027-portrait
   name: Budget 2027, portrait
   publisher: Ville de Québec
   source_type: budget
   url: https://www.ville.quebec.qc.ca/apropos/profil-financier/docs/budget2027-Portrait.pdf
-  status: listed
+  status: fetched
   notes: 'The 2027 budget profile of the city; may give the length of the road network and the value or
-    condition of road assets. Kinds: measured_condition, spending. Listed by Discover 2026-12-27 from web
-    search; not opened.'
+    condition of road assets. Kinds: measured_condition, spending. Listed by Discover 2026-12-27 from
+    web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 1110019 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/183ffeb880a0ed5848a9c599caf15f071b0353c840d4422fd9ab2c0f95c4961d.pdf
+  robots_checked: true
 - id: quebec-city-vg-rapport-2025
   name: Rapport du vérificateur général 2025
   publisher: Vérificateur général de la Ville de Québec
   source_type: audit
   url: https://www.ville.quebec.qc.ca/publications/docs_ville/VG_Rapport2025.pdf
-  status: listed
+  status: fetched
   notes: 'The city auditor general''s 2025 report; came up for road maintenance and asset management searches,
-    but whether a chapter covers streets is unconfirmed. Kinds: policy, measured_condition. Listed by Discover
-    2026-12-27 from web search; not opened.'
+    but whether a chapter covers streets is unconfirmed. Kinds: policy, measured_condition. Listed by
+    Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 2416425
+    bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/efb983faff6eba745b4ae8ffab496e4c808ec08a0c922ea4ad99141abb6e9101.pdf
+  robots_checked: true
 - id: quebec-city-vg-documents
   name: Vérificateur général, documents
   publisher: Vérificateur général de la Ville de Québec
   source_type: audit
   url: https://www.ville.quebec.qc.ca/apropos/administration/verificateur-general/documents.aspx
-  status: listed
+  status: fetched
   notes: 'The auditor general''s list of reports; may show an earlier audit of road maintenance or asset
-    management by title. Kinds: policy. Listed by Discover 2026-12-27 from web search; not opened.'
+    management by title. Kinds: policy. Listed by Discover 2026-12-27 from web search; not opened. Fetch
+    2026-12-28: HTTP 200, text/html, 34349 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/41e03700ed4bb728e8c7317fcd2f300add9bb9eba75b750f62d21a74efce5b04.html
+  robots_checked: true
 - id: quebec-city-sondage-satisfaction-printemps-2026
   name: Sondage de satisfaction, printemps 2026
   publisher: Ville de Québec
   source_type: other
   url: https://www.ville.quebec.qc.ca/apropos/acces-information/rapports-statistiques/docs/2026-printemps-sondage-satisfaction.pdf
-  status: listed
+  status: fetched
   notes: 'The city''s spring 2026 resident satisfaction survey; came up for pothole searches and may give
     the share satisfied with pothole repair or street condition. A perception measure, neither condition
-    nor demand. Kinds: other. Listed by Discover 2026-12-27 from web search; not opened.'
+    nor demand. Kinds: other. Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28:
+    HTTP 200, application/pdf, 1866127 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/b8a9c1bf678b935c7b1a5cf5a7838624f21e0921dc12eb855d12fecfda44abe5.pdf
+  robots_checked: true
 - id: quebec-city-consultation-prebudgetaire-2026
   name: Ville de Québec submission to the 2026-2027 pre-budget consultations
   publisher: Ville de Québec (published by the Ministère des Finances du Québec)
   source_type: council_document
   url: https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Consultations_prebudgetaires/2026-2027/Ville_Quebec.pdf
-  status: listed
+  status: fetched
   notes: 'The city''s brief to the provincial pre-budget consultation; may state an infrastructure deficit
-    or road maintenance funding need. Kinds: backlog, spending. Listed by Discover 2026-12-27 from web search;
-    not opened.'
+    or road maintenance funding need. Kinds: backlog, spending. Listed by Discover 2026-12-27 from web
+    search; not opened. Fetch 2026-12-28: HTTP 200, application/pdf, 981773 bytes.'
+  retrieved: '2026-12-28'
+  archive: sources/c354b267c1658f5b5e0f3192a8d1c04fcd6f940fd874ce89095e0d034759a1be.pdf
+  robots_checked: true
