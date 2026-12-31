@@ -54,11 +54,15 @@
   publisher: Legislative Council of the HKSAR
   source_type: council_document
   url: https://www.legco.gov.hk/yr2025/english/panels/tp/papers/tp20250516cb3-690-3-e.pdf
-  status: listed
+  status: fetched
   notes: 'A transport panel paper that came up on searches for road maintenance and road condition; topic
     not confirmed, may be a government paper on road maintenance or road surface quality. Kinds: policy,
     program_output. Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: robots.txt
-    could not be read (temporary network failure); left listed to retry later (attempt 1 of 3).'
+    could not be read (temporary network failure); left listed to retry later (attempt 1 of 3). Fetch
+    2026-12-31: HTTP 200, application/pdf, 1813371 bytes.'
+  retrieved: '2026-12-31'
+  archive: sources/e58c21a716e8b9e11b02cdc13991cc5fbd2be066fd3077eafe9c721820bad1af.pdf
+  robots_checked: true
 - id: hk-budget-2025-head-60
   name: 2025-26 Estimates, Head 60 Highways Department (Controlling Officer's Report)
   publisher: HKSAR Government, The Budget
