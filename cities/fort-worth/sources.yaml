@@ -108,7 +108,8 @@
     spending and performance measures such as lane miles treated, potholes repaired and repair time. Kinds:
     spending, program_output, response_time. Listed by Discover 2026-12-26 from web search; not opened.
     Fetch 2026-12-28: ValueError, a temporary network failure; left listed to retry later (attempt 1 of
-    3).'
+    3). Fetch 2026-12-31: ValueError, a temporary network failure; left listed to retry later (attempt
+    2 of 3).'
 - id: fort-worth-bond-2022-summary
   name: 2022 bond program summary list of projects (March 2022)
   publisher: City of Fort Worth
