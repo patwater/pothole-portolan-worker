@@ -9,7 +9,8 @@
   notes: 'City Hall''s annual report, in Malay; may give road length maintained, potholes patched, roads
     resurfaced, complaints handled and road spending. Kinds: program_output, reported_demand, spending.
     Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: ValueError, a temporary
-    network failure; left listed to retry later (attempt 1 of 3).'
+    network failure; left listed to retry later (attempt 1 of 3). Fetch 2026-12-31: ValueError, a temporary
+    network failure; left listed to retry later (attempt 2 of 3).'
 - id: kl-dbkl-annual-report-2021
   name: DBKL Annual Report 2021 (Laporan Tahunan DBKL 2021)
   publisher: Dewan Bandaraya Kuala Lumpur
@@ -18,7 +19,8 @@
   status: listed
   notes: 'The previous annual report, for a second year of the same measures. Kinds: program_output, spending.
     Listed by Discover 2026-12-26 from web search; not opened. Fetch 2026-12-28: ValueError, a temporary
-    network failure; left listed to retry later (attempt 1 of 3).'
+    network failure; left listed to retry later (attempt 1 of 3). Fetch 2026-12-31: ValueError, a temporary
+    network failure; left listed to retry later (attempt 2 of 3).'
 - id: kl-dbkl-client-charter-2023
   name: DBKL client charter achievement 2023 (Pencapaian Piagam Pelanggan)
   publisher: Dewan Bandaraya Kuala Lumpur
