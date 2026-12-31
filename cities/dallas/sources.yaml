@@ -17,12 +17,15 @@
   publisher: City of Dallas Public Works
   source_type: pavement_report
   url: https://dallas.gov/departments/public-works/DCH%20Documents/Public%20Works/pdf/2024_IMP_020224.pdf
-  status: listed
+  status: unavailable
   notes: 'The yearly program of street work; may give condition, lane miles treated and spending. Kinds:
     measured_condition, spending, program_output. Listed by Discover 2026-12-15 from web search; not opened.
     Fetch 2026-12-24: robots.txt could not be read (temporary network failure); left listed to retry later
     (attempt 1 of 3). Fetch 2026-12-28: robots.txt could not be read (temporary network failure); left
-    listed to retry later (attempt 2 of 3).'
+    listed to retry later (attempt 2 of 3). Fetch 2026-12-31: robots.txt could not be read (temporary
+    network failure). Attempt 3 of 3, so recorded as unavailable because of repeated temporary failures,
+    not because the source refused.'
+  retrieved: '2026-12-31'
 - id: dal-street-selection-2021
   name: Street Selection Manual 2021
   publisher: City of Dallas Public Works
@@ -74,11 +77,14 @@
   publisher: City Manager
   source_type: council_document
   url: https://dallascityhall.com:443/government/citymanager/Documents/FY18-19%20Memos/Follow-up-from-January-2-2019-City-Council-Briefing–Infrastructure-Management_Memo_011119.pdf
-  status: listed
+  status: unavailable
   notes: 'A memo to council on street condition and funding. Kinds: measured_condition, spending. Listed
     by Discover 2026-12-15 from web search; not opened. Fetch 2026-12-24: UnicodeEncodeError, a temporary
     network failure; left listed to retry later (attempt 1 of 3). Fetch 2026-12-28: UnicodeEncodeError,
-    a temporary network failure; left listed to retry later (attempt 2 of 3).'
+    a temporary network failure; left listed to retry later (attempt 2 of 3). Fetch 2026-12-31: UnicodeEncodeError,
+    a temporary network failure. Attempt 3 of 3, so recorded as unavailable because of repeated temporary
+    failures, not because the source refused.'
+  retrieved: '2026-12-31'
 - id: dal-311-streets
   name: 311 streets services
   publisher: City of Dallas
