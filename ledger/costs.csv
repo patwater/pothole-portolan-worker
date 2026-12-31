@@ -680,3 +680,4 @@ timestamp_utc,behavior,model_tier,input_tokens,output_tokens,usd,note
 2026-12-31T18:04:11Z,fetch,small,,,0.000000,city=kuala-lumpur; turns=0; session=no-model; cache_read=; cache_creation=; run=53012536485; outcome=ok
 2026-12-31T18:04:34Z,fetch,small,,,0.000000,city=oklahoma-city; turns=0; session=no-model; cache_read=; cache_creation=; run=53012536485; outcome=ok
 2026-12-31T18:04:46Z,fetch,small,,,0.000000,city=prague; turns=0; session=no-model; cache_read=; cache_creation=; run=53012536485; outcome=ok
+2026-12-31T18:05:04Z,fetch,small,,,0.000000,city=accra; turns=0; session=no-model; cache_read=; cache_creation=; run=53012536485; outcome=ok
