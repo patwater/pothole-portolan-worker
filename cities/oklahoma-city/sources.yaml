@@ -80,7 +80,8 @@
   notes: 'The adopted budget book; the Public Works section may give street maintenance spending and performance
     measures such as potholes repaired and the share repaired within a target number of days. Kinds: spending,
     program_output, response_time. Listed by Discover 2026-12-27 from web search; not opened. Fetch 2026-12-28:
-    ValueError, a temporary network failure; left listed to retry later (attempt 1 of 3).'
+    ValueError, a temporary network failure; left listed to retry later (attempt 1 of 3). Fetch 2026-12-31:
+    ValueError, a temporary network failure; left listed to retry later (attempt 2 of 3).'
 - id: oklahoma-city-fy27-fy31-five-year-forecast
   name: Five year forecast, fiscal years 2027 to 2031
   publisher: City of Oklahoma City Finance Department
